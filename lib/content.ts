@@ -209,11 +209,11 @@ export const content = {
         {
           "heading": "8. Nawah Premium",
           "body": [
-            "• Nawah Premium is a subscription sold through Google Play or the App Store. The price, billing period and any free trial are shown before you buy.",
-            "• It renews automatically until you cancel. Cancel any time in your Google Play or App Store subscription settings; you keep Nawah Premium until the end of the period you have paid for.",
+            "• Nawah Premium is sold through Google Play or the App Store, as a subscription (monthly or every 3 months) or as the one-time Pregnancy Pass. The price, billing period and any free trial are shown before you buy.",
+            "• Subscriptions renew automatically until you cancel. Cancel any time in your Google Play or App Store subscription settings; you keep Nawah Premium until the end of the period you have paid for. The Pregnancy Pass is one payment and never renews.",
             "• If a free trial is offered, you are not charged until it ends. Cancel at least 24 hours before it ends and you pay nothing.",
             "• Refunds are handled by Google Play or Apple under their rules.",
-            "• One subscription for both: when one linked partner subscribes, both accounts have Nawah Premium while they stay linked.",
+            "• One purchase for both: when one linked partner buys Nawah Premium, both accounts have it while they stay linked.",
             "• Deleting the app or your account does not cancel a subscription. Cancel it in the store."
           ]
         },
@@ -285,6 +285,7 @@ export const content = {
             "Account details: your email address, display name, and whether you signed up as a mother or a father. If you sign in with Google or Apple, we receive your email and name from them, nothing else. If you use Apple's Hide My Email, we receive a private relay address created by Apple instead of your real email. We also record which version of the Terms of Use you accepted, and when.",
             "Pregnancy and health information you enter: last menstrual period, due date, week-by-week logs, symptoms, moods, kick counts, contraction timings, vitals, appointments, questions you save for your next doctor visit, baby names, hospital bag and budget lists, and journal entries.",
             "Nudges: the ready-made cards you and your partner send each other, who sent them and when.",
+            "Your phone's time zone (for example Asia/Riyadh), so that reminders such as the partner-invite reminder arrive at a sensible hour where you are.",
             "Messages you send to Nawal, the in-app assistant. They are passed to an AI provider to generate a reply; we do not store the conversation. If you tap Report this reply, that reply and the question you asked are saved so we can review them.",
             "How you found the app: if you installed Nawah from one of our tagged links on Android, the campaign tag of that link. Technical information: crash reports, and app usage events such as which screens are opened. Usage events are linked to your account ID, not to your name or email address. Google Analytics for Firebase, which the app includes, also uses an app-instance identifier, your device's advertising identifier and an approximate location based on your IP address."
           ]
