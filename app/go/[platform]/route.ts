@@ -1,4 +1,5 @@
 import { after, NextRequest, NextResponse } from "next/server";
+import { isBot } from "@/lib/bot";
 
 /**
  * Bio links (nawahapp.net/tiktok|instagram|facebook|x, rewritten here in
@@ -43,7 +44,6 @@ const APP_LINKS: Record<string, { ct: string; utm: string; event: string }> = {
 };
 const PLATFORMS = new Set(["tiktok", "instagram", "facebook", "x", ...Object.keys(APP_LINKS)]);
 const APPLE = /iPhone|iPad|iPod|Macintosh/;
-const BOT = /bot|crawler|spider|facebookexternalhit|preview|headless/i;
 
 export async function GET(req: NextRequest, { params }: { params: Promise<{ platform: string }> }) {
   const { platform } = await params;
@@ -59,6 +59,10 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ plat
       : `https://play.google.com/store/apps/details?id=com.nawahapp&${app ? app.utm : `utm_source=${platform}&utm_medium=organic&utm_campaign=bio_sep26`}`;
 
   const key = process.env.NEXT_PUBLIC_POSTHOG_KEY;
+  const mode = req.headers.get("sec-fetch-mode");
+  const site = req.headers.get("sec-fetch-site");
+  // home_* and tool_due buttons live only on nawahapp.net pages.
+  const fromOurPage = platform.startsWith("home_") || platform === "tool_due";
   if (key) {
     after(() =>
       fetch("https://eu.i.posthog.com/i/v0/e/", {
@@ -72,7 +76,11 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ plat
             platform,
             store,
             country: req.headers.get("x-vercel-ip-country"),
-            is_bot: BOT.test(ua),
+            is_bot: isBot({ ua, mode, site }, fromOurPage),
+            // Kept so the filter can be audited and re-tuned in PostHog.
+            fetch_mode: mode,
+            fetch_site: site,
+            $raw_user_agent: ua,
             $process_person_profile: false,
           },
         }),
