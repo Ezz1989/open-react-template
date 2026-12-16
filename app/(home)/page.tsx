@@ -82,6 +82,8 @@ const siteJsonLd = {
       logo: `${SITE_URL}/nawah-logo-dark.png`,
       description:
         "Arabic pregnancy companion app for mothers and fathers, built for the GCC and Egypt.",
+      // Trust signal (Gemini report 76 step 6, 2026-12-17): the public contact the terms and support pages already give.
+      email: "contact-us@nawahapp.net",
       sameAs: [
         PLAY_STORE_URL,
         APP_STORE_URL,

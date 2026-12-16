@@ -60,7 +60,7 @@ export const TOOLS: ToolDef[] = [
       en: "Pregnancy months are not four weeks each — nine months of ~4.4 weeks add up to 40 weeks, not 36. This tool uses the same nine-month bands as our monthly guide, so the month it gives you matches the article you'll read next.",
       ar: "شهور الحمل ليست أربعة أسابيع بالضبط لكل شهر — تسعة أشهر بمعدل ٤.٤ أسبوع تقريباً تجمع ٤٠ أسبوعاً وليس ٣٦. تعتمد هذه الأداة نفس تقسيم الأشهر التسعة المستخدم في دليلنا الشهري، فالشهر الذي تحصلين عليه يطابق المقال الذي ستقرئينه بعده.",
     },
-    updated: "2026-09-15",
+    updated: "2026-12-17",
   },
   {
     slug: "weight-gain",
@@ -171,8 +171,8 @@ export const TOOLS: ToolDef[] = [
   },
 ];
 
-/** One static page per week under /tools/weeks-months/<n>, for the "11 weeks in
- *  months" / "10 اسابيع كم شهر" searches GSC showed at position 80+ (2026-10-05).
+/** Rows in the converter's week table (/tools/weeks-months#week-<n>). Was one static page per
+ *  week (2026-10-05); those redirect to the converter since the SEO prune of 2026-12-17.
  *  42, not 40: people search past the due date. */
 export const WEEK_PAGES = 42;
 

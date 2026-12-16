@@ -71,6 +71,8 @@ export async function generateMetadata({
   return {
     title,
     description,
+    // SEO prune 2026-12-17: kept for the calculator's "your timeline" link, out of the index (thin, 2 clicks in 5 months).
+    robots: { index: false, follow: true },
     alternates: { canonical: path(locale), languages },
     openGraph: {
       type: "website",

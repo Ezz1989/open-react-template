@@ -4,8 +4,7 @@ import { publishedMonths } from "@/lib/guide-content";
 import { publishedArticles } from "@/lib/father-content";
 import { FATHER_MONTHS } from "@/lib/father-months";
 import { publishedArticles as publishedTopicArticles } from "@/lib/articles-content";
-import { TOOLS, WEEK_PAGES } from "@/lib/tools-content";
-import { cohortSlug, upcomingCohorts } from "@/lib/due-content";
+import { TOOLS } from "@/lib/tools-content";
 import { GLOSSARY } from "@/lib/glossary";
 
 /**
@@ -160,18 +159,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
-  // One answer page per week for "X weeks in months" (added 2026-10-05).
-  for (let week = 1; week <= WEEK_PAGES; week++) {
-    const path = `tools/weeks-months/${week}`;
-    for (const locale of LOCALES) {
-      entries.push({
-        url: `${SITE_URL}/${locale}/${path}`,
-        changeFrequency: "yearly",
-        priority: 0.6,
-        alternates: { languages: alt((l) => `${SITE_URL}/${l}/${path}`) },
-      });
-    }
-  }
+  // The per-week "X weeks in months" pages (2026-10-05) redirect to the converter since the
+  // SEO prune of 2026-12-17, so they are no longer listed.
 
   // Baby names hub — hub + /boys + /girls. Single-name pages are noindex since
   // 2026-11-06 (thin, see names/[slug]/page.tsx), so they're left out of here.
@@ -194,41 +183,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
-  // Birth-month cohort pages — a rolling 24-month forward window, so this
-  // list (and the sitemap entry for it) simply moves forward on the next
-  // build with no manual upkeep, same as `upcomingCohorts()` itself.
-  for (const locale of LOCALES) {
-    entries.push({
-      url: `${SITE_URL}/${locale}/due`,
-      changeFrequency: "monthly",
-      priority: 0.6,
-      alternates: { languages: alt((l) => `${SITE_URL}/${l}/due`) },
-    });
-  }
+  // Due-month pages + their hub: noindex since the SEO prune of 2026-12-17 (kept for the
+  // calculator's link), so not listed.
 
-  for (const cohort of upcomingCohorts(24)) {
-    const slug = cohortSlug(cohort);
+  // Glossary hub — only once entries exist. The per-term pages redirect here since 2026-12-17.
+  if (GLOSSARY.length) {
     for (const locale of LOCALES) {
       entries.push({
-        url: `${SITE_URL}/${locale}/due/${slug}`,
+        url: `${SITE_URL}/${locale}/glossary`,
         changeFrequency: "monthly",
         priority: 0.6,
-        alternates: { languages: alt((l) => `${SITE_URL}/${l}/due/${slug}`) },
+        alternates: { languages: alt((l) => `${SITE_URL}/${l}/glossary`) },
       });
-    }
-  }
-
-  // Glossary hub + one page per term — only once entries exist.
-  if (GLOSSARY.length) {
-    for (const path of ["glossary", ...GLOSSARY.map((e) => `glossary/${e.slug}`)]) {
-      for (const locale of LOCALES) {
-        entries.push({
-          url: `${SITE_URL}/${locale}/${path}`,
-          changeFrequency: "monthly",
-          priority: path === "glossary" ? 0.6 : 0.5,
-          alternates: { languages: alt((l) => `${SITE_URL}/${l}/${path}`) },
-        });
-      }
     }
   }
 

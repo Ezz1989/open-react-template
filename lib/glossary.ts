@@ -25,10 +25,6 @@ export const GLOSSARY: GlossaryEntry[] = (generated as GlossaryEntry[])
   .slice()
   .sort((a, b) => a.term.ar.localeCompare(b.term.ar, "ar"));
 
-export function glossaryEntry(slug: string): GlossaryEntry | undefined {
-  return GLOSSARY.find((e) => e.slug === slug);
-}
-
 export const GLOSSARY_HUB = {
   title: { ar: "قاموس الحمل", en: "Pregnancy glossary" },
   metaTitle: { ar: "قاموس الحمل — معاني المصطلحات الطبية | نواة", en: "Pregnancy Glossary — Medical Terms Explained | Nawah" },

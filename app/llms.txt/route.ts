@@ -40,7 +40,7 @@ export function GET() {
     "",
     "## Calculators",
     ...TOOLS.map((t) => line(`tools/${t.slug}`, t.title, t.description)),
-    `- [Every pregnancy week in months](${SITE_URL}/en/tools/weeks-months/1): one page per week, 1 to 42`,
+    `- [Every pregnancy week in months](${SITE_URL}/en/tools/weeks-months#week-1): a table of weeks 1 to 42 on the converter page`,
     "",
     "## Baby names",
     `- [Baby names with meanings](${SITE_URL}/en/names) · [دليل الأسماء ومعانيها](${SITE_URL}/ar/names)`,

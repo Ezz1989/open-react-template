@@ -35,6 +35,11 @@ const nextConfig = {
       // site except the hub's one sentence). Permanent, so Google moves their
       // ranking onto the hub instead of dropping it.
       { source: "/:lang(ar|en)/names/origin/:origin", destination: "/:lang/names", permanent: true },
+      // SEO prune 2026-12-17 (Google drop since 27 Oct; Gemini report 76 + Claude triage): thin
+      // template pages fold into their hub, which now carries their answer (week table, full terms),
+      // landing on the matching row / term.
+      { source: "/:lang(ar|en)/tools/weeks-months/:week(\\d+)", destination: "/:lang/tools/weeks-months#week-:week", permanent: true },
+      { source: "/:lang(ar|en)/glossary/:slug", destination: "/:lang/glossary#:slug", permanent: true },
       // The Facebook Page has no username, only a numeric id.
       {
         source: "/fb",

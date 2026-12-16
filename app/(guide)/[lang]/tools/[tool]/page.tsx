@@ -11,6 +11,8 @@ import {
 } from "@/lib/constants";
 import { getTool, TOOLS, WEEK_PAGES } from "@/lib/tools-content";
 import { localizedNumber } from "@/lib/utils";
+import { calendarLabel, pregnancyMonthLabel } from "@/lib/weeks-months";
+import { weekSize } from "@/lib/week-size";
 import { BYLINE, MEDICAL_DISCLAIMER } from "@/lib/guide-content";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
 import { DueDateCalculator } from "@/components/tools/DueDateCalculator";
@@ -148,15 +150,41 @@ export default async function ToolPage({
           {doc.slug === "weeks-months" && (
             <section className="g-weeks">
               <h2>{locale === "ar" ? "كل أسبوع كم شهر؟" : "Every week in months"}</h2>
-              <ol>
-                {Array.from({ length: WEEK_PAGES }, (_, i) => i + 1).map((w) => (
-                  <li key={w}>
-                    <Link href={`/${locale}/tools/weeks-months/${w}`}>
-                      {locale === "ar" ? `الأسبوع ${localizedNumber(w, "ar")}` : `Week ${w}`}
-                    </Link>
-                  </li>
-                ))}
-              </ol>
+              {/* Was 42 links to one thin page per week; those now redirect here (SEO prune 2026-12-17). */}
+              <table className="w-table">
+                <thead>
+                  <tr>
+                    <th scope="col">{locale === "ar" ? "الأسبوع" : "Week"}</th>
+                    <th scope="col">{locale === "ar" ? "شهر الحمل" : "Pregnancy month"}</th>
+                    <th scope="col">{locale === "ar" ? "بالأشهر الميلادية" : "In calendar months"}</th>
+                    <th scope="col">{locale === "ar" ? "الحجم" : "Size"}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {Array.from({ length: WEEK_PAGES }, (_, i) => i + 1).map((w) => {
+                    // NHS length + the app's comparison; null for weeks 1–3 and 41+ (no NHS figure).
+                    const size = weekSize(w);
+                    return (
+                      <tr key={w} id={`week-${w}`}>
+                        <th scope="row">{localizedNumber(w, locale)}</th>
+                        <td>{pregnancyMonthLabel(w, locale)}</td>
+                        <td>{calendarLabel(w, locale)}</td>
+                        <td>
+                          {!size ? "—" : locale === "ar"
+                            ? `${size.item.ar} · ${localizedNumber(size.cm, "ar")} سم تقريبًا`
+                            : `${size.item.en} · ~${size.cm} cm`}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+              <p className="w-source">
+                {locale === "ar" ? "المصادر" : "Sources"}:{" "}
+                <a href="https://www.nhs.uk/pregnancy/week-by-week/" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">
+                  NHS — pregnancy week by week
+                </a>
+              </p>
             </section>
           )}
 
@@ -266,8 +294,15 @@ export default async function ToolPage({
 
         .g-weeks { margin-top: 32px; }
         .g-weeks h2 { font-family: var(--font-display); font-size: 22px; font-weight: 400; margin-bottom: 12px; }
-        .g-weeks ol { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; }
-        .g-weeks a { display: block; padding: 8px 10px; font-size: 14px; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+        .w-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+        .w-table th, .w-table td { padding: 10px 12px; border: 1px solid var(--border); text-align: start; }
+        .w-table thead th, .w-table tbody th { font-weight: 500; color: var(--fg-muted); background: var(--bg-elev); }
+        .w-table tr:target td, .w-table tr:target th { background: var(--chip-bg); }
+        .w-source { margin-top: 10px; font-size: 13px; color: var(--fg-muted); }
+        /* 4 columns at 360px: tighter cells, and a scroll inside the section rather than a clipped edge. */
+        .g-weeks { overflow-x: auto; }
+        @media (max-width: 480px) { .w-table { font-size: 13px; } .w-table th, .w-table td { padding: 8px 6px; } }
+        .w-source a { text-decoration: underline; }
 
         .g-cta {
           margin-top: 40px; padding: 28px;

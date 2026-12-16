@@ -45,6 +45,8 @@ export async function generateMetadata({
   return {
     title: HUB.metaTitle[locale],
     description: HUB.description[locale],
+    // SEO prune 2026-12-17: a list of links to the due-month pages, which left the index too.
+    robots: { index: false, follow: true },
     alternates: { canonical: path(locale), languages },
     openGraph: {
       type: "website",
