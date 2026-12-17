@@ -14,6 +14,7 @@ import {
   ABOUT_META,
   ABOUT_MOTTO,
   ABOUT_DIALECTS,
+  ABOUT_EDITORIAL,
   ABOUT_NAME,
   ABOUT_OPENING,
   ABOUT_PROMISES,
@@ -32,6 +33,8 @@ import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
  */
 
 export const dynamicParams = false;
+
+const EMAIL = "contact-us@nawahapp.net";
 
 export function generateStaticParams() {
   return LOCALES.map((lang) => ({ lang }));
@@ -165,6 +168,18 @@ export default async function AboutPage({
         </section>
 
         <section className="a-block">
+          <h2>{ABOUT_EDITORIAL.heading![locale]}</h2>
+          {ABOUT_EDITORIAL.paragraphs.map((p, i) => (
+            <p key={i}>
+              {/* The email becomes a mailto link; the copy keeps it as plain text. */}
+              {p[locale].split(EMAIL).flatMap((part, j) =>
+                j ? [<a key={j} href={`mailto:${EMAIL}`}>{EMAIL}</a>, part] : [part],
+              )}
+            </p>
+          ))}
+        </section>
+
+        <section className="a-block">
           <h2>{ABOUT_NAME.heading![locale]}</h2>
           {ABOUT_NAME.paragraphs.map((p, i) => (
             <p key={i}>{p[locale]}</p>
@@ -210,6 +225,7 @@ export default async function AboutPage({
           margin-bottom: 14px;
         }
         .a-block p { line-height: 1.8; margin-bottom: 14px; font-size: 17px; }
+        .a-block p a { color: var(--accent-strong); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; direction: ltr; unicode-bidi: isolate; }
 
         /* The two thesis lines. Larger, in the display face, no heading. */
         .a-emph p {

@@ -265,6 +265,35 @@ export const ABOUT_PROMISES: { heading: Localized; items: AboutPromise[] } = {
   ],
 };
 
+/**
+ * How the guide is written. Trust fix from the Google-drop report (Gemini prompt 76, step 6), 2026-12-17.
+ * English by Claude; Arabic by Gemini prompt 77, the owner removed its AI-drafting paragraph. Claims no medical
+ * review on purpose: none happens, and saying so is the honest version of an E-E-A-T signal.
+ */
+export const ABOUT_EDITORIAL: AboutBlock = {
+  heading: { en: "How we write the guide", ar: "كيف نكتب الدليل" },
+  paragraphs: [
+    {
+      en: "We are a small team, not a clinic. No doctor writes or reviews these pages, so nothing here replaces your own doctor.",
+      ar: "نحن فريق صغير، ولسنا عيادة. لا يكتب هذه الصفحات طبيب ولا يراجعها، ولذلك لا يغني أي شيء هنا عن طبيبكم.",
+    },
+    {
+      // "Every medical fact" was untrue: a few articles cite doctors' sites, news and Facebook posts (code review
+      // 2026-12-17). Arabic from Gemini prompt 78.
+      en: "Each article lists its sources at the end, with the date we last checked them. Most medical facts come from health bodies such as the NHS, the World Health Organization and national health ministries.",
+      ar: "يضم كل مقال قائمة بمصادره في نهايته، مع تاريخ آخر مرة راجعناها فيها. ونستمد معظم الحقائق الطبية من جهات صحية، مثل هيئة الخدمات الصحية الوطنية البريطانية (NHS)، ومنظمة الصحة العالمية، ووزارات الصحة.",
+    },
+    {
+      en: "Prices and paperwork rules change often, so our cost and paperwork articles link to the official pages, where you can check today's figure.",
+      ar: "تتغير الأسعار وقواعد الأوراق الرسمية كثيرًا، لذلك تضم مقالاتنا عن التكاليف والأوراق الرسمية روابط إلى الصفحات الرسمية، لتتحققوا فيها من الرقم كما هو اليوم.",
+    },
+    {
+      en: "Found a mistake? Write to us at contact-us@nawahapp.net. We correct the page and update its date.",
+      ar: "هل وجدتم خطأ؟ راسلونا على contact-us@nawahapp.net. نصحّح الصفحة ونحدّث تاريخها.",
+    },
+  ],
+};
+
 export const ABOUT_NAME: AboutBlock = {
   heading: { en: "Our name says what we believe", ar: "واسمنا يقول ما نؤمن به" },
   paragraphs: [

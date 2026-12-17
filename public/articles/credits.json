@@ -303,5 +303,50 @@
     "pexelsUrl": "https://www.pexels.com/photo/open-notebook-and-mug-on-reflective-surface-35128937/",
     "width": 4096,
     "height": 3072
+  },
+  {
+    "slot": "add-newborn-in-absher-hero",
+    "src": "/articles/add-newborn-in-absher-hero.jpg",
+    "photographer": "Vidal Balielo Jr.",
+    "photographerUrl": "https://www.pexels.com/@vidalbalielojrfotografia",
+    "pexelsUrl": "https://www.pexels.com/photo/close-up-of-a-baby-wearing-shoes-11282113/",
+    "width": 5472,
+    "height": 3648
+  },
+  {
+    "slot": "birth-cost-in-uae-hero",
+    "src": "/articles/birth-cost-in-uae-hero.jpg",
+    "photographer": "Andreas Resch",
+    "photographerUrl": "https://www.pexels.com/@andreas-resch-64457436",
+    "pexelsUrl": "https://www.pexels.com/photo/close-up-of-a-newborn-baby-wearing-cute-socks-8184720/",
+    "width": 6000,
+    "height": 4000
+  },
+  {
+    "slot": "maternity-leave-in-egypt-hero",
+    "src": "/articles/maternity-leave-in-egypt-hero.jpg",
+    "photographer": "Catalina Lopez",
+    "photographerUrl": "https://www.pexels.com/@catalina-lopez-3172222",
+    "pexelsUrl": "https://www.pexels.com/photo/person-s-hand-on-white-textile-5164131/",
+    "width": 5184,
+    "height": 3456
+  },
+  {
+    "slot": "maternity-leave-saudi-arabia-hero",
+    "src": "/articles/maternity-leave-saudi-arabia-hero.jpg",
+    "photographer": "Matilda Wormwood",
+    "photographerUrl": "https://www.pexels.com/@matilda-wormwood",
+    "pexelsUrl": "https://www.pexels.com/photo/a-woman-sitting-on-the-couch-7484915/",
+    "width": 8256,
+    "height": 5504
+  },
+  {
+    "slot": "saudi-health-insurance-childbirth-hero",
+    "src": "/articles/saudi-health-insurance-childbirth-hero.jpg",
+    "photographer": "Giovana Sá da cruz",
+    "photographerUrl": "https://www.pexels.com/@giovana-sa-da-cruz-2165079165",
+    "pexelsUrl": "https://www.pexels.com/photo/close-up-of-baby-feet-in-cozy-white-outfit-40561766/",
+    "width": 3773,
+    "height": 2695
   }
 ]

@@ -88,7 +88,16 @@ function seoCheck(a) {
 
 // Owner 2026-11-13 ("publish it as it is"): these two block every automated check (403 / reset) but are real health
 // charities / NHS Scotland pages. A block from THEM is a warning, not an error; any other dead link still blocks.
-const BOT_BLOCKING_HOSTS = ["www.tommys.org", "www.nhsinform.scot"];
+// Owner 2026-12-17 ("any resource would do"): the Gulf/Egypt cost + paperwork sources, checked in headless Chromium
+// that day. sis.gov.eg ×2 + tawuniya: the page loaded (fetch failed). alyaum, elwatannews: Cloudflare challenge.
+// my.gov.sa: Cloudflare block, no Wayback copy (real national portal, pages unseen). bupa.com.sa, u.ae: time out from
+// two networks; burjeel: 403. Those three have a 200 Wayback snapshot of the cited page from 2026.
+// shortcut: allowed per host, so a future dead URL on these hosts only warns; read the "warn" lines on each run.
+const BOT_BLOCKING_HOSTS = [
+  "www.tommys.org", "www.nhsinform.scot",
+  "my.gov.sa", "www.alyaum.com", "www.elwatannews.com", "sis.gov.eg", "hrightsstudies.sis.gov.eg", "www.tawuniya.com",
+  "www.bupa.com.sa", "u.ae", "burjeel.com",
+];
 
 async function linkCheck(a) {
   const E = [];
