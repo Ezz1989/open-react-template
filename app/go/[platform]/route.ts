@@ -29,6 +29,12 @@ const APP_LINKS: Record<string, { ct: string; utm: string; event: string }> = {
     utm: "utm_source=nawahapp.net&utm_medium=organic_tool&utm_campaign=tools&utm_content=due_result&utm_source_platform=web",
     event: "tool_download_click",
   },
+  // "Try the app" on /doctors, the page the emails to doctors link to (2026-12-26).
+  doctors: {
+    ct: "web_doctors",
+    utm: "utm_source=nawahapp.net&utm_medium=website&utm_campaign=doctors&utm_source_platform=web",
+    event: "doctors_download_click",
+  },
   // Home page «حمِّلوا تطبيق الحمل» pills (A2, 2026-11-06): one link that picks the store by device. Same tags as
   // homePlayUrl(where) / appStoreUrl(`web_${where}`), so both stores keep a single "home" campaign.
   ...Object.fromEntries(
@@ -61,8 +67,8 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ plat
   const key = process.env.NEXT_PUBLIC_POSTHOG_KEY;
   const mode = req.headers.get("sec-fetch-mode");
   const site = req.headers.get("sec-fetch-site");
-  // home_* and tool_due buttons live only on nawahapp.net pages.
-  const fromOurPage = platform.startsWith("home_") || platform === "tool_due";
+  // home_*, tool_due and doctors buttons live only on nawahapp.net pages.
+  const fromOurPage = platform.startsWith("home_") || platform === "tool_due" || platform === "doctors";
   if (key) {
     after(() =>
       fetch("https://eu.i.posthog.com/i/v0/e/", {
