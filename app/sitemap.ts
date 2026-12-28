@@ -49,6 +49,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   for (const locale of LOCALES) {
     entries.push({
+      url: `${SITE_URL}/${locale}/faq`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+      alternates: { languages: alt((l) => `${SITE_URL}/${l}/faq`) },
+    });
+  }
+
+  for (const locale of LOCALES) {
+    entries.push({
       url: `${SITE_URL}/${locale}/guide`,
       changeFrequency: "weekly",
       priority: 0.8,

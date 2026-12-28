@@ -118,6 +118,7 @@
 }
 .heroLink svg { transition: transform 0.25s var(--ease); }
 .heroLink:hover svg { transform: translateY(3px); }
+.heroPhones { flex: 1 0 100%; margin: 0; font-size: 17px; font-weight: 500; color: var(--lace); }
 
 /* ---------- features: «تطبيقٌ واحد على هاتفين» ---------- */
 .section { padding: 88px clamp(16px, 3vw, 40px) 96px; border-top: 1px solid var(--cream-300); }
@@ -261,6 +262,7 @@
 .dlRow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px; margin-top: 40px; }
 .tagline { margin: 0; flex: 1 1 320px; font-size: clamp(24px, 2.6vw, 36px); line-height: 1.35; font-weight: 700; }
 .tagline span { color: var(--terracotta); }
+.tagline .dlPhones { display: block; margin-top: 18px; max-width: 46ch; font-size: 18px; line-height: 1.7; font-weight: 500; color: var(--lace-200); }
 .dlCtas { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
 .qr {
   flex: 0 0 auto; width: 104px; height: 104px; padding: 10px;

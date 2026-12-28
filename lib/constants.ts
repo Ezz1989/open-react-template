@@ -92,10 +92,17 @@ export interface PlayUtm {
   id?: string;
 }
 
+/**
+ * Tags on a Play link, twice (2026-12-28): plain `utm_*` for Play Console's own report, and the same string inside
+ * `referrer=`, the only part Google Play hands to the installed app (it saves it in profiles.install_referrer).
+ */
+export function playUrlWithTags(tags: string): string {
+  return `${PLAY_STORE_URL}&${tags}&referrer=${encodeURIComponent(tags)}`;
+}
+
 export function playStoreUrl(utm?: PlayUtm): string {
   if (!utm) return PLAY_STORE_URL;
   const params = new URLSearchParams({
-    id: PLAY_PACKAGE_ID,
     utm_source: utm.source,
     utm_medium: utm.medium,
     utm_campaign: utm.campaign,
@@ -103,7 +110,7 @@ export function playStoreUrl(utm?: PlayUtm): string {
   });
   if (utm.content) params.set("utm_content", utm.content);
   if (utm.id) params.set("utm_id", utm.id);
-  return `https://play.google.com/store/apps/details?${params.toString()}`;
+  return playUrlWithTags(params.toString());
 }
 
 /** Every guide article shares one campaign so Play Console can report the

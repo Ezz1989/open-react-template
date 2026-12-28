@@ -100,6 +100,24 @@ const siteJsonLd = {
       inLanguage: ["ar", "en"],
       publisher: { "@id": `${SITE_URL}#org` },
     },
+    // One node per store, so an answer engine can tell that Android exists too (2026-12-28). No rating: we never
+    // publish one here, so Google shows no app rich result. iOS version = the App Store listing's minimum.
+    ...[
+      { id: "app-android", operatingSystem: "Android", url: PLAY_STORE_URL },
+      { id: "app-ios", operatingSystem: "iOS 15.0 or later", url: APP_STORE_URL },
+    ].map(({ id, operatingSystem, url }) => ({
+      "@type": "MobileApplication",
+      "@id": `${SITE_URL}#${id}`,
+      name: "Nawah",
+      alternateName: "نواة",
+      operatingSystem,
+      applicationCategory: "LifestyleApplication",
+      inLanguage: ["ar", "en"],
+      url,
+      installUrl: url,
+      offers: { "@type": "Offer", price: 0, priceCurrency: "USD" },
+      publisher: { "@id": `${SITE_URL}#org` },
+    })),
   ],
 };
 

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { DIR, type Locale } from "@/lib/constants";
+import { FAQ } from "@/lib/faq-content";
 
 /**
  * Header and footer for the guide routes.
@@ -123,6 +124,7 @@ export function GuideFooter({ locale }: { locale: Locale }) {
         </span>
         <span className="guide-foot-links">
           <Link href={`/${locale}/about`}>{T.about[locale]}</Link>
+          <Link href={`/${locale}/faq`}>{FAQ.footerLabel[locale]}</Link>
           <Link href="/privacy">{T.privacy[locale]}</Link>
           <Link href="/terms">{T.terms[locale]}</Link>
           <Link href="/delete-account">{T.deleteAccount[locale]}</Link>
@@ -138,7 +140,7 @@ export function GuideFooter({ locale }: { locale: Locale }) {
           display: flex; flex-wrap: wrap; gap: 12px 24px;
           align-items: center; justify-content: space-between;
         }
-        .guide-foot-links { display: flex; gap: 20px; }
+        .guide-foot-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
         .guide-foot-links a:hover { color: var(--fg); }
       `}</style>
     </footer>

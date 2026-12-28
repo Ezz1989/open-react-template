@@ -37,6 +37,7 @@ export function Hero() {
               {h("link")}
               <DownArrow />
             </a>
+            <p className={s.heroPhones}>{h("phones")}</p>
           </div>
         </div>
       </header>

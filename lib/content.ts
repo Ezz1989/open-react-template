@@ -27,6 +27,7 @@ export const content = {
         intro: "Nine months, forty weeks, from the first test to the first meeting. Nawah is with you for every question, every worry and every small joy.",
         langs: "Available in Egyptian, Levantine and Gulf Arabic, as well as English.",
         link: "What is Nawah?",
+        phones: "Free on Android and iPhone",
       },
       features: {
         heading: "One app on two phones",
@@ -111,9 +112,10 @@ export const content = {
         appStore: "App Store",
         playSmall: "Get it on",
         play: "Google Play",
+        phones: "The Nawah app is free on Google Play for Android phones and on the App Store for iPhone.",
         qr: "QR code to download from your computer",
       },
-      footer: { privacy: "Privacy policy", terms: "Terms of use", about: "About Nawah" },
+      footer: { privacy: "Privacy policy", terms: "Terms of use", about: "About Nawah", faq: "Questions about the app" },
     },
 
     resetPassword: {
@@ -485,6 +487,7 @@ export const content = {
         intro: "تسعة شهور على مدار أربعين أسبوعاً، من أول اختبار حتى أول لقاء. ونواة ترافقكم في كل سؤال، وكل لحظة قلق، وكل فرحة صغيرة.",
         langs: "متوفر باللهجة المصرية، الشامية، والخليجية، بالإضافة إلى اللغة الإنجليزية.",
         link: "ما هي نواة؟",
+        phones: "مجاني على أندرويد وآيفون",
       },
       features: {
         heading: "تطبيقٌ واحد على هاتفين",
@@ -570,9 +573,10 @@ export const content = {
         appStore: "آب ستور",
         playSmall: "تحميل من",
         play: "جوجل بلاي",
+        phones: "تطبيق نواة مجاني على جوجل بلاي (Google Play) لهواتف أندرويد، وعلى آب ستور (App Store) لهواتف آيفون.",
         qr: "رمز QR للتحميل من الكمبيوتر",
       },
-      footer: { privacy: "سياسة الخصوصية", terms: "شروط الاستخدام", about: "عن نواة" },
+      footer: { privacy: "سياسة الخصوصية", terms: "شروط الاستخدام", about: "عن نواة", faq: "أسئلة عن التطبيق" },
     },
 
     resetPassword: {

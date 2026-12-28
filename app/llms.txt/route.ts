@@ -5,6 +5,7 @@ import { publishedArticles as fatherArticles } from "@/lib/father-content";
 import { FATHER_MONTHS } from "@/lib/father-months";
 import { publishedArticles as topicArticles } from "@/lib/articles-content";
 import { TOOLS } from "@/lib/tools-content";
+import { FAQ } from "@/lib/faq-content";
 import type { Localized } from "@/lib/guide-content";
 
 /**
@@ -27,6 +28,9 @@ export function GET() {
     "",
     `Android app: ${PLAY_STORE_URL}`,
     `iPhone app: ${APP_STORE_URL}`,
+    "",
+    "## About the app",
+    line("faq", FAQ.title, FAQ.description),
     "",
     "## Pregnancy month by month",
     ...publishedMonths().map((m) => line(`guide/${m.month}`, m.title, m.description)),

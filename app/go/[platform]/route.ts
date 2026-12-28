@@ -1,5 +1,6 @@
 import { after, NextRequest, NextResponse } from "next/server";
 import { isBot } from "@/lib/bot";
+import { playUrlWithTags } from "@/lib/constants";
 
 /**
  * Bio links (nawahapp.net/tiktok|instagram|facebook|x, rewritten here in
@@ -62,7 +63,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ plat
   const destination =
     store === "app_store"
       ? `https://apps.apple.com/app/apple-store/id6817668758?pt=129537733&ct=${app ? app.ct : `${platform}_bio`}&mt=8`
-      : `https://play.google.com/store/apps/details?id=com.nawahapp&${app ? app.utm : `utm_source=${platform}&utm_medium=organic&utm_campaign=bio_sep26`}`;
+      : playUrlWithTags(app ? app.utm : `utm_source=${platform}&utm_medium=organic&utm_campaign=bio_sep26`);
 
   const key = process.env.NEXT_PUBLIC_POSTHOG_KEY;
   const mode = req.headers.get("sec-fetch-mode");

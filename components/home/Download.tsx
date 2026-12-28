@@ -23,6 +23,10 @@ export function Download() {
           {d("taglineA")}
           <br />
           <span>{d("taglineB")}</span>
+          <span className={s.dlPhones}>
+            {/* "(Google Play)" and "(App Store)" stay on one line inside the Arabic sentence. */}
+            {d("phones").split(/(\([^)]+\))/).map((part, i) => (i % 2 ? <span key={i} style={{ whiteSpace: "nowrap", color: "inherit" }}>{part}</span> : part))}
+          </span>
         </p>
         <div className={s.dlCtas}>
           <a href="/go/home_download" rel="nofollow" className={s.pill}>
@@ -53,6 +57,7 @@ export function HomeFooter() {
         <a href="/terms">{t("home.footer.terms") as string}</a>
         {/* geo_audit 2026-11-12: the home page had no link to /about (who publishes the health content). Label = GuideChrome's. */}
         <a href={`/${lang}/about`}>{t("home.footer.about") as string}</a>
+        <a href={`/${lang}/faq`}>{t("home.footer.faq") as string}</a>
         {support && <a href={support.href}>{support.label}</a>}
         {links
           .filter((l) => l.icon)

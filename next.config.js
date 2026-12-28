@@ -22,15 +22,6 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      // Short share link: nawahapp.net/play → Play listing, tagged so installs
-      // show up under "Tracked channels (UTM)" instead of organic.
-      // Temporary (307) so a later change isn't stuck in browser caches.
-      {
-        source: "/play",
-        destination:
-          "https://play.google.com/store/apps/details?id=com.nawahapp&utm_source=nawahapp.net&utm_medium=shortlink&utm_campaign=play&utm_source_platform=web",
-        permanent: false,
-      },
       // Origin pages removed 2026-10-06 (user: no name origin anywhere on the
       // site except the hub's one sentence). Permanent, so Google moves their
       // ranking onto the hub instead of dropping it.
