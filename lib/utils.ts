@@ -14,6 +14,11 @@ export function localizedNumber(n: number, locale: Locale): string {
   return n.toLocaleString(locale === "ar" ? "ar-EG" : "en-US");
 }
 
+/** Digits of an already formatted string ("04:05") in the page's numerals. */
+export function localizedDigits(s: string, locale: Locale): string {
+  return locale === "ar" ? s.replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[Number(d)]) : s;
+}
+
 /**
  * Gregorian + Hijri, always together — never Hijri alone (owner's standing
  * rule: a Hijri-only date is unreadable to a reader raised on the Gregorian

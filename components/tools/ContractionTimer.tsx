@@ -2,17 +2,18 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/constants";
+import { localizedDigits } from "@/lib/utils";
 import { localizedNumber } from "@/lib/utils";
 
 const T = {
-  start: { en: "Start contraction", ar: "بدء التقلّص" },
+  start: { en: "Start contraction", ar: "بدء الانقباضة" },
   stop: { en: "Stop", ar: "إيقاف" },
-  duration: { en: "This one lasted", ar: "استمر هذا لمدة" },
-  gap: { en: "Since the last one", ar: "منذ السابق" },
-  history: { en: "Recent contractions", ar: "التقلّصات الأخيرة" },
+  duration: { en: "This one lasted", ar: "مدة الانقباضة" },
+  gap: { en: "Since the last one", ar: "منذ الانقباضة السابقة" },
+  history: { en: "Recent contractions", ar: "آخر الانقباضات" },
   matched: {
     en: "Pattern matches the 5-1-1 rule — this usually means it's time to head to your hospital or midwife. Call them to confirm.",
-    ar: "النمط يطابق قاعدة ٥-١-١ — عادة ما يعني هذا حان وقت التوجه للمستشفى أو التواصل مع القابلة. اتصلي بها للتأكيد.",
+    ar: "الانقباضات تطابق قاعدة ٥-١-١. يعني هذا عادةً أن وقت الذهاب إلى المستشفى قد حان، ويجب الاتصال بالطبيب أو القابلة للتأكيد.",
   },
 } as const;
 
@@ -22,11 +23,12 @@ interface Contraction {
   gapFromPrevious: number | null;
 }
 
-function formatMinSec(ms: number): string {
+function formatMinSec(ms: number, locale: Locale): string {
   const totalSeconds = Math.floor(ms / 1000);
   const m = Math.floor(totalSeconds / 60);
   const s = totalSeconds % 60;
-  return m > 0 ? `${m}:${String(s).padStart(2, "0")}` : `${s}s`;
+  const text = m > 0 ? `${m}:${String(s).padStart(2, "0")}` : `${s}${locale === "ar" ? " ث" : "s"}`;
+  return localizedDigits(text, locale);
 }
 
 /**
@@ -97,7 +99,7 @@ export function ContractionTimer({ locale }: { locale: Locale }) {
         className={isContracting ? "t-tap-btn t-tap-btn-active" : "t-tap-btn"}
         onClick={isContracting ? stop : start}
       >
-        <span className="t-tap-count">{isContracting ? formatMinSec(liveDuration) : "●"}</span>
+        <span className="t-tap-count">{isContracting ? formatMinSec(liveDuration, locale) : "●"}</span>
         <span className="t-tap-label">{isContracting ? T.stop[locale] : T.start[locale]}</span>
       </button>
 
@@ -105,12 +107,12 @@ export function ContractionTimer({ locale }: { locale: Locale }) {
         <div className="t-tap-stats">
           <div>
             <span className="t-result-label">{T.duration[locale]}</span>
-            <span className="t-result-value">{formatMinSec(last.end - last.start)}</span>
+            <span className="t-result-value">{formatMinSec(last.end - last.start, locale)}</span>
           </div>
           {last.gapFromPrevious !== null && (
             <div>
               <span className="t-result-label">{T.gap[locale]}</span>
-              <span className="t-result-value">{formatMinSec(last.gapFromPrevious)}</span>
+              <span className="t-result-value">{formatMinSec(last.gapFromPrevious, locale)}</span>
             </div>
           )}
         </div>
@@ -129,8 +131,8 @@ export function ContractionTimer({ locale }: { locale: Locale }) {
                   minute: "2-digit",
                 })}
                 {" · "}
-                {formatMinSec(c.end - c.start)}
-                {c.gapFromPrevious !== null && ` · +${formatMinSec(c.gapFromPrevious)}`}
+                {formatMinSec(c.end - c.start, locale)}
+                {c.gapFromPrevious !== null && ` · +${formatMinSec(c.gapFromPrevious, locale)}`}
               </li>
             ))}
           </ul>

@@ -8,21 +8,21 @@ import { cohortSlug } from "@/lib/due-content";
 
 const T = {
   label: { en: "First day of your last period", ar: "أول يوم من آخر دورة شهرية" },
-  cta: { en: "Calculate", ar: "احسبي" },
+  cta: { en: "Calculate", ar: "حساب" },
   due: { en: "Estimated due date", ar: "موعد الولادة المتوقع" },
-  week: { en: "You are currently in week", ar: "أنتِ الآن في الأسبوع" },
+  week: { en: "You are currently in week", ar: "الحمل الآن في الأسبوع" },
   weekOf: { en: "of 40", ar: "من ٤٠" },
   notYet: {
     en: "Enter a date to see your due date and current week.",
-    ar: "أدخلي التاريخ لمعرفة موعد ولادتك وأسبوعك الحالي.",
+    ar: "أدخلوا التاريخ لمعرفة موعد الولادة المتوقع وأسبوع الحمل الحالي.",
   },
   future: {
-    en: "That date is in the future — pick the first day of your last period.",
-    ar: "هذا التاريخ في المستقبل — اختاري أول يوم من آخر دورة شهرية.",
+    en: "That date is in the future. Pick the first day of your last period.",
+    ar: "هذا التاريخ في المستقبل. اختاروا أول يوم من آخر دورة شهرية.",
   },
-  timeline: { en: "See your full nine-month timeline →", ar: "شوفي رحلتك التسعة أشهر كاملة ←" },
+  timeline: { en: "See your full nine-month timeline →", ar: "الجدول الكامل لأشهر الحمل التسعة ←" },
   // Owner-approved download label (2026-11-06), the same one the week pages use.
-  app: { en: "Get the app", ar: "حمِّلوا تطبيق الحمل" },
+  app: { en: "Download the pregnancy app", ar: "حمِّلوا تطبيق الحمل" },
 } as const;
 
 /**

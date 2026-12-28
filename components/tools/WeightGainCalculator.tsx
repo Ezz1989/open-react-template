@@ -7,7 +7,7 @@ import { localizedNumber } from "@/lib/utils";
 const T = {
   weight: { en: "Pre-pregnancy weight (kg)", ar: "الوزن قبل الحمل (كجم)" },
   height: { en: "Height (cm)", ar: "الطول (سم)" },
-  bmi: { en: "Your pre-pregnancy BMI", ar: "مؤشر كتلة جسمك قبل الحمل" },
+  bmi: { en: "Your pre-pregnancy BMI", ar: "مؤشر كتلة الجسم قبل الحمل" },
   range: { en: "Healthy total weight gain", ar: "الزيادة الصحية الإجمالية في الوزن" },
   categories: {
     under: { en: "Underweight (BMI under 18.5)", ar: "نقص في الوزن (كتلة الجسم أقل من ١٨.٥)" },

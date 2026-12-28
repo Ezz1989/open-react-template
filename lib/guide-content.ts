@@ -245,8 +245,8 @@ export const GUIDE_HUB: {
     ar: "الحمل شهراً بعد شهر: دليل الأشهر التسعة | نواة",
   },
   description: {
-    en: "Nine months, nine guides. What changes, what counts as normal, and when to call a doctor. In Arabic and English.",
-    ar: "تسعة أشهر وتسعة أدلة. ما الذي يتغيّر، وما الذي يُعدّ طبيعياً، ومتى يجب الاتصال بالطبيب. بالعربية والإنجليزية.",
+    en: "Pregnancy month by month, from the first to the ninth: the weeks in each month, what changes, what counts as normal, and when to call a doctor.",
+    ar: "الحمل شهراً بعد شهر من الأول إلى التاسع: أسابيع كل شهر، وما الذي يتغيّر، وما الذي يُعدّ طبيعياً، ومتى يجب الاتصال بالطبيب.",
   },
   standfirst: {
     en: "Doctors count pregnancy in weeks. Everyone else counts it in months. These nine guides follow the months and say which weeks each one covers.",

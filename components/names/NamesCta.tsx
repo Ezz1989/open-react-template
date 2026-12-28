@@ -30,11 +30,11 @@ export function NamesCta({
       <p className="n-cta-quote">{quote}</p>
       <p className="n-cta-body">
         {ar
-          ? `أعجبك اسم ${display}؟ اختاراه معًا — يتصفّح كلٌّ منكما الأسماء من هاتفه، ولا تُظهر لكما نواة إلا الأسماء التي أحببتماها معًا.`
+          ? `أعجبكم اسم ${display}؟ اختاروا الاسم معًا: تتصفح الأم الأسماء من هاتفها ويتصفحها الأب من هاتفه، ولا تُظهر نواة إلا الأسماء التي أعجبت الاثنين.`
           : `Like the name ${display}? Choose it together: you each swipe names on your own phone, and Nawah shows you only the names you both loved.`}
       </p>
       <a className="btn btn-primary" href={namesPlayUrl(locale, where)} rel="noopener">
-        {ar ? "حمّلي التطبيق" : "Get the app"}
+        {ar ? "حمِّلوا تطبيق الحمل" : "Get the app"}
       </a>
       <style>{`
         .n-cta {

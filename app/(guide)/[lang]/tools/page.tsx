@@ -29,7 +29,7 @@ const HUB = {
   metaTitle: { en: "Pregnancy Calculators & Tools | Nawah", ar: "حاسبات وأدوات الحمل | نواة" },
   description: {
     en: "Due date, weeks-to-months, weight gain, ovulation, kick counter and contraction timer — six free pregnancy calculators.",
-    ar: "موعد الولادة، تحويل الأسابيع للأشهر، زيادة الوزن، التبويض، عداد الركلات، ومؤقت الطلق — ست حاسبات مجانية للحمل.",
+    ar: "ست حاسبات مجانية للحمل: موعد الولادة بالميلادي والهجري، تحويل الأسابيع إلى أشهر، زيادة الوزن، التبويض، عداد ركلات الجنين، ومؤقت الطلق.",
   },
 } as const;
 

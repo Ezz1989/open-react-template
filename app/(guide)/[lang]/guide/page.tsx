@@ -95,7 +95,7 @@ export default async function GuideHubPage({
             header. */}
         <p className="g-hub-due-link">
           <Link href={`/${locale}/due`}>
-            {locale === "ar" ? "مش متأكدة من شهرك؟ ابحثي عنه بموعد ولادتك ←" : "Not sure which month you're in? Find it by your due date →"}
+            {locale === "ar" ? "معرفة شهر الحمل من موعد الولادة ←" : "Not sure which month you're in? Find it by your due date →"}
           </Link>
         </p>
 
@@ -109,6 +109,7 @@ export default async function GuideHubPage({
                     <span className="g-hub-month">{MONTH_LABEL[m][locale]}</span>
                     <span className="g-hub-title">{doc.title[locale]}</span>
                     <span className="g-hub-weeks">{weeks(m, locale)}</span>
+                    <span className="g-hub-desc">{doc.description[locale]}</span>
                   </Link>
                 ) : (
                   <div>
@@ -141,12 +142,14 @@ export default async function GuideHubPage({
         .g-hub-month { font-size: 13px; color: var(--fg-soft); }
         .g-hub-title { font-family: var(--font-display); font-size: 21px; }
         .g-hub-weeks { font-size: 13px; color: var(--fg-soft); white-space: nowrap; }
+        .g-hub-desc { grid-column: 2 / -1; margin-top: -8px; font-size: 14px; line-height: 1.6; color: var(--fg-muted); }
         .is-pending .g-hub-title { color: var(--fg-soft); font-family: var(--font-body); font-size: 15px; }
 
         @media (max-width: 600px) {
           .g-hub-list a, .g-hub-list div {
             grid-template-columns: 1fr auto; gap: 4px 12px;
           }
+          .g-hub-desc { grid-column: 1 / -1; margin-top: 4px; }
           .g-hub-month { grid-column: 1 / -1; }
         }
       `}</style>

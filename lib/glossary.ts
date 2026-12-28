@@ -27,9 +27,9 @@ export const GLOSSARY: GlossaryEntry[] = (generated as GlossaryEntry[])
 
 export const GLOSSARY_HUB = {
   title: { ar: "قاموس الحمل", en: "Pregnancy glossary" },
-  metaTitle: { ar: "قاموس الحمل — معاني المصطلحات الطبية | نواة", en: "Pregnancy Glossary — Medical Terms Explained | Nawah" },
+  metaTitle: { ar: "قاموس الحمل: معاني المصطلحات الطبية | نواة", en: "Pregnancy Glossary: Medical Terms Explained | Nawah" },
   description: {
-    ar: "معاني المصطلحات الطبية التي تسمعينها في الحمل والولادة، بلغة بسيطة ومن مصادر طبية موثوقة.",
-    en: "The medical terms you hear in pregnancy and birth, explained in plain language from trusted medical sources.",
+    ar: "معاني مصطلحات الحمل والولادة بلغة بسيطة: تسمم الحمل، إبرة الرئة، الطلق الصناعي، السدادة المخاطية، سكر الحمل وغيرها، مع مصدر طبي لكل معنى.",
+    en: "Pregnancy and birth terms in plain language: preeclampsia, mucus plug, labor induction, gestational diabetes and more, each with a medical source.",
   },
 } as const;

@@ -9,7 +9,7 @@ import {
   type Locale,
   shareImage,
 } from "@/lib/constants";
-import { ARTICLES_HUB, publishedArticles } from "@/lib/articles-content";
+import { ARTICLES_HUB, groupedArticles } from "@/lib/articles-content";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
 import { GLOSSARY } from "@/lib/glossary";
 
@@ -66,7 +66,7 @@ export default async function ArticlesHubPage({
   const locale = lang as Locale;
   if (!LOCALES.includes(locale)) notFound();
 
-  const articles = publishedArticles();
+  const groups = groupedArticles();
 
   return (
     <>
@@ -76,16 +76,27 @@ export default async function ArticlesHubPage({
         <h1 className="display-md">{ARTICLES_HUB.title[locale]}</h1>
         <p className="g-hub-stand">{ARTICLES_HUB.standfirst[locale]}</p>
 
-        <ul className="g-hub-list">
-          {articles.map((a) => (
-            <li key={`${a.cluster}-${a.slug}`}>
-              <Link href={`/${locale}/articles/${a.cluster}/${a.slug}`}>
-                <span className="g-hub-title">{a.title[locale]}</span>
-                <span className="g-hub-desc">{a.description[locale]}</span>
-              </Link>
-            </li>
+        <nav className="g-hub-jump" aria-label={locale === "ar" ? "أقسام المقالات" : "Article sections"}>
+          {groups.map((g) => (
+            <a key={g.id} href={`#${g.id}`}>{g.title[locale]}</a>
           ))}
-        </ul>
+        </nav>
+
+        {groups.map((g) => (
+          <section key={g.id} id={g.id} className="g-hub-group">
+            <h2>{g.title[locale]}</h2>
+            <ul className="g-hub-list">
+              {g.articles.map((a) => (
+                <li key={`${a.cluster}-${a.slug}`}>
+                  <Link href={`/${locale}/articles/${a.cluster}/${a.slug}`}>
+                    <h3 className="g-hub-title">{a.title[locale]}</h3>
+                    <span className="g-hub-desc">{a.description[locale]}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
 
         <p className="g-hub-cross">
           <Link href={`/${locale}/guide`}>
@@ -111,12 +122,16 @@ export default async function ArticlesHubPage({
       <style>{`
         .g-hub { max-width: 760px; padding-block: 56px 0; }
         .g-hub-stand { margin-top: 16px; font-size: 19px; line-height: 1.65; color: var(--fg-muted); }
-        .g-hub-list { list-style: none; margin-top: 40px; padding: 0; }
+        .g-hub-jump { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 24px; font-size: 15px; }
+        .g-hub-jump a { padding-block: 8px; text-decoration: underline; text-underline-offset: 4px; }
+        .g-hub-group { margin-top: 44px; scroll-margin-top: 24px; }
+        .g-hub-group h2 { font-family: var(--font-display); font-size: 26px; font-weight: 400; margin-bottom: 14px; }
+        .g-hub-list { list-style: none; padding: 0; }
         .g-hub-list li { border-top: 1px solid var(--border); }
         .g-hub-list li:last-child { border-bottom: 1px solid var(--border); }
         .g-hub-list a { display: block; padding-block: 20px; }
         .g-hub-list a:hover .g-hub-title { color: var(--accent-strong); }
-        .g-hub-title { display: block; font-family: var(--font-display); font-size: 22px; line-height: 1.35; }
+        .g-hub-title { display: block; font-family: var(--font-display); font-size: 20px; font-weight: 400; line-height: 1.4; }
         .g-hub-desc { display: block; margin-top: 6px; font-size: 14px; line-height: 1.6; color: var(--fg-soft); }
         .g-hub-cross { margin-top: 40px; font-size: 14px; }
         .g-hub-cross a { text-decoration: underline; }

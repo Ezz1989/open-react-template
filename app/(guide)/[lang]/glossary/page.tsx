@@ -98,7 +98,7 @@ export default async function GlossaryHubPage({ params }: { params: Promise<{ la
           </section>
         ))}
         <aside className="q-cta">
-          <p>{ar ? "تابعي حملك أسبوعاً بأسبوع مع شريكك في تطبيق نواة." : "Follow your pregnancy week by week, together, in the Nawah app."}</p>
+          <p>{ar ? "تابعوا الحمل معاً أسبوعاً بأسبوع في تطبيق نواة." : "Follow your pregnancy week by week, together, in the Nawah app."}</p>
           <a className="btn btn-primary" rel="noopener"
             href={playStoreUrl({ source: "nawahapp.net", medium: "organic_glossary", campaign: "glossary", content: `${locale}_hub` })}>
             {/* Owner-approved download label (2026-11-06): plural, both parents. */}

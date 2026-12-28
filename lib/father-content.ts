@@ -126,8 +126,8 @@ export const FATHER_HUB: {
     ar: "دليل الأب في الحمل والولادة | نواة",
   },
   description: {
-    en: "Straight answers for the father: when to go to hospital, what the scans show, what the first year costs. In Arabic and English.",
-    ar: "إجابات مباشرة للأب: متى تذهبان إلى المستشفى، وماذا يكشف السونار، وكم تكلّف السنة الأولى. بالعربية والإنجليزية.",
+    en: "Straight answers for the father: when to go to hospital, what the scans show, what the first year costs, and a guide for each month of pregnancy.",
+    ar: "إجابات مباشرة للأب: متى يحين وقت الذهاب إلى المستشفى، وماذا يكشف السونار، وكم تكلّف السنة الأولى، ودليل لكل شهر من أشهر الحمل.",
   },
   standfirst: {
     en: "Most pregnancy advice written for men is a list of ways to be nicer. These are the parts where you actually have something to do, and a decision to get right.",

@@ -78,20 +78,38 @@ export const ARTICLES_HUB: {
   description: Localized;
   standfirst: Localized;
 } = {
-  title: { ar: "مقالات طبية", en: "Health articles" },
+  title: { ar: "مقالات الحمل والولادة", en: "Pregnancy and birth articles" },
   metaTitle: {
-    ar: "مقالات طبية عن الحمل | نواة",
-    en: "Pregnancy Health Articles | Nawah",
+    ar: "مقالات الحمل والولادة والمولود | نواة",
+    en: "Pregnancy, Birth and Newborn Articles | Nawah",
   },
   description: {
-    ar: "مقالات موثوقة عن مواضيع محددة في الحمل — من الصيام إلى التعافي بعد الولادة — بمصادر طبية تم التحقق منها.",
-    en: "Reliable articles on specific pregnancy topics — from fasting to postpartum recovery — sourced to verified medical bodies.",
+    ar: "مقالات بمصادرها عن تكلفة الولادة والتأمين، وتسجيل المولود، وإجازة الوضع، والأكل والصيام في الحمل، وصحة الحامل، ودور الأب.",
+    en: "Sourced articles on birth costs and insurance, newborn registration, maternity leave, food and fasting, health in pregnancy and the father's part.",
   },
   standfirst: {
-    ar: "دليل الأم يغطي حملكِ شهراً بعد شهر. هذه الصفحات تغطي أسئلة محددة لا ترتبط بشهر واحد.",
-    en: "The month-by-month guide covers your pregnancy in order. These pages cover specific questions that don't belong to just one month.",
+    ar: "دليل الأم يشرح الحمل شهراً بعد شهر. وهذه المقالات تجيب عن الأسئلة التي لا ترتبط بشهر واحد: التكاليف، والأوراق الرسمية، والأكل، والصحة.",
+    en: "The month-by-month guide follows the pregnancy in order. These articles answer the questions that do not belong to one month: costs, papers, food and health.",
   },
 };
+
+/** The hub's sections, in reading order. A cluster that is missing here lands in `health`. */
+export const ARTICLE_GROUPS: { id: string; title: Localized; clusters: string[] }[] = [
+  { id: "costs", title: { ar: "تكلفة الولادة والتأمين", en: "Birth costs and insurance" }, clusters: ["birth_cost"] },
+  { id: "papers", title: { ar: "أوراق المولود وإجازة الوضع", en: "Newborn papers and maternity leave" }, clusters: ["newborn_admin"] },
+  { id: "food", title: { ar: "الأكل والصيام في الحمل", en: "Food and fasting in pregnancy" }, clusters: ["food_safety", "fasting"] },
+  { id: "health", title: { ar: "صحة الحامل والجنين", en: "Health in pregnancy" }, clusters: ["mother_expansion", "gender_prediction", "csection"] },
+  { id: "after-birth", title: { ar: "بعد الولادة", en: "After the birth" }, clusters: ["postpartum", "aqiqah"] },
+  { id: "father", title: { ar: "للأب", en: "For the father" }, clusters: ["father_expansion"] },
+];
+
+export function groupedArticles() {
+  const known = new Set(ARTICLE_GROUPS.flatMap((g) => g.clusters));
+  return ARTICLE_GROUPS.map((g) => ({
+    ...g,
+    articles: publishedArticles().filter((a) => g.clusters.includes(a.cluster) || (g.id === "health" && !known.has(a.cluster))),
+  }));
+}
 
 /** Hand-ported Sept 2026 articles. New ones arrive via scripts/articles/ingest.mjs. */
 const HANDWRITTEN: Article[] = [

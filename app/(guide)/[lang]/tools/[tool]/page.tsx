@@ -184,22 +184,32 @@ export default async function ToolPage({
               <p className="w-source">
                 {locale === "ar" ? "المصادر" : "Sources"}:{" "}
                 <a href="https://www.nhs.uk/pregnancy/week-by-week/" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">
-                  NHS — pregnancy week by week
+                  NHS: pregnancy week by week
                 </a>
               </p>
             </section>
           )}
 
+          <section className="t-faqs">
+            <h2>{locale === "ar" ? "أسئلة شائعة" : "Common questions"}</h2>
+            {doc.faqs.map((f) => (
+              <div key={f.q.en}>
+                <h3>{f.q[locale]}</h3>
+                <p>{f.a[locale]}</p>
+              </div>
+            ))}
+          </section>
+
           <section className="g-cta">
-            <h2>{locale === "ar" ? "تابعي أكثر من مجرد رقم" : "Track more than one number"}</h2>
+            <h2>{locale === "ar" ? "متابعة الحمل في مكان واحد" : "Keep the whole pregnancy in one place"}</h2>
             <p>
               {locale === "ar"
-                ? "تطبيق نواة يحفظ كل هذا تلقائياً — الأسبوع، الوزن، الحركات، والتقلّصات — في مكان واحد."
-                : "The Nawah app saves all of this automatically — week, weight, movements and contractions — in one place."}
+                ? "في تطبيق نواة أسبوع الحمل، وسجل الوزن، وعداد الركلات، ومؤقت الانقباضات، وقائمة مواعيد مشتركة بين الأم والأب."
+                : "The Nawah app has the pregnancy week, a weight log, a kick counter, a contraction timer and one appointments list for both parents."}
             </p>
             <a className="btn btn-primary" href={toolsPlayUrl(locale, doc.slug)} rel="noopener">
               {/* Owner-approved download label (2026-11-06): plural, both parents. */}
-              {locale === "ar" ? "حمِّلوا تطبيق الحمل" : "Get the app"}
+              {locale === "ar" ? "حمِّلوا تطبيق الحمل" : "Download the pregnancy app"}
             </a>
           </section>
 
@@ -215,7 +225,7 @@ export default async function ToolPage({
                     <span className="g-src-org">
                       {c.org}
                       {locale === "ar" ? " · اطُّلع عليه في " : " · retrieved "}
-                      {c.retrieved}
+                      {locale === "ar" ? new Date(c.retrieved).toLocaleDateString("ar-EG", { dateStyle: "long" }) : c.retrieved}
                     </span>
                   </li>
                 ))}
@@ -305,6 +315,11 @@ export default async function ToolPage({
         .g-weeks { overflow-x: auto; }
         @media (max-width: 480px) { .w-table { font-size: 13px; } .w-table th, .w-table td { padding: 8px 6px; } }
         .w-source a { text-decoration: underline; }
+
+        .t-faqs { margin-top: 40px; }
+        .t-faqs h2 { font-family: var(--font-display); font-size: 22px; font-weight: 400; margin-bottom: 16px; }
+        .t-faqs h3 { font-size: 17px; font-weight: 500; margin-bottom: 6px; }
+        .t-faqs p { line-height: 1.75; margin-bottom: 22px; }
 
         .g-cta {
           margin-top: 40px; padding: 28px;
