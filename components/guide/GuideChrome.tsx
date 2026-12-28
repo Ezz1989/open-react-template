@@ -73,17 +73,18 @@ export function GuideHeader({
           <Link href={`/${locale}/father`}>{T.father[locale]}</Link>
           <Link href={`/${locale}/tools`}>{T.tools[locale]}</Link>
           <Link href={`/${locale}/names`}>{T.names[locale]}</Link>
-          <Link
-            href={altPath}
-            hrefLang={other}
-            lang={other}
-            dir={DIR[other]}
-            className="guide-lang"
-            aria-label={T.switchLabel[locale]}
-          >
-            {T.switchTo[locale]}
-          </Link>
         </nav>
+        {/* Outside the nav: on phones it stays beside the logo while the links take their own row. */}
+        <Link
+          href={altPath}
+          hrefLang={other}
+          lang={other}
+          dir={DIR[other]}
+          className="guide-lang"
+          aria-label={T.switchLabel[locale]}
+        >
+          {T.switchTo[locale]}
+        </Link>
       </div>
 
       <style>{`
@@ -94,21 +95,22 @@ export function GuideHeader({
           display: flex; align-items: center; justify-content: space-between;
           gap: 16px; padding-block: 18px;
         }
-        .guide-head-right { display: flex; align-items: center; gap: 20px; font-size: 14px; }
-        /* nowrap because the third link ("For fathers") pushed the row past the
-           width available at 390px, and flex resolved it by breaking each label
-           over two lines — "Pregnancy / guide" reads as two nav items rather
-           than one. The row does not overflow; only the labels were breaking. */
+        .guide-head-right { display: flex; align-items: center; gap: 20px; font-size: 14px; margin-inline-start: auto; }
+        /* nowrap: a label must never break over two lines, it would read as two links. */
         .guide-head-right a { color: var(--fg-muted); white-space: nowrap; }
         .guide-head-right a:hover { color: var(--fg); }
         .guide-lang {
           border: 1px solid var(--border); border-radius: 999px;
-          padding: 6px 14px; color: var(--fg) !important;
+          padding: 6px 14px; font-size: 14px; white-space: nowrap; color: var(--fg);
         }
 
-        @media (max-width: 600px) {
-          .guide-head-right { gap: 12px; font-size: 13px; }
-          .guide-lang { padding: 5px 11px; }
+        /* Links on their own row, wrapping if they must: in one row they ran past the screen edge and body clips
+           overflow, so the last links and the language button could not be reached (2026-12-28). */
+        @media (max-width: 700px) {
+          .guide-head-inner { flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding-block: 12px 6px; }
+          .guide-head-right { order: 3; flex: 1 0 100%; flex-wrap: wrap; gap: 0 18px; }
+          .guide-head-right a { padding-block: 11px; }
+          .guide-lang { padding: 10px 16px; }
         }
       `}</style>
     </header>
