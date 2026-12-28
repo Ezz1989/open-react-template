@@ -326,7 +326,7 @@ const labourSigns: FatherArticle = {
     ar: "علامات المخاض: متى تأخذها إلى المستشفى",
   },
   metaTitle: {
-    en: "Signs of Labour and When to Go to Hospital: A Father's Guide | Nawah",
+    en: "Signs of Labour and When to Go to Hospital | Nawah",
     ar: "علامات المخاض ومتى تذهبان إلى المستشفى: دليل الأب | نواة",
   },
   description: {
@@ -719,7 +719,7 @@ const herMood: FatherArticle = {
     ar: "مزاج زوجتك في الحمل: ما هو طبيعي، ومتى يكون اكتئاباً",
   },
   metaTitle: {
-    en: "Mood Changes in Pregnancy: Normal or Depression? A Father's Guide | Nawah",
+    en: "Mood Changes in Pregnancy: Normal or Depression? | Nawah",
     ar: "تقلّبات المزاج في الحمل: طبيعية أم اكتئاب؟ دليل الأب | نواة",
   },
   description: {
@@ -935,7 +935,7 @@ const scan20Weeks: FatherArticle = {
     ar: "سونار الأسبوع العشرين: ماذا يفحص وكم يستغرق | نواة",
   },
   description: {
-    en: "The 20-week scan checks for signs of 11 specific conditions. What it looks at, what it cannot rule out, how long it takes, and what happens if something is found.",
+    en: "The 20-week scan looks for signs of 11 conditions. What it checks, what it cannot rule out, how long it takes, and what happens if something is found.",
     ar: "سونار الأسبوع العشرين يفحص علامات ١١ حالة محدّدة. ما الذي ينظر إليه، وما الذي لا يستطيع نفيه، وكم يستغرق، وماذا يحدث إذا وُجد شيء.",
   },
   standfirst: {
@@ -1120,7 +1120,7 @@ const babyMovements: FatherArticle = {
     ar: "حركة الجنين: ما الذي يهمّ فعلاً، ولماذا العدّ ليس هو المطلوب",
   },
   metaTitle: {
-    en: "Baby Movements in Pregnancy: Pattern, Not Kick Counting | Nawah",
+    en: "Baby Movements in Pregnancy: What Is Normal? | Nawah",
     ar: "حركة الجنين في الحمل: النمط لا عدّ الركلات | نواة",
   },
   description: {
@@ -1306,7 +1306,7 @@ const babyBudget: FatherArticle = {
     ar: "ما يحتاجه المولود فعلاً: القائمة الحقيقية | نواة",
   },
   description: {
-    en: "The published list of what a newborn needs in the first weeks, the cot and car seat safety standards, and the items that are cheaper to skip because they are not safe.",
+    en: "What a newborn needs in the first weeks, the cot and car seat safety standards, and the items to skip because they are not safe.",
     ar: "القائمة المنشورة لما يحتاجه المولود في الأسابيع الأولى، ومعايير سلامة السرير ومقعد السيارة، والأشياء التي تركها أوفر لأنها غير آمنة أصلاً.",
   },
   standfirst: {

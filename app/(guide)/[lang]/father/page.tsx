@@ -7,6 +7,7 @@ import {
   SITE_URL,
   X_DEFAULT_LOCALE,
   type Locale,
+  shareImage,
 } from "@/lib/constants";
 import { FATHER_HUB, publishedArticles } from "@/lib/father-content";
 import { FATHER_MONTHS } from "@/lib/father-months";
@@ -53,6 +54,7 @@ export async function generateMetadata({
       url: path(locale),
       siteName: "Nawah",
       locale: locale === "ar" ? "ar_AR" : "en_US",
+      images: shareImage(locale, "father"),
     },
   };
 }

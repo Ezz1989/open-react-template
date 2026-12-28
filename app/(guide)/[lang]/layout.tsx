@@ -59,6 +59,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   // iPhone Safari Smart App Banner, same as the marketing shell (owner yes 2026-11-06).
   itunes: { appId: "6817668758" },
+  // Large pictures in Google and Discover. Pages with their own `robots` (noindex ones) replace this line.
+  robots: { "max-image-preview": "large" },
 };
 
 /**

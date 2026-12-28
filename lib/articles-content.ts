@@ -50,8 +50,10 @@ export interface Article {
   cta: GuideCta;
   citations: Citation[];
 
-  /** ISO date. */
+  /** ISO date the text last really changed. */
   updated: string;
+  /** ISO date the page first went live. Never moves. */
+  datePublished: string;
 
   /** Primary keyword first, then the secondary searches (from Google autocomplete). */
   keywords?: string[];
@@ -121,11 +123,11 @@ const HANDWRITTEN: Article[] = [
     },
     metaTitle: {
       ar: "صيام الحامل: الدليل الطبي الشامل لسلامتكِ",
-      en: "Fasting While Pregnant: A Complete Medical Guide to Your Safety",
+      en: "Fasting While Pregnant: Is It Safe? | Nawah",
     },
     description: {
       ar: "دليل طبي حول صيام الحامل: تأثيره على الترطيب وسكر الدم، والحالات التي توصي الأبحاث فيها بتجنبه، والعلامات التي تستدعي كسر الصيام فورًا.",
-      en: "A medical guide to fasting during pregnancy: effects on hydration and blood sugar, who research says should avoid it, and the warning signs that mean breaking the fast right away.",
+      en: "Fasting while pregnant: what it does to hydration and blood sugar, who should avoid it, and the warning signs that mean breaking the fast right away.",
     },
     standfirst: {
       ar: "تعرفي على تأثير الصيام على سكر الدم والترطيب، واكتشفي العلامات التي تستدعي كسر الصيام فورًا للحفاظ على سلامتكِ وسلامة طفلكِ.",
@@ -302,6 +304,7 @@ const HANDWRITTEN: Article[] = [
     ],
 
     updated: "2026-09-15",
+    datePublished: "2026-09-16",
 
     verifiedNote:
       "Raw Gemini draft cited yourhealth.leicestershospitals.nhs.uk (fetched — unrelated PDF, dropped) " +
@@ -342,7 +345,7 @@ const HANDWRITTEN: Article[] = [
     },
     description: {
       ar: "دليل لتعافيكِ الجسدي والنفسي بعد الولادة: النزيف، العناية بالعجان والثدي، والفرق بين كآبة الأمومة واكتئاب ما بعد الولادة.",
-      en: "A guide to your physical and emotional recovery after birth: bleeding, caring for stitches and your breasts, and the difference between the baby blues and postpartum depression.",
+      en: "Recovery in the forty days after birth: bleeding, stitches and breast care, and how the baby blues differ from postpartum depression.",
     },
     standfirst: {
       ar: "جسدكِ يحتاج أسابيع ليتعافى، ومشاعركِ تستحق الانتباه بقدر جسدكِ. إليكِ ما هو متوقع، وما الذي يستدعي الاتصال بطبيبكِ فورًا.",
@@ -460,6 +463,7 @@ const HANDWRITTEN: Article[] = [
     ],
 
     updated: "2026-09-16",
+    datePublished: "2026-09-16",
 
     verifiedNote:
       "Raw Gemini draft cited a dead medlineplus.gov/cesareansection... no — this is the postpartum " +
@@ -497,11 +501,11 @@ const HANDWRITTEN: Article[] = [
     },
     metaTitle: {
       ar: "قيصري أم طبيعي: الفروق الطبية ومسار التعافي",
-      en: "C-Section or Vaginal Birth: The Medical Differences and Recovery Path",
+      en: "C-Section or Vaginal Birth: Differences and Recovery | Nawah",
     },
     description: {
       ar: "مقارنة طبية محايدة بين الولادة القيصرية والطبيعية: الأسباب الطبية لكل خيار، مسار التعافي، والمخاطر التي يناقشها معكِ طبيبكِ.",
-      en: "A neutral medical comparison of c-section and vaginal birth: the medical reasons behind each, the recovery path, and the risks your doctor will discuss with you.",
+      en: "C-section and vaginal birth compared: the medical reasons for each, how recovery differs, and the risks your doctor will discuss with you.",
     },
     standfirst: {
       ar: "لا يوجد خيار \"أفضل\" بإطلاق — يوجد خيار يناسب وضعكِ الصحي. إليكِ الفروق الطبية الفعلية بين الطريقتين، من الأسباب إلى التعافي.",
@@ -602,6 +606,7 @@ const HANDWRITTEN: Article[] = [
     ],
 
     updated: "2026-09-16",
+    datePublished: "2026-09-16",
 
     verifiedNote:
       "Raw Gemini draft cited medlineplus.gov/cesareansection.html (404, dead) alongside " +
@@ -638,7 +643,7 @@ const HANDWRITTEN: Article[] = [
     },
     metaTitle: {
       ar: "تحديد جنس الجنين: الطرق الموثوقة والخرافات الشائعة",
-      en: "Predicting Your Baby's Sex: What's Reliable and What's a Myth",
+      en: "Predicting Your Baby's Sex: What Works, What Is a Myth",
     },
     description: {
       ar: "تعرّفي على الطرق الطبية الموثوقة لمعرفة جنس جنينكِ، ولماذا لا تستند طرق شعبية شائعة كشكل البطن ونبض القلب إلى أي أساس علمي.",
@@ -748,6 +753,7 @@ const HANDWRITTEN: Article[] = [
     ],
 
     updated: "2026-09-16",
+    datePublished: "2026-09-16",
 
     verifiedNote:
       "Raw Gemini draft cited medlineplus.gov/genetics/understanding/testing/nipt/, which timed out on " +

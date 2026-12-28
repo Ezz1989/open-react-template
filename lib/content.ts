@@ -13,7 +13,7 @@ export const content = {
         guide: "Pregnancy guide",
         father: "Father's guide",
         tools: "Tools",
-        names: "Names guide",
+        names: "Baby names",
         // The switch names the OTHER language, written in that language (owner 2026-11-06).
         switchTo: "العربية",
         switchLabel: "التبديل إلى العربية",
@@ -474,7 +474,7 @@ export const content = {
         guide: "دليل الحمل",
         father: "دليل الأب",
         tools: "الأدوات",
-        names: "دليل الأسماء",
+        names: "أسماء المواليد",
         switchTo: "English",
         switchLabel: "Switch to English",
       },

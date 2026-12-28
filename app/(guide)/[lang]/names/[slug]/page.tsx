@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { HREFLANG, LOCALES, SITE_URL, X_DEFAULT_LOCALE, type Locale } from "@/lib/constants";
+import { HREFLANG, LOCALES, SITE_URL, X_DEFAULT_LOCALE, type Locale, shareImage } from "@/lib/constants";
 import { getAllNames, getNameBySlug, slugForName, type BabyName } from "@/lib/names-data";
 import { GENDER_LABELS, NAMES_HUB, NAMES_BOYS, NAMES_GIRLS, POPULAR_THRESHOLD } from "@/lib/names-content";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
@@ -62,6 +62,7 @@ export async function generateMetadata({
       url: path(locale),
       siteName: "Nawah",
       locale: locale === "ar" ? "ar_AR" : "en_US",
+      images: shareImage(locale, "names"),
     },
   };
 }
@@ -164,7 +165,7 @@ export default async function NameDetailPage({
           )}
 
           <p className="g-back">
-            <Link href={`/${locale}/names`}>{locale === "ar" ? "→ دليل الأسماء" : "← Names guide"}</Link>
+            <Link href={`/${locale}/names`}>{locale === "ar" ? "→ أسماء المواليد" : "← Baby names"}</Link>
           </p>
         </article>
       </main>

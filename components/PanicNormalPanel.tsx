@@ -20,7 +20,7 @@ import type { RedFlags, Section } from "@/lib/guide-content";
 
 const T = {
   normalHeading: { en: "What's common", ar: "الشائع والمتوقع" },
-  redHeadingDefault: { en: "When to call a doctor now", ar: "متى تتصلين بالطبيب فوراً" },
+  redHeadingDefault: { en: "When to call a doctor now", ar: "متى يجب الاتصال بالطبيب فوراً" },
 } as const;
 
 export function PanicNormalPanel({

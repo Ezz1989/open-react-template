@@ -9,6 +9,7 @@ import {
   appStoreUrl,
   playStoreUrl,
   type Locale,
+  shareImage,
 } from "@/lib/constants";
 import { FAQ, FAQ_ITEMS } from "@/lib/faq-content";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
@@ -46,6 +47,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
       url: path(locale),
       siteName: "Nawah",
       locale: locale === "ar" ? "ar_AR" : "en_US",
+      images: shareImage(locale, "faq"),
     },
   };
 }

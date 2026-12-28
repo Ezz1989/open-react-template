@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { HREFLANG, LOCALES, SITE_URL, X_DEFAULT_LOCALE, playStoreUrl, type Locale } from "@/lib/constants";
+import { HREFLANG, LOCALES, SITE_URL, X_DEFAULT_LOCALE, playStoreUrl, type Locale, shareImage } from "@/lib/constants";
 import { GLOSSARY, GLOSSARY_HUB } from "@/lib/glossary";
 import { MEDICAL_DISCLAIMER } from "@/lib/guide-content";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
@@ -38,6 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
       url: path(locale),
       siteName: "Nawah",
       locale: locale === "ar" ? "ar_AR" : "en_US",
+      images: shareImage(locale, "glossary"),
     },
   };
 }
@@ -85,7 +86,7 @@ export default async function GlossaryHubPage({ params }: { params: Promise<{ la
             {e.body.map((p, i) => <p key={i} className="q-body">{p[locale]}</p>)}
             {e.link && (
               <p className="q-more">
-                <Link href={`/${locale}${e.link}`}>{ar ? "اقرئي المزيد في دليل نواة ←" : "Read more in the Nawah guide →"}</Link>
+                <Link href={`/${locale}${e.link}`}>{ar ? "المزيد في دليل نواة ←" : "Read more in the Nawah guide →"}</Link>
               </p>
             )}
             <p className="q-src">

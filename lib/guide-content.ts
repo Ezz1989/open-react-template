@@ -213,8 +213,8 @@ export const BYLINE: { name: Localized; role: Localized } = {
 
 /** Shown under every article. Not collapsible, not fine print. */
 export const MEDICAL_DISCLAIMER: Localized = {
-  en: "This guide is general information, not medical advice. It does not replace a doctor, and it knows nothing about your particular pregnancy. If something feels wrong, contact your doctor instead of waiting for the next scheduled visit.",
-  ar: "هذا الدليل معلومات عامة وليس استشارة طبية. لا يغني عن الطبيب، ولا يعرف شيئاً عن حالة حملكِ تحديداً. إذا شعرتِ أن هناك ما ليس على ما يُرام، تواصلي مع طبيبكِ بدل انتظار الموعد التالي.",
+  en: "This page is general information, not medical advice. It does not replace a doctor, and it knows nothing about your particular pregnancy. If something feels wrong, contact your doctor instead of waiting for the next scheduled visit.",
+  ar: "هذه الصفحة معلومات عامة وليست استشارة طبية. لا تغني عن الطبيب، ولا تعرف شيئاً عن حالة حملكم تحديداً. إذا بدا أن هناك ما ليس على ما يُرام، فتواصلوا مع الطبيب بدل انتظار الموعد التالي.",
 };
 
 export const GUIDE_HUB: {
@@ -291,8 +291,8 @@ const month1: GuideMonth = {
     ar: "الشهر الأول من الحمل: الأسابيع ١ إلى ٤",
   },
   metaTitle: {
-    en: "Month 1 of Pregnancy (Weeks 1-4): Symptoms, Folic Acid, First Steps | Nawah",
-    ar: "الشهر الأول من الحمل (الأسبوع ١–٤): الأعراض وحمض الفوليك وأول الخطوات | نواة",
+    en: "Month 1 of Pregnancy: Symptoms and Folic Acid | Nawah",
+    ar: "الشهر الأول من الحمل: الأعراض وحمض الفوليك | نواة",
   },
   description: {
     en: "Weeks 1 to 4, when the count starts before conception. What the numbers mean, why folic acid cannot wait, and the symptoms that need a doctor now.",
@@ -595,7 +595,7 @@ const month2: GuideMonth = {
     ar: "الشهر الثاني من الحمل: الأسابيع ٥ إلى ٨",
   },
   metaTitle: {
-    en: "Month 2 of Pregnancy (Weeks 5-8): Symptoms and Morning Sickness | Nawah",
+    en: "Month 2 of Pregnancy: Symptoms and Morning Sickness | Nawah",
     ar: "الشهر الثاني من الحمل (الأسبوع ٥–٨): الأعراض والغثيان | نواة",
   },
   description: {
@@ -836,7 +836,7 @@ const month3: GuideMonth = {
   },
   metaTitle: {
     en: "Month 3 of Pregnancy (Weeks 9-12): The 12-Week Scan | Nawah",
-    ar: "الشهر الثالث من الحمل (الأسبوع ٩–١٢): سونار الأسبوع الثاني عشر | نواة",
+    ar: "الشهر الثالث من الحمل: سونار الأسبوع الثاني عشر | نواة",
   },
   description: {
     en: "Weeks 9 to 12: the end of the first trimester. The dating scan, nausea starting to ease, folic acid ending, and what the numbers actually mean.",
@@ -1160,8 +1160,8 @@ const month4: GuideMonth = {
     ar: "الشهر الرابع من الحمل: الأسابيع ١٣ إلى ١٦",
   },
   metaTitle: {
-    en: "Month 4 of Pregnancy (Weeks 13-16): The Second Trimester Begins | Nawah",
-    ar: "الشهر الرابع من الحمل (الأسبوع ١٣–١٦): بداية الثلث الثاني | نواة",
+    en: "Month 4 of Pregnancy (Weeks 13-16): Second Trimester | Nawah",
+    ar: "الشهر الرابع من الحمل: بداية الثلث الثاني | نواة",
   },
   description: {
     en: "Weeks 13 to 16: the second trimester begins. Energy returning, the bump starting, first movements, and what is normal now.",
@@ -1310,7 +1310,7 @@ const month5: GuideMonth = {
   },
   metaTitle: {
     en: "Month 5 of Pregnancy (Weeks 17-20): The 20-Week Scan | Nawah",
-    ar: "الشهر الخامس من الحمل (الأسبوع ١٧–٢٠): سونار الأسبوع العشرين | نواة",
+    ar: "الشهر الخامس من الحمل: سونار الأسبوع العشرين | نواة",
   },
   description: {
     en: "Weeks 17 to 20: halfway. The 20-week scan, the first movements you can trust, and the baby starting to hear you.",
@@ -1462,8 +1462,8 @@ const month6: GuideMonth = {
     ar: "الشهر السادس من الحمل: الأسابيع ٢١ إلى ٢٤",
   },
   metaTitle: {
-    en: "Month 6 of Pregnancy (Weeks 21-24): Movement and the Glucose Test | Nawah",
-    ar: "الشهر السادس من الحمل (الأسبوع ٢١–٢٤): الحركة وتحليل السكر | نواة",
+    en: "Month 6 of Pregnancy: Movement and the Glucose Test | Nawah",
+    ar: "الشهر السادس من الحمل: الحركة وتحليل السكر | نواة",
   },
   description: {
     en: "Weeks 21 to 24: the baby's movements settle into a pattern, and the gestational diabetes test approaches. What the test involves and who is offered it.",
@@ -1611,8 +1611,8 @@ const month7: GuideMonth = {
     ar: "الشهر السابع من الحمل: الأسابيع ٢٥ إلى ٢٨",
   },
   metaTitle: {
-    en: "Month 7 of Pregnancy (Weeks 25-28): The Third Trimester Begins | Nawah",
-    ar: "الشهر السابع من الحمل (الأسبوع ٢٥–٢٨): بداية الثلث الثالث | نواة",
+    en: "Month 7 of Pregnancy (Weeks 25-28): Third Trimester | Nawah",
+    ar: "الشهر السابع من الحمل: بداية الثلث الثالث | نواة",
   },
   description: {
     en: "Weeks 25 to 28: the third trimester begins. The baby's eyes open, movements matter more than ever, and sleep gets harder.",
@@ -1755,8 +1755,8 @@ const month8: GuideMonth = {
     ar: "الشهر الثامن من الحمل: الأسابيع ٢٩ إلى ٣٢",
   },
   metaTitle: {
-    en: "Month 8 of Pregnancy (Weeks 29-32): Signs of Premature Labour | Nawah",
-    ar: "الشهر الثامن من الحمل (الأسبوع ٢٩–٣٢): علامات الولادة المبكرة | نواة",
+    en: "Month 8 of Pregnancy: Signs of Premature Labour | Nawah",
+    ar: "الشهر الثامن من الحمل: علامات الولادة المبكرة | نواة",
   },
   description: {
     en: "Weeks 29 to 32: the baby is putting on weight and practising breathing. The signs of premature labour, and what to have ready.",

@@ -6,6 +6,7 @@ import {
   SITE_URL,
   X_DEFAULT_LOCALE,
   type Locale,
+  shareImage,
 } from "@/lib/constants";
 import { TOOLS } from "@/lib/tools-content";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
@@ -57,6 +58,7 @@ export async function generateMetadata({
       url: path(locale),
       siteName: "Nawah",
       locale: locale === "ar" ? "ar_AR" : "en_US",
+      images: shareImage(locale, "tools"),
     },
   };
 }

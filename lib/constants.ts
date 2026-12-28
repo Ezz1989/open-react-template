@@ -40,6 +40,16 @@ export const APP_STORE_URL = "https://apps.apple.com/app/id6817668758";
  */
 export const SITE_URL = "https://www.nawahapp.net";
 
+/** Share picture (og:image) of a page without its own photo. Files: ../store_assets/build/build_share_cards.py;
+ *  `key` = the page's path with dashes. */
+export function shareImage(locale: Locale, key: string) {
+  return [{ url: `/share/${locale}/${key}.jpg`, width: 1200, height: 630 }];
+}
+
+/** Google's own link for "Add to favorites" (developers.google.com/search/docs/appearance/favorites, read 2026-12-29):
+ *  readers who tap it see Nawah more often in Top Stories, AI Mode and AI Overviews. */
+export const GOOGLE_FAVORITE_URL = "https://www.google.com/preferences/favorites?q=nawahapp.net";
+
 /**
  * The languages the site publishes a *separate URL* for.
  *

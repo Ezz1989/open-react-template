@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { HREFLANG, LOCALES, SITE_URL, X_DEFAULT_LOCALE, fatherPlayUrl, type Locale } from "@/lib/constants";
+import { HREFLANG, LOCALES, SITE_URL, X_DEFAULT_LOCALE, fatherPlayUrl, type Locale, shareImage } from "@/lib/constants";
 import { FATHER_HUB } from "@/lib/father-content";
 import { FATHER_MONTHS, getFatherMonth } from "@/lib/father-months";
 import { MEDICAL_DISCLAIMER, MONTH_LABEL } from "@/lib/guide-content";
@@ -60,6 +60,7 @@ export async function generateMetadata({
       url: path(locale),
       siteName: "Nawah",
       locale: locale === "ar" ? "ar_AR" : "en_US",
+      images: shareImage(locale, `father-months-${doc.month}`),
     },
   };
 }

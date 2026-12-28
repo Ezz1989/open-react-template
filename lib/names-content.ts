@@ -18,8 +18,14 @@ export const GENDER_LABELS: Record<"male" | "female", Localized> = {
 export const POPULAR_THRESHOLD = 90;
 
 export const NAMES_HUB = {
-  title: { en: "Baby names guide", ar: "دليل الأسماء" },
-  metaTitle: { en: "Baby Names — Meanings & Origins | Nawah", ar: "أسماء مواليد ومعانيها | نواة" },
+  // «دليل الأسماء» until 2026-12-29; the owner asked for a better name, so each page now carries the words people type.
+  title: { en: "Baby names and their meanings", ar: "أسماء مواليد ومعانيها" },
+  metaTitle: { en: "Baby Names With Meanings: Arabic, Coptic, Quranic | Nawah", ar: "أسماء مواليد ومعانيها: أولاد وبنات | نواة" },
+  /** What Google shows; the page itself keeps the full text below. */
+  metaDescription: {
+    en: "Baby names for boys and girls with the meaning of each one: Arabic, Quranic, Coptic, Greek, Hebrew, Persian, Turkish, Berber and Syriac names.",
+    ar: "أسماء أولاد وبنات مع معنى كل اسم: أسماء عربية وقرآنية وقبطية ويونانية وعبرية وفارسية وتركية وأمازيغية وسريانية، في قائمة واحدة.",
+  },
   description: {
     // User's copy, 2026-10-06 — the ONE place on the site that names origins.
     en: "A name isn't just letters spoken aloud — it's the first gift that stays with your child for life, and the title of a story not yet written. A curated collection of Arabic, Quranic, Coptic, Greek, Hebrew, Persian, Aramaic, Turkish, Berber and Syriac names.",
@@ -60,18 +66,20 @@ export const NAME_QUOTES: Localized[] = [
 
 export const NAMES_BOYS = {
   title: { en: "Boy names", ar: "أسماء أولاد" },
-  metaTitle: { en: "Boy Names — Meanings & Origins | Nawah", ar: "أسماء أولاد ومعانيها | نواة" },
+  heading: { en: "Boy names and their meanings", ar: "أسماء أولاد ومعانيها" },
+  metaTitle: { en: "Boy Names With Meanings | Nawah", ar: "أسماء أولاد ومعانيها | نواة" },
   description: {
-    en: "Boy names with their meanings — a guide to choosing your son's name.",
-    ar: "أسماء أولاد مع معانيها — دليلك لاختيار اسم طفلك.",
+    en: "Boy names with the meaning of each one in plain words, in Arabic and English, to help both parents choose their son's name together.",
+    ar: "أسماء أولاد ومعانيها في قائمة واحدة: معنى كل اسم بكلمات بسيطة، بالعربية والإنجليزية، ليختار الأب والأم اسم المولود معاً.",
   },
 } as const;
 
 export const NAMES_GIRLS = {
   title: { en: "Girl names", ar: "أسماء بنات" },
-  metaTitle: { en: "Girl Names — Meanings & Origins | Nawah", ar: "أسماء بنات ومعانيها | نواة" },
+  heading: { en: "Girl names and their meanings", ar: "أسماء بنات ومعانيها" },
+  metaTitle: { en: "Girl Names With Meanings | Nawah", ar: "أسماء بنات ومعانيها | نواة" },
   description: {
-    en: "Girl names with their meanings — a guide to choosing your daughter's name.",
-    ar: "أسماء بنات مع معانيها — دليلك لاختيار اسم طفلتك.",
+    en: "Girl names with the meaning of each one in plain words, in Arabic and English, to help both parents choose their daughter's name together.",
+    ar: "أسماء بنات ومعانيها في قائمة واحدة: معنى كل اسم بكلمات بسيطة، بالعربية والإنجليزية، ليختار الأب والأم اسم المولودة معاً.",
   },
 } as const;

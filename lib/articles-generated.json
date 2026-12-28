@@ -771,7 +771,8 @@
       "/ar/articles/father_expansion/infant-vaccination-schedule-father-guide",
       "/ar/father/baby-budget"
     ],
-    "updated": "2026-12-17"
+    "updated": "2026-12-17",
+    "datePublished": "2026-12-17"
   },
   {
     "cluster": "birth_cost",
@@ -1669,7 +1670,8 @@
       "/ar/articles/csection/c-section-vs-vaginal-birth",
       "/ar/father/hospital-bag"
     ],
-    "updated": "2026-12-17"
+    "updated": "2026-12-17",
+    "datePublished": "2026-12-17"
   },
   {
     "cluster": "aqiqah",
@@ -2120,7 +2122,8 @@
       "/ar/father/baby-budget",
       "/ar/articles/postpartum/postpartum-recovery"
     ],
-    "updated": "2026-10-05"
+    "updated": "2026-10-05",
+    "datePublished": "2026-10-05"
   },
   {
     "cluster": "birth_cost",
@@ -2595,7 +2598,8 @@
       "/ar/father/hospital-bag",
       "/ar/guide/7"
     ],
-    "updated": "2026-10-05"
+    "updated": "2026-10-05",
+    "datePublished": "2026-10-05"
   },
   {
     "cluster": "birth_cost",
@@ -3165,7 +3169,8 @@
       "/ar/father/hospital-bag",
       "/ar/articles/postpartum/postpartum-recovery"
     ],
-    "updated": "2026-10-05"
+    "updated": "2026-10-05",
+    "datePublished": "2026-10-05"
   },
   {
     "cluster": "newborn_admin",
@@ -3631,7 +3636,8 @@
       "/ar/names",
       "/ar/articles/postpartum/postpartum-recovery"
     ],
-    "updated": "2026-10-05"
+    "updated": "2026-10-05",
+    "datePublished": "2026-10-05"
   },
   {
     "cluster": "newborn_admin",
@@ -4071,7 +4077,8 @@
       "/ar/father/baby-budget",
       "/ar/articles/postpartum/postpartum-recovery"
     ],
-    "updated": "2026-10-05"
+    "updated": "2026-10-05",
+    "datePublished": "2026-10-05"
   },
   {
     "cluster": "father_expansion",
@@ -4506,7 +4513,8 @@
       "/ar/father/her-mood",
       "/ar/father/hospital-bag"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "father_expansion",
@@ -5069,7 +5077,8 @@
       "/ar/father/fathers-mental-health",
       "/ar/articles/postpartum/postpartum-recovery"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "father_expansion",
@@ -5531,7 +5540,8 @@
       "/ar/father/hospital-bag",
       "/ar/articles/postpartum/postpartum-recovery"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "father_expansion",
@@ -6005,7 +6015,8 @@
       "/ar/father/soothing-crying-baby",
       "/ar/father"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "father_expansion",
@@ -6605,7 +6616,8 @@
       "/ar/articles/newborn_admin/registering-newborn-in-egypt",
       "/ar/articles/newborn_admin/newborn-registration-saudi-arabia"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "father_expansion",
@@ -7232,7 +7244,8 @@
       "/ar/father/baby-movements",
       "/ar/articles/fasting/fasting-during-pregnancy"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "food_safety",
@@ -7682,7 +7695,8 @@
       "/ar/guide/9",
       "/ar/father/labour-signs"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "food_safety",
@@ -8111,7 +8125,8 @@
       "/ar/articles/aqiqah/aqiqah-and-tahnik-traditions",
       "/ar/father/labour-signs"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "food_safety",
@@ -8529,7 +8544,8 @@
       "/ar/guide/9",
       "/ar/articles/fasting/fasting-during-pregnancy"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "food_safety",
@@ -9029,7 +9045,8 @@
       "/ar/guide/7",
       "/ar/articles/fasting/fasting-during-pregnancy"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "food_safety",
@@ -9485,7 +9502,8 @@
       "/ar/guide/8",
       "/ar/articles/fasting/fasting-during-pregnancy"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "food_safety",
@@ -10007,7 +10025,8 @@
       "/ar/father/labour-signs",
       "/ar/articles/fasting/fasting-during-pregnancy"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "food_safety",
@@ -10459,7 +10478,8 @@
       "/ar/guide/7",
       "/ar/articles/fasting/fasting-during-pregnancy"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "food_safety",
@@ -10877,7 +10897,8 @@
       "/ar/guide/4",
       "/ar/articles/fasting/fasting-during-pregnancy"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "mother_expansion",
@@ -11326,7 +11347,8 @@
       "/ar/guide/9",
       "/ar/father/labour-signs"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "mother_expansion",
@@ -11766,7 +11788,8 @@
       "/ar/guide/9",
       "/ar/articles/fasting/fasting-during-pregnancy"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "mother_expansion",
@@ -12201,7 +12224,8 @@
       "/ar/guide/3",
       "/ar/articles/fasting/fasting-during-pregnancy"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "mother_expansion",
@@ -12583,7 +12607,8 @@
       "/ar/guide/4",
       "/ar/guide/9"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "mother_expansion",
@@ -13088,7 +13113,8 @@
       "/ar/father/labour-signs",
       "/ar/articles/gender_prediction/baby-gender-prediction-myths"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "mother_expansion",
@@ -13601,7 +13627,8 @@
       "/ar/guide/8",
       "/ar/father/hospital-bag"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "mother_expansion",
@@ -14160,7 +14187,8 @@
       "/ar/articles/postpartum/postpartum-recovery",
       "/ar/articles/fasting/fasting-during-pregnancy"
     ],
-    "updated": "2026-10-30"
+    "updated": "2026-10-30",
+    "datePublished": "2026-10-30"
   },
   {
     "cluster": "father_expansion",
@@ -14720,7 +14748,8 @@
       "/ar/guide/7",
       "/ar/father/hospital-bag"
     ],
-    "updated": "2026-11-13"
+    "updated": "2026-11-13",
+    "datePublished": "2026-11-13"
   },
   {
     "cluster": "newborn_admin",
@@ -15403,7 +15432,8 @@
       "/ar/articles/postpartum/postpartum-recovery",
       "/ar/father/baby-budget"
     ],
-    "updated": "2026-12-17"
+    "updated": "2026-12-17",
+    "datePublished": "2026-12-17"
   },
   {
     "cluster": "newborn_admin",
@@ -16108,7 +16138,8 @@
       "/ar/articles/postpartum/postpartum-recovery",
       "/ar/father/baby-budget"
     ],
-    "updated": "2026-12-17"
+    "updated": "2026-12-17",
+    "datePublished": "2026-12-17"
   },
   {
     "cluster": "mother_expansion",
@@ -16641,7 +16672,8 @@
       "/ar/guide/9",
       "/ar/father/baby-movements"
     ],
-    "updated": "2026-11-13"
+    "updated": "2026-11-13",
+    "datePublished": "2026-11-13"
   },
   {
     "cluster": "birth_cost",
@@ -17315,7 +17347,8 @@
       "/ar/articles/newborn_admin/newborn-registration-saudi-arabia",
       "/ar/articles/csection/c-section-vs-vaginal-birth"
     ],
-    "updated": "2026-12-17"
+    "updated": "2026-12-17",
+    "datePublished": "2026-12-17"
   },
   {
     "cluster": "father_expansion",
@@ -17902,6 +17935,7 @@
       "/ar/articles/father_expansion/healthy-pregnancy-meals-father-guide",
       "/ar/father/fathers-mental-health"
     ],
-    "updated": "2026-11-13"
+    "updated": "2026-11-13",
+    "datePublished": "2026-11-13"
   }
 ]

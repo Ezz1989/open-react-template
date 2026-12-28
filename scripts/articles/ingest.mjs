@@ -3,6 +3,7 @@
  *
  *   node scripts/articles/ingest.mjs          check every content/articles/*.json, publish the ones that pass
  *   node scripts/articles/ingest.mjs --dry    check only, write nothing
+ *   node scripts/articles/ingest.mjs --dry --only=<slug>    check one article
  *
  * For each file:
  *   1. SEO gate (docs/ARTICLE_PATTERN.md §12): keyword placement, title/description length,
@@ -21,6 +22,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
+import { addressErrors } from "./address.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const REPO = join(HERE, "..", "..");
@@ -28,6 +30,8 @@ const IN_DIR = join(REPO, "content", "articles");
 const OUT = join(REPO, "lib", "articles-generated.json");
 const IMG_DIR = join(REPO, "public", "articles");
 const DRY = process.argv.includes("--dry");
+const ONLY = process.argv.find((a) => a.startsWith("--only="))?.slice(7);
+if (ONLY && !DRY) throw new Error("--only checks one article; publishing always runs over all of them");
 const { CLUSTERS } = createRequire(import.meta.url)("./clusters.js");
 const TODAY = new Date().toISOString().slice(0, 10);
 
@@ -38,6 +42,24 @@ const norm = (t = "") => t
   .replace(/\s+/g, " ").trim();
 const has = (text, kw) => norm(text).includes(norm(kw));
 const words = (t = "") => t.split(/\s+/).filter(Boolean).length;
+
+/** `/articles/<cluster>/<slug>`, `/father/<slug>`, `/guide/<n>`… : does the site have this page? */
+const FATHER_SLUGS = new Set([...readFileSync(join(REPO, "lib", "father-content.ts"), "utf8").matchAll(/^\s+slug: "([^"]+)"/gm)].map((m) => m[1]));
+const TOOL_SLUGS = new Set([...readFileSync(join(REPO, "lib", "tools-content.ts"), "utf8").matchAll(/slug: "([^"]+)"/g)].map((m) => m[1]));
+const TOPIC_PATHS = new Set([
+  ...(existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : []).map((x) => `${x.cluster}/${x.slug}`),
+  ...[...readFileSync(join(REPO, "lib", "articles-content.ts"), "utf8").matchAll(/cluster: "([^"]+)",\s+slug: "([^"]+)"/g)].map((m) => `${m[1]}/${m[2]}`),
+]);
+function livePath(path) {
+  const [kind, x, y, extra] = path.split("#")[0].split("/").filter(Boolean);
+  if (extra) return false;
+  if (!x) return ["articles", "father", "guide", "tools", "names", "glossary", "faq", "about"].includes(kind);
+  if (kind === "articles") return TOPIC_PATHS.has(`${x}/${y}`);
+  if (kind === "father") return x === "months" ? /^[1-9]$/.test(y) : !y && FATHER_SLUGS.has(x);
+  if (kind === "guide") return !y && /^[1-9]$/.test(x);
+  if (kind === "tools") return !y && TOOL_SLUGS.has(x);
+  return kind === "names" && !y && ["boys", "girls"].includes(x);
+}
 
 function parseFile(file) {
   const raw = readFileSync(file, "utf8");
@@ -56,7 +78,8 @@ function seoCheck(a) {
     E.push(`title.ar doesn't start with the keyword "${kw}"`);
   if (!has(a.metaTitle.ar, kw)) E.push("metaTitle.ar missing the keyword");
   if (a.metaTitle.ar.length > 60) E.push(`metaTitle.ar ${a.metaTitle.ar.length} chars (max 60)`);
-  if (a.metaTitle.en.length > 60) W.push(`metaTitle.en ${a.metaTitle.en.length} chars (max 60)`);
+  if (a.metaTitle.en.length > 60) E.push(`metaTitle.en ${a.metaTitle.en.length} chars (max 60)`);
+  if (a.description.en.length > 160) E.push(`description.en ${a.description.en.length} chars (max 160)`);
   if (!has(a.description.ar, kw)) E.push("description.ar missing the keyword");
   const dl = a.description.ar.length;
   if (dl < 100 || dl > 170) E.push(`description.ar ${dl} chars (want 120–155)`);
@@ -77,6 +100,19 @@ function seoCheck(a) {
   else if (n < 1200) W.push(`${n} Arabic words (want 1,200–1,800)`);
   if (a.faqs.length < 6) W.push(`${a.faqs.length} FAQs (want 6–8)`);
   if (/[0-9]/.test(arText.replace(/https?:\S+/g, ""))) W.push("Latin digits in Arabic prose (use ٠-٩)");
+
+  const everyAr = [], everyText = [];
+  (function walk(o) {
+    if (o && typeof o === "object") {
+      if (typeof o.ar === "string") { everyAr.push(o.ar); everyText.push(o.ar, o.en ?? ""); }
+      else Object.values(o).forEach(walk);
+    }
+  })({ ...a, citations: null });
+  const address = addressErrors(everyAr.join(" "));
+  if (address.length) E.push(`${address.length} words speak to the mother alone or to two people: ${[...new Set(address)].slice(0, 12).join("، ")}`);
+  for (const [, href] of everyText.join(" ").matchAll(/\]\((\/[^)\s]+)\)/g))
+    if (!livePath(href)) E.push(`link to a page that does not exist: ${href}`);
+  for (const r of a.related ?? []) if (!livePath(r.replace(/^\/(ar|en)/, ""))) E.push(`related page does not exist: ${r}`);
 
   const ids = new Set(a.citations.map((c) => c.id));
   const used = [...a.sections.flatMap((s) => s.cites ?? []), ...(a.redFlags?.cites ?? []), ...a.faqs.flatMap((f) => f.cites ?? [])];
@@ -101,10 +137,10 @@ const BOT_BLOCKING_HOSTS = [
 
 async function linkCheck(a) {
   const E = [];
-  for (const c of a.citations) {
+  await Promise.all(a.citations.map(async (c) => {
     if (BOT_BLOCKING_HOSTS.includes(new URL(c.url).hostname)) {
       console.log(`    warn   not fetchable by script (owner-approved host): ${c.url}`);
-      continue;
+      return;
     }
     try {
       const res = await fetch(c.url, {
@@ -116,7 +152,7 @@ async function linkCheck(a) {
     } catch (e) {
       E.push(`source unreachable (${e.name}): ${c.url}`);
     }
-  }
+  }));
   return E;
 }
 
@@ -168,6 +204,7 @@ for (const f of files) {
   let a;
   try { a = parseFile(join(IN_DIR, f)); } catch (e) { console.log(`✗ ${f}: not valid JSON (${e.message})`); failed++; continue; }
   if (!CLUSTERS[a.cluster]) continue; // legacy Sept draft, already hand-ported
+  if (ONLY && a.slug !== ONLY) continue;
 
   const { E, W, words: n } = seoCheck(a);
   // 2026-11-13: Gemini wrote redFlags.title instead of .intro and the build crashed on .intro.ar — catch it here.
@@ -207,7 +244,9 @@ for (const f of files) {
     citations: a.citations,
     keywords: [a.primaryKeyword, ...(a.keywords ?? [])],
     related: a.related ?? [],
-    updated: prev.find((p) => p.slug === a.slug)?.updated ?? TODAY,
+    // `updated` in the source file = the day its text last really changed; the first publish day never moves.
+    updated: a.updated ?? prev.find((p) => p.slug === a.slug)?.updated ?? TODAY,
+    datePublished: prev.find((p) => p.slug === a.slug)?.datePublished ?? TODAY,
   });
 }
 

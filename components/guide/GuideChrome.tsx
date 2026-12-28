@@ -22,7 +22,7 @@ const T = {
   guide: { en: "Mother's guide", ar: "دليل الأم" },
   father: { en: "Father's guide", ar: "دليل الأب" },
   tools: { en: "Tools", ar: "الأدوات" },
-  names: { en: "Names guide", ar: "دليل الأسماء" },
+  names: { en: "Baby names", ar: "أسماء المواليد" },
   // Each language written out in full, in itself (owner 2026-11-06).
   switchTo: { en: "العربية", ar: "English" },
   switchLabel: { en: "Read this page in Arabic", ar: "Read this page in English" },

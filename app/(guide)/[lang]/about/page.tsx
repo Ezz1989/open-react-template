@@ -7,6 +7,7 @@ import {
   X_DEFAULT_LOCALE,
   playStoreUrl,
   type Locale,
+  shareImage,
 } from "@/lib/constants";
 import {
   ABOUT_CTA,
@@ -65,6 +66,7 @@ export async function generateMetadata({
       url: path(locale),
       siteName: "Nawah",
       locale: locale === "ar" ? "ar_AR" : "en_US",
+      images: shareImage(locale, "about"),
     },
   };
 }

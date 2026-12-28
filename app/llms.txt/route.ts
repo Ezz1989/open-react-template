@@ -47,7 +47,7 @@ export function GET() {
     `- [Every pregnancy week in months](${SITE_URL}/en/tools/weeks-months#week-1): a table of weeks 1 to 42 on the converter page`,
     "",
     "## Baby names",
-    `- [Baby names with meanings](${SITE_URL}/en/names) · [دليل الأسماء ومعانيها](${SITE_URL}/ar/names)`,
+    `- [Baby names with meanings](${SITE_URL}/en/names) · [أسماء مواليد ومعانيها](${SITE_URL}/ar/names)`,
     "",
     ...(GLOSSARY.length
       ? ["## Pregnancy glossary", `- [Medical terms explained](${SITE_URL}/en/glossary) · [قاموس الحمل](${SITE_URL}/ar/glossary)`, ""]

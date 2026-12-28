@@ -8,6 +8,7 @@ import {
   X_DEFAULT_LOCALE,
   toolsPlayUrl,
   type Locale,
+  shareImage,
 } from "@/lib/constants";
 import { getTool, TOOLS, WEEK_PAGES } from "@/lib/tools-content";
 import { localizedNumber } from "@/lib/utils";
@@ -77,6 +78,7 @@ export async function generateMetadata({
       url: path(locale),
       siteName: "Nawah",
       locale: locale === "ar" ? "ar_AR" : "en_US",
+      images: shareImage(locale, `tools-${doc.slug}`),
     },
   };
 }

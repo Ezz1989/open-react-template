@@ -1,12 +1,11 @@
 import Link from "next/link";
 import { namesPlayUrl, type Locale } from "@/lib/constants";
-import { NAMES_BOYS, NAMES_GIRLS, NAMES_HUB, NAMES_INTRO } from "@/lib/names-content";
+import { NAMES_BOYS, NAMES_GIRLS, NAMES_INTRO } from "@/lib/names-content";
 
 /**
- * Shared head of /names/boys and /names/girls (user, 2026-10-06): one title,
- * "دليل الأسماء", with boys/girls as tabs under it, then the intro. The tabs
- * keep "أسماء أولاد" / "أسماء بنات" on the page for the searches that land
- * here; the <title> and meta description stay the keyword ones.
+ * Shared head of /names/boys and /names/girls (user, 2026-10-06): the title,
+ * boys/girls as tabs under it, then the intro. Each page has its own title
+ * since 2026-12-29 (one shared «دليل الأسماء» before).
  */
 export function NamesIntro({ locale, active }: { locale: Locale; active: "boys" | "girls" }) {
   const intro = NAMES_INTRO[locale];
@@ -16,7 +15,7 @@ export function NamesIntro({ locale, active }: { locale: Locale; active: "boys" 
   ] as const;
   return (
     <header className="ni">
-      <h1 className="display-md">{NAMES_HUB.title[locale]}</h1>
+      <h1 className="display-md">{(active === "boys" ? NAMES_BOYS : NAMES_GIRLS).heading[locale]}</h1>
       <nav className="ni-tabs" aria-label={locale === "ar" ? "نوع الأسماء" : "Name lists"}>
         {tabs.map((t) => (
           <Link key={t.key} href={`/${locale}/names/${t.key}`} className="ni-tab"

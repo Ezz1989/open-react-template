@@ -53,7 +53,7 @@ export const ABOUT_META: {
     ar: "من نحن — لماذا بنينا نواة | نواة",
   },
   description: {
-    en: "We watched my sister go through her pregnancy surrounded by people, and still alone in one specific way. Support is not the same as sharing. That is why Nawah exists.",
+    en: "We watched my sister go through pregnancy surrounded by people, and still alone in one specific way. Support is not sharing. That is why Nawah exists.",
     ar: "رأينا أختي تمرّ بحملها محاطة بالجميع، ووحيدة رغم ذلك بطريقة واحدة. الدعم شيء والمشاركة شيء آخر. لهذا وُجدت نواة.",
   },
   kicker: { en: "About us", ar: "من نحن" },

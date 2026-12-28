@@ -1,7 +1,7 @@
 import { HomePage } from "@/components/home/HomePage";
 import type { Chip, HomeArticle } from "@/components/home/Articles";
 import { publishedArticles, type Article } from "@/lib/articles-content";
-import { APP_STORE_URL, PLAY_STORE_URL, SITE_URL } from "@/lib/constants";
+import { APP_STORE_URL, PLAY_STORE_URL, SITE_URL, shareImage } from "@/lib/constants";
 import type { Metadata } from "next";
 
 /**
@@ -55,7 +55,8 @@ export const metadata: Metadata = {
   // Arabic title + description for Google: the home page opens in Arabic since 2026-11-06 (Gemini #56, rank 1).
   title: "تطبيق متابعة الحمل للأم والأب | نواة",
   description: "تابعوا حملكم في تطبيق نواة للأم والأب معاً، أسبوعاً بأسبوع بالمصرية والشامية والخليجية والإنجليزية، واقرأوا مقالات الحمل المجانية على الموقع.",
-  openGraph: { title: "تطبيق متابعة الحمل للأم والأب | نواة", description: "تابعوا حملكم في تطبيق نواة للأم والأب معاً، أسبوعاً بأسبوع بالمصرية والشامية والخليجية والإنجليزية، واقرأوا مقالات الحمل المجانية على الموقع.", url: SITE_URL, siteName: "Nawah", locale: "ar" },
+  openGraph: { title: "تطبيق متابعة الحمل للأم والأب | نواة", description: "تابعوا حملكم في تطبيق نواة للأم والأب معاً، أسبوعاً بأسبوع بالمصرية والشامية والخليجية والإنجليزية، واقرأوا مقالات الحمل المجانية على الموقع.", url: SITE_URL, siteName: "Nawah", locale: "ar", images: shareImage("ar", "home") },
+  robots: { "max-image-preview": "large" },
 };
 
 /**
@@ -90,6 +91,8 @@ const siteJsonLd = {
         "https://www.tiktok.com/@nawah_app",
         "https://www.instagram.com/nawah_app/",
         "https://www.facebook.com/profile.php?id=61593761370296",
+        "https://www.youtube.com/@NawahApp",
+        "https://www.linkedin.com/company/nawahapp",
       ],
     },
     {

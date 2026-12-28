@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import {
   HREFLANG,
   LOCALES,
+  GOOGLE_FAVORITE_URL,
   SITE_URL,
   X_DEFAULT_LOCALE,
   articlesPlayUrl,
@@ -21,6 +22,7 @@ import {
 import { getArticle as getFatherArticle } from "@/lib/father-content";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
 import { PanicNormalPanel } from "@/components/PanicNormalPanel";
+import { RichText } from "@/components/guide/RichText";
 
 /**
  * One P4 topic-cluster article, server-rendered per locale.
@@ -79,7 +81,7 @@ export async function generateMetadata({
       siteName: "Nawah",
       locale: locale === "ar" ? "ar_AR" : "en_US",
       images: [{ url: doc.hero.src, width: 1200, height: 800 }],
-      publishedTime: doc.updated,
+      publishedTime: doc.datePublished,
       modifiedTime: doc.updated,
     },
   };
@@ -172,10 +174,11 @@ export default async function ClusterArticlePage({
         description: doc.description[locale],
         image: `${SITE_URL}${doc.hero.src}`,
         inLanguage: HREFLANG[locale],
-        datePublished: doc.updated,
+        datePublished: doc.datePublished,
         dateModified: doc.updated,
         mainEntityOfPage: url,
-        ...(doc.keywords?.length ? { keywords: doc.keywords.join(", ") } : {}),
+        // The search words are Arabic, so they describe the Arabic page only.
+        ...(locale === "ar" && doc.keywords?.length ? { keywords: doc.keywords.join(", ") } : {}),
         author: { "@type": "Organization", name: BYLINE.name[locale] },
         publisher: { "@type": "Organization", "@id": `${SITE_URL}#org`, name: "Nawah", url: SITE_URL, logo: `${SITE_URL}/nawah-logo-dark.png` },
         citation: doc.citations.map((c) => ({
@@ -215,7 +218,7 @@ export default async function ClusterArticlePage({
 
           <p className="g-byline">
             {BYLINE.name[locale]}
-            {" · "}
+            {locale === "ar" ? " · آخر تحديث " : " · Updated "}
             <time dateTime={doc.updated}>
               {new Date(doc.updated).toLocaleDateString(
                 locale === "ar" ? "ar-EG" : "en-GB",
@@ -227,16 +230,26 @@ export default async function ClusterArticlePage({
 
           <Figure image={doc.hero} locale={locale} priority />
 
+          <details className="g-toc">
+            <summary>{locale === "ar" ? "محتويات المقال" : "In this article"}</summary>
+            <ol>
+              {doc.sections.map((s, i) => (
+                <li key={i}><a href={`#s${i + 1}`}>{s.heading[locale]}</a></li>
+              ))}
+              <li><a href="#faq">{locale === "ar" ? "أسئلة شائعة" : "Common questions"}</a></li>
+            </ol>
+          </details>
+
           {doc.sections.map((s, i) => (
-            <section key={i} className="g-section">
+            <section key={i} id={`s${i + 1}`} className="g-section">
               <h2>{s.heading[locale]}</h2>
               {s.body.map((p, j) => (
-                <p key={j}>{p[locale]}</p>
+                <p key={j}><RichText text={p[locale]} locale={locale} /></p>
               ))}
               {s.bullets && s.bullets.length > 0 && (
                 <ul className="g-list">
                   {s.bullets.map((b, j) => (
-                    <li key={j}>{b[locale]}</li>
+                    <li key={j}><RichText text={b[locale]} locale={locale} /></li>
                   ))}
                 </ul>
               )}
@@ -254,7 +267,7 @@ export default async function ClusterArticlePage({
                       {s.table.rows.map((r, j) => (
                         <tr key={j}>
                           {r.map((c, k) => (
-                            <td key={k}>{c[locale]}</td>
+                            <td key={k}><RichText text={c[locale]} locale={locale} /></td>
                           ))}
                         </tr>
                       ))}
@@ -263,7 +276,7 @@ export default async function ClusterArticlePage({
                 </div>
               )}
               {s.afterBullets?.map((p, j) => (
-                <p key={`a${j}`}>{p[locale]}</p>
+                <p key={`a${j}`}><RichText text={p[locale]} locale={locale} /></p>
               ))}
               {s.cites && s.cites.length > 0 && (
                 <p className="g-cites">
@@ -300,12 +313,12 @@ export default async function ClusterArticlePage({
             </a>
           </section>
 
-          <section className="g-section">
+          <section id="faq" className="g-section">
             <h2>{locale === "ar" ? "أسئلة شائعة" : "Common questions"}</h2>
             {doc.faqs.map((f, i) => (
               <div key={i} className="g-faq">
                 <h3>{f.q[locale]}</h3>
-                <p>{f.a[locale]}</p>
+                <p><RichText text={f.a[locale]} locale={locale} /></p>
               </div>
             ))}
           </section>
@@ -321,7 +334,7 @@ export default async function ClusterArticlePage({
                   <span className="g-src-org">
                     {c.org}
                     {locale === "ar" ? " · اطُّلع عليه في " : " · retrieved "}
-                    {c.retrieved}
+                    {locale === "ar" ? new Date(c.retrieved).toLocaleDateString("ar-EG", { dateStyle: "long" }) : c.retrieved}
                   </span>
                 </li>
               ))}
@@ -331,8 +344,8 @@ export default async function ClusterArticlePage({
           <p className="g-disclaimer">{MEDICAL_DISCLAIMER[locale]}</p>
 
           {next.length > 0 && (
-            <nav className="g-next" aria-label={locale === "ar" ? "اقرئي أيضاً" : "Read next"}>
-              <h2>{locale === "ar" ? "اقرئي أيضاً" : "Read next"}</h2>
+            <nav className="g-next" aria-label={locale === "ar" ? "اقرأوا أيضاً" : "Read next"}>
+              <h2>{locale === "ar" ? "اقرأوا أيضاً" : "Read next"}</h2>
               <ul>
                 {next.map((n) => (
                   <li key={n.href}>
@@ -342,6 +355,12 @@ export default async function ClusterArticlePage({
               </ul>
             </nav>
           )}
+
+          <p className="g-back">
+            <a href={GOOGLE_FAVORITE_URL} rel="noopener" target="_blank">
+              {locale === "ar" ? "إضافة نواة إلى المواقع المفضّلة في Google" : "Add Nawah to your favorites on Google"}
+            </a>
+          </p>
 
           <p className="g-back">
             <Link href={`/${locale}/articles`}>
@@ -378,6 +397,13 @@ export default async function ClusterArticlePage({
         .g-section { margin-top: 28px; }
         .g-section h2 { font-family: var(--font-display); font-size: 30px; font-weight: 400; margin-bottom: 14px; }
         .g-section p { margin-bottom: 16px; line-height: 1.75; }
+        .g-section[id] { scroll-margin-top: 90px; }
+        .g-inline { color: var(--accent-strong); text-decoration: underline; }
+        .g-toc { margin-top: 24px; padding: 14px 18px; background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-md); }
+        .g-toc summary { cursor: pointer; font-weight: 500; min-height: 24px; }
+        .g-toc ol { margin: 10px 0 0; padding-inline-start: 20px; list-style: decimal; }
+        .g-toc li { padding-block: 5px; line-height: 1.5; }
+        .g-toc a { text-decoration: underline; }
         .g-list { margin: 0 0 16px; padding-inline-start: 20px; list-style: disc; }
         .g-list li { margin-bottom: 8px; line-height: 1.7; }
 
