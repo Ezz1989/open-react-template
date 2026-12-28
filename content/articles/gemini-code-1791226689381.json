@@ -6,165 +6,252 @@
     "تكلفة الولادة القيصرية في السعودية",
     "تكلفة الولادة الطبيعية في السعودية",
     "تكلفة عملية الولادة في السعودية",
-    "تكلفة الولادة في المستشفيات الحكومية السعودية"
+    "أسعار الولادة في المستشفيات الحكومية للأجانب",
+    "أسعار الولادة في مستشفيات الرياض",
+    "أسعار الولادة في مستشفيات جدة"
   ],
   "imageQuery": "calm modern hospital maternity room empty baby bassinet natural light editorial",
   "related": [
+    "/ar/articles/birth_cost/saudi-health-insurance-childbirth",
+    "/ar/articles/newborn_admin/newborn-registration-saudi-arabia",
     "/ar/father/baby-budget",
-    "/ar/articles/csection/c-section-vs-vaginal-birth",
-    "/ar/father/hospital-bag",
-    "/ar/guide/7"
+    "/ar/articles/csection/c-section-vs-vaginal-birth"
   ],
   "eyebrow": {
     "ar": "تكاليف الولادة",
     "en": "Birth Costs"
   },
   "title": {
-    "ar": "تكلفة الولادة في السعودية: الدليل الشامل لأسعار المستشفيات لعام ٢٠٢٦",
-    "en": "Birth Cost in Saudi Arabia: Comprehensive 2026 Hospital Price Guide"
+    "ar": "تكلفة الولادة في السعودية ٢٠٢٦: أسعار المستشفيات الخاصة والحكومية للطبيعي والقيصري",
+    "en": "Birth Cost in Saudi Arabia 2026: Private and Government Hospital Prices"
   },
   "metaTitle": {
-    "ar": "تكلفة الولادة في السعودية: الأسعار والباقات ٢٠٢٦ | نواة",
-    "en": "Birth Cost in Saudi Arabia: Prices & Packages 2026 | Nawah"
+    "ar": "تكلفة الولادة في السعودية ٢٠٢٦: خاص وحكومي | نواة",
+    "en": "Birth Cost in Saudi Arabia 2026: Hospital Prices | Nawah"
   },
   "description": {
-    "ar": "خططي لميزانية طفلكِ وتعرفي على تكلفة الولادة في السعودية لعام ٢٠٢٦. دليلكِ الشامل لأسعار الباقات الطبيعية والقيصرية في المستشفيات الحكومية والخاصة.",
-    "en": "Plan your baby's budget and discover the cost of birth in Saudi Arabia for 2026. Your comprehensive guide to natural and C-section packages in hospitals."
+    "ar": "تكلفة الولادة في السعودية تبدأ من ٢٬٨٨٨ ريالاً للطبيعية و٤٬٦٩٩ للقيصرية. أسعار مستشفيات الرياض وجدة والدمام، والحكومي للأجانب، وما يغطيه التأمين.",
+    "en": "Private birth packages in Saudi Arabia start at 2,888 SAR, C-sections at 4,699. Prices in Riyadh, Jeddah and Dammam, government fees and insurance."
   },
   "standfirst": {
-    "ar": "نساعدكِ في التخطيط المالي لاستقبال طفلكِ عبر تفصيل باقات المستشفيات الخاصة والحكومية في المملكة، لتتخذي القرار الأنسب لميزانيتكِ باطمئنان ووضوح.",
-    "en": "We help you financially plan for your baby's arrival by detailing private and government hospital packages in the Kingdom, so you can make the best choice with confidence."
+    "ar": "تبدأ تكلفة الولادة في السعودية في المستشفيات الخاصة من نحو ٢٬٩٠٠ ريال للطبيعية و٤٬٧٠٠ ريال للقيصرية، وتصل في المستشفيات الكبرى إلى ١٥٬٠٠٠ و٣٠٬٠٠٠ ريال. ويدفع الأجانب في المستشفيات الحكومية نحو ٥٬٠٠٠ إلى ٨٬٠٠٠ ريال للطبيعية. آخر مراجعة للأسعار: ديسمبر ٢٠٢٦.",
+    "en": "The cost of birth in Saudi Arabia starts at about 2,900 SAR for a natural birth and 4,700 SAR for a C-section in private hospitals, and reaches 15,000 and 30,000 SAR in the big ones. Foreigners pay about 5,000 to 8,000 SAR for a natural birth in government hospitals. Prices last checked: December 2026."
   },
   "sections": [
     {
       "heading": {
-        "ar": "تكلفة الولادة في السعودية: نظرة شاملة على مستويات الأسعار",
-        "en": "Cost of Birth in Saudi Arabia: A Comprehensive Overview of Price Levels"
+        "ar": "تكلفة الولادة في السعودية: نظرة على مستويات الأسعار",
+        "en": "Cost of Birth in Saudi Arabia: An Overview of Price Levels"
       },
       "body": [
         {
-          "ar": "تختلف تكلفة الولادة في السعودية بشكل كبير بناءً على نوع المستشفى، وطبيعة الولادة، والتغطية التأمينية الخاصة بكِ. للإجابة المباشرة وفقاً للبيانات المجمعة لعامي ٢٠٢٥ و٢٠٢٦، تتراوح الأسعار في المستشفيات الخاصة بين ٣٬٠٠٠ ريال سعودي للباقات الاقتصادية للولادة الطبيعية، وتتجاوز حاجز الـ ٣٧٬٠٠٠ ريال سعودي للولادة القيصرية في الأجنحة الفاخرة ضمن المستشفيات المتميزة.",
-          "en": "The cost of birth in Saudi Arabia varies significantly based on the hospital type, delivery method, and your insurance coverage. To answer directly based on aggregated 2025 and 2026 data, prices in private hospitals range from 3,000 SAR for budget-friendly natural birth packages, exceeding 37,000 SAR for C-sections in luxury suites at premium hospitals."
+          "ar": "تتراوح الأسعار في المستشفيات الخاصة بين ٢٬٨٨٨ ريالاً للباقات الاقتصادية للولادة الطبيعية، و٣٠٬٠٠٠ ريال للولادة القيصرية في المستشفيات المتميزة. وتختلف تكلفة الولادة في السعودية بناءً على نوع المستشفى، وطبيعة الولادة، والتغطية التأمينية. ويقدِّر [دليل منشور في مارس ٢٠٢٦](https://saudilifeguide.org/article/hospital-costs-saudi-2026/) الأسعار المعتادة في القطاع الخاص بين ٨٬٠٠٠ و١٥٬٠٠٠ ريال للطبيعية، و١٥٬٠٠٠ إلى ٣٠٬٠٠٠ ريال للقيصرية.",
+          "en": "Prices in private hospitals range from 2,888 SAR for budget-friendly natural birth packages to 30,000 SAR for C-sections at premium hospitals. The cost of birth in Saudi Arabia varies based on the hospital type, delivery method, and insurance coverage. [A guide published in March 2026](https://saudilifeguide.org/article/hospital-costs-saudi-2026/) puts the usual private range at 8,000 to 15,000 SAR for a natural birth and 15,000 to 30,000 SAR for a C-section."
         },
         {
-          "ar": "يُعد التخطيط المالي المبكر لولادتكِ خطوة أساسية لضمان راحة بالكِ في الأشهر الأخيرة من الحمل. ينقسم نظام الرعاية الصحية للأمومة في المملكة إلى قطاع حكومي واسع يقدم الرعاية المجانية للمواطنات السعوديات، وقطاع خاص نابض يفضله الكثيرون لمرونة الباقات الفندقية، وحرية اختيار الطبيبة المشرفة، وسرعة ترتيب المواعيد.",
-          "en": "Early financial planning for your birth is an essential step to ensure peace of mind in the final months of pregnancy. The maternity healthcare system in the Kingdom is divided into a vast government sector providing free care to Saudi citizens, and a vibrant private sector preferred by many for its flexible hotel-like packages, freedom to choose the attending doctor, and fast appointment scheduling."
+          "ar": "ينقسم نظام الرعاية الصحية للأمومة في المملكة إلى قطاع حكومي واسع يقدم الرعاية المجانية للمواطنات السعوديات، وقطاع خاص يفضله الكثيرون لمرونة الباقات، وحرية اختيار الطبيبة المشرفة، وسرعة ترتيب المواعيد. ويدفع غير السعوديين في القطاع الخاص [ضريبة القيمة المضافة ١٥٪](https://lahalak.sa/pregnancy/guides/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B4%D9%85%D9%84-%D8%A8%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%D8%9F-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%81%D8%B9) فوق سعر الباقة، بينما تتحملها الدولة عن المواطنين.",
+          "en": "The maternity healthcare system in the Kingdom is divided into a vast government sector providing free care to Saudi citizens, and a private sector preferred by many for its flexible packages, freedom to choose the attending doctor, and fast appointment scheduling. In the private sector, non-Saudis pay [15% VAT](https://lahalak.sa/pregnancy/guides/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B4%D9%85%D9%84-%D8%A8%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%D8%9F-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%81%D8%B9) on top of the package price, while the state covers it for citizens."
         },
         {
-          "ar": "تختلف أسعار الباقات بوضوح من مدينة لأخرى؛ فمستشفيات الرياض وجدة الكبرى مثل مجموعة الدكتور سليمان الحبيب ومستشفى فقيه تقدم باقات تُصنف ضمن الفئة المتميزة (VIP)، بينما توفر مستشفيات أخرى خيارات اقتصادية ممتازة وآمنة. من المهم أن تعرفي أن السعر المبدئي للباقة يمثل نقطة البداية فقط، وهو يغطي الإقامة الروتينية وأتعاب الطبيب، لكنه نادراً ما يشمل التدخلات الطارئة أو العلاجات المعقدة.",
-          "en": "Package prices clearly differ from city to city; major Riyadh and Jeddah hospitals like Dr. Sulaiman Al Habib Group and Fakeeh Hospital offer packages classified as premium (VIP), while other hospitals provide excellent and safe budget options. It is important to know that the initial package price is just a starting point, covering routine stays and doctor's fees, but rarely includes emergency interventions or complex treatments."
+          "ar": "السعر المبدئي للباقة يمثل نقطة البداية فقط، وهو يغطي الإقامة الروتينية وأتعاب الطبيب، لكنه نادراً ما يشمل التدخلات الطارئة أو العلاجات المعقدة. وعروض المستشفيات مؤقتة وتتغير، فأكِّدوا السعر مع المستشفى قبل الدفع.",
+          "en": "The initial package price is just a starting point, covering routine stays and doctor's fees, but it rarely includes emergency interventions or complex treatments. Hospital offers are temporary and change, so confirm the price with the hospital before paying."
         }
       ],
-      "cites": []
+      "cites": [
+        "guide-2026",
+        "lahalak-2026",
+        "gch-2026"
+      ]
     },
     {
       "heading": {
-        "ar": "تكلفة الولادة الطبيعية في السعودية: ماذا تشمل الباقات؟",
-        "en": "Cost of Natural Birth in Saudi Arabia: What Do Packages Include?"
+        "ar": "تكلفة الولادة الطبيعية في السعودية: أسعار مستشفيات الرياض وجدة والدمام",
+        "en": "Cost of Natural Birth in Saudi Arabia: Riyadh, Jeddah and Dammam Hospital Prices"
       },
       "body": [
         {
-          "ar": "تظل الولادة الطبيعية الخيار الأكثر أماناً والأقل تكلفة مقارنة بالعمليات الجراحية، كما أنها تضمن لكِ تعافياً أسرع بإذن الله. تتراوح تكلفة الولادة الطبيعية في السعودية داخل المستشفيات الخاصة بين ٣٬٠٠٠ و ١٢٬٠٠٠ ريال سعودي، وذلك يعتمد بشكل رئيسي على مستوى الغرفة المرفقة بالباقة (غرفة مشتركة، أو خاصة، أو جناح إداري) وتصنيف المستشفى الفندقي.",
-          "en": "Natural birth remains the safest and most cost-effective option compared to surgeries, and it ensures a faster recovery. The cost of natural birth in Saudi Arabia within private hospitals ranges between 3,000 and 12,000 SAR, depending mainly on the room tier included in the package (shared room, private, or executive suite) and the hospital's hospitality rating."
+          "ar": "تتراوح تكلفة الولادة الطبيعية في السعودية داخل المستشفيات الخاصة في الجدول بين ٢٬٨٨٨ و١١٬٢٠٠ ريال، وذلك يعتمد بشكل رئيسي على مستوى الغرفة المرفقة بالباقة (غرفة مشتركة، أو خاصة، أو جناح) وتصنيف المستشفى. وتظل [الولادة الطبيعية أقل تكلفة من القيصرية](/articles/csection/c-section-vs-vaginal-birth)، والتعافي بعدها أسرع في العادة.",
+          "en": "The cost of natural birth in Saudi Arabia within the private hospitals in the table ranges between 2,888 and 11,200 SAR, depending mainly on the room tier included in the package (shared room, private, or suite) and the hospital's rating. [Natural birth costs less than a C-section](/articles/csection/c-section-vs-vaginal-birth), and recovery is usually faster."
         },
         {
-          "ar": "في معظم مستشفيات المملكة، تُغطي باقة الولادة الطبيعية الأساسية إقامة لمدة ٤٨ ساعة في المستشفى. يشمل هذا المبلغ أتعاب طبيبة النساء والتوليد المشرفة على حالتكِ، وطبيب الأطفال الذي يقوم بفحص المولود فور ولادته للاطمئنان على مؤشراته الحيوية، بالإضافة إلى الرعاية المستمرة من طاقم التمريض والقابلات.",
-          "en": "In most hospitals across the Kingdom, the basic natural birth package covers a 48-hour hospital stay. This amount includes the fees for the obstetrician overseeing your case, the pediatrician who examines the newborn immediately after birth to check their vital signs, as well as continuous care from the nursing staff and midwives."
+          "ar": "في معظم مستشفيات المملكة، تُغطي باقة الولادة الطبيعية الأساسية إقامة من يوم إلى يومين في المستشفى. يشمل هذا المبلغ في العادة أتعاب الطبيب المناوب، وفحص المولود بعد ولادته، بالإضافة إلى الرعاية المستمرة من طاقم التمريض والقابلات. أما اختيار طبيبة بعينها [فقد يُحسب منفرداً](https://lahalak.sa/pregnancy/guides/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B4%D9%85%D9%84-%D8%A8%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%D8%9F-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%81%D8%B9).",
+          "en": "In most hospitals across the Kingdom, the basic natural birth package covers a hospital stay of one to two days. This amount usually includes the fees of the doctor on duty, a check of the newborn after birth, as well as continuous care from the nursing staff and midwives. Choosing a particular doctor [may be charged separately](https://lahalak.sa/pregnancy/guides/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B4%D9%85%D9%84-%D8%A8%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%D8%9F-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%81%D8%B9)."
         },
         {
-          "ar": "كما تتضمن هذه الباقات العناية الأولية بطفلكِ في الحضانة العادية لبضع ساعات، وإعطاء تطعيمات اليوم الأول الأساسية مثل لقاح الكبد الوبائي (ب)، وإجراء اختبار السمع الروتيني للمواليد. يجب التنويه إلى أن الباقات الأساسية لا تشمل إبرة الظهر (الإيبيدورال) لتخفيف الألم، أو الإقامة في العناية المركزة لحديثي الولادة إذا تطلب الأمر.",
-          "en": "These packages also include initial care for your baby in the regular nursery for a few hours, administration of first-day essential vaccinations like the Hepatitis B vaccine, and performing the routine newborn hearing test. It should be noted that standard packages do not include the epidural injection for pain relief, or a stay in the Neonatal Intensive Care Unit (NICU) if required."
+          "ar": "كما تتضمن أغلب هذه الباقات تطعيمات اليوم الأول الأساسية وفحوص المولود الروتينية. ولا تشمل الباقات الأساسية إبرة الظهر (الإيبيدورال) لتخفيف الألم، أو الإقامة في العناية المركزة لحديثي الولادة إذا تطلب الأمر.",
+          "en": "Most of these packages also include first-day essential vaccinations and the routine newborn tests. Standard packages do not include the epidural injection for pain relief, or a stay in the Neonatal Intensive Care Unit (NICU) if required."
         }
       ],
       "table": {
         "head": [
           {
-            "ar": "المستشفى (الفئة والمدينة)",
-            "en": "Hospital (Tier & City)"
+            "ar": "المستشفى والمدينة",
+            "en": "Hospital and City"
           },
           {
             "ar": "السعر التقريبي للولادة الطبيعية",
             "en": "Approx. Natural Birth Price"
           },
           {
-            "ar": "تاريخ التسعيرة",
-            "en": "Pricing Date"
+            "ar": "تاريخ السعر أو مراجعته",
+            "en": "Price or Check Date"
           }
         ],
         "rows": [
           [
             {
-              "ar": "مستشفى الظافر، جدة (متوسط)",
-              "en": "Al Dhafer Hospital, Jeddah (Mid-range)"
+              "ar": "[مستشفى الهلال الأخضر، الرياض](https://gch.med.sa/offers/)",
+              "en": "[Green Crescent Hospital, Riyadh](https://gch.med.sa/offers/)"
             },
             {
-              "ar": "٣٬٠٠٠ ريال سعودي",
-              "en": "3,000 SAR"
+              "ar": "٢٬٨٨٨ ريالاً قبل الضريبة",
+              "en": "2,888 SAR before VAT"
             },
             {
-              "ar": "٢٠٢٤",
-              "en": "2024"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
             {
-              "ar": "مستشفى الحياة الوطني، الرياض (متوسط)",
-              "en": "Hayat National Hospital, Riyadh (Mid-range)"
+              "ar": "[مستشفى الظافر، جدة](https://sedrah.net/categories/567101/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9)",
+              "en": "[Al Dhafer Hospital, Jeddah](https://sedrah.net/categories/567101/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9)"
             },
             {
-              "ar": "٣٬٥٠٠ ريال سعودي",
-              "en": "3,500 SAR"
+              "ar": "٢٬٨٩٩ ريالاً",
+              "en": "2,899 SAR"
             },
             {
-              "ar": "٢٠٢٤ / ٢٠٢٥",
-              "en": "2024 / 2025"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
             {
-              "ar": "مستشفى آية، جدة (متوسط)",
-              "en": "Aya Hospital, Jeddah (Mid-range)"
+              "ar": "[مستشفى الحياة الوطني، الرياض](https://wafi.health/v2/offer/16592/%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9)",
+              "en": "[Hayat National Hospital, Riyadh](https://wafi.health/v2/offer/16592/%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9)"
             },
             {
-              "ar": "٧٬٠٠٠ ريال سعودي",
+              "ar": "٢٬٩٩٩ ريالاً بدلاً من ٣٬٥٠٠",
+              "en": "2,999 SAR instead of 3,500"
+            },
+            {
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
+            }
+          ],
+          [
+            {
+              "ar": "[مستشفى جدة الوطني الجديد، جدة](https://wafi.health/v2/offer/17498/%D8%A8%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9)",
+              "en": "[New Jeddah National Hospital, Jeddah](https://wafi.health/v2/offer/17498/%D8%A8%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9)"
+            },
+            {
+              "ar": "٣٬٧٥٠ ريالاً بدلاً من ٥٬٠٠٠",
+              "en": "3,750 SAR instead of 5,000"
+            },
+            {
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
+            }
+          ],
+          [
+            {
+              "ar": "[السعودي الألماني، الدمام](https://wafi.health/v2/offer/16418/%D8%A8%D8%A7%D9%82%D8%A9%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9)",
+              "en": "[Saudi German Hospital, Dammam](https://wafi.health/v2/offer/16418/%D8%A8%D8%A7%D9%82%D8%A9%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9)"
+            },
+            {
+              "ar": "٤٬٥٩٩ ريالاً بدلاً من ٧٬٦٥٠",
+              "en": "4,599 SAR instead of 7,650"
+            },
+            {
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
+            }
+          ],
+          [
+            {
+              "ar": "[عيادات آستر، الرياض](https://www.asterclinic.sa/ar/offers/delivery-packages)",
+              "en": "[Aster Clinics, Riyadh](https://www.asterclinic.sa/ar/offers/delivery-packages)"
+            },
+            {
+              "ar": "٥٬٠٠٠ ريال",
+              "en": "5,000 SAR"
+            },
+            {
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
+            }
+          ],
+          [
+            {
+              "ar": "[السعودي الألماني، جدة](https://jeddah.saudigermanhealth.com/en/offer/normal-delivery-0)",
+              "en": "[Saudi German Hospital, Jeddah](https://jeddah.saudigermanhealth.com/en/offer/normal-delivery-0)"
+            },
+            {
+              "ar": "٦٬١٢٠ ريالاً",
+              "en": "6,120 SAR"
+            },
+            {
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
+            }
+          ],
+          [
+            {
+              "ar": "[مستشفى آية، جدة](https://jawa-sa.com/article/birthing-prices-in-jeddah-hospitals-2024/)",
+              "en": "[Aya Hospital, Jeddah](https://jawa-sa.com/article/birthing-prices-in-jeddah-hospitals-2024/)"
+            },
+            {
+              "ar": "٧٬٠٠٠ ريال",
               "en": "7,000 SAR"
             },
             {
-              "ar": "٢٠٢٤ / ٢٠٢٥",
-              "en": "2024 / 2025"
+              "ar": "فبراير ٢٠٢٥",
+              "en": "February 2025"
             }
           ],
           [
             {
-              "ar": "مستشفى سليمان الحبيب، الرياض (متميز)",
-              "en": "Sulaiman Al Habib Hospital, Riyadh (Premium)"
+              "ar": "[مستشفى سليمان الحبيب، الرياض](https://almrj3.com/childbirth-prices-in-riyadh-hospitals/)",
+              "en": "[Sulaiman Al Habib Hospital, Riyadh](https://almrj3.com/childbirth-prices-in-riyadh-hospitals/)"
             },
             {
-              "ar": "٧٬٦٥٠ إلى ٨٬٠٠٠ ريال سعودي",
-              "en": "7,650 to 8,000 SAR"
+              "ar": "٨٬٠٠٠ ريال",
+              "en": "8,000 SAR"
             },
             {
-              "ar": "٢٠٢٥ / ٢٠٢٦",
-              "en": "2025 / 2026"
+              "ar": "ديسمبر ٢٠٢٥",
+              "en": "December 2025"
             }
           ],
           [
             {
-              "ar": "مستشفى سليمان فقيه، جدة (متميز)",
-              "en": "Sulaiman Fakeeh Hospital, Jeddah (Premium)"
+              "ar": "[مستشفى سليمان فقيه، جدة](https://jawa-sa.com/article/birthing-prices-in-jeddah-hospitals-2024/)",
+              "en": "[Sulaiman Fakeeh Hospital, Jeddah](https://jawa-sa.com/article/birthing-prices-in-jeddah-hospitals-2024/)"
             },
             {
-              "ar": "١١٬٢٠٠ ريال سعودي",
+              "ar": "١١٬٢٠٠ ريال",
               "en": "11,200 SAR"
             },
             {
-              "ar": "٢٠٢٤ / ٢٠٢٥",
-              "en": "2024 / 2025"
+              "ar": "فبراير ٢٠٢٥",
+              "en": "February 2025"
             }
           ]
         ]
       },
-      "cites": []
+      "cites": [
+        "gch-2026",
+        "dhafer-2026",
+        "wafi-hayat-natural",
+        "wafi-jeddah-national-natural",
+        "wafi-sgh-dammam-natural",
+        "aster-2026",
+        "sgh-jeddah-natural",
+        "jawa-2025",
+        "almrj3-2025",
+        "lahalak-2026"
+      ]
     },
     {
       "heading": {
@@ -173,128 +260,187 @@
       },
       "body": [
         {
-          "ar": "ترتفع تكلفة الولادة القيصرية في السعودية نظراً لكونها عملية جراحية كبرى تتطلب حجز غرفة عمليات مجهزة، وطاقم تخدير متخصص، ورعاية طبية مكثفة في مرحلة الإفاقة. تبدأ أسعار الباقات القيصرية في المستشفيات الاقتصادية من ٦٬٠٠٠ ريال سعودي، وتصل إلى ١٨٬٠٠٠ ريال تقريباً في المستشفيات المتميزة باختيار الغرف الخاصة القياسية.",
-          "en": "The cost of a C-section in Saudi Arabia is higher as it is a major surgery requiring a fully equipped operating room, a specialized anesthesia team, and intensive medical care during recovery. C-section package prices start at 6,000 SAR in budget hospitals, reaching approximately 18,000 SAR in premium hospitals when selecting standard private rooms."
+          "ar": "تبدأ أسعار الباقات القيصرية في المستشفيات الاقتصادية من ٤٬٦٩٩ ريالاً، وتصل إلى نحو ١٨٬٧٥٠ ريالاً في المستشفيات المتميزة. ترتفع تكلفة الولادة القيصرية في السعودية نظراً لكونها عملية جراحية كبرى تتطلب حجز غرفة عمليات مجهزة، وطاقم تخدير متخصص، ورعاية طبية مكثفة في مرحلة الإفاقة. ويزيد السعر مع كل قيصرية: ففي [مستشفى الهلال الأخضر](https://gch.med.sa/offers/) تكلف الثانية ٥٬١٩٩ ريالاً والثالثة ٥٬٦٩٩ ريالاً.",
+          "en": "C-section package prices start at 4,699 SAR in budget hospitals, reaching approximately 18,750 SAR in premium hospitals. The cost of a C-section in Saudi Arabia is higher as it is a major surgery requiring a fully equipped operating room, a specialized anesthesia team, and intensive medical care during recovery. The price also rises with each C-section: at [Green Crescent Hospital](https://gch.med.sa/offers/) the second costs 5,199 SAR and the third 5,699 SAR."
         },
         {
-          "ar": "وفقاً لأسعار مستشفى محمد فقيه المُعلنة بالرياض، تقفز التكلفة بشكل ملحوظ إذا قررتِ حجز جناح تنفيذي أو ملكي (رويال) لتتجاوز ٣٧٬٠٠٠ ريال سعودي، وهو خيار يفضله البعض لتوفر مساحة شاسعة لاستقبال المهنئين وخدمات فندقية استثنائية. تُغطي الباقة القيصرية في المعتاد إقامة تمتد من ٣ إلى ٤ أيام لضمان التئام الجرح واستقرار حالتكِ الصحية قبل العودة للمنزل.",
-          "en": "According to the announced prices of Mohammad Fakeeh Hospital in Riyadh, the cost jumps significantly if you decide to book an executive or royal suite, exceeding 37,000 SAR; an option preferred by some for the spacious area to receive guests and exceptional hotel services. The C-section package usually covers a 3 to 4-day stay to ensure wound healing and your health stability before returning home."
+          "ar": "وتقفز التكلفة عند حجز جناح تنفيذي أو ملكي (رويال). فقد ذكرت [أسعار مستشفى سليمان فقيه بجدة](https://www.anamommy.com/childbirth-prices-at-soliman-fakeeh-hospital/) المنشورة في أغسطس ٢٠٢٣ أن القيصرية تتراوح بين ٢٢٬٠٦٠ و٣٧٬٠٠٠ ريال بحسب نوع الغرفة. تُغطي الباقة القيصرية في المعتاد إقامة تمتد من يومين إلى ٣ أيام قبل العودة للمنزل.",
+          "en": "The cost jumps if you book an executive or royal suite. The [prices of Sulaiman Fakeeh Hospital in Jeddah](https://www.anamommy.com/childbirth-prices-at-soliman-fakeeh-hospital/) published in August 2023 put a C-section between 22,060 and 37,000 SAR depending on the room. The C-section package usually covers a 2 to 3-day stay before returning home."
         },
         {
-          "ar": "من الضروري جداً أن تدركي الفرق المالي بين القيصرية المجدولة مسبقاً والقيصرية الطارئة؛ فإذا قمتِ بحجز باقة ولادة طبيعية واضطر الطبيب لإجراء عملية قيصرية طارئة لإنقاذ الجنين أثناء المخاض، ستُحسب التكلفة النهائية وفقاً لأسعار التدخلات الجراحية الطارئة، وقد تُضاف فروقات مالية غير مشمولة في خصومات الحجز المبكر.",
-          "en": "It is highly crucial to realize the financial difference between a pre-scheduled C-section and an emergency one; if you booked a natural birth package and the doctor had to perform an emergency C-section to save the baby during labor, the final cost will be calculated according to emergency surgical rates, and financial differences not covered by early booking discounts may be added."
+          "ar": "من الضروري معرفة الفرق المالي بين القيصرية المجدولة مسبقاً والقيصرية الطارئة؛ فإذا كان الحجز على باقة ولادة طبيعية واضطر الطبيب لإجراء عملية قيصرية طارئة أثناء المخاض، [يُضاف فرق السعر إلى الفاتورة](https://lahalak.sa/pregnancy/guides/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B4%D9%85%D9%84-%D8%A8%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%D8%9F-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%81%D8%B9)، وقد تُضاف فروقات مالية غير مشمولة في خصومات الحجز المبكر.",
+          "en": "It is important to know the financial difference between a pre-scheduled C-section and an emergency one; if you booked a natural birth package and the doctor had to perform an emergency C-section during labor, [the price difference is added to the bill](https://lahalak.sa/pregnancy/guides/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B4%D9%85%D9%84-%D8%A8%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%D8%9F-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%81%D8%B9), and financial differences not covered by early booking discounts may be added."
         }
       ],
       "table": {
         "head": [
           {
-            "ar": "المستشفى (الفئة والمدينة)",
-            "en": "Hospital (Tier & City)"
+            "ar": "المستشفى والمدينة",
+            "en": "Hospital and City"
           },
           {
-            "ar": "السعر التقريبي للولادة القيصرية",
-            "en": "Approx. C-Section Price"
+            "ar": "السعر التقريبي للقيصرية الأولى",
+            "en": "Approx. First C-Section Price"
           },
           {
-            "ar": "تاريخ التسعيرة",
-            "en": "Pricing Date"
+            "ar": "تاريخ السعر أو مراجعته",
+            "en": "Price or Check Date"
           }
         ],
         "rows": [
           [
             {
-              "ar": "مستشفى الظافر، جدة (متوسط)",
-              "en": "Al Dhafer Hospital, Jeddah (Mid-range)"
+              "ar": "[مستشفى الهلال الأخضر، الرياض](https://gch.med.sa/offers/)",
+              "en": "[Green Crescent Hospital, Riyadh](https://gch.med.sa/offers/)"
             },
             {
-              "ar": "٦٬٠٠٠ ريال سعودي",
-              "en": "6,000 SAR"
+              "ar": "٤٬٦٩٩ ريالاً قبل الضريبة",
+              "en": "4,699 SAR before VAT"
             },
             {
-              "ar": "٢٠٢٤",
-              "en": "2024"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
             {
-              "ar": "مستشفى الحياة الوطني، الرياض (متوسط)",
-              "en": "Hayat National Hospital, Riyadh (Mid-range)"
+              "ar": "[مستشفى جدة الوطني الجديد، جدة](https://wafi.health/v2/offer/17500/%D8%A8%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89)",
+              "en": "[New Jeddah National Hospital, Jeddah](https://wafi.health/v2/offer/17500/%D8%A8%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89)"
             },
             {
-              "ar": "٨٬٥٠٠ ريال سعودي",
-              "en": "8,500 SAR"
+              "ar": "٧٬١٩٩ ريالاً بدلاً من ١٠٬٠٠٠",
+              "en": "7,199 SAR instead of 10,000"
             },
             {
-              "ar": "٢٠٢٤ / ٢٠٢٥",
-              "en": "2024 / 2025"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
             {
-              "ar": "مستشفى آية، جدة (متوسط)",
-              "en": "Aya Hospital, Jeddah (Mid-range)"
+              "ar": "[مستشفى الحياة الوطني، الرياض](https://wafi.health/v2/offer/16594/%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%8A)",
+              "en": "[Hayat National Hospital, Riyadh](https://wafi.health/v2/offer/16594/%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%8A)"
             },
             {
-              "ar": "١٣٬٥٠٠ ريال سعودي",
-              "en": "13,500 SAR"
+              "ar": "٧٬٤٩٩ ريالاً بدلاً من ٨٬٥٠٠",
+              "en": "7,499 SAR instead of 8,500"
             },
             {
-              "ar": "٢٠٢٤ / ٢٠٢٥",
-              "en": "2024 / 2025"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
             {
-              "ar": "مستشفى سليمان الحبيب، الرياض (متميز)",
-              "en": "Sulaiman Al Habib Hospital, Riyadh (Premium)"
+              "ar": "[السعودي الألماني، الدمام](https://wafi.health/v2/offer/16419/%D8%A8%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85)",
+              "en": "[Saudi German Hospital, Dammam](https://wafi.health/v2/offer/16419/%D8%A8%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85)"
             },
             {
-              "ar": "١٥٬٠٠٠ إلى ١٦٬٥٧٥ ريال سعودي",
-              "en": "15,000 to 16,575 SAR"
+              "ar": "٨٬٩٩٩ ريالاً بدلاً من ١٥٬٣٠٠",
+              "en": "8,999 SAR instead of 15,300"
             },
             {
-              "ar": "٢٠٢٥ / ٢٠٢٦",
-              "en": "2025 / 2026"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
             {
-              "ar": "مستشفى محمد فقيه، الرياض (متميز-أجنحة)",
-              "en": "Mohammad Fakeeh Hospital, Riyadh (Premium-Suites)"
+              "ar": "[عيادات آستر، الرياض](https://www.asterclinic.sa/ar/offers/delivery-packages)",
+              "en": "[Aster Clinics, Riyadh](https://www.asterclinic.sa/ar/offers/delivery-packages)"
             },
             {
-              "ar": "٢٢٬٠٠٠ إلى ٣٧٬٠٠٠ ريال سعودي",
-              "en": "22,000 to 37,000 SAR"
+              "ar": "٩٬٠٠٠ ريال",
+              "en": "9,000 SAR"
             },
             {
-              "ar": "٢٠٢٤ / ٢٠٢٥",
-              "en": "2024 / 2025"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
+            }
+          ],
+          [
+            {
+              "ar": "[مستشفى آية، جدة](https://jawa-sa.com/article/birthing-prices-in-jeddah-hospitals-2024/)",
+              "en": "[Aya Hospital, Jeddah](https://jawa-sa.com/article/birthing-prices-in-jeddah-hospitals-2024/)"
+            },
+            {
+              "ar": "١٠٬٠٠٠ ريال",
+              "en": "10,000 SAR"
+            },
+            {
+              "ar": "فبراير ٢٠٢٥",
+              "en": "February 2025"
+            }
+          ],
+          [
+            {
+              "ar": "[مستشفى سليمان الحبيب، الرياض](https://almrj3.com/childbirth-prices-in-riyadh-hospitals/)",
+              "en": "[Sulaiman Al Habib Hospital, Riyadh](https://almrj3.com/childbirth-prices-in-riyadh-hospitals/)"
+            },
+            {
+              "ar": "١٦٬٠٠٠ ريال",
+              "en": "16,000 SAR"
+            },
+            {
+              "ar": "ديسمبر ٢٠٢٥",
+              "en": "December 2025"
+            }
+          ],
+          [
+            {
+              "ar": "[مستشفى سليمان فقيه، جدة](https://jawa-sa.com/article/birthing-prices-in-jeddah-hospitals-2024/)",
+              "en": "[Sulaiman Fakeeh Hospital, Jeddah](https://jawa-sa.com/article/birthing-prices-in-jeddah-hospitals-2024/)"
+            },
+            {
+              "ar": "١٨٬٧٥٠ ريالاً",
+              "en": "18,750 SAR"
+            },
+            {
+              "ar": "فبراير ٢٠٢٥",
+              "en": "February 2025"
             }
           ]
         ]
       },
-      "cites": []
+      "cites": [
+        "gch-2026",
+        "wafi-jeddah-national-csection",
+        "wafi-hayat-csection",
+        "wafi-sgh-dammam-csection",
+        "aster-2026",
+        "jawa-2025",
+        "almrj3-2025",
+        "anamommy-2023",
+        "lahalak-2026"
+      ]
     },
     {
       "heading": {
-        "ar": "تكلفة الولادة في المستشفيات الحكومية السعودية للمقيمات",
+        "ar": "أسعار الولادة في المستشفيات الحكومية للأجانب في السعودية",
         "en": "Cost of Birth in Saudi Government Hospitals for Expats"
       },
       "body": [
         {
-          "ar": "تُتاح خدمات الرعاية الصحية للأمومة في القطاع العام لغير السعوديات برسوم محددة، مما يجعل تكلفة الولادة في المستشفيات الحكومية السعودية للمقيمات خياراً جاذباً وموثوقاً. تبلغ التكلفة التقريبية للولادة الطبيعية للأجانب في المستشفيات التابعة لوزارة الصحة حوالي ٨٬٠٠٠ ريال سعودي، بينما تبلغ تكلفة الولادة القيصرية حوالي ١٦٬٥٠٠ ريال سعودي.",
-          "en": "Maternity healthcare services in the public sector are available to non-Saudis for specific fees, making the cost of birth in Saudi government hospitals for expats an attractive and reliable option. The approximate cost of natural birth for foreigners in Ministry of Health hospitals is around 8,000 SAR, while a C-section costs about 16,500 SAR."
+          "ar": "تبلغ التكلفة التقريبية للولادة الطبيعية للأجانب في المستشفيات الحكومية بين ٥٬٠٠٠ و٨٬٠٠٠ ريال سعودي، بينما تصل تكلفة الولادة القيصرية إلى ١٦٬٠٠٠ ريال سعودي، بحسب [دليل نُشر في يناير ٢٠٢٥](https://dalylsaudi.com/news446368.html). ولم نجد قائمة أسعار رسمية منشورة، فالرقم النهائي يؤخذ من المستشفى نفسه أو من مركز ٩٣٧ التابع لوزارة الصحة.",
+          "en": "The approximate cost of natural birth for foreigners in government hospitals is between 5,000 and 8,000 SAR, while a C-section costs up to 16,000 SAR, according to [a guide published in January 2025](https://dalylsaudi.com/news446368.html). We found no official published price list, so take the final figure from the hospital itself or from the Ministry of Health's 937 line."
         },
         {
-          "ar": "تحظى المدن الطبية والمستشفيات الحكومية الكبرى بثقة استثنائية بين السيدات؛ وذلك لتمتعها بكوادر طبية أكاديمية وتجهيزات متقدمة للتعامل مع حالات الحمل عالي الخطورة. المستشفيات الحكومية مُجهزة بأحدث أقسام العناية المركزة لحديثي الولادة (NICU)، ما يوفر شبكة أمان طبي قصوى للطفل والأم معاً في حالات الطوارئ المعقدة التي قد تعتذر المستشفيات الخاصة الصغرى عن استقبالها.",
-          "en": "Major medical cities and government hospitals enjoy exceptional trust among women; due to their academic medical staff and advanced equipment to handle high-risk pregnancies. Government hospitals are equipped with the latest Neonatal Intensive Care Units (NICU), providing an ultimate medical safety net for both baby and mother in complex emergencies that smaller private hospitals might decline to admit."
+          "ar": "وفي الدمام تذكر [مراجعات المرضى لمستشفى الولادة والأطفال](https://www.zavis.ai/sa/directory/dammam/hospitals/maternity-and-children-hospital-sa) نحو ٣٬٤٦٥ ريالاً للطبيعية و١٣٬٥٠٠ ريال للقيصرية. أما الرياض وجدة فلم نجد لمستشفياتهما الحكومية سعراً منشوراً يمكن الاعتماد عليه.",
+          "en": "In Dammam, [patient reviews of the Maternity and Children Hospital](https://www.zavis.ai/sa/directory/dammam/hospitals/maternity-and-children-hospital-sa) mention about 3,465 SAR for a natural birth and 13,500 SAR for a C-section. For government hospitals in Riyadh and Jeddah we found no published price we could rely on."
         },
         {
-          "ar": "يُنصح بشدة بالتواصل المسبق مع قسم \"أهلية العلاج\" في المستشفى الحكومي المطلوب، حيث تخضع سياسات القبول وتحديثات الأسعار لتنظيم دقيق. ستحتاجين لتقديم إقامة سارية المفعول، وتقارير متابعة الحمل، وفي بعض الحالات ورقة تحويل طبي رسمية لفتح ملف وقبول الحالة.",
-          "en": "It is highly recommended to communicate in advance with the \"Patient Eligibility\" department at the desired government hospital, as admission policies and price updates are strictly regulated. You will need to provide a valid Iqama (residence permit), pregnancy follow-up reports, and in some cases, an official medical referral to open a file and admit the case."
+          "ar": "المستشفيات الحكومية الكبرى مُجهزة بأقسام العناية المركزة لحديثي الولادة (NICU)، ما يوفر شبكة أمان للطفل والأم معاً في حالات الطوارئ المعقدة التي قد تعتذر المستشفيات الخاصة الصغرى عن استقبالها.",
+          "en": "Major government hospitals are equipped with Neonatal Intensive Care Units (NICU), providing a safety net for both baby and mother in complex emergencies that smaller private hospitals might decline to admit."
+        },
+        {
+          "ar": "يُنصح بالتواصل المسبق مع قسم \"أهلية العلاج\" في المستشفى الحكومي المطلوب، حيث تخضع سياسات القبول وتحديثات الأسعار لتنظيم دقيق. ويُطلب عادةً تقديم إقامة سارية المفعول، وتقارير متابعة الحمل، وفي بعض الحالات ورقة تحويل طبي رسمية لفتح ملف وقبول الحالة.",
+          "en": "It is recommended to communicate in advance with the \"Patient Eligibility\" department at the desired government hospital, as admission policies and price updates are strictly regulated. You will usually need to provide a valid Iqama (residence permit), pregnancy follow-up reports, and in some cases, an official medical referral to open a file and admit the case."
         }
       ],
-      "cites": []
+      "cites": [
+        "dalyl-2025",
+        "zavis-dammam-2026"
+      ]
     },
     {
       "heading": {
@@ -303,17 +449,17 @@
       },
       "body": [
         {
-          "ar": "السعر التسويقي المعلن للباقة لا يمثل بالضرورة الفاتورة النهائية للولادة؛ فهناك خدمات طبية إضافية تُسعر منفردة وتلعب دوراً كبيراً في تحديد تكلفة عملية الولادة في السعودية. من المهم مناقشة هذه التفاصيل بوضوح مع قسم الحسابات وتوثيقها في العقد لتجنب المفاجآت المالية عند تجهيز أوراق الخروج.",
-          "en": "The advertised marketing price for a package does not necessarily represent the final birth bill; there are additional medical services priced separately that play a major role in determining the delivery process cost in Saudi Arabia. It is important to discuss these details clearly with the billing department and document them in the contract to avoid financial surprises during discharge."
+          "ar": "السعر المعلن للباقة لا يمثل بالضرورة الفاتورة النهائية للولادة؛ فهناك خدمات طبية إضافية تُسعر منفردة وتلعب دوراً كبيراً في تحديد تكلفة عملية الولادة في السعودية. من المهم مناقشة هذه التفاصيل بوضوح مع قسم الحسابات وتوثيقها في العقد لتجنب المفاجآت المالية عند تجهيز أوراق الخروج.",
+          "en": "The advertised price for a package does not necessarily represent the final birth bill; there are additional medical services priced separately that play a major role in determining the delivery process cost in Saudi Arabia. It is important to discuss these details clearly with the billing department and document them in the contract to avoid financial surprises during discharge."
         }
       ],
       "bullets": [
         {
-          "ar": "إبرة الظهر (الإيبيدورال): الخيار الطبي الأكثر شيوعاً لتخفيف ألم الانقباضات؛ لا تُدرج ضمن الباقات الطبيعية القياسية. تتراوح تكلفتها المنفصلة بين ١٬٧٥٠ ريال (كما يوضح تسعير مستشفى الحبيب) وتصل إلى ٥٬٠٠٠ ريال في مستشفيات أخرى.",
-          "en": "Epidural: The most common medical choice to relieve contraction pain; it is not included in standard natural packages. Its separate cost ranges from 1,750 SAR (as shown in Al Habib Hospital pricing) up to 5,000 SAR in other hospitals."
+          "ar": "إبرة الظهر (الإيبيدورال): وسيلة طبية لتخفيف ألم الانقباضات؛ لا تُدرج ضمن الباقات الطبيعية القياسية. تتراوح تكلفتها المنفصلة بين [٩٩٩ ريالاً في عرض مستشفى الحياة الوطني](https://wafi.health/v2/offer/16601/%D8%A7%D8%A8%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D9%84%D9%85) و[٢٬٥٠٠ ريال في السعودي الألماني بجدة](https://jeddah.saudigermanhealth.com/en/offer/epidural-injection).",
+          "en": "Epidural: a medical way to relieve contraction pain; it is not included in standard natural packages. Its separate cost ranges from [999 SAR in a Hayat National Hospital offer](https://wafi.health/v2/offer/16601/%D8%A7%D8%A8%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D9%84%D9%85) to [2,500 SAR at Saudi German Hospital Jeddah](https://jeddah.saudigermanhealth.com/en/offer/epidural-injection)."
         },
         {
-          "ar": "درجة الطبيبة المعالجة: ترتفع أتعاب الطاقم الطبي المضافة للفاتورة إذا اخترتِ إشراف طبيبة برتبة استشارية (Consultant) بدلاً من طبيبة أخصائية (Specialist).",
+          "ar": "درجة الطبيب المعالج: ترتفع أتعاب الطاقم الطبي المضافة للفاتورة عند اختيار إشراف طبيبة برتبة استشارية بدلاً من طبيبة أخصائية.",
           "en": "Attending doctor's rank: The medical staff fees added to the bill increase if you choose the supervision of a consultant doctor instead of a specialist."
         },
         {
@@ -321,15 +467,19 @@
           "en": "Artificial induction and medications: Medically inducing labor using IV drugs requires continuous monitoring and fees added to the hospital pharmacy section."
         },
         {
-          "ar": "الخياطة التجميلية: تطلب بعض الأمهات إجراء خياطة تجميلية بعد الولادة الطبيعية كإجراء إضافي، وهي خدمة اختيارية تُسعر بشكل مستقل تماماً عن باقة التوليد الأساسية.",
-          "en": "Cosmetic suturing: Some mothers request cosmetic suturing after a natural birth as an extra procedure, which is an optional service priced completely independent of the basic maternity package."
+          "ar": "ترقية الغرفة: تكلف الغرفة الخاصة في المستشفيات الخاصة [بين ١٬٥٠٠ و٣٬٠٠٠ ريال لليلة](https://saudilifeguide.org/article/hospital-costs-saudi-2026/) إن لم تكن ضمن الباقة.",
+          "en": "Room upgrade: a private room in a private hospital costs [between 1,500 and 3,000 SAR per night](https://saudilifeguide.org/article/hospital-costs-saudi-2026/) if it is not part of the package."
         },
         {
-          "ar": "العناية المركزة لحديثي الولادة (NICU): إذا وُلد طفلكِ مبكراً واحتاج دعماً تنفسياً، تُحسب إقامته في الحضانة المركزة باليوم، وهي مصاريف ضخمة جداً إن لم تكوني مشمولة بمظلة التأمين الطبي.",
-          "en": "Neonatal Intensive Care Unit (NICU): If your baby is born prematurely and requires respiratory support, their stay in the intensive nursery is billed daily, which constitutes huge expenses if you are not covered under the umbrella of medical insurance."
+          "ar": "العناية المركزة لحديثي الولادة (NICU): إذا وُلد الطفل مبكراً واحتاج دعماً تنفسياً، تُحسب إقامته في الحضانة المركزة باليوم، [بين ٣٬٠٠٠ و٨٬٠٠٠ ريال يومياً](https://saudilifeguide.org/article/hospital-costs-saudi-2026/) في المستشفيات الخاصة.",
+          "en": "Neonatal Intensive Care Unit (NICU): If the baby is born prematurely and requires respiratory support, their stay in the intensive nursery is billed daily, [between 3,000 and 8,000 SAR per day](https://saudilifeguide.org/article/hospital-costs-saudi-2026/) in private hospitals."
         }
       ],
-      "cites": []
+      "cites": [
+        "wafi-hayat-epidural",
+        "sgh-jeddah-epidural",
+        "guide-2026"
+      ]
     },
     {
       "heading": {
@@ -338,53 +488,65 @@
       },
       "body": [
         {
-          "ar": "يُعد التأمين الصحي الجيد درعاً حامياً لميزانية الأسرة، حيث يُلزم مجلس الضمان الصحي (CCHI) في المملكة جميع وثائق التأمين الطبي المعتمدة بتغطية مصاريف الحمل والولادة بشكل أساسي. ومع ذلك، يعتمد مقدار الرصيد المتاح لكِ كلياً على فئة الوثيقة الممنوحة لكِ من جهة العمل (مثل فئة VIP، أو A، أو B).",
-          "en": "Good health insurance is a protective shield for the family budget, as the Council of Cooperative Health Insurance (CCHI) in the Kingdom mandates all approved medical insurance policies to fundamentally cover pregnancy and birth expenses. However, the amount of available balance depends entirely on the policy class granted to you by your employer (such as VIP, A, or B)."
+          "ar": "يُلزم مجلس الضمان الصحي (CHI) في المملكة جميع وثائق التأمين الطبي المعتمدة بتغطية مصاريف الحمل والولادة، [حتى ١٥٬٠٠٠ ريال خلال مدة الوثيقة](https://dalylsaudi.com/news446368.html). وقد يرتفع هذا الحد في بعض الوثائق بحسب الفئة الممنوحة من جهة العمل (مثل فئة VIP، أو A، أو B).",
+          "en": "The Council of Health Insurance (CHI) in the Kingdom mandates all approved medical insurance policies to cover pregnancy and birth expenses, [up to 15,000 SAR during the policy period](https://dalylsaudi.com/news446368.html). Some policies raise this limit depending on the class granted by the employer (such as VIP, A, or B)."
         },
         {
-          "ar": "تمتلك كل وثيقة \"حداً أقصى للتغطية\" لخدمات الأمومة؛ فإذا كان الحد الأقصى لوثيقتكِ ١٥٬٠٠٠ ريال سعودي وكانت الفاتورة الإجمالية للمستشفى ١٨٬٠٠٠ ريال بسبب ترقية الغرفة، سيتعين عليكِ دفع الفارق البالغ ٣٬٠٠٠ ريال من ميزانيتكِ الشخصية عند تسجيل الخروج.",
-          "en": "Each policy has a \"maximum coverage limit\" for maternity services; if your policy's limit is 15,000 SAR and the total hospital bill is 18,000 SAR due to a room upgrade, you will have to pay the 3,000 SAR difference from your personal budget upon check-out."
+          "ar": "إذا كان الحد الأقصى للوثيقة ١٥٬٠٠٠ ريال سعودي وكانت الفاتورة الإجمالية للمستشفى ١٨٬٠٠٠ ريال بسبب ترقية الغرفة، تدفع الأسرة الفارق البالغ ٣٬٠٠٠ ريال من ميزانيتها عند تسجيل الخروج.",
+          "en": "If the policy's limit is 15,000 SAR and the total hospital bill is 18,000 SAR due to a room upgrade, the family pays the 3,000 SAR difference from its own budget upon check-out."
         },
         {
-          "ar": "من المزايا المطمئنة جداً في نظام التأمين السعودي أنه يضمن شمول المولود الجديد بتأمين والدته تلقائياً لمدة ٣٠ يوماً من تاريخ الولادة بحد أقصى مالي محدد. يوفر هذا النظام التلقائي غطاءً مالياً فورياً لأي رعاية طارئة، أو تحاليل طبية، أو رعاية في الحضانة قد يحتاجها طفلكِ قبل إصدار أوراقه الثبوتية وربطه رسمياً ببوليصة التأمين.",
-          "en": "A highly reassuring feature of the Saudi insurance system is that it guarantees the newborn is automatically covered by the mother's insurance for 30 days from birth up to a specific financial limit. This automatic system provides immediate financial cover for any emergency care, medical tests, or nursery care your baby might need before their ID documents are issued and officially linked to the policy."
+          "ar": "ويشمل تأمين الأم المولود الجديد من تاريخ الولادة، بشرط [إضافته إلى الوثيقة خلال ٣٠ يوماً](https://ajel.sa/local/74j4vhhg5). فإذا تأخرت الإضافة عن هذه المدة سقطت التغطية، ولهذا يُستحسن إنهاء [تسجيل المولود](/articles/newborn_admin/newborn-registration-saudi-arabia) في الأيام الأولى. وتفاصيل الحدود والمستندات في صفحة [تأمين الولادة في السعودية](/articles/birth_cost/saudi-health-insurance-childbirth).",
+          "en": "The mother's insurance covers the newborn from the date of birth, provided the baby is [added to the policy within 30 days](https://ajel.sa/local/74j4vhhg5). If the addition comes later than that, the cover is lost, so it is best to finish [the newborn's registration](/articles/newborn_admin/newborn-registration-saudi-arabia) in the first days. The limits and documents are detailed on our page about [birth insurance in Saudi Arabia](/articles/birth_cost/saudi-health-insurance-childbirth)."
         }
+      ],
+      "cites": [
+        "dalyl-2025",
+        "ajel-newborn-2026"
       ]
     },
     {
       "heading": {
-        "ar": "نصائح مالية للحجز المبكر وإدارة الميزانية بنجاح",
-        "en": "Financial Tips for Early Booking and Successful Budget Management"
+        "ar": "نصائح للحجز المبكر وتقليل فاتورة الولادة",
+        "en": "Tips for Early Booking and a Lower Birth Bill"
       },
       "body": [
         {
-          "ar": "التخطيط الذكي يجعلكِ تستفيدين من أفضل الأسعار والخدمات دون ضغوط. يُنصح بالبدء في جولات تفقد المستشفيات في نهاية الثلث الثاني من الحمل (حوالي الشهر السادس)، للتعرف على نظافة الغرف، والحديث مع قسم الحسابات لاستعراض تفاصيل الباقات بشفافية، وحجز غرفتكِ مبكراً لتجنب زحام المواعيد.",
-          "en": "Smart planning allows you to benefit from the best prices and services without stress. It is advisable to start hospital tours at the end of the second trimester (around the sixth month), to check room cleanliness, speak with the billing department to transparently review package details, and book your room early to avoid scheduling jams."
+          "ar": "يُنصح بالبدء في زيارة المستشفيات في نهاية الثلث الثاني من الحمل (حوالي الشهر السادس)، للتعرف على نظافة الغرف، والحديث مع قسم الحسابات لاستعراض تفاصيل الباقات بشفافية، وحجز الباقة مبكراً لتجنب زحام المواعيد.",
+          "en": "It is advisable to start hospital tours at the end of the second trimester (around the sixth month), to check room cleanliness, speak with the billing department to transparently review package details, and book early to avoid scheduling jams."
         },
         {
-          "ar": "يمكنكِ توفير مبالغ ضخمة من خلال استغلال المناسبات الوطنية؛ حيث تتسابق المستشفيات الخاصة في المملكة لتقديم عروض وتخفيضات هائلة على باقات الولادة ومتابعة الحمل خلال اليوم الوطني السعودي، ويوم التأسيس، وحتى مواسم نهاية العام. تسمح لكِ أغلب المستشفيات بدفع عربون صغير لتثبيت السعر المخفض واستخدامه لاحقاً وقت ولادتكِ الفعلية.",
-          "en": "You can save massive amounts by taking advantage of national holidays; private hospitals in the Kingdom compete to offer huge discounts and deals on birth and prenatal packages during Saudi National Day, Foundation Day, and even year-end seasons. Most hospitals allow you to pay a small deposit to lock in the discounted rate and use it later at the actual time of your birth."
+          "ar": "قارنوا السعر على موقع المستشفى وعلى منصات الحجز، فالفرق قد يكون كبيراً. القيصرية الأولى في السعودي الألماني بجدة مثلاً [بـ ١٤٬٥٠٠ ريال على موقع المستشفى](https://jeddah.saudigermanhealth.com/en/offer/caesarian-section-first-time-only) و[بـ ٨٬٩٩٩ ريالاً في عرض على منصة وافي](https://wafi.health/v2/offer/16455/%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%AC%D8%AF%D8%A9). تسمح بعض المستشفيات بدفع عربون صغير لتثبيت السعر المخفض واستخدامه لاحقاً وقت الولادة الفعلية.",
+          "en": "Compare the price on the hospital's website and on booking platforms, as the gap can be large. A first C-section at Saudi German Hospital Jeddah, for example, is [14,500 SAR on the hospital's website](https://jeddah.saudigermanhealth.com/en/offer/caesarian-section-first-time-only) and [8,999 SAR in an offer on the Wafi platform](https://wafi.health/v2/offer/16455/%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%AC%D8%AF%D8%A9). Some hospitals allow you to pay a small deposit to lock in the discounted rate and use it later at the actual time of the birth."
         },
         {
-          "ar": "أخيراً، اطلبي دائماً من موظف الاستقبال أو شؤون المرضى استخراج فاتورة تجريبية تفصيلية (Proforma Invoice) قبل الدفع النهائي لمعرفة كل بند بدقة. اسألي بصراحة عن سياسة المستشفى في استرداد المبالغ المدفوعة في حال حدثت ظروف طارئة وتطلب الأمر تحويلكِ لمستشفى حكومي قبل إتمام الولادة لديهم.",
-          "en": "Finally, always ask the receptionist or patient affairs clerk to issue a detailed proforma invoice before final payment to accurately know every item. Ask frankly about the hospital's refund policy in case emergency circumstances occur and you are transferred to a government hospital before delivering with them."
+          "ar": "اطلبوا من موظف الاستقبال أو شؤون المرضى فاتورة تجريبية تفصيلية (Proforma Invoice) قبل الدفع النهائي لمعرفة كل بند بدقة. واسألوا عن سياسة المستشفى في استرداد المبالغ المدفوعة في حال حدثت ظروف طارئة وتطلب الأمر التحويل لمستشفى حكومي قبل إتمام الولادة لديهم.",
+          "en": "Ask the receptionist or patient affairs clerk to issue a detailed proforma invoice before final payment to accurately know every item. Ask about the hospital's refund policy in case emergency circumstances occur and a transfer to a government hospital is needed before delivering with them."
+        },
+        {
+          "ar": "فاتورة المستشفى جزء من مصاريف أكبر، و[ميزانية المولود](/father/baby-budget) تساعد على ترتيب الباقي. ومن يفكر في الولادة خارج المملكة يمكنه مقارنة هذه الأرقام مع [تكلفة الولادة في مصر](/articles/birth_cost/birth-cost-in-egypt).",
+          "en": "The hospital bill is one part of a larger set of expenses, and [the newborn budget](/father/baby-budget) helps to plan the rest. Anyone thinking of giving birth outside the Kingdom can compare these figures with [the cost of birth in Egypt](/articles/birth_cost/birth-cost-in-egypt)."
         }
+      ],
+      "cites": [
+        "sgh-jeddah-csection",
+        "wafi-sgh-jeddah-csection"
       ]
     }
   ],
   "redFlags": null,
   "cta": {
     "headline": {
-      "ar": "احسبي تكاليف ولادتكِ بدقة وسهولة",
-      "en": "Calculate your birth costs accurately and easily"
+      "ar": "احسبوا تكاليف الولادة بنداً بنداً",
+      "en": "Plan your birth costs item by item"
     },
     "body": {
-      "ar": "مصاريف المستشفى هي مجرد جزء من خطة مالية أكبر لاستقبال طفلكِ. استخدمي أداة \"ميزانية الطفل\" في تطبيق نواة لتتبع نفقات الحمل خطوة بخطوة، ومقارنة التكاليف بعملتكِ المحلية، وتجنب أي مفاجآت مالية لتبدئي رحلة الأمومة باطمئنان كامل.",
-      "en": "Hospital expenses are just part of a larger financial plan for welcoming your baby. Use the \"Baby Budget\" tool in the Nawah app to track pregnancy expenses step-by-step, compare costs in your local currency, and avoid any financial surprises to start your motherhood journey with complete peace of mind."
+      "ar": "في حساب الأب على تطبيق نواة قائمة جاهزة اسمها «ميزانية الطفل»، فيها الولادة والتخدير وأول زيارة لطبيب الأطفال ومستلزمات المولود. يكتب الأب المبلغ المتوقع والمبلغ الفعلي لكل بند، فيظهر ما صُرف وما تبقى.",
+      "en": "The father's account in the Nawah app has a ready list called \"Baby Budget\", with the delivery, anaesthesia, the first paediatrician visit and the baby's supplies. He enters the expected and the actual amount for each item, and sees what is spent and what remains."
     },
     "button": {
-      "ar": "حمّلي نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
@@ -394,28 +556,18 @@
         "en": "How much does the epidural cost in Saudi hospitals?"
       },
       "a": {
-        "ar": "تتراوح تكلفة إبرة الظهر (الإيبيدورال) لتخفيف ألم المخاض عادةً بين ١٬٧٥٠ ريال سعودي وتصل إلى ٥٬٠٠٠ ريال سعودي حسب تصنيف المستشفى، وتُضاف كرسوم منفصلة تماماً فوق تكلفة الباقة الأساسية للولادة الطبيعية.",
-        "en": "The cost of an epidural to relieve labor pain usually ranges between 1,750 SAR and up to 5,000 SAR depending on the hospital tier, and it is added as a completely separate fee on top of the basic natural birth package cost."
+        "ar": "تتراوح تكلفة إبرة الظهر (الإيبيدورال) لتخفيف ألم المخاض بين ٩٩٩ و٢٬٥٠٠ ريال، وتُضاف كرسوم منفصلة فوق تكلفة الباقة الأساسية للولادة الطبيعية. وتبيعها بعض المستشفيات مع الولادة في باقة واحدة: [٤٬٦٧٥ ريالاً في مستشفى جدة الوطني الجديد](https://wafi.health/v2/offer/17499/%D8%A8%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A8%D8%AF%D9%88%D9%86-%D8%A3%D9%84%D9%85)، و[٧٬٧٩٩ ريالاً في السعودي الألماني بالرياض](https://riyadh.saudigermanhealth.com/en/offer/delivery-epidural-anesthesia-0).",
+        "en": "The cost of an epidural to relieve labor pain ranges between 999 and 2,500 SAR, and it is added as a separate fee on top of the basic natural birth package cost. Some hospitals sell it with the birth in one package: [4,675 SAR at New Jeddah National Hospital](https://wafi.health/v2/offer/17499/%D8%A8%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A8%D8%AF%D9%88%D9%86-%D8%A3%D9%84%D9%85) and [7,799 SAR at Saudi German Hospital Riyadh](https://riyadh.saudigermanhealth.com/en/offer/delivery-epidural-anesthesia-0)."
       }
     },
     {
       "q": {
-        "ar": "هل تغطي شركات التأمين الطبي الولادة القيصرية التجميلية؟",
-        "en": "Do medical insurance companies cover cosmetic C-sections?"
+        "ar": "هل يغطي التأمين الولادة القيصرية؟",
+        "en": "Does insurance cover a C-section?"
       },
       "a": {
-        "ar": "التأمين الطبي يغطي تكلفة الولادة القيصرية فقط إذا كانت بناءً على ضرورة طبية يقررها الطبيب لإنقاذ الأم أو الجنين. ولا تُغطي وثائق التأمين أي عمليات تجميلية مرفقة مثل شد البطن المصاحب للقيصرية.",
-        "en": "Medical insurance covers the cost of a C-section only if it is based on a medical necessity determined by the doctor to save the mother or fetus. Insurance policies do not cover any accompanying cosmetic procedures like a tummy tuck alongside the C-section."
-      }
-    },
-    {
-      "q": {
-        "ar": "ماذا أفعل إذا تجاوزت فاتورة الولادة الحد الأقصى للتأمين؟",
-        "en": "What should I do if the birth bill exceeds the insurance maximum limit?"
-      },
-      "a": {
-        "ar": "وفقاً لسياسات التغطية في المملكة، يتحمل المريض مسؤولية دفع أي فروقات مالية تتجاوز الحد الأقصى المتفق عليه في بوليصة التأمين الخاصة به نقداً (Out of pocket) عند تسجيل الخروج من المستشفى.",
-        "en": "According to coverage policies in the Kingdom, the patient is responsible for paying any financial differences that exceed the maximum limit agreed upon in their insurance policy in cash (out of pocket) upon checking out of the hospital."
+        "ar": "نعم، يغطي التأمين الطبي تكلفة الولادة القيصرية إذا كانت بناءً على ضرورة طبية يقررها الطبيب، وضمن حد الولادة في الوثيقة. ولا تُغطي وثائق التأمين أي عمليات تجميلية مرفقة مثل شد البطن المصاحب للقيصرية.",
+        "en": "Yes, medical insurance covers the cost of a C-section if it is based on a medical necessity determined by the doctor, and within the policy's maternity limit. Insurance policies do not cover any accompanying cosmetic procedures like a tummy tuck alongside the C-section."
       }
     },
     {
@@ -424,28 +576,48 @@
         "en": "Can a foreign resident give birth in a government hospital for free?"
       },
       "a": {
-        "ar": "الرعاية المجانية الكاملة مخصصة للمواطنات. تُقدم المستشفيات الحكومية خدماتها للمقيمات برسوم ثابتة (حوالي ٨٬٠٠٠ ريال للطبيعية)، ولكن في حالات الطوارئ القصوى والولادة الفورية تُسعف المستشفى الحالة وتُطالب المريضة بالرسوم لاحقاً.",
-        "en": "Full free care is dedicated to citizens. Government hospitals offer services to expats for fixed fees (around 8,000 SAR for natural), but in extreme emergencies and imminent birth, the hospital will rescue the case and bill the patient for the fees later."
+        "ar": "لا، الرعاية المجانية الكاملة مخصصة للمواطنات، وتُقدم المستشفيات الحكومية خدماتها للمقيمات برسوم. وزوجة المواطن غير السعودية لها أهلية العلاج في هذه المستشفيات، لكن [الولادة من الخدمات المستثناة](https://mz-mz.net/1262748/) بحسب توضيح منسوب لوزارة الصحة في مايو ٢٠٢٦، فتأكدوا من حالتكم عبر مركز ٩٣٧. وفي حالات الطوارئ والولادة الفورية يُسعف المستشفى الحالة ويُطالب بالرسوم لاحقاً.",
+        "en": "No, full free care is dedicated to citizens, and government hospitals offer services to expats for fees. The non-Saudi wife of a citizen is eligible for treatment in these hospitals, but [birth is one of the excluded services](https://mz-mz.net/1262748/) according to a clarification attributed to the Ministry of Health in May 2026, so check your case with the 937 line. In emergencies and imminent birth, the hospital will treat the case and bill for the fees later."
       }
     },
     {
       "q": {
-        "ar": "متى يُنصح بحجز باقة الولادة وتثبيت السعر في المستشفى؟",
-        "en": "When is it recommended to book the birth package and lock the price?"
+        "ar": "كم سعر الولادة في مستشفى الحياة الوطني؟",
+        "en": "How much does birth cost at Hayat National Hospital?"
       },
       "a": {
-        "ar": "يُفضل البدء بالبحث وحجز الباقة ودفع العربون في بداية الشهر السابع، أو عند إعلان المستشفيات الخاصة عن تخفيضات كبيرة خلال الأعياد والمناسبات الوطنية (مثل اليوم الوطني) لضمان تثبيت السعر المنخفض.",
-        "en": "It is preferable to start researching, booking the package, and paying the deposit at the beginning of the seventh month, or when private hospitals announce huge discounts during holidays and national events (like National Day) to lock in the low price."
+        "ar": "الولادة الطبيعية بـ [٢٬٩٩٩ ريالاً](https://wafi.health/v2/offer/16592/%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9) والقيصرية الأولى بـ [٧٬٤٩٩ ريالاً](https://wafi.health/v2/offer/16594/%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%8A) في عرض المستشفى بالرياض على منصة وافي، في ديسمبر ٢٠٢٦. تشمل الباقة يوماً في غرفة خاصة وفحوص الأم والمولود الأساسية والتطعيم، ولا تشمل الحضانة.",
+        "en": "A natural birth is [2,999 SAR](https://wafi.health/v2/offer/16592/%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9) and a first C-section is [7,499 SAR](https://wafi.health/v2/offer/16594/%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%8A) in the Riyadh hospital's offer on the Wafi platform, in December 2026. The package includes one day in a private room, basic tests for mother and baby and the vaccination, and does not include the NICU."
       }
     },
     {
       "q": {
-        "ar": "هل تختلف أسعار الباقات بين الطبيب الاستشاري والأخصائي؟",
-        "en": "Do package prices differ between a consultant and specialist doctor?"
+        "ar": "كم سعر الولادة في مستشفيات جدة؟",
+        "en": "How much does birth cost in Jeddah hospitals?"
       },
       "a": {
-        "ar": "نعم، ترتفع أتعاب الطاقم الطبي المضافة للفاتورة وبالتالي تزيد التكلفة الإجمالية للولادة عند طلب إشراف طبيب بدرجة استشاري مقارنة باختيار طبيب بدرجة أخصائي.",
-        "en": "Yes, the medical staff fees added to the bill increase, thus raising the overall cost of birth, when requesting the supervision of a consultant-level doctor compared to choosing a specialist-level doctor."
+        "ar": "يتراوح سعر الولادة الطبيعية في جدة بين ٢٬٨٩٩ ريالاً في مستشفى الظافر و١١٬٢٠٠ ريال في مستشفى سليمان فقيه. وبينهما [المركز الطبي الدولي](https://jawa-sa.com/article/birthing-prices-in-jeddah-hospitals-2024/) بنحو ١٠٬٠٠٠ ريال للطبيعية و١٨٬٠٠٠ ريال للقيصرية، ومستشفى الأطباء المتحدون بنحو ٨٬٠٠٠ و١٥٬٠٠٠ ريال، بأسعار فبراير ٢٠٢٥.",
+        "en": "A natural birth in Jeddah ranges from 2,899 SAR at Al Dhafer Hospital to 11,200 SAR at Sulaiman Fakeeh Hospital. In between are the [International Medical Center](https://jawa-sa.com/article/birthing-prices-in-jeddah-hospitals-2024/) at about 10,000 SAR for a natural birth and 18,000 SAR for a C-section, and United Doctors Hospital at about 8,000 and 15,000 SAR, at February 2025 prices."
+      }
+    },
+    {
+      "q": {
+        "ar": "كم تكلفة الولادة في السعودية بدون تأمين؟",
+        "en": "How much does birth cost in Saudi Arabia without insurance?"
+      },
+      "a": {
+        "ar": "يدفع من لا يملك تأميناً سعر الباقة كاملاً، ويُضاف إليه ١٥٪ ضريبة لغير السعوديين. فباقة بسعر ٢٬٨٨٨ ريالاً قبل الضريبة تصبح نحو ٣٬٣٢١ ريالاً. ومن الأفضل ترك مبلغ احتياطي، لأن التحول إلى قيصرية أو دخول المولود إلى الحضانة يُحسب فوق الباقة.",
+        "en": "Without insurance you pay the full package price, plus 15% VAT for non-Saudis. A package priced at 2,888 SAR before VAT becomes about 3,321 SAR. It is best to keep a reserve, because a switch to a C-section or a NICU stay for the baby is charged on top of the package."
+      }
+    },
+    {
+      "q": {
+        "ar": "هل يغطي تأمين الزيارة الولادة في السعودية؟",
+        "en": "Does visit insurance cover birth in Saudi Arabia?"
+      },
+      "a": {
+        "ar": "يغطي تأمين الزيارة الحمل والولادة في الحالات الطارئة فقط، [بحد ٥٬٠٠٠ ريال](https://ajel.sa/local/mgrypq) بحسب ما نُشر عند تحديد منافع الوثيقة عام ٢٠٢٠. اسألوا شركة التأمين عن الحد الحالي قبل السفر، فكثير من الباقات الخاصة أعلى من هذا المبلغ.",
+        "en": "Visit insurance covers pregnancy and birth in emergencies only, [up to 5,000 SAR](https://ajel.sa/local/mgrypq) according to the policy benefits published in 2020. Ask the insurer about the current limit before travelling, as many private packages cost more than this."
       }
     },
     {
@@ -454,14 +626,236 @@
         "en": "Are the newborn's first vaccinations included in the basic hospital package?"
       },
       "a": {
-        "ar": "نعم، تشمل أغلب الباقات الأساسية في كل من القطاعين الخاص والحكومي الجرعة الأولى من تطعيمات حديثي الولادة الضرورية مثل الكبد الوبائي (ب)، بالإضافة إلى فحص السمع الروتيني.",
-        "en": "Yes, most basic packages in both the private and government sectors include the first dose of essential newborn vaccinations like Hepatitis B, in addition to the routine hearing screening."
+        "ar": "نعم، تشمل أغلب الباقات الأساسية الجرعة الأولى من تطعيمات حديثي الولادة الضرورية، بالإضافة إلى فحوص المولود الروتينية. وتختلف القائمة من مستشفى لآخر، ففي مستشفى الهلال الأخضر مثلاً تشمل فصيلة الدم والفحص الاستقلابي وفحص السمع.",
+        "en": "Yes, most basic packages include the first dose of essential newborn vaccinations, in addition to the routine newborn tests. The list differs between hospitals; at Green Crescent Hospital, for example, it includes blood group, metabolic screening and the hearing test."
       }
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "id": "guide-2026",
+      "org": "Saudi Life Guide",
+      "title": {
+        "ar": "أسعار المستشفيات في السعودية ٢٠٢٦",
+        "en": "Hospital costs in Saudi Arabia 2026"
+      },
+      "url": "https://saudilifeguide.org/article/hospital-costs-saudi-2026/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "lahalak-2026",
+      "org": "لها ولك",
+      "title": {
+        "ar": "ماذا تشمل باقات الولادة في السعودية؟",
+        "en": "What do birth packages in Saudi Arabia include?"
+      },
+      "url": "https://lahalak.sa/pregnancy/guides/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B4%D9%85%D9%84-%D8%A8%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%D8%9F-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%81%D8%B9",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "gch-2026",
+      "org": "مستشفى الهلال الأخضر",
+      "title": {
+        "ar": "عروض الولادة",
+        "en": "Birth offers"
+      },
+      "url": "https://gch.med.sa/offers/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "dhafer-2026",
+      "org": "سدرة",
+      "title": {
+        "ar": "عروض الولادة في مستشفى الظافر",
+        "en": "Birth offers at Al Dhafer Hospital"
+      },
+      "url": "https://sedrah.net/categories/567101/%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "wafi-hayat-natural",
+      "org": "وافي",
+      "title": {
+        "ar": "الولادة الطبيعية في مستشفى الحياة الوطني",
+        "en": "Natural birth at Hayat National Hospital"
+      },
+      "url": "https://wafi.health/v2/offer/16592/%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "wafi-hayat-csection",
+      "org": "وافي",
+      "title": {
+        "ar": "القيصرية الأولى في مستشفى الحياة الوطني",
+        "en": "First C-section at Hayat National Hospital"
+      },
+      "url": "https://wafi.health/v2/offer/16594/%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%8A",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "wafi-hayat-epidural",
+      "org": "وافي",
+      "title": {
+        "ar": "إبرة الولادة بدون ألم في مستشفى الحياة الوطني",
+        "en": "Epidural at Hayat National Hospital"
+      },
+      "url": "https://wafi.health/v2/offer/16601/%D8%A7%D8%A8%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D9%84%D9%85",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "wafi-jeddah-national-natural",
+      "org": "وافي",
+      "title": {
+        "ar": "الولادة الطبيعية في مستشفى جدة الوطني الجديد",
+        "en": "Natural birth at New Jeddah National Hospital"
+      },
+      "url": "https://wafi.health/v2/offer/17498/%D8%A8%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "wafi-jeddah-national-csection",
+      "org": "وافي",
+      "title": {
+        "ar": "القيصرية الأولى في مستشفى جدة الوطني الجديد",
+        "en": "First C-section at New Jeddah National Hospital"
+      },
+      "url": "https://wafi.health/v2/offer/17500/%D8%A8%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "wafi-sgh-dammam-natural",
+      "org": "وافي",
+      "title": {
+        "ar": "الولادة الطبيعية في السعودي الألماني بالدمام",
+        "en": "Natural birth at Saudi German Hospital Dammam"
+      },
+      "url": "https://wafi.health/v2/offer/16418/%D8%A8%D8%A7%D9%82%D8%A9%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "wafi-sgh-dammam-csection",
+      "org": "وافي",
+      "title": {
+        "ar": "القيصرية الأولى في السعودي الألماني بالدمام",
+        "en": "First C-section at Saudi German Hospital Dammam"
+      },
+      "url": "https://wafi.health/v2/offer/16419/%D8%A8%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "wafi-sgh-jeddah-csection",
+      "org": "وافي",
+      "title": {
+        "ar": "القيصرية الأولى في السعودي الألماني بجدة",
+        "en": "First C-section at Saudi German Hospital Jeddah"
+      },
+      "url": "https://wafi.health/v2/offer/16455/%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%AC%D8%AF%D8%A9",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "aster-2026",
+      "org": "عيادات آستر",
+      "title": {
+        "ar": "باقات الولادة",
+        "en": "Delivery packages"
+      },
+      "url": "https://www.asterclinic.sa/ar/offers/delivery-packages",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "sgh-jeddah-natural",
+      "org": "السعودي الألماني، جدة",
+      "title": {
+        "ar": "باقة الولادة الطبيعية",
+        "en": "Normal delivery package"
+      },
+      "url": "https://jeddah.saudigermanhealth.com/en/offer/normal-delivery-0",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "sgh-jeddah-csection",
+      "org": "السعودي الألماني، جدة",
+      "title": {
+        "ar": "باقة القيصرية الأولى",
+        "en": "First C-section package"
+      },
+      "url": "https://jeddah.saudigermanhealth.com/en/offer/caesarian-section-first-time-only",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "sgh-jeddah-epidural",
+      "org": "السعودي الألماني، جدة",
+      "title": {
+        "ar": "إبرة الظهر",
+        "en": "Epidural injection"
+      },
+      "url": "https://jeddah.saudigermanhealth.com/en/offer/epidural-injection",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "jawa-2025",
+      "org": "جاوا السعودية",
+      "title": {
+        "ar": "أسعار الولادة في مستشفيات جدة",
+        "en": "Birth prices in Jeddah hospitals"
+      },
+      "url": "https://jawa-sa.com/article/birthing-prices-in-jeddah-hospitals-2024/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "almrj3-2025",
+      "org": "موقع المرجع",
+      "title": {
+        "ar": "أسعار الولادة في مستشفيات الرياض",
+        "en": "Birth prices in Riyadh hospitals"
+      },
+      "url": "https://almrj3.com/childbirth-prices-in-riyadh-hospitals/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "anamommy-2023",
+      "org": "أنا مامي",
+      "title": {
+        "ar": "أسعار الولادة في مستشفى سليمان فقيه",
+        "en": "Birth prices at Sulaiman Fakeeh Hospital"
+      },
+      "url": "https://www.anamommy.com/childbirth-prices-at-soliman-fakeeh-hospital/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "dalyl-2025",
+      "org": "دليل السعودية",
+      "title": {
+        "ar": "رسوم الولادة وتغطية التأمين في السعودية",
+        "en": "Birth fees and insurance cover in Saudi Arabia"
+      },
+      "url": "https://dalylsaudi.com/news446368.html",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "zavis-dammam-2026",
+      "org": "Zavis",
+      "title": {
+        "ar": "مستشفى الولادة والأطفال بالدمام: مراجعات المرضى",
+        "en": "Maternity and Children Hospital Dammam: patient reviews"
+      },
+      "url": "https://www.zavis.ai/sa/directory/dammam/hospitals/maternity-and-children-hospital-sa",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "ajel-newborn-2026",
+      "org": "صحيفة عاجل",
+      "title": {
+        "ar": "مجلس الضمان الصحي: إضافة المولود خلال ٣٠ يوماً",
+        "en": "Council of Health Insurance: adding the newborn within 30 days"
+      },
+      "url": "https://ajel.sa/local/74j4vhhg5",
+      "retrieved": "2026-12-29"
+    }
+  ],
   "heroAlt": {
     "ar": "مولود في سرير مستشفى شفاف ترفع يده، وأمه واقفة بجواره بملابس المستشفى",
     "en": "A newborn in a clear hospital bassinet raising one hand, with the mother standing beside it in a hospital gown"
-  }
+  },
+  "updated": "2026-12-29"
 }

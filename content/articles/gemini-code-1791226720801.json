@@ -3,59 +3,62 @@
   "slug": "registering-newborn-in-egypt",
   "primaryKeyword": "تسجيل المولود في مصر",
   "keywords": [
+    "مواعيد تسجيل المواليد في الصحة",
+    "هل يمكن تسجيل المولود في أي مكتب صحة",
     "خطوات تسجيل المولود في مصر",
     "اوراق تسجيل المولود في مصر",
     "من يستطيع تسجيل المولود في مصر",
     "شروط تسجيل المولود في مصر",
     "تسجيل المولود في مكتب الصحة مصر",
-    "من له الحق في تسجيل المولود في مصر",
     "تسجيل المولود الجديد في مصر"
   ],
   "imageQuery": "parent holding newborn baby hands close up calm hospital",
   "related": [
-    "/ar/guide/9",
+    "/ar/articles/birth_cost/birth-cost-in-egypt",
+    "/ar/articles/newborn_admin/maternity-leave-in-egypt",
     "/ar/father/baby-budget",
-    "/ar/articles/postpartum/postpartum-recovery"
+    "/ar/articles/father_expansion/infant-vaccination-schedule-father-guide"
   ],
   "eyebrow": {
-    "ar": "تسجيل المولود والتأمين",
-    "en": "Newborn Registration and Insurance"
+    "ar": "إجراءات ما بعد الولادة في مصر",
+    "en": "Post-birth paperwork in Egypt"
   },
   "title": {
-    "ar": "تسجيل المولود في مصر: الخطوات والأوراق المطلوبة",
-    "en": "Registering a Newborn in Egypt: Steps and Required Documents"
+    "ar": "تسجيل المولود في مصر: المواعيد والأوراق المطلوبة ومكتب الصحة المختص",
+    "en": "Registering a Newborn in Egypt: Deadline, Documents, and the Right Health Office"
   },
   "metaTitle": {
-    "ar": "تسجيل المولود في مصر: الخطوات والشروط | نواة",
-    "en": "Registering a Newborn in Egypt: Steps and Conditions | Nawah"
+    "ar": "تسجيل المولود في مصر: المواعيد والأوراق المطلوبة | نواة",
+    "en": "Registering a Newborn in Egypt: Deadline & Documents | Nawah"
   },
   "description": {
-    "ar": "دليلك الشامل لمعرفة خطوات تسجيل المولود في مصر بوضوح. تعرّفي على الوثائق المطلوبة، شروط تسجيل المولود الجديد، ومن له حق التبليغ قانونياً.",
-    "en": "Your comprehensive guide to registering a newborn in Egypt. Learn about the required documents, registration conditions, and who has the legal right to report."
+    "ar": "تسجيل المولود في مصر خلال ١٥ يوماً في مكتب الصحة التابع لمكان الولادة، وأول شهادة ميلاد مجانية. الأوراق والمواعيد ومن يحق له التبليغ وماذا بعد التأخر.",
+    "en": "Register a newborn in Egypt within 15 days at the health office of the place of birth. Documents, opening hours, who may register, and what to do if late."
   },
   "standfirst": {
-    "ar": "تعرّفي على الإجراءات الرسمية والوثائق المطلوبة لضمان استخراج شهادة ميلاد طفلكِ الأولى بسهولة وفي الموعد القانوني دون تأخير.",
-    "en": "Learn the official procedures and required documents to ensure your baby's first birth certificate is issued smoothly and on legal time without delay."
+    "ar": "تسجيل المولود في مصر يتم خلال ١٥ يوماً من الولادة، في مكتب الصحة التابع لمكان الولادة وليس لمحل السكن. تحتاجون إلى إخطار الولادة وبطاقتي الأب والأم وقسيمة الزواج. التسجيل وأول شهادة ميلاد مجانيان، وتُستلم الشهادة فوراً. وبعد ١٥ يوماً يصبح المولود «ساقط قيد» وينتقل الإجراء إلى السجل المدني.",
+    "en": "Register a newborn in Egypt within 15 days of birth, at the health office of the place of birth, not of your home address. You need the birth notification, both parents' ID cards, and the marriage certificate. Registration and the first certificate are free and immediate. After 15 days, the case moves to the Civil Registry."
   },
   "sections": [
     {
       "heading": {
-        "ar": "تسجيل المولود في مصر: الموعد والإطار القانوني",
-        "en": "Registering a Newborn in Egypt: Timing and Legal Framework"
+        "ar": "تسجيل المولود في مصر: الموعد والمكان",
+        "en": "Registering a Newborn in Egypt: Deadline and Place"
       },
       "body": [
         {
-          "ar": "يبدأ تسجيل المولود في مصر بالتوجه إلى مكتب الصحة التابع لمحل الولادة خلال ١٥ يوماً من تاريخ الحدث كحد أقصى. ينص قانون الطفل المصري وتوجيهات وزارة الصحة ومكاتب القاهرة على ضرورة التزامكِ وزوجكِ بهذا الإطار الزمني الدقيق لتجنب الغرامات المالية، ولضمان عدم تحول طفلكِ إلى ما يُعرف قانونياً وإدارياً بـ \"ساقط قيد\".",
-          "en": "Registering a newborn in Egypt begins by heading to the health office covering the place of birth within a maximum of 15 days from the event date. Egyptian Child Law, along with directives from the Ministry of Health and Cairo offices, mandates that you and your husband adhere strictly to this precise timeframe to avoid financial penalties, and to ensure your child does not become legally and administratively classified as an 'omitted record'."
+          "ar": "يبدأ تسجيل المولود في مصر بالتوجه إلى مكتب الصحة التابع لمكان الولادة خلال ١٥ يوماً من تاريخ الولادة كحد أقصى. ينص قانون الطفل المصري وتوجيهات مكاتب الصحة بالقاهرة على ضرورة الالتزام بهذا الإطار الزمني، حتى لا يتحول الطفل إلى ما يُعرف قانونياً وإدارياً بـ«ساقط قيد».",
+          "en": "Registering a newborn in Egypt begins by heading to the health office covering the place of birth within a maximum of 15 days from the date of birth. Egyptian Child Law, along with directives from the Cairo Health Offices, mandates that you adhere to this timeframe, so that your child does not become legally and administratively classified as an 'omitted record'."
         },
         {
-          "ar": "بمجرد التبليغ في الوقت المحدد والمبكر، تُستخرج شهادة الميلاد المميكنة الأولى بشكل مجاني تماماً، ويتم فوراً ربط طفلكِ بنظام التطعيمات الإجبارية التابع للدولة. وفقاً للموقع الرسمي لمكاتب الصحة بالقاهرة، يضمن هذا الإجراء السريع والفعال حصول طفلكِ على كافة حقوقه الصحية، وتسهيل تقديم خدمات الرعاية الأساسية بانتظام ودون أي تعقيدات بيروقراطية أو قانونية في المستقبل.",
-          "en": "Once reported early and on time, the first automated birth certificate is issued completely free of charge, and your child is immediately linked to the state's mandatory vaccination system. According to the official Cairo Health Offices website, this prompt and effective procedure ensures your baby receives all their health rights and facilitates the regular provision of basic care services without any future bureaucratic or legal complications."
+          "ar": "بمجرد التبليغ في الوقت المحدد، تُستخرج شهادة الميلاد المميكنة الأولى بشكل مجاني تماماً، وتُسلَّم فوراً، وفقاً للموقع الرسمي لمكاتب الصحة بالقاهرة. وفي القرى التي لا يوجد بها مكتب صحة، يُقدَّم التبليغ إلى الوحدة الصحية أو إلى العمدة. آخر مراجعة للمواعيد والرسوم في هذه الصفحة: ديسمبر ٢٠٢٦.",
+          "en": "Once reported on time, the first automated birth certificate is issued completely free of charge and handed over immediately, according to the official Cairo Health Offices website. In villages with no health office, the birth is reported to the health unit or to the village mayor (omda). Deadlines and fees on this page were last checked in December 2026."
         }
       ],
       "cites": [
-        "youm7_2025",
-        "chob_2026"
+        "chob_2026",
+        "youm7_law_2025",
+        "youm7_2025"
       ]
     },
     {
@@ -65,12 +68,16 @@
       },
       "body": [
         {
-          "ar": "ترتبط شروط تسجيل المولود في مصر بمكان حدوث الولادة الفعلي، وليس بمحل سكنكِ المكتوب في بطاقة الرقم القومي أو محل إقامتكِ الحالي. يُعد الشرط الأساسي والأهم لإتمام عملية التسجيل بنجاح هو إثبات العلاقة الزوجية رسمياً من خلال قسيمة زواج موثقة ومعتمدة، بالإضافة إلى وجود إخطار ولادة معتمد وصادر من المستشفى أو العيادة التي تمت بها الولادة.",
-          "en": "Conditions for registering a newborn in Egypt are linked to the actual place of birth, not your current residence or the address written on your national ID card. The primary and most crucial condition for successfully completing the registration process is officially proving the marital relationship through a documented and certified marriage certificate, in addition to an approved birth notification issued by the hospital or clinic where the birth occurred."
+          "ar": "ترتبط شروط تسجيل المولود في مصر بمكان حدوث الولادة الفعلي، وليس بمحل السكن المكتوب في بطاقة الرقم القومي أو محل الإقامة الحالي. لذلك لا يمكن التسجيل في أي مكتب صحة. يُعد الشرط الأساسي والأهم لإتمام عملية التسجيل هو إثبات العلاقة الزوجية رسمياً من خلال قسيمة زواج موثقة ومعتمدة، بالإضافة إلى وجود إخطار ولادة معتمد وصادر من المستشفى أو العيادة التي تمت بها الولادة.",
+          "en": "Conditions for registering a newborn in Egypt are linked to the actual place of birth, not your current residence or the address written on your national ID card. So you cannot register at just any health office. The primary and most crucial condition for completing the registration process is officially proving the marital relationship through a documented and certified marriage certificate, in addition to an approved birth notification issued by the hospital or clinic where the birth occurred."
         },
         {
-          "ar": "في حال عدم توافر أصل قسيمة الزواج الورقية لديكِ لأي سبب، يُمكنكِ بسهولة الاستعاضة عنها بقسيمة زواج مميكنة حديثة الإصدار يتم استخراجها من السجل المدني. من المهم أن تعرفي أن مكان التسجيل واستخراج الشهادة لا يؤثر إطلاقاً على خطوات تقديم طفلكِ للمدارس لاحقاً، ولا يمنع أو يعيق عملية صرف الألبان المدعمة التي تُصرف لكِ حسب محل السكن الفعلي القريب منكِ.",
-          "en": "If you do not have the original paper marriage certificate for any reason, you can easily substitute it with a newly issued, automated marriage certificate from the Civil Registry. It is important to know that the place of registration and certificate issuance does not affect your child's future school enrollment process, nor does it prevent or hinder the dispensing of subsidized baby formula, which is provided based on your actual, nearby residence."
+          "ar": "في حال عدم توافر أصل قسيمة الزواج الورقية لأي سبب، يُمكن الاستعاضة عنها بقسيمة زواج مميكنة يتم استخراجها من السجل المدني، ويُفضَّل أن تكون حديثة الإصدار. مكان التسجيل واستخراج الشهادة لا يؤثر على خطوات تقديم الطفل للمدارس لاحقاً، ولا يمنع أو يعيق عملية صرف الألبان المدعمة التي تُصرف حسب محل السكن.",
+          "en": "If you do not have the original paper marriage certificate for any reason, you can substitute it with an automated marriage certificate from the Civil Registry, preferably a newly issued one. The place of registration and certificate issuance does not affect your child's future school enrollment process, nor does it prevent or hinder the dispensing of subsidized baby formula, which is provided based on your residence."
+        },
+        {
+          "ar": "اسألوا المستشفى قبل الخروج عن اسم مكتب الصحة التابع له وعنوانه. وإذا لم تختاروا المستشفى بعد، فصفحة [تكلفة الولادة في مصر](/articles/birth_cost/birth-cost-in-egypt) تقارن بين الأسعار.",
+          "en": "Before leaving the hospital, ask for the name and address of its health office. If you have not chosen a hospital yet, our page on [birth cost in Egypt](/articles/birth_cost/birth-cost-in-egypt) compares prices."
         }
       ],
       "cites": [
@@ -79,39 +86,38 @@
     },
     {
       "heading": {
-        "ar": "اوراق تسجيل المولود في مصر",
+        "ar": "أوراق تسجيل المولود في مصر",
         "en": "Documents for Registering a Newborn in Egypt"
       },
       "body": [
         {
-          "ar": "تتطلب عملية التسجيل تقديم مجموعة محددة وواضحة من المستندات الرسمية لإثبات النسب وتوثيق الحدث بدقة في السجلات الحكومية. بحسب تقرير اليوم السابع الصادر في أغسطس ٢٠٢٥، يجب تحضير ملف ورقي متكامل يضم النسخ الأصلية والصور الضوئية لضمان سير العملية بسلاسة وعدم رفض الطلب من قِبل مفتش الصحة المختص.",
-          "en": "The registration process requires presenting a specific and clear set of official documents to accurately prove parentage and document the event in government records. According to a Youm7 report published in August 2025, a complete paper file containing original copies and photocopies must be prepared to ensure a smooth process and avoid the request being rejected by the designated health inspector."
+          "ar": "أوراق تسجيل المولود في مصر هي إخطار الولادة وبطاقتا الأب والأم وقسيمة الزواج. يجب تحضير ملف ورقي متكامل يضم النسخ الأصلية والصور الضوئية، لضمان سير العملية بسلاسة وعدم رفض الطلب من قِبل مفتش الصحة المختص.",
+          "en": "The documents for registering a newborn in Egypt are the birth notification, both parents' ID cards, and the marriage certificate. A complete paper file containing original copies and photocopies must be prepared to ensure a smooth process and avoid the request being rejected by the designated health inspector."
         },
         {
-          "ar": "يُنصح دائماً بتجهيز هذه الأوراق وتصويرها قبل موعد ولادتكِ بفترة كافية لتجنب أي إرهاق جسدي أو توتر لكِ ولزوجكِ خلال فترة النفاس، مع ضرورة التأكد من وضوح كافة الأختام والتوقيعات على إخطار المستشفى. تأكدي من اصطحاب الأوراق التالية مرتبة، مع تحقّقكِ من مكتب الصحة التابع لكم قبل التنفيذ الفعلي لاحتمالية تغير بعض الإجراءات الإدارية الطفيفة من حين لآخر:",
-          "en": "It is always advised to prepare and photocopy these documents well before your due date to avoid any physical exhaustion or stress for you and your husband during the postpartum period, while ensuring all stamps and signatures on the hospital notification are clear. Make sure to bring the following organized documents, while verifying with your local health office beforehand as minor administrative procedures may occasionally change:"
+          "ar": "يُنصح دائماً بتجهيز هذه الأوراق وتصويرها قبل موعد الولادة بفترة كافية لتجنب أي إرهاق أو توتر خلال فترة النفاس، مع ضرورة التأكد من وضوح كافة الأختام والتوقيعات على إخطار المستشفى. القائمة التالية منشورة على صفحة مكاتب الصحة بالقاهرة، ويُفضَّل التحقق من مكتب الصحة المختص قبل الذهاب لاحتمالية تغير بعض الإجراءات الإدارية من حين لآخر:",
+          "en": "It is always advised to prepare and photocopy these documents well before the due date to avoid any exhaustion or stress during the postpartum period, while ensuring all stamps and signatures on the hospital notification are clear. The following list is published on the Cairo Health Offices page, and it is best to verify with the designated health office beforehand as administrative procedures may occasionally change:"
         }
       ],
       "bullets": [
         {
-          "ar": "أصل إخطار الولادة على نموذج وزارة الصحة، معتمد ومختوم من المستشفى التي تمت بها الولادة، ومستوفٍ لكافة بياناتكِ وبيانات المولود.",
-          "en": "Original birth notification on the Ministry of Health form, approved and stamped by the hospital where the birth took place, fulfilling all your and the baby's details."
+          "ar": "أصل إخطار الولادة على نموذج وزارة الصحة، معتمد ومختوم من المستشفى الذي تمت به الولادة، ومستوفٍ لكافة بيانات الأم والمولود.",
+          "en": "Original birth notification on the Ministry of Health form, approved and stamped by the hospital where the birth took place, with all the mother's and the baby's details completed."
         },
         {
           "ar": "أصل بطاقة الرقم القومي سارية المفعول للأب، مع تقديم صورتين ضوئيتين منها بوضوح.",
           "en": "Original valid national ID card of the father, along with two clear photocopies."
         },
         {
-          "ar": "أصل بطاقة الرقم القومي سارية المفعول لكِ (الأم)، مصحوبة بصورتين ضوئيتين منها.",
-          "en": "Original valid national ID card for you (the mother), accompanied by two photocopies."
+          "ar": "أصل بطاقة الرقم القومي سارية المفعول للأم، مصحوبة بصورتين ضوئيتين منها.",
+          "en": "Original valid national ID card of the mother, accompanied by two photocopies."
         },
         {
-          "ar": "أصل قسيمة الزواج الرسمية، مع صورتين ضوئيتين، وللمصريين بالخارج، تُطلب قسيمة موثقة من وزارة الخارجية.",
-          "en": "Original official marriage certificate, with two photocopies; for Egyptians abroad, a certificate authenticated by the Ministry of Foreign Affairs is required."
+          "ar": "أصل قسيمة الزواج الرسمية، مع صورتين ضوئيتين.",
+          "en": "Original official marriage certificate, with two photocopies."
         }
       ],
       "cites": [
-        "youm7_2025",
         "chob_2026"
       ]
     },
@@ -122,12 +128,12 @@
       },
       "body": [
         {
-          "ar": "تبدأ خطوات تسجيل المولود في مصر بالتوجه الفعلي والمباشر إلى مكتب الصحة المختص مصحوبين بطفلكِ حديث الولادة والأوراق الرسمية المطلوبة. بمجرد الوصول إلى المكتب، يقوم كاتب الصحة بمراجعة المستندات بدقة شديدة، والتأكد من تطابق بيانات إخطار الولادة مع بيانات بطاقات الهوية الشخصية وقسيمة الزواج المقدمة.",
-          "en": "The steps for registering a newborn in Egypt begin with physically going directly to the designated health office, accompanied by your newborn baby and the required official documents. Upon arriving at the office, the health clerk meticulously reviews the documents, ensuring the details on the birth notification match those on the personal ID cards and the provided marriage certificate."
+          "ar": "تبدأ خطوات تسجيل المولود في مصر بالتوجه إلى مكتب الصحة المختص مع اصطحاب الطفل حديث الولادة والأوراق الرسمية المطلوبة. بمجرد الوصول إلى المكتب، يقوم كاتب الصحة بمراجعة المستندات بدقة، والتأكد من تطابق بيانات إخطار الولادة مع بيانات بطاقات الهوية الشخصية وقسيمة الزواج المقدمة.",
+          "en": "The steps for registering a newborn in Egypt begin with going to the designated health office, accompanied by your newborn baby and the required official documents. Upon arriving at the office, the health clerk carefully reviews the documents, ensuring the details on the birth notification match those on the personal ID cards and the provided marriage certificate."
         },
         {
-          "ar": "تعتبر خطوة أخذ بصمة قدم طفلكِ من أهم الإجراءات الحيوية التي تتم داخل المكتب لتوثيق هوية المولود وحفظها في السجلات الحكومية الرسمية بشكل نهائي. بعد فحص الأوراق واعتماد الطلب والموافقة عليه من قِبل مفتش الصحة المتواجد، يتم إصدار الشهادة فوراً وتحديث النظام الإلكتروني لوزارة الصحة لضمان إدراج الطفل في قواعد البيانات الوطنية.",
-          "en": "Taking your baby's footprint is considered one of the most vital procedures performed inside the office to document the newborn's identity and permanently save it in official government records. After the documents are examined and the application is approved and authorized by the on-site health inspector, the certificate is issued immediately, and the Ministry of Health's electronic system is updated to ensure the child is included in national databases."
+          "ar": "تؤخذ بصمة قدم الطفل داخل المكتب لتوثيق هوية المولود، ولهذا يلزم حضوره، بحسب تقرير اليوم السابع الصادر في أغسطس ٢٠٢٥. بعد فحص الأوراق واعتماد الطلب والموافقة عليه من قِبل مفتش الصحة، يتم إصدار الشهادة فوراً. راجعوا كل حرف ورقم فيها قبل مغادرة المكتب.",
+          "en": "Your baby's footprint is taken inside the office to document the newborn's identity, which is why the baby has to be there, according to a Youm7 report published in August 2025. After the documents are examined and the application is approved and authorized by the health inspector, the certificate is issued immediately. Check every letter and number on it before you leave the office."
         }
       ],
       "bullets": [
@@ -140,16 +146,17 @@
           "en": "Submit all required documents (notification, IDs, marriage certificate) to the health clerk and inspector for careful review."
         },
         {
-          "ar": "أخذ بصمة قدم طفلكِ الجديد على السجلات الرسمية والدفاتر الورقية داخل المكتب.",
-          "en": "Take your new baby's footprint on the official records and paper ledgers inside the office."
+          "ar": "أخذ بصمة قدم الطفل داخل المكتب.",
+          "en": "Have your baby's footprint taken inside the office."
         },
         {
-          "ar": "استلام شهادة الميلاد المميكنة الأولى مجاناً فور إتمام التسجيل، مع دفع الرسوم الرمزية الخاصة بكراسات المتابعة الصحية.",
-          "en": "Receive the first automated birth certificate for free immediately upon registration completion, while paying nominal fees for the health follow-up booklets."
+          "ar": "استلام شهادة الميلاد المميكنة الأولى مجاناً فور إتمام التسجيل، مع دفع الرسوم الخاصة بكراسات المتابعة الصحية بإيصال.",
+          "en": "Receive the first automated birth certificate for free immediately upon registration completion, while paying the fees for the health follow-up booklets against a receipt."
         }
       ],
       "cites": [
-        "chob_2026"
+        "chob_2026",
+        "youm7_2025"
       ]
     },
     {
@@ -159,68 +166,82 @@
       },
       "body": [
         {
-          "ar": "حدد القانون المصري بوضوح ودقة من يستطيع تسجيل المولود في مصر لتسهيل الإجراءات الإدارية على أسرتكِ مع الحفاظ التام على الأنساب والحقوق القانونية. يشير تقرير اليوم السابع لعام ٢٠٢٥ إلى أن ترتيب الأشخاص المسموح لهم والمكلفين بالتبليغ يخضع لتسلسل قانوني صارم ومنظم يبدأ بالأب كمسؤول أول.",
-          "en": "Egyptian law clearly and precisely defines who can register a newborn in Egypt to facilitate administrative procedures for your family while fully preserving lineages and legal rights. The 2025 Youm7 report indicates that the order of individuals allowed and mandated to report follows a strict, organized legal hierarchy starting with the father as the primary responsible party."
+          "ar": "حدد القانون المصري بوضوح من يستطيع تسجيل المولود في مصر لتسهيل الإجراءات الإدارية على الأسرة مع الحفاظ على الأنساب والحقوق القانونية. يخضع ترتيب الأشخاص المسموح لهم والمكلفين بالتبليغ لتسلسل قانوني يبدأ بالأب بوصفه المسؤول الأول، بحسب نص المادة ١٥ الذي نشره اليوم السابع في نوفمبر ٢٠٢٥.",
+          "en": "Egyptian law clearly defines who can register a newborn in Egypt to facilitate administrative procedures for your family while preserving lineages and legal rights. The order of individuals allowed and mandated to report follows a legal hierarchy starting with the father as the primary responsible party, according to the text of Article 15 published by Youm7 in November 2025."
         },
         {
-          "ar": "يهدف هذا التسلسل المعتمد إلى ضمان عدم تعطل أو تأخر استخراج الأوراق الرسمية لطفلكِ في حال سفر الزوج، أو مرضه، أو حدوث أي ظرف طارئ يمنعه من الحضور. إذا قام أي شخص من غير الوالدين بالتبليغ ضمن المسموح لهم، يجب عليه حتماً تقديم أصل بطاقة الرقم القومي الخاصة به مع صورتين ضوئيتين لإثبات هويته الشخصية وصلة قرابته المباشرة بالمولود.",
-          "en": "This approved hierarchy aims to ensure no delay or disruption in issuing your child's official documents in case of the husband's travel, illness, or any emergency preventing his attendance. If anyone other than the parents reports the birth, provided they are among those permitted, they must present their original national ID card along with two photocopies to prove their personal identity and direct relationship to the newborn."
+          "ar": "يهدف هذا التسلسل إلى ضمان عدم تأخر استخراج الأوراق الرسمية للطفل في حال سفر الأب، أو مرضه، أو حدوث أي ظرف طارئ يمنعه من الحضور. إذا قام أي شخص من غير الوالدين بالتبليغ ضمن المسموح لهم، يجب عليه تقديم أصل بطاقة الرقم القومي الخاصة به مع صورتين ضوئيتين. ويذكر تقرير آخر لليوم السابع العم أيضاً، بينما يتحدث نص القانون عن الأقارب حتى الدرجة الثانية، لذلك اسألوا مكتب الصحة قبل الاعتماد عليه.",
+          "en": "This hierarchy aims to ensure no delay in issuing your child's official documents in case of the father's travel, illness, or any emergency preventing his attendance. If anyone other than the parents reports the birth, provided they are among those permitted, they must present their original national ID card along with two photocopies. Another Youm7 report also lists the paternal uncle, while the law speaks of relatives up to the second degree, so ask the health office before you rely on him."
         }
       ],
       "bullets": [
         {
-          "ar": "الأب شخصياً، وهو صاحب الحق الأساسي والمسؤول الأول عن التبليغ عن واقعة الميلاد.",
-          "en": "The father in person, being the primary rights holder and the first person responsible for reporting the birth event."
+          "ar": "الأب شخصياً، وهو المسؤول الأول عن التبليغ عن واقعة الميلاد إذا كان حاضراً.",
+          "en": "The father in person, being the first person responsible for reporting the birth event if he is present."
         },
         {
-          "ar": "أنتِ (الأم)، وتحديداً في حالة غياب الأب أو سفره، مع تقديم المستندات التي تثبت ذلك.",
-          "en": "You (the mother), specifically in cases of the father's absence or travel, provided you submit documents proving this."
+          "ar": "الأم، بشرط إثبات العلاقة الزوجية.",
+          "en": "The mother, provided the marital relationship is proven."
         },
         {
-          "ar": "أقارب الأب البالغون حتى الدرجة الثانية، مثل الجد للأب، أو العم، أو الشقيق البالغ، مع إثبات هويتهم.",
-          "en": "Adult relatives of the father up to the second degree, such as the paternal grandfather, uncle, or adult brother, with proof of their identity."
+          "ar": "مدير المستشفى أو المؤسسة التي حدثت بها الولادة.",
+          "en": "The director of the hospital or institution where the birth occurred."
         },
         {
-          "ar": "مدير المستشفى، في حال حدوث الولادة داخلها دون وجود مرافقين من العائلة لتسلم الطفل.",
-          "en": "The hospital director, in cases where the birth occurs inside the facility without any accompanying family members to receive the child."
+          "ar": "العمدة أو الشيخ في القرى.",
+          "en": "The mayor (omda) or sheikh in villages."
+        },
+        {
+          "ar": "الأقارب والأصهار البالغون حتى الدرجة الثانية الذين حضروا الولادة، مثل الجد أو الجدة أو الأخ البالغ.",
+          "en": "Adult relatives and in-laws up to the second degree who attended the birth, such as a grandparent or an adult brother."
         }
       ],
       "cites": [
-        "youm7_2025"
+        "youm7_law_2025",
+        "bawaba_2021",
+        "youm7_2025",
+        "chob_2026"
       ]
     },
     {
       "heading": {
-        "ar": "من له الحق في تسجيل المولود في مصر في الحالات الاستثنائية",
-        "en": "Who has the Right to Register a Newborn in Egypt in Exceptional Cases"
+        "ar": "تسجيل المولود عند سفر الأب أو الطلاق، ولغير المصريين",
+        "en": "Registration When the Father Is Away, After Divorce, and for Non-Egyptians"
       },
       "body": [
         {
-          "ar": "يثار التساؤل والنقاش غالباً حول من له الحق في تسجيل المولود في مصر في حالات سفر الزوج للعمل أو وجود بعض الخلافات الأسرية العابرة. وفقاً لقانون الأحوال المدنية وقانون الطفل، يحق لكِ كأم تسجيل طفلكِ بنفسكِ واستخراج شهادة ميلاد رسمية له بمجرد تقديم إخطار الولادة الصحيح وقسيمة الزواج الأصلية، دون أي اشتراط أو إلزام بحضور الأب شخصياً.",
-          "en": "Questions and discussions often arise regarding who has the right to register a newborn in Egypt in cases of the husband traveling for work or passing family disputes. According to the Civil Status Law and the Child Law, you as a mother have the right to register your child yourself and issue an official birth certificate simply by presenting the correct birth notification and the original marriage certificate, without any condition or obligation for the father's personal attendance."
+          "ar": "وفقاً لقانون الطفل، يحق للأم تسجيل الطفل بنفسها واستخراج شهادة ميلاد رسمية له بمجرد تقديم إخطار الولادة وما يثبت العلاقة الزوجية. وأكدت محكمة مصرية هذا الحق في حكم نُشر في يونيو ٢٠٢١. وفي حالة سفر الأب، تُقدَّم بطاقته وما يفيد بسفره مع بقية الأوراق.",
+          "en": "According to the Child Law, the mother has the right to register the child herself and issue an official birth certificate by presenting the birth notification and proof of the marital relationship. An Egyptian court confirmed this right in a ruling published in June 2021. If the father is travelling, his ID and proof of travel are presented with the other documents."
         },
         {
-          "ar": "يحمي هذا الحق القانوني طفلكِ بشكل مباشر من احتمالية الحرمان من التطعيمات الأساسية الإجبارية أو الرعاية الصحية المبكرة بسبب أي ظروف طارئة قد تعيق عملية التبليغ من جانب الزوج. في حالات الطلاق المؤسفة التي تسبق موعد الولادة، تُقدم وثيقة الطلاق الرسمية والموثقة بدلاً من قسيمة الزواج، وتبقى لكِ كامل الصلاحية والحق المطلق في التبليغ لحماية حقوق ومستقبل طفلكِ.",
-          "en": "This legal right directly protects your child from potentially missing mandatory basic vaccinations or early healthcare due to any unforeseen circumstances that might hinder the reporting process by the husband. In unfortunate cases of divorce preceding the birth date, the official documented divorce certificate is presented instead of the marriage certificate, and you retain full authority and absolute right to report to protect your child's rights and future."
+          "ar": "في حالات الطلاق التي تسبق موعد الولادة، تُقدم وثيقة الطلاق الرسمية والموثقة، ويبقى للأم الحق في التبليغ. وفي حالة وفاة الأب تُقدَّم وثيقة الوفاة. أما الأسرة المصرية المقيمة خارج مصر، فتتوجه إلى القنصلية خلال ٩٠ يوماً من الولادة، بحسب تقرير اليوم السابع.",
+          "en": "In cases of divorce preceding the birth date, the official documented divorce certificate is presented, and the mother retains the right to report. If the father has died, the death certificate is presented. An Egyptian family living outside Egypt goes to the consulate within 90 days of the birth, according to the Youm7 report."
+        },
+        {
+          "ar": "لغير المصريين داخل مصر، تطلب مكاتب الصحة بالقاهرة أصل إثبات شخصية رسمي لكل من الأب والأم، وقسيمة زواج موثقة من وزارة الخارجية المصرية، مع صورتين ضوئيتين من كل مستند. وتخصص القاهرة مكاتب محددة للأجانب، وقائمتها منشورة على موقع مكاتب الصحة. الخدمة مجانية لهم أيضاً.",
+          "en": "For non-Egyptians inside Egypt, the Cairo Health Offices ask for original official identification for both parents and a marriage certificate authenticated by the Egyptian Ministry of Foreign Affairs, with two photocopies of each document. Cairo assigns specific offices to foreigners, and the list is on the Health Offices website. The service is free for them too."
         }
       ],
       "cites": [
-        "youm7_2025"
+        "bawaba_2021",
+        "youm7_2025",
+        "chob_2026",
+        "chob_foreign"
       ]
     },
     {
       "heading": {
-        "ar": "تسجيل المولود في مكتب الصحة مصر أم السجل المدني؟",
-        "en": "Registering a Newborn in the Egypt Health Office or Civil Registry?"
+        "ar": "مواعيد تسجيل المواليد: مكتب الصحة أم السجل المدني؟",
+        "en": "Registration Hours and Deadlines: Health Office or Civil Registry?"
       },
       "body": [
         {
-          "ar": "يختلف مكان تسجيل المولود في مكتب الصحة مصر عن التوجه إلى مكاتب السجل المدني بناءً على توقيت وتاريخ الإبلاغ الفعلي عن واقعة الولادة. طالما أن أسرتكِ تلتزم بمدة الخمسة عشر يوماً الأولى من تاريخ الولادة، فإن مكتب الصحة القريب هو الجهة الوحيدة المختصة والمعنية بالاستقبال، والتوثيق، والإصدار الفوري والمجاني لشهادة الميلاد.",
-          "en": "Registering a newborn in the Egypt health office differs from going to the Civil Registry offices based on the actual timing and date of reporting the birth event. As long as your family adheres to the first fifteen days from the date of birth, the nearby health office is the sole entity specialized and concerned with receiving, documenting, and providing immediate and free issuance of the birth certificate."
+          "ar": "يختلف مكان تسجيل المولود في مصر بناءً على تاريخ الإبلاغ عن واقعة الولادة. طالما أن الأسرة تلتزم بمدة الخمسة عشر يوماً الأولى من تاريخ الولادة، فإن مكتب الصحة التابع لمكان الولادة هو الجهة المختصة بالاستقبال، والتوثيق، والإصدار الفوري والمجاني لشهادة الميلاد. وبعد هذه المدة يلزم التوجه إلى السجل المدني.",
+          "en": "Where you register a newborn in Egypt depends on the date of reporting the birth event. As long as your family adheres to the first fifteen days from the date of birth, the health office of the place of birth is the entity concerned with receiving, documenting, and providing immediate and free issuance of the birth certificate. After that period, you have to go to the Civil Registry."
         },
         {
-          "ar": "تفتح مكاتب الصحة أبوابها بشكل يومي ومنتظم لاستقبال حالات التبليغ المتنوعة، وتبدأ مواعيد العمل الرسمية من الساعة الثامنة صباحاً وحتى الساعة الخامسة مساءً خلال التوقيت الشتوي، أو تمتد للسادسة صيفاً لتسهيل الأمر على المواطنين. يوضح الجدول التفصيلي التالي الفروق الجوهرية والأساسية بين الجهتين وفقاً للبيانات الحكومية المعلنة لعام ٢٠٢٦:",
-          "en": "Health offices open their doors daily and regularly to receive various reporting cases, with official working hours starting from 8:00 AM until 5:00 PM during winter time, or extending to 6:00 PM in summer to facilitate the process for citizens. The following detailed table explains the fundamental and essential differences between the two entities according to announced government data for 2026:"
+          "ar": "تفتح مكاتب الصحة بالقاهرة أبوابها بشكل يومي، وتبدأ مواعيد العمل الرسمية من الساعة الثامنة صباحاً وحتى الساعة الخامسة مساءً شتاءً، أو تمتد للسادسة صيفاً. لا تذكر الصفحة الرسمية يوم الجمعة ولا الإجازات، وقد تختلف المواعيد في المحافظات الأخرى، لذلك اسألوا المكتب قبل الذهاب. يوضح الجدول التالي الفروق الأساسية بين الجهتين وفقاً للبيانات المعلنة لعام ٢٠٢٦:",
+          "en": "Cairo's health offices open their doors daily, with official working hours starting from 8:00 AM until 5:00 PM in winter, or extending to 6:00 PM in summer. The official page does not mention Fridays or public holidays, and hours may differ in other governorates, so ask the office before you go. The following table explains the essential differences between the two entities according to announced data for 2026:"
         }
       ],
       "table": {
@@ -271,106 +292,114 @@
               "en": "After 15 days (omitted record)"
             },
             {
-              "ar": "رسوم استخراج وثيقة ساقط قيد",
-              "en": "Fees for omitted record document issuance"
+              "ar": "لم نجد رسوماً منشورة على موقع رسمي، فاسألوا السجل المدني",
+              "en": "We found no fee published on an official site; ask the Civil Registry"
             },
             {
-              "ar": "شراء استمارة ساقط قيد، تحقيقات إدارية، وإجراءات تستغرق وقتاً أطول",
-              "en": "Purchase omitted record form, administrative investigations, and longer procedures"
+              "ar": "الحصول على استمارة ساقط قيد ميلاد واتباع تعليمات السجل المدني",
+              "en": "Get the omitted birth record form and follow the Civil Registry's instructions"
             }
           ]
         ]
       },
       "cites": [
-        "youm7_2025",
         "chob_2026"
       ]
     },
     {
       "heading": {
-        "ar": "تسجيل المولود الجديد في مصر والمتابعة الصحية",
-        "en": "Registering a New Baby in Egypt and Health Follow-up"
+        "ar": "تسجيل المولود الجديد في مصر والتطعيمات وكراسة المتابعة",
+        "en": "Registering a New Baby in Egypt, Vaccinations, and the Follow-up Booklet"
       },
       "body": [
         {
-          "ar": "لا يقتصر تسجيل المولود الجديد في مصر على الجانب القانوني واستخراج الأوراق الثبوتية والهوية فقط، بل هو البوابة الأساسية والرئيسية لضمان رعاية طفلكِ الصحية السليمة. عند إتمام عملية التسجيل بنجاح، تتسلمين فوراً كراسة متابعة الطفل، والمعروفة بالبطاقة الصحية، والتي تختلف في لونها المميز بناءً على جنس المولود (اللون الأزرق للذكر والوردي للأنثى).",
-          "en": "Registering a new baby in Egypt is not limited to the legal aspect and issuing identification documents alone; rather, it is the primary and main gateway to ensuring your child's proper healthcare. Upon successfully completing the registration process, you immediately receive the child follow-up booklet, known as the health card, which features a distinct color based on the newborn's gender (blue for boys and pink for girls)."
+          "ar": "لا يشترط تسجيل المولود الجديد في مصر قبل التطعيم. توضح مكاتب الصحة بالقاهرة أن الطفل يمكن تطعيمه قبل إصدار شهادة الميلاد وبدون قيود، وفي أي مكتب صحة أو وحدة معتمدة. فلا تؤجلوا جرعات الميلاد انتظاراً للشهادة.",
+          "en": "Registering a new baby in Egypt is not required before vaccination. The Cairo Health Offices explain that a child can be vaccinated before the birth certificate is issued and without restrictions, at any health office or approved unit. So do not delay the birth doses while waiting for the certificate."
         },
         {
-          "ar": "تحتوي هذه الكراسة الهامة على جدول زمني مفصل لكافة التطعيمات الإجبارية والجرعات التنشيطية التي توفرها وزارة الصحة مجاناً لحماية طفلكِ من الأمراض الوبائية الخطيرة خلال سنواته الأولى. بدون هذه الكراسة الرسمية الناتجة عن إجراءات التسجيل، لا يمكن لطفلكِ إطلاقاً تلقي تطعيماته المجدولة في وحدات ومراكز الرعاية الحكومية، مما يجعل خطوة التبليغ المبكر والسريع ضرورة طبية وحياتية لا غنى عنها لضمان نموه في بيئة صحية وآمنة.",
-          "en": "This important booklet contains a detailed schedule of all mandatory vaccinations and booster doses provided by the Ministry of Health for free to protect your baby from dangerous epidemic diseases during their early years. Without this official booklet resulting from registration procedures, your child absolutely cannot receive their scheduled vaccinations at government care units and centers, making the step of early and swift reporting a vital medical and life necessity to guarantee their growth in a healthy and safe environment."
+          "ar": "يبدأ جدول التطعيمات بجرعة الالتهاب الكبدي ب خلال أول ٢٤ ساعة، ثم جرعة شلل الأطفال الصفرية وتطعيم الدرن عند الميلاد، ثم زيارة الشهرين. هذه التطعيمات مجانية. ولمعرفة كيف تستعدون لكل زيارة، راجعوا [جدول تطعيمات الرضيع](/articles/father_expansion/infant-vaccination-schedule-father-guide).",
+          "en": "The vaccination schedule starts with the hepatitis B dose within the first 24 hours, then the zero dose of polio and the tuberculosis vaccine at birth, then the two-month visit. These vaccinations are free. To prepare for each visit, read our [infant vaccination schedule](/articles/father_expansion/infant-vaccination-schedule-father-guide)."
+        },
+        {
+          "ar": "عند إتمام عملية التسجيل بنجاح، تتسلم الأسرة كراسة متابعة الطفل، والتي تختلف بناءً على جنس المولود، وتُدفع رسومها بإيصال. وللأم الموظفة، يوضح دليل [إجازة الوضع في مصر](/articles/newborn_admin/maternity-leave-in-egypt) المدة والأجر، وتساعد صفحة [ميزانية المولود](/father/baby-budget) على ترتيب مشتريات الشهور الأولى.",
+          "en": "Upon successfully completing the registration process, the family receives the child follow-up booklet, which differs based on the newborn's gender and is paid for against a receipt. For a working mother, our guide to [maternity leave in Egypt](/articles/newborn_admin/maternity-leave-in-egypt) explains the length and the pay, and the [newborn budget](/father/baby-budget) page helps plan the first months' shopping."
         }
       ],
       "cites": [
-        "chob_2026"
+        "chob_2026",
+        "chob_vaccines"
       ]
     }
   ],
   "redFlags": null,
   "cta": {
     "headline": {
-      "ar": "هل جهزتِ ميزانية طفلكِ؟",
-      "en": "Have you prepared your baby's budget?"
+      "ar": "مواعيدكم بعد الولادة في قائمة واحدة",
+      "en": "Your appointments after birth in one list"
     },
     "body": {
-      "ar": "تتبعي نفقات المولود الجديد واحتياجاته الأساسية بكل سهولة، وخططي مالياً لكل مرحلة من خلال أداة حاسبة التكاليف في تطبيق نواة.",
-      "en": "Easily track your newborn's expenses and basic needs, and plan financially for every stage using the Cost Calculator tool in the Nawah app."
+      "ar": "يجمع تطبيق نواة المواعيد في قائمة مشتركة يراها الأب والأم، ويستطيع كل منهما الإضافة إليها. أضيفوا موعد مكتب الصحة قبل اليوم الخامس عشر، ويصل التذكير قبله بيوم ثم قبله بساعتين.",
+      "en": "Nawah keeps appointments in one shared list that both parents see and can add to. Add your health office visit before day 15, and a reminder arrives the day before and two hours before."
     },
     "button": {
-      "ar": "حمّلي نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
     {
       "q": {
-        "ar": "متى يجب تسجيل المولود الجديد في مصر؟",
-        "en": "When must a new baby be registered in Egypt?"
+        "ar": "ما مواعيد تسجيل المواليد في الصحة؟",
+        "en": "What are the deadline and hours for registering a birth at the health office?"
       },
       "a": {
-        "ar": "يجب الإبلاغ عن واقعة الميلاد وتسجيل طفلكِ في مكتب الصحة التابع لمكان الولادة خلال ١٥ يوماً من تاريخ الحدث كحد أقصى لتجنب الغرامات.",
-        "en": "The birth event must be reported and your child registered at the health office covering the place of birth within a maximum of 15 days from the event date to avoid penalties."
-      }
+        "ar": "يجب الإبلاغ عن واقعة الميلاد وتسجيل المولود في مكتب الصحة التابع لمكان الولادة خلال ١٥ يوماً من تاريخ الولادة كحد أقصى. وتعمل مكاتب القاهرة يومياً من الثامنة صباحاً حتى الخامسة مساءً شتاءً أو السادسة صيفاً. لا تحدد الصفحة الرسمية مواعيد يوم الجمعة.",
+        "en": "The birth event must be reported and your child registered at the health office covering the place of birth within a maximum of 15 days from the date of birth. Cairo offices work daily from 8:00 AM to 5:00 PM in winter or 6:00 PM in summer. The official page does not specify Friday hours."
+      },
+      "cites": [
+        "chob_2026"
+      ]
     },
     {
       "q": {
-        "ar": "ما هي اوراق تسجيل المولود في مصر؟",
+        "ar": "ما هي الأوراق المطلوبة لتسجيل المولود؟",
         "en": "What are the documents for registering a newborn in Egypt?"
       },
       "a": {
-        "ar": "تشمل الأوراق الأساسية إخطار الولادة المختوم من المستشفى، بطاقتي الرقم القومي الساريتين للأب والأم، وقسيمة الزواج الأصلية، بالإضافة إلى صور ضوئية لكل مستند.",
-        "en": "Basic documents include the stamped birth notification from the hospital, valid national IDs for the father and mother, and the original marriage certificate, along with photocopies of each."
-      }
+        "ar": "تشمل الأوراق الأساسية إخطار الولادة المختوم من المستشفى، وبطاقتي الرقم القومي الساريتين للأب والأم، وقسيمة الزواج الأصلية، بالإضافة إلى صورتين ضوئيتين من كل بطاقة ومن القسيمة.",
+        "en": "Basic documents include the stamped birth notification from the hospital, valid national IDs for the father and mother, and the original marriage certificate, along with two photocopies of each ID and of the certificate."
+      },
+      "cites": [
+        "chob_2026"
+      ]
     },
     {
       "q": {
-        "ar": "من يستطيع تسجيل المولود في مصر في حالة سفر الأب؟",
-        "en": "Who can register a newborn in Egypt if the father is traveling?"
+        "ar": "ماذا يحدث إذا تأخر تسجيل المولود عن ١٥ يوماً؟",
+        "en": "What happens if registering a newborn is delayed past 15 days?"
       },
       "a": {
-        "ar": "يحق لكِ كأم تسجيل المولود بتقديم وثيقة السفر وقسيمة الزواج. كما يحق للجد للأب أو العم أو الأخ البالغ إتمام عملية التسجيل نيابة عن الأب.",
-        "en": "You, as the mother, have the right to register the newborn by presenting the travel document and marriage certificate. The paternal grandfather, uncle, or adult brother also has the right to complete the registration on behalf of the father."
-      }
+        "ar": "يعتبر الطفل قانونياً «ساقط قيد»، ويجب التوجه إلى السجل المدني بدلاً من مكتب الصحة، للحصول على استمارة مخصصة لذلك واتباع التعليمات. لم نجد مبلغاً موثقاً لغرامة التأخير أو رسومه على صفحة رسمية، فاسألوا السجل المدني. ويبقى تطعيم الطفل متاحاً.",
+        "en": "The child is legally considered an 'omitted record,' and you must go to the Civil Registry instead of the health office to get a designated form and follow the instructions. We found no confirmed amount for a late fine or fee on an official page, so ask the Civil Registry. The child can still be vaccinated."
+      },
+      "cites": [
+        "chob_2026"
+      ]
     },
     {
       "q": {
-        "ar": "ماذا يحدث إذا تأخر تسجيل المولود في مكتب الصحة مصر عن المدة القانونية؟",
-        "en": "What happens if registering a newborn in the Egypt health office is delayed past the legal period?"
+        "ar": "هل يمكن للأم تسجيل المولود دون حضور الأب؟",
+        "en": "Can the mother register the newborn without the father's presence?"
       },
       "a": {
-        "ar": "يعتبر الطفل قانونياً \"ساقط قيد\"، ويجب التوجه إلى السجل المدني بدلاً من مكتب الصحة، وشراء نموذج مخصص لذلك، والمرور بتحقيقات إدارية ودفع رسوم إضافية.",
-        "en": "The child is legally considered an 'omitted record,' and you must go to the Civil Registry instead of the health office, purchase a designated form, undergo administrative investigations, and pay additional fees."
-      }
-    },
-    {
-      "q": {
-        "ar": "هل يمكن للأم تسجيل المولود دون حضور الأب نهائياً؟",
-        "en": "Can the mother register the newborn without the father's presence at all?"
+        "ar": "نعم، يمكن للأم إتمام التسجيل بمفردها إذا قدّمت أصل قسيمة الزواج وإخطار المستشفى. وتطلب مكاتب الصحة بطاقة الأب أيضاً، وإذا كان مسافراً يُقدَّم ما يفيد بسفره.",
+        "en": "Yes, the mother can complete the registration alone if she presents the original marriage certificate and the hospital notification. Health offices also ask for the father's ID, and if he is travelling, proof of travel is presented."
       },
-      "a": {
-        "ar": "نعم، يمكنكِ إتمام التسجيل بمفردكِ طالما تمتلكين أصل قسيمة الزواج وإخطار المستشفى، لضمان حصول طفلكِ على حقوقه وتطعيماته في موعدها المعتاد.",
-        "en": "Yes, you can complete the registration alone as long as you have the original marriage certificate and the hospital notification, ensuring your child receives their rights and vaccinations on time."
-      }
+      "cites": [
+        "youm7_law_2025",
+        "chob_2026",
+        "youm7_2025"
+      ]
     },
     {
       "q": {
@@ -378,29 +407,52 @@
         "en": "Does registration differ if it was a natural home birth?"
       },
       "a": {
-        "ar": "نعم، يجب التوجه أولاً لأقرب مكتب صحة تابع لمحل الإقامة ليقوم طبيب الوحدة بتوقيع الكشف الطبي على المولود وإصدار إخطار الولادة، ثم استكمال إجراءات التسجيل المعتادة.",
-        "en": "Yes, you must first head to the nearest health office in your residential area for the unit doctor to medically examine the newborn and issue the birth notification, then proceed with the usual registration procedures."
-      }
+        "ar": "نعم، يصدر الطبيب أو القابلة المرخص لها شهادة بالولادة. وفي الحالات الأخرى يقوم طبيب الوحدة الصحية أو مفتش الصحة بتوقيع الكشف الطبي ثم إصدار الشهادة. بعدها تُستكمل إجراءات التسجيل المعتادة في مكتب الصحة التابع لمكان الولادة.",
+        "en": "Yes. The doctor or licensed midwife who attended issues a certificate of the birth. In other cases, the health unit doctor or health inspector medically examines the case and then issues the certificate. You then proceed with the usual registration procedures at the health office covering the place of birth."
+      },
+      "cites": [
+        "bawaba_2021"
+      ]
     },
     {
       "q": {
-        "ar": "هل توجد أي رسوم مالية على استخراج شهادة الميلاد الأولى؟",
-        "en": "Are there any financial fees for issuing the first birth certificate?"
+        "ar": "ما رسوم تسجيل مولود جديد في مصر؟",
+        "en": "Are there any fees for registering a new baby in Egypt?"
       },
       "a": {
-        "ar": "إصدار شهادة الميلاد الأولى وتسجيل البيانات يتم مجاناً بالكامل. يتم فقط دفع رسوم حكومية رمزية جداً للحصول على كراسة المتابعة الصحية الخاصة بتطعيمات طفلكِ.",
-        "en": "Issuing the first birth certificate and registering the data is completely free. Only very nominal government fees are paid to obtain the health follow-up booklet for your child's vaccinations."
-      }
+        "ar": "إصدار شهادة الميلاد الأولى وتسجيل البيانات يتم مجاناً بالكامل. وتُدفع فقط رسوم كراسة المتابعة الصحية للطفل بإيصال، ولم تنشر الصفحة الرسمية قيمتها.",
+        "en": "Issuing the first birth certificate and registering the data is completely free. Only the child's health follow-up booklet is paid for, against a receipt, and the official page does not publish its price."
+      },
+      "cites": [
+        "chob_2026"
+      ]
     },
     {
       "q": {
-        "ar": "أين يتم تسجيل المولود، في محل سكن الوالدين أم مكان الولادة؟",
-        "en": "Where is the newborn registered, in the parents' residence or place of birth?"
+        "ar": "هل يمكن تسجيل المولود في أي مكتب صحة؟",
+        "en": "Can I register a newborn at any health office?"
       },
       "a": {
-        "ar": "يتم التسجيل حصرياً في مكتب الصحة الذي تتبعه المستشفى التي تمت بها الولادة، ولا يرتبط الأمر إطلاقاً بمحل إقامتكِ الحالي المذكور في بطاقة الرقم القومي.",
-        "en": "Registration is exclusively done at the health office corresponding to the hospital where the birth took place, and it is not at all linked to your current residence mentioned on your national ID card."
-      }
+        "ar": "لا، يتم التسجيل حصرياً في مكتب الصحة التابع له المستشفى الذي تمت به الولادة، ولا يرتبط الأمر بمحل الإقامة الحالي المذكور في بطاقة الرقم القومي.",
+        "en": "No. Registration is exclusively done at the health office corresponding to the hospital where the birth took place, and it is not linked to your current residence mentioned on your national ID card."
+      },
+      "cites": [
+        "chob_2026"
+      ]
+    },
+    {
+      "q": {
+        "ar": "هل يمكن تسجيل مولود جديد أونلاين في مصر؟",
+        "en": "Can a new baby be registered online in Egypt?"
+      },
+      "a": {
+        "ar": "لم نجد خدمة إلكترونية لتسجيل المولود لأول مرة حتى ديسمبر ٢٠٢٦. الإجراء المنشور حضوري، لأن مكتب الصحة يراجع أصول الأوراق ويأخذ بصمة قدم المولود.",
+        "en": "We found no online service for a first birth registration as of December 2026. The published procedure is in person, because the health office checks the original documents and takes the baby's footprint."
+      },
+      "cites": [
+        "chob_2026",
+        "youm7_2025"
+      ]
     }
   ],
   "citations": [
@@ -412,7 +464,7 @@
         "en": "Steps for Registering Newborns and Issuing Certificates for the First Time"
       },
       "url": "https://www.youm7.com/story/2025/8/28/%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%84%D9%8A%D8%AF-%D9%88%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89/7103115",
-      "retrieved": "2026-10-06"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "chob_2026",
@@ -422,11 +474,52 @@
         "en": "Births Registration"
       },
       "url": "https://chob.odoo.com/birth",
-      "retrieved": "2026-10-06"
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "youm7_law_2025",
+      "org": "اليوم السابع",
+      "title": {
+        "ar": "القانون يحدد شروط الإبلاغ عن المواليد والمكلفون بالتبليغ (المادتان ١٤ و١٥)، نوفمبر ٢٠٢٥",
+        "en": "The law on reporting births and who must report them (Articles 14 and 15), November 2025"
+      },
+      "url": "https://www.youm7.com/story/2025/11/25/%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%8A%D8%AD%D8%AF%D8%AF-%D8%B4%D8%B1%D9%88%D8%B7-%D8%A7%D9%84%D8%A5%D8%A8%D9%84%D8%A7%D8%BA-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%84%D9%8A%D8%AF-%D9%88%D8%A7%D9%84%D9%85%D9%83%D9%84%D9%81%D9%88%D9%86-%D8%A8%D8%A7%D9%84%D8%AA%D8%A8%D9%84%D9%8A%D8%BA/7208848",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "bawaba_2021",
+      "org": "البوابة نيوز",
+      "title": {
+        "ar": "حكم قضائي عن حق الأم في التبليغ عن المولود وفق قانون الطفل، يونيو ٢٠٢١",
+        "en": "Court ruling on the mother's right to report a birth under the Child Law, June 2021"
+      },
+      "url": "https://www.albawabhnews.com/4374177",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "chob_foreign",
+      "org": "مكاتب الصحة بالقاهرة",
+      "title": {
+        "ar": "مكاتب الأجانب",
+        "en": "Offices for foreigners"
+      },
+      "url": "https://chob.odoo.com/foreign",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "chob_vaccines",
+      "org": "مكاتب الصحة بالقاهرة",
+      "title": {
+        "ar": "تطعيمات الأطفال",
+        "en": "Child vaccinations"
+      },
+      "url": "https://chob.odoo.com/vaccines",
+      "retrieved": "2026-12-29"
     }
   ],
   "heroAlt": {
     "ar": "يدا الأب والأم متشابكتان أمام سرير مولود في حضانة المستشفى",
     "en": "A father's and mother's hands clasped in front of a newborn's cot in a hospital nursery"
-  }
+  },
+  "updated": "2026-12-29"
 }

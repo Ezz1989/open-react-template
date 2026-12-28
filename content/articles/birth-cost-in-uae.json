@@ -1,14 +1,15 @@
 {
   "cluster": "birth_cost",
   "slug": "birth-cost-in-uae",
+  "updated": "2026-12-29",
   "primaryKeyword": "تكلفة الولادة في الامارات",
   "keywords": [
     "تكلفة الولادة الطبيعية في الامارات",
     "تكلفة الولادة القيصرية في الامارات",
     "تأمين الولادة في الإمارات",
     "أسعار الولادة في مستشفيات دبي",
-    "تكلفة الولادة في أبوظبي والشارقة",
-    "cost of giving birth in dubai and uae maternity packages 2026"
+    "باقات الولادة في ابوظبي",
+    "cost of giving birth in dubai"
   ],
   "imageQuery": "tiny baby booties and neutral linen blanket wooden table daylight minimal",
   "related": [
@@ -23,19 +24,19 @@
   },
   "title": {
     "ar": "تكلفة الولادة في الامارات ٢٠٢٦: أسعار المستشفيات للطبيعي والقيصري وحدود تأمين الولادة",
-    "en": "Cost of giving birth in Dubai and UAE maternity packages 2026: hospital prices and insurance limits"
+    "en": "Cost of giving birth in Dubai and the UAE 2026: hospital package prices and insurance limits"
   },
   "metaTitle": {
     "ar": "تكلفة الولادة في الامارات: الأسعار وتأمين الولادة | نواة",
-    "en": "Cost of giving birth in Dubai & UAE maternity 2026 | Nawah"
+    "en": "Cost of giving birth in Dubai and the UAE 2026 | Nawah"
   },
   "description": {
-    "ar": "تعرفي على تكلفة الولادة في الامارات ٢٠٢٦: أسعار المستشفيات للطبيعي والقيصري في دبي وأبوظبي والشارقة وعجمان، وحدود تأمين الولادة والباقات.",
-    "en": "Cost of giving birth in Dubai and UAE maternity packages in 2026: private hospital rates across emirates, DHA EBP AED 10,000 cap, Daman rules, and newborn fines."
+    "ar": "تكلفة الولادة في الامارات ٢٠٢٦: الطبيعية من ٦٬٩٩٩ درهماً والقيصرية من ١٠٬٩٩٩، مع أسعار مستشفيات دبي وأبوظبي والشارقة وعجمان وحدود تأمين الولادة.",
+    "en": "A normal birth in the UAE starts at AED 6,999 and a C-section at AED 10,999. Prices by hospital in Dubai and Abu Dhabi, insurance limits and newborn fines."
   },
   "standfirst": {
-    "ar": "دليلكِ الموثّق إلى باقات الولادة الطبيعية والقيصرية في مستشفيات الإمارات الخاصة، والوضع في المستشفيات الحكومية، وحدود تغطية التأمين الصحي في دبي وأبوظبي والإمارات الشمالية.",
-    "en": "Your verified guide to private normal and C-section delivery packages across UAE emirates, government hospital status, and updated 2025-2026 maternity insurance caps."
+    "ar": "تبدأ تكلفة الولادة في الإمارات في المستشفيات الخاصة من ٦٬٩٩٩ درهماً للطبيعية و١٠٬٩٩٩ درهماً للقيصرية، وتصل في دبي إلى ٢٣٬٠٠٠ و٣٢٬٩٠٠ درهم. ويغطي التأمين الأساسي في دبي الولادة حتى ١٠٬٠٠٠ درهم، أما الباقة الأساسية في الشارقة والإمارات الشمالية فلا تغطيها.",
+    "en": "Giving birth in a private UAE hospital starts at AED 6,999 for a normal delivery and AED 10,999 for a C-section, and reaches AED 23,000 and AED 32,900 in Dubai. Dubai's basic insurance covers a birth up to AED 10,000. The basic package in Sharjah and the Northern Emirates does not cover birth."
   },
   "sections": [
     {
@@ -45,16 +46,16 @@
       },
       "body": [
         {
-          "ar": "تتراوح تكلفة الولادة في الامارات ٢٠٢٦ في المستشفيات الخاصة بين ٦٬٩٩٩ و٢٣٬٠٠٠ درهم إماراتي للولادة الطبيعية، وبين ١٠٬٥٠٠ و٣٢٬٩٠٠ درهم إماراتي للولادة القيصرية حسب الإمارة وفئة المستشفى، بينما تكون الولادة في المستشفيات الحكومية مجانية لمواطنات دولة الإمارات. وتبلغ باقات متابعة الحمل ابتداءً من الأسبوع ١٢ بين ٣٬١٩٩ و٦٬٥٠٠ درهم إماراتي. جميع الأسعار والأنظمة في هذا الدليل تمثل بيانات محدّثة حتى ديسمبر ٢٠٢٦.",
-          "en": "Private hospital childbirth packages in the UAE in 2026 range from AED 6,999 to AED 23,000 for a natural delivery and AED 10,500 to AED 32,900 for a C-section depending on the emirate and hospital tier, while government hospitals are free for UAE nationals. Antenatal care packages starting from week 12 run AED 3,199 to AED 6,500. All prices and insurance rules in this guide reflect data checked as of December 2026."
+          "ar": "تتراوح تكلفة الولادة في الإمارات لعام ٢٠٢٦ في المستشفيات الخاصة بين ٦٬٩٩٩ و٢٣٬٠٠٠ درهم إماراتي للولادة الطبيعية، وبين ١٠٬٩٩٩ و٣٢٬٩٠٠ درهم إماراتي للولادة القيصرية حسب الإمارة وفئة المستشفى. وتُدفع باقة متابعة الحمل منفصلة، وسعرها بين ٣٬١٩٩ و٦٬٥٠٠ درهم إماراتي. آخر مراجعة للأسعار: ديسمبر ٢٠٢٦.",
+          "en": "Private hospital childbirth packages in the UAE in 2026 range from AED 6,999 to AED 23,000 for a natural delivery and AED 10,999 to AED 32,900 for a C-section, depending on the emirate and hospital tier. Antenatal care packages are paid separately and run AED 3,199 to AED 6,500. Prices last checked: December 2026."
         },
         {
-          "ar": "وفقاً لبوابة حكومة دولة الإمارات (u.ae) وموقع UAEInform في ديسمبر ٢٠٢٦، تحصل المواطنات الإماراتيات على الولادة مجاناً في المستشفيات الحكومية عبر برامج «ثقة» في أبوظبي و«عناية» في دبي وهيئة الشارقة الصحية. أما للمقيمات الراغبات في الدفع النقدي، فلا ينشر مستشفى لطيفة في دبي أو مستشفى الكورنيش في أبوظبي أسعاراً إلكترونية للولادة الذاتية، لذا يتطلّب الأمر طلب عرض سعر مكتوب مباشرة من المستشفى.",
-          "en": "According to the UAE Government Portal (u.ae) and UAEInform in December 2026, UAE nationals give birth free of charge in government hospitals through Thiqa in Abu Dhabi, Enaya in Dubai, and the Sharjah Health Authority. For self-paying expats, neither Latifa Hospital in Dubai nor Corniche Hospital in Abu Dhabi publishes online delivery rates, so a written quote directly from the hospital is required."
+          "ar": "أما المستشفيات الحكومية، مثل مستشفى لطيفة في دبي ومستشفى الكورنيش في أبوظبي، فلا تنشر أسعار باقات الولادة، لذا يلزم طلب عرض سعر مكتوب مباشرة من المستشفى. وللمواطنين برامج تأمين حكومية: «ثقة» في أبوظبي و«عناية» في دبي وتأمين هيئة الشارقة الصحية، وفقاً لبوابة حكومة دولة الإمارات (u.ae).",
+          "en": "Government hospitals such as Latifa Hospital in Dubai and Corniche Hospital in Abu Dhabi do not publish delivery package prices, so you need a written quote directly from the hospital. UAE nationals have government insurance programmes: Thiqa in Abu Dhabi, Enaya in Dubai, and the Sharjah Health Authority's cover, according to the UAE Government Portal (u.ae)."
         },
         {
-          "ar": "يوضّح الجدول التالي النطاقات السعرية الموثّقة لعام ٢٠٢٦ حسب فئة المستشفى والإمارة، لتكوّني صورة أولية قبل مقارنة كل مستشفى على حدة.",
-          "en": "The table below summarizes verified 2026 private hospital price tiers across the emirates before breaking down individual hospital packages."
+          "ar": "يوضّح الجدول التالي نطاق الأسعار لعام ٢٠٢٦ حسب فئة المستشفى والإمارة.",
+          "en": "The table below shows 2026 price ranges by hospital tier and emirate."
         }
       ],
       "table": {
@@ -79,16 +80,16 @@
         "rows": [
           [
             {
-              "ar": "المستشفيات الحكومية للمواطنات (ثقة، عناية، هيئة الشارقة الصحية)",
-              "en": "Government hospitals for UAE nationals (Thiqa, Enaya, Sharjah Health Authority)"
+              "ar": "المستشفيات الحكومية (مثل لطيفة والكورنيش)",
+              "en": "Government hospitals (such as Latifa and Corniche)"
             },
             {
-              "ar": "مجانية (وللمقيمات: لا توجد أسعار نقدية منشورة لمستشفيي لطيفة والكورنيش)",
-              "en": "Free (expats: no online self-pay rates published for Latifa or Corniche)"
+              "ar": "لا يوجد سعر منشور، ويلزم عرض سعر مكتوب",
+              "en": "No published price, written quote required"
             },
             {
-              "ar": "مجانية للمواطنات (وللمقيمات: يلزم عرض سعر مكتوب)",
-              "en": "Free for nationals (expats: written quote required)"
+              "ar": "لا يوجد سعر منشور، ويلزم عرض سعر مكتوب",
+              "en": "No published price, written quote required"
             },
             {
               "ar": "ديسمبر ٢٠٢٦",
@@ -97,20 +98,20 @@
           ],
           [
             {
-              "ar": "خاص اقتصادي ومتوسط في الإمارات الشمالية وأبوظبي",
-              "en": "Budget and mid-tier private in Northern Emirates and Abu Dhabi"
+              "ar": "خاص اقتصادي ومتوسط في عجمان والشارقة وأبوظبي",
+              "en": "Budget and mid-tier private in Ajman, Sharjah and Abu Dhabi"
             },
             {
               "ar": "٦٬٩٩٩ إلى ٨٬٥٠٠ درهم إماراتي",
               "en": "AED 6,999 to 8,500"
             },
             {
-              "ar": "١٠٬٥٠٠ إلى ١٤٬٥٠٠ درهم إماراتي",
-              "en": "AED 10,500 to 14,500"
+              "ar": "١٠٬٩٩٩ إلى ١٤٬٥٠٠ درهم إماراتي",
+              "en": "AED 10,999 to 14,500"
             },
             {
-              "ar": "أكتوبر وديسمبر ٢٠٢٦",
-              "en": "October and December 2026"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
@@ -127,8 +128,8 @@
               "en": "AED 18,500 to 23,000"
             },
             {
-              "ar": "أكتوبر وديسمبر ٢٠٢٦",
-              "en": "October and December 2026"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
@@ -153,7 +154,11 @@
       },
       "cites": [
         "src2",
-        "src11"
+        "src4",
+        "src6",
+        "src9",
+        "src11",
+        "src12"
       ]
     },
     {
@@ -163,16 +168,16 @@
       },
       "body": [
         {
-          "ar": "تبدأ تكلفة الولادة الطبيعية في الامارات ضمن الفئة الخاصة الاقتصادية والمتوسطة في عجمان والشارقة وأبوظبي من ٦٬٩٩٩ درهماً إماراتياً وتصل إلى ٨٬٥٠٠ درهم إماراتي، بينما تتراوح الولادة القيصرية في المستشفيات الموثّقة نفسها بين ١٠٬٥٠٠ و١٤٬٥٠٠ درهم إماراتي. وتختلف تفاصيل الغرف والمستلزمات ومدة الإقامة وفحوصات المولود المشمولة من مستشفى إلى آخر.",
-          "en": "Budget and mid-tier private natural delivery packages in Ajman, Sharjah, and Abu Dhabi start at AED 6,999 and reach AED 8,500, while C-sections at the same verified hospitals range from AED 10,500 to AED 14,500. Room duration, consumables caps, and included newborn checks vary by hospital."
+          "ar": "أقل سعر منشور وجدناه للولادة الطبيعية في الإمارات هو ٦٬٩٩٩ درهماً إماراتياً في الشارقة، ويصل إلى ٨٬٥٠٠ درهم إماراتي في أبوظبي، بينما تتراوح الولادة القيصرية في مستشفيات هذه الفئة بين ١٠٬٩٩٩ و١٤٬٥٠٠ درهم إماراتي. وتختلف تفاصيل الغرف والمستلزمات ومدة الإقامة وفحوصات المولود المشمولة من مستشفى إلى آخر.",
+          "en": "The lowest published price we found for a natural delivery in the UAE is AED 6,999 in Sharjah, rising to AED 8,500 in Abu Dhabi, while C-sections in this tier range from AED 10,999 to AED 14,500. Room type, length of stay, consumables caps, and included newborn checks vary by hospital."
         },
         {
-          "ar": "يذكر مستشفى ميدكير الشارقة على صفحته الرسمية للباقات نصاً: «Package Pricing: AED 6,999 for the Normal Delivery Package & AED 14,500 for Caesarean Delivery Package.» (أي سعر الباقة ٦٬٩٩٩ درهماً للولادة الطبيعية و١٤٬٥٠٠ درهم للولادة القيصرية). وتشمل باقة الطبيعي في ميدكير الشارقة إقامة يوم واحد في غرفة خاصة ومختبرات ومستهلكات حتى ١٬٠٠٠ درهم إماراتي، بينما تشمل باقة القيصري إقامة يومين في غرفة خاصة ومختبرات ومستهلكات حتى ٢٬٥٠٠ درهم، وتشمل الباقتان تطعيمي السل (BCG) والتهاب الكبد ب وفحص طبيب الأطفال.",
-          "en": "Medcare Hospital Sharjah states verbatim on its official package page: \"Package Pricing: AED 6,999 for the Normal Delivery Package & AED 14,500 for Caesarean Delivery Package.\" Medcare Sharjah's normal package includes a 1-day private room and labs/consumables up to AED 1,000, while its C-section package includes a 2-day private room and labs/consumables up to AED 2,500, with both packages covering BCG and Hep B vaccines plus a pediatrician check."
+          "ar": "وتشمل باقة الطبيعي في ميدكير الشارقة إقامة يوم واحد في غرفة خاصة وتحاليل ومستهلكات حتى ١٬٠٠٠ درهم إماراتي، بينما تشمل باقة القيصري إقامة يومين في غرفة خاصة وتحاليل ومستهلكات حتى ٢٬٥٠٠ درهم. وتشمل الباقتان تطعيم السل (BCG) والجرعة الأولى من تطعيم التهاب الكبد ب وفحص طبيب الأطفال.",
+          "en": "Medcare Sharjah's normal package includes a 1-day private room and labs/consumables up to AED 1,000, while its C-section package includes a 2-day private room and labs/consumables up to AED 2,500. Both packages cover BCG, the first Hep B dose and a pediatrician check."
         },
         {
-          "ar": "في عجمان، يسرد مستشفى ثومبي الجامعي وموقع UAEInform (قراءة أكتوبر ٢٠٢٦ ومحدّث ديسمبر ٢٠٢٦) باقة الطبيعي بين ٦٬٩٩٩ و٧٬٤٩٩ درهماً إماراتياً وباقة القيصري بين ١٠٬٥٠٠ و١٠٬٩٩٩ درهماً، مع دفعة حجز مسبق قدرها ١٬٥٠٠ درهم ودون تفصيل منفصل لرعاية المولود. وفي أبوظبي، يشير دليل عيادة بشيرة لعام ٢٠٢٦ إلى باقة مستشفى ميديور بقيمة ٨٬٥٠٠ درهم للطبيعي و١٢٬٥٠٠ درهم للقيصري مع إقامة لمدة يومين في كل منهما.",
-          "en": "In Ajman, Thumbay University Hospital and UAEInform (read October 2026, updated December 2026) list natural delivery at AED 6,999 to AED 7,499 and C-section at AED 10,500 to AED 10,999, with an AED 1,500 advance booking deposit and baby care not itemized. In Abu Dhabi, Bashira Clinic's 2026 guide lists Medeor Hospital at AED 8,500 for natural delivery and AED 12,500 for a C-section, both including a 2-day stay."
+          "ar": "في عجمان، يطلب مستشفى ثومبي الجامعي دفعة حجز مسبق قدرها ١٬٥٠٠ درهم. وفي أبوظبي، تقدّم عيادة بشيرة باقة الولادة في مستشفى ميديور مع إقامة لمدة يومين للأم والمولود، وفحوص المولود وتطعيماته الأولى.",
+          "en": "In Ajman, Thumbay University Hospital asks for an AED 1,500 advance booking deposit. In Abu Dhabi, Bashira Clinic sells the delivery package at Medeor Hospital, with a 2-day stay for mother and baby, newborn checks and early vaccination."
         }
       ],
       "table": {
@@ -190,33 +195,33 @@
             "en": "C-section package (AED)"
           },
           {
-            "ar": "أبرز ما تشمله وتاريخ التحقق",
-            "en": "Key inclusions and check date"
+            "ar": "أبرز ما تشمله",
+            "en": "Key inclusions"
           }
         ],
         "rows": [
           [
             {
-              "ar": "مستشفى ثومبي الجامعي (عجمان)",
-              "en": "Thumbay University Hospital (Ajman)"
+              "ar": "[مستشفى ثومبي الجامعي](https://thumbayuniversityhospital.com/product/advanced-booking-for-delivery-package/) (عجمان)",
+              "en": "[Thumbay University Hospital](https://thumbayuniversityhospital.com/product/advanced-booking-for-delivery-package/) (Ajman)"
             },
             {
-              "ar": "٦٬٩٩٩ إلى ٧٬٤٩٩ درهماً",
-              "en": "AED 6,999 to 7,499"
+              "ar": "٧٬٤٩٩ درهماً",
+              "en": "AED 7,499"
             },
             {
-              "ar": "١٠٬٥٠٠ إلى ١٠٬٩٩٩ درهماً",
-              "en": "AED 10,500 to 10,999"
+              "ar": "١٠٬٩٩٩ درهماً",
+              "en": "AED 10,999"
             },
             {
-              "ar": "دفعة حجز مسبق ١٬٥٠٠ درهم، ورعاية المولود غير مفصّلة (قراءة ٣ أكتوبر ومحدّث ١٤ ديسمبر ٢٠٢٦)",
-              "en": "AED 1,500 advance deposit; baby care not itemized (read 3 Oct, upd. 14 Dec 2026)"
+              "ar": "دفعة حجز مسبق ١٬٥٠٠ درهم، ورعاية المولود غير مفصّلة",
+              "en": "AED 1,500 advance deposit; baby care not itemized"
             }
           ],
           [
             {
-              "ar": "مستشفى ميدكير الشارقة (الشارقة)",
-              "en": "Medcare Hospital Sharjah (Sharjah)"
+              "ar": "[مستشفى ميدكير الشارقة](https://www.medcare.ae/en/health-check-packages/sharjah/maternity-delivery-package.html) (الشارقة)",
+              "en": "[Medcare Hospital Sharjah](https://www.medcare.ae/en/health-check-packages/sharjah/maternity-delivery-package.html) (Sharjah)"
             },
             {
               "ar": "٦٬٩٩٩ درهماً",
@@ -227,14 +232,14 @@
               "en": "AED 14,500"
             },
             {
-              "ar": "غرفة خاصة (يوم للطبيعي / يومان للقيصري)، ومستهلكات حتى ١٬٠٠٠ أو ٢٬٥٠٠ درهم، وتطعيمات BCG وHep B وطبيب أطفال (صفحة حية غير مؤرّخة)",
-              "en": "Private room (1 day normal / 2 days C-section), labs/consumables up to AED 1,000 or 2,500, BCG/Hep B & pediatrician check (undated live page)"
+              "ar": "غرفة خاصة (يوم للطبيعي / يومان للقيصري)، ومستهلكات حتى ١٬٠٠٠ أو ٢٬٥٠٠ درهم، وتطعيمات المولود الأولى وفحص طبيب الأطفال",
+              "en": "Private room (1 day normal / 2 days C-section), labs/consumables up to AED 1,000 or 2,500, first newborn vaccines & pediatrician check"
             }
           ],
           [
             {
-              "ar": "مستشفى ميديور عبر عيادة بشيرة (أبوظبي)",
-              "en": "Medeor Hospital via Bashira Clinic (Abu Dhabi)"
+              "ar": "مستشفى ميديور عبر [عيادة بشيرة](https://bashiraclinic.ae/pregnancy-cost-abu-dhabi/) (أبوظبي)",
+              "en": "Medeor Hospital via [Bashira Clinic](https://bashiraclinic.ae/pregnancy-cost-abu-dhabi/) (Abu Dhabi)"
             },
             {
               "ar": "٨٬٥٠٠ درهم",
@@ -245,8 +250,8 @@
               "en": "AED 12,500"
             },
             {
-              "ar": "إقامة يومين لكل من الطبيعي والقيصري (دليل ٢٠٢٦)",
-              "en": "2-day stay for both normal and C-section (2026 guide)"
+              "ar": "إقامة يومين لكل من الطبيعي والقيصري",
+              "en": "2-day stay for both normal and C-section"
             }
           ]
         ]
@@ -254,8 +259,7 @@
       "cites": [
         "src4",
         "src6",
-        "src9",
-        "src11"
+        "src9"
       ]
     },
     {
@@ -265,16 +269,16 @@
       },
       "body": [
         {
-          "ar": "تتراوح تكلفة الولادة القيصرية في الامارات ضمن المستشفيات الخاصة المتوسطة والممتازة في دبي والعين بين ١٨٬٥٠٠ و٣٢٬٩٠٠ درهم إماراتي، بينما تبدأ أسعار الولادة الطبيعية في المستشفيات نفسها من ١١٬٠٠٠ درهم وتصل إلى ٢٣٬٠٠٠ درهم إماراتي. وتستثني كثير من الباقات خدمات إضافية عالية التكلفة مثل العناية المركزة لحديثي الولادة (NICU) أو إبرة الظهر أو الولادة بتوأم.",
+          "ar": "تتراوح تكلفة الولادة القيصرية في الإمارات ضمن المستشفيات الخاصة المتوسطة والممتازة في دبي والعين بين ١٨٬٥٠٠ و٣٢٬٩٠٠ درهم إماراتي، بينما تبدأ أسعار الولادة الطبيعية في المستشفيات نفسها من ١١٬٠٠٠ درهم وتصل إلى ٢٣٬٠٠٠ درهم إماراتي. ولا تشمل كثير من الباقات خدمات إضافية عالية التكلفة مثل العناية المركزة لحديثي الولادة (NICU) أو إبرة الظهر أو الولادة بتوأم.",
           "en": "C-section delivery packages across mid-tier and premium private hospitals in Dubai and Al Ain run from AED 18,500 to AED 32,900, while natural delivery packages at those same facilities range from AED 11,000 to AED 23,000. Many packages exclude high-cost extras such as neonatal intensive care (NICU), epidurals, or twin surcharges."
         },
         {
-          "ar": "في فئة مستشفيات دبي المتوسطة، تشير قراءة أكتوبر ٢٠٢٦ عبر UAEInform ومستشفيات ميدكير وYallaCalculators إلى مستشفى دبي لندن بسعر ١٢٬٠٠٠ درهم للطبيعي (ليلتان دون ضريبة القيمة المضافة) و١٨٬٥٠٠ درهم للقيصري (٣ ليالٍ دون الضريبة) شاملة طبيب الأطفال والحضانة مع احتساب العناية المركزة لحديثي الولادة يومياً بشكل منفصل. وتبلغ باقة بلوسوم الأساسية في ميدكير للنساء والأطفال بدبي ١٣٬٠٠٠ درهم للطبيعي و١٩٬٥٠٠ درهم للقيصري، بينما تُظهر باقة مستشفى فقيه الجامعي ١١٬٠٠٠ درهم للطبيعي (يومان) و٢٣٬٠٠٠ درهم للقيصري (٣ أيام)، مع تفاوت في عروضه المنفردة (١٠٬٠٠٠ و٢٠٬٠٠٠ درهم، وإضافة ٤٬٠٠٠ درهم للتوأم دون إبرة الظهر أو العناية المركزة).",
-          "en": "Among mid-tier Dubai hospitals, October 2026 readings via UAEInform, Medcare Hospitals, and YallaCalculators list Dubai London Hospital at AED 12,000 normal (2 nights, excl. VAT) and AED 18,500 C-section (3 nights, excl. VAT) with pediatrician and nursery included and daily NICU charged extra. Medcare Women and Children Dubai's Blossom Basic package is AED 13,000 normal and AED 19,500 C-section, while Fakeeh University Hospital lists AED 11,000 normal (2 days) and AED 23,000 C-section (3 days), with standalone pages quoting promotional rates of AED 10,000 / AED 20,000, twins +AED 4,000, excluding epidural and NICU."
+          "ar": "وقد تُحسب رعاية المولود في باقة منفصلة. يضيف مستشفى الإمارات جميرا ٢٬٠٠٠ درهم لباقة المولود بعد الولادة الطبيعية و٢٬٥٠٠ درهم بعد القيصرية، ويضيف مستشفى برجيل الملكي بالعين ٤٬٩٩٩ درهماً.",
+          "en": "Baby care may be a separate package. Emirates Hospital Jumeirah adds AED 2,000 for the newborn package after a normal delivery and AED 2,500 after a C-section, and Burjeel Royal Hospital in Al Ain adds AED 4,999."
         },
         {
-          "ar": "في العين ودبي ضمن الفئة المتقدّمة والممتازة، يسجّل مستشفى برجيل الملكي بالعين (قراءة أكتوبر ومحدّث ديسمبر ٢٠٢٦) ١٧٬٠٠٠ درهم للطبيعي شاملة إبرة الظهر و٢٤٬٠٠٠ درهم للقيصري، مع باقة منفصلة للمولود بقيمة ٤٬٩٩٩ درهماً وترقية VIP بقيمة ٥٬٠٠٠ درهم. وفي دبي، يذكر مستشفى إتش إم إس مردف وموقع YallaCalculators (قراءة أكتوبر ٢٠٢٦) قيصرية مردف بقيمة ٢٧٬٠٠٠ درهم (ومتوسط العناية المركزة لحديثي الولادة ٦٬٠٠٠ درهم يومياً، وفحص المولود ٧٠٠ درهم، وإضافة ٥٬٥٠٠ درهم للتوأم)، ومستشفى الإمارات جميرا بقيمة ٢٣٬٠٠٠ درهم للطبيعي و٣٠٬٠٠٠ درهم للقيصري، ومستشفى كينغز كوليدج بقيمة ١٧٬٩٩٠ درهماً للطبيعي (يومان) و٣٢٬٩٠٠ درهم للقيصري (٤ أيام دون إبرة الظهر).",
-          "en": "In the upper and premium tier across Al Ain and Dubai, Burjeel Royal Hospital Al Ain (read October, updated December 2026) lists AED 17,000 normal (epidural included) and AED 24,000 C-section, plus a separate AED 4,999 Baby Package and AED 5,000 VIP top-up. In Dubai, HMS Mirdif Hospital and YallaCalculators (read October 2026) list HMS Mirdif C-section at AED 27,000 (NICU avg AED 6,000/day, newborn screening AED 700, twins +AED 5,500), Emirates Hospital Jumeirah at AED 23,000 normal and AED 30,000 C-section, and King's College Hospital at AED 17,990 normal (2 days) and AED 32,900 C-section (4 days, excl. epidural)."
+          "ar": "ويذكر مستشفى إتش إم إس مردف أن متوسط تكلفة اليوم الواحد في العناية المركزة لحديثي الولادة ٦٬٠٠٠ درهم، وأن القيصرية الثالثة وما بعدها تزيد ١٠٬٠٠٠ درهم على سعر الباقة. وللمقارنة الطبية بين الطريقتين، يمكنكم قراءة [الفرق بين الولادة القيصرية والطبيعية](/articles/csection/c-section-vs-vaginal-birth).",
+          "en": "HMS Mirdif Hospital states that NICU averages AED 6,000 per day, and that a third or later C-section adds AED 10,000 to the package price. For the medical side, read [C-section or vaginal birth: the differences](/articles/csection/c-section-vs-vaginal-birth)."
         }
       ],
       "table": {
@@ -292,15 +296,15 @@
             "en": "C-section (AED)"
           },
           {
-            "ar": "ملاحظات التكاليف الإضافية وتاريخ التحقق",
-            "en": "Extras notes and check date"
+            "ar": "ملاحظات التكاليف الإضافية",
+            "en": "Extras notes"
           }
         ],
         "rows": [
           [
             {
-              "ar": "مستشفى دبي لندن (دبي - متوسط)",
-              "en": "Dubai London Hospital (Dubai - mid)"
+              "ar": "[مستشفى دبي لندن](https://dubailondonhospital.com/packages/maternity-packages/) (دبي، متوسط)",
+              "en": "[Dubai London Hospital](https://dubailondonhospital.com/packages/maternity-packages/) (Dubai, mid)"
             },
             {
               "ar": "١٢٬٠٠٠ درهم (ليلتان)",
@@ -311,14 +315,14 @@
               "en": "AED 18,500 (3 nights)"
             },
             {
-              "ar": "الأسعار دون ضريبة القيمة المضافة؛ طبيب الأطفال والحضانة مشمولان؛ العناية المركزة إضافية (ديسمبر ٢٠٢٦)",
-              "en": "Excl. VAT; pediatrician & nursery included; daily NICU extra (Dec 2026)"
+              "ar": "الأسعار دون ضريبة القيمة المضافة؛ إبرة الظهر +٢٬٠٠٠ درهم؛ طبيب الأطفال والحضانة مشمولان؛ العناية المركزة إضافية",
+              "en": "Excl. VAT; epidural +AED 2,000; pediatrician & nursery included; daily NICU extra"
             }
           ],
           [
             {
-              "ar": "ميدكير للنساء والأطفال - بلوسوم الأساسي (دبي - متوسط)",
-              "en": "Medcare Women & Children Blossom Basic (Dubai - mid)"
+              "ar": "[ميدكير للنساء والأطفال، باقة بلوسوم الأساسية](https://www.medcare.ae/en/health-check-packages/maternity-delivery-package-normal.html) (دبي، متوسط)",
+              "en": "[Medcare Women & Children, Blossom Basic](https://www.medcare.ae/en/health-check-packages/maternity-delivery-package-normal.html) (Dubai, mid)"
             },
             {
               "ar": "١٣٬٠٠٠ درهم",
@@ -329,14 +333,14 @@
               "en": "AED 19,500"
             },
             {
-              "ar": "باقة متابعة الحمل من الأسبوع ١٢ بقيمة ٥٬٣٩٩ درهماً (قراءة ١٤ أكتوبر ٢٠٢٦)",
-              "en": "Antenatal from 12 weeks AED 5,399 (read 14 Oct 2026)"
+              "ar": "باقة متابعة الحمل من الأسبوع ١٢ بقيمة ٥٬٣٩٩ درهماً",
+              "en": "Antenatal from 12 weeks AED 5,399"
             }
           ],
           [
             {
-              "ar": "مستشفى فقيه الجامعي (دبي - متوسط)",
-              "en": "Fakeeh University Hospital (Dubai - mid)"
+              "ar": "[مستشفى فقيه الجامعي](https://www.fuh.care/health-packages/maternity-packages) (دبي، متوسط)",
+              "en": "[Fakeeh University Hospital](https://www.fuh.care/health-packages/maternity-packages) (Dubai, mid)"
             },
             {
               "ar": "١١٬٠٠٠ درهم (يومان)",
@@ -347,14 +351,14 @@
               "en": "AED 23,000 (3 days)"
             },
             {
-              "ar": "عروض منفردة ١٠٬٠٠٠ / ٢٠٬٠٠٠ درهم؛ التوأم +٤٬٠٠٠ درهم؛ دون إبرة الظهر وNICU (قراءة ١٤ أكتوبر ٢٠٢٦)",
-              "en": "Standalone pages AED 10,000 / 20,000; twins +AED 4,000; excl. epidural & NICU (read 14 Oct 2026)"
+              "ar": "التوأم +٤٬٠٠٠ درهم؛ باقة الطبيعي دون إبرة الظهر",
+              "en": "Twins +AED 4,000; normal package excl. epidural"
             }
           ],
           [
             {
-              "ar": "مستشفى برجيل الملكي (العين - متقدّم)",
-              "en": "Burjeel Royal Hospital (Al Ain - upper)"
+              "ar": "[مستشفى برجيل الملكي](https://burjeel.com/bdscalain/package-type/maternity-packages/) (العين، متقدّم)",
+              "en": "[Burjeel Royal Hospital](https://burjeel.com/bdscalain/package-type/maternity-packages/) (Al Ain, upper)"
             },
             {
               "ar": "١٧٬٠٠٠ درهم (شاملة إبرة الظهر)",
@@ -365,62 +369,62 @@
               "en": "AED 24,000"
             },
             {
-              "ar": "باقة المولود المنفصلة ٤٬٩٩٩ درهماً؛ ترقية VIP بقيمة ٥٬٠٠٠ درهم (قراءة ٣ أكتوبر ومحدّث ١٤ ديسمبر ٢٠٢٦)",
-              "en": "Separate Baby Package AED 4,999; VIP top-up AED 5,000 (read 3 Oct, upd. 14 Dec 2026)"
+              "ar": "باقة المولود المنفصلة ٤٬٩٩٩ درهماً (قراءة أكتوبر ٢٠٢٦)",
+              "en": "Separate Baby Package AED 4,999 (read October 2026)"
             }
           ],
           [
             {
-              "ar": "مستشفى إتش إم إس مردف (دبي - ممتاز)",
-              "en": "HMS Mirdif Hospital (Dubai - premium)"
+              "ar": "[مستشفى إتش إم إس مردف](https://www.hmsmirdifhospital.ae/ar/package/c-section-delivery-packages-in-dubai) (دبي، ممتاز)",
+              "en": "[HMS Mirdif Hospital](https://www.hmsmirdifhospital.ae/ar/package/c-section-delivery-packages-in-dubai) (Dubai, premium)"
             },
             {
               "ar": "غير مدرجة في المصدر",
               "en": "Not listed in source"
             },
             {
-              "ar": "٢٧٬٠٠٠ درهم",
-              "en": "AED 27,000"
+              "ar": "٢٧٬٠٠٠ درهم (٣ أيام)",
+              "en": "AED 27,000 (3 days)"
             },
             {
-              "ar": "متوسط NICU ٦٬٠٠٠ درهم/يوم؛ فحص المولود ٧٠٠ درهم؛ التوأم +٥٬٥٠٠ درهم (قراءة ١٤ أكتوبر ٢٠٢٦)",
-              "en": "NICU avg AED 6,000/day; newborn screening AED 700; twins +AED 5,500 (read 14 Oct 2026)"
+              "ar": "متوسط العناية المركزة ٦٬٠٠٠ درهم يومياً؛ فحص المولود ٧٠٠ درهم؛ التوأم +٥٬٥٠٠ درهم",
+              "en": "NICU avg AED 6,000/day; newborn screening AED 700; twins +AED 5,500"
             }
           ],
           [
             {
-              "ar": "مستشفى الإمارات جميرا (دبي - ممتاز)",
-              "en": "Emirates Hospital Jumeirah (Dubai - premium)"
+              "ar": "مستشفى الإمارات جميرا (دبي، ممتاز)",
+              "en": "Emirates Hospital Jumeirah (Dubai, premium)"
             },
             {
-              "ar": "٢٣٬٠٠٠ درهم",
-              "en": "AED 23,000"
+              "ar": "[٢٣٬٠٠٠ درهم](https://emirateshospitals.ae/cost-packages/normal-delivery-package-emirates-hospital-jumeirah/) (يومان)",
+              "en": "[AED 23,000](https://emirateshospitals.ae/cost-packages/normal-delivery-package-emirates-hospital-jumeirah/) (2 days)"
             },
             {
-              "ar": "٣٠٬٠٠٠ درهم",
-              "en": "AED 30,000"
+              "ar": "[٣٠٬٠٠٠ درهم](https://emirateshospitals.ae/cost-packages/caesarean-delivery-package-emirates-hospital-jumeirah/) (٣ أيام)",
+              "en": "[AED 30,000](https://emirateshospitals.ae/cost-packages/caesarean-delivery-package-emirates-hospital-jumeirah/) (3 days)"
             },
             {
-              "ar": "تأكّدي من العروض الموسمية مباشرة مع المستشفى (قراءة ١٤ أكتوبر ٢٠٢٦)",
-              "en": "Confirm current promotional rates directly with hospital (read 14 Oct 2026)"
+              "ar": "باقة المولود منفصلة: ٢٬٠٠٠ درهم للطبيعي و٢٬٥٠٠ درهم للقيصري",
+              "en": "Separate newborn package: AED 2,000 (normal) or AED 2,500 (C-section)"
             }
           ],
           [
             {
-              "ar": "مستشفى كينغز كوليدج (دبي - ممتاز)",
-              "en": "King's College Hospital (Dubai - premium)"
+              "ar": "[مستشفى كينغز كوليدج](https://kingscollegehospitaldubai.com/service/obstetrics-dubai/maternity-delivery-packages/) (دبي، ممتاز)",
+              "en": "[King's College Hospital](https://kingscollegehospitaldubai.com/service/obstetrics-dubai/maternity-delivery-packages/) (Dubai, premium)"
             },
             {
               "ar": "١٧٬٩٩٠ درهماً (يومان)",
               "en": "AED 17,990 (2 days)"
             },
             {
-              "ar": "٣٢٬٩٠٠ درهم (٤ أيام)",
-              "en": "AED 32,900 (4 days)"
+              "ar": "٣٢٬٩٠٠ درهم (٣ إلى ٤ أيام)",
+              "en": "AED 32,900 (3 to 4 days)"
             },
             {
-              "ar": "القيصري دون إبرة الظهر؛ باقة المتابعة من الأسبوع ١٢ بقيمة ٦٬٥٠٠ درهم (قراءة ١٤ أكتوبر ٢٠٢٦)",
-              "en": "C-section excl. epidural; antenatal from 12 wks AED 6,500 (read 14 Oct 2026)"
+              "ar": "دون إبرة الظهر والعناية المركزة؛ باقة المتابعة من الأسبوع ١٢ بقيمة ٦٬٥٠٠ درهم",
+              "en": "Excl. epidural and NICU; antenatal from 12 wks AED 6,500"
             }
           ]
         ]
@@ -430,82 +434,103 @@
         "src7",
         "src8",
         "src11",
-        "src12"
+        "src13",
+        "src14",
+        "src15",
+        "src16"
       ]
     },
     {
       "heading": {
-        "ar": "تأمين الولادة في الإمارات وتعديلات دبي والإمارات الشمالية ٢٠٢٥",
-        "en": "Maternity insurance in the UAE: 2025 Dubai EBP and Northern Emirates shifts"
+        "ar": "تأمين الولادة في الإمارات: التغطية في دبي وأبوظبي والإمارات الشمالية",
+        "en": "Maternity insurance in the UAE: cover in Dubai, Abu Dhabi and the Northern Emirates"
       },
       "body": [
         {
-          "ar": "شهد تأمين الولادة في الإمارات تعديلين أساسيين اعتباراً من ١ يناير ٢٠٢٥: رفعت هيئة الصحة بدبي سقف الولادة الطبيعية في الباقة الأساسية (EBP) من ٧٬٠٠٠ إلى ١٠٬٠٠٠ درهم إماراتي، وطبّقت الدولة التأمين الصحي الإلزامي الاتحادي في الشارقة والإمارات الشمالية عبر باقة أساسية بقيمة ٣٢٠ درهماً سنوياً لا تشمل تغطية الولادة. وتُعرّف الباقة الأساسية بدبي (Essential Benefits Plan) بأنها وثيقة التأمين الصحي الإلزامية المخصّصة لأصحاب الرواتب الأقل من ٤٬٠٠٠ درهم إماراتي شهرياً في دبي.",
-          "en": "Two major regulatory changes took effect on 1 January 2025 for UAE maternity insurance: the Dubai Health Authority (DHA) raised the Essential Benefits Plan (EBP) normal delivery limit from AED 7,000 to AED 10,000, and the UAE introduced mandatory federal health insurance across Sharjah and the Northern Emirates via an AED 320/year basic package that excludes maternity. The Dubai Essential Benefits Plan (EBP) is the mandatory baseline policy for Dubai residents earning below AED 4,000 per month."
+          "ar": "يختلف تأمين الولادة في الإمارات حسب الإمارة التي أصدرت الإقامة: يغطي التأمين الأساسي الولادة في دبي وأبوظبي، ولا يغطيها في الشارقة والإمارات الشمالية. وتُعرّف الباقة الأساسية بدبي (Essential Benefits Plan) بأنها الحد الأدنى لأي وثيقة تأمين صحي تصدر في دبي.",
+          "en": "Maternity insurance in the UAE depends on the emirate that issued the residence visa: the basic plan covers birth in Dubai and Abu Dhabi, and does not cover it in Sharjah and the Northern Emirates. The Dubai Essential Benefits Plan (EBP) is the minimum standard for any health insurance policy issued in Dubai."
         },
         {
-          "ar": "وفقاً لتعميم هيئة الصحة بدبي رقم GC 03/2024 (المنشور في ٢٣ يوليو ٢٠٢٤ والساري من ١ يناير ٢٠٢٥)، يغطي تأمين EBP الولادة الطبيعية والولادة القيصرية الضرورية طبياً والمضاعفات بسقف ١٠٬٠٠٠ درهم إماراتي مع نسبة تحمّل ١٠٪، بينما ترتفع تغطية المضاعفات المهدّدة للحياة حتى الحد السنوي الإجمالي البالغ ١٥٠٬٠٠٠ درهم إماراتي. وتشمل الباقة ٨ زيارات لمتابعة الحمل في الرعاية الصحية الأولية و٣ فحوصات سونار بنسبة تحمّل ١٠٪، كما تغطي المولود الجديد لمدة ٣٠ يوماً على وثيقة الأم على أن ينتقل إلى وثيقته الخاصة بدءاً من اليوم ٣٠.",
-          "en": "According to Dubai Health Authority Circular GC 03/2024 (published 23 July 2024, effective 1 January 2025), the EBP covers normal delivery and medically necessary C-sections and complications up to AED 10,000 (with 10% coinsurance), and covers life-threatening complications up to the AED 150,000 annual aggregate limit. It includes 8 primary healthcare antenatal visits and 3 ultrasound scans (10% coinsurance), covers the newborn for 30 days on the mother's policy (requiring their own plan from day 30), carries an EBP Index Rate of AED 550 to AED 750/year plus VAT, and applies a 6-month pre-existing wait on a first UAE scheme only."
+          "ar": "وفقاً لـ[تعميم هيئة الصحة بدبي](https://assets.april.fr/april-international/Resources/pdf-resources-dha-essential-benefits-plan.pdf) الساري من ١ يناير ٢٠٢٥، يغطي التأمين الأساسي الولادة الطبيعية والولادة القيصرية الضرورية طبياً والمضاعفات بسقف ١٠٬٠٠٠ درهم إماراتي مع نسبة تحمّل ١٠٪. وترتفع تغطية المضاعفات المهدّدة للحياة حتى الحد السنوي الإجمالي البالغ ١٥٠٬٠٠٠ درهم إماراتي. مثال: في باقة طبيعية بسعر ١٢٬٠٠٠ درهم يدفع التأمين ٩٬٠٠٠ درهم وتدفعون ٣٬٠٠٠ درهم.",
+          "en": "According to the [Dubai Health Authority circular](https://assets.april.fr/april-international/Resources/pdf-resources-dha-essential-benefits-plan.pdf) in force since 1 January 2025, the EBP covers normal delivery and medically necessary C-sections and complications up to AED 10,000 (with 10% coinsurance). It covers life-threatening complications up to the AED 150,000 annual aggregate limit. For example, on an AED 12,000 normal package the insurer pays AED 9,000 and you pay AED 3,000."
         },
         {
-          "ar": "في الشارقة وعجمان وأم القيوين ورأس الخيمة والفجيرة، توضّح بوابة حكومة الإمارات (u.ae) وموقع MedicalInsurance.ae في نوفمبر ٢٠٢٦ أن الباقة الاتحادية الإلزامية الجديدة (٣٢٠ درهماً سنوياً، بوثيقة مدتها سنتان، للأعمار من ١ إلى ٦٤ عاماً وتشمل المعالين) تستثني الحمل والولادة، ما يعني أنكِ تحتاجين إلى ترقية التأمين أو إعداد ميزانية نقدية للولادة. ويقارن الجدول التالي بين القواعد القديمة والجديدة لعام ٢٠٢٥.",
-          "en": "In Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, and Fujairah, the UAE Government Portal (u.ae) and MedicalInsurance.ae (November 2026) confirm that the new AED 320/year federal basic plan (2-year policy, ages 1 to 64, dependents eligible) excludes maternity and childbirth, meaning you need an upgraded policy or a cash budget. The table below shows the old rules versus the new 1 January 2025 rules."
+          "ar": "في الشارقة وعجمان وأم القيوين ورأس الخيمة والفجيرة، الباقة الاتحادية الأساسية إلزامية للعاملين في القطاع الخاص منذ ١ يناير ٢٠٢٥ (٣٢٠ درهماً سنوياً قبل الضريبة، بوثيقة مدتها سنتان). لكنها تستثني الحمل والولادة، ما يعني أنكم تحتاجون إلى تأمين أوسع أو إعداد ميزانية نقدية للولادة. ويقارن الجدول التالي بين الباقات الأساسية الثلاث.",
+          "en": "In Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, and Fujairah, the federal basic plan has been mandatory for private-sector employees since 1 January 2025 (AED 320/year before VAT, 2-year policy). It excludes maternity and childbirth, meaning you need a broader policy or a cash budget. The table below compares the three basic plans."
         }
       ],
       "table": {
         "head": [
           {
-            "ar": "البند التأميني والإمارة",
-            "en": "Insurance rule and emirate"
+            "ar": "المنفعة",
+            "en": "Benefit"
           },
           {
-            "ar": "القاعدة القديمة (قبل ٢٠٢٥)",
-            "en": "Old rule (pre-2025)"
+            "ar": "دبي",
+            "en": "Dubai"
           },
           {
-            "ar": "القاعدة الجديدة (من ١ يناير ٢٠٢٥)",
-            "en": "New rule (effective 1 Jan 2025)"
+            "ar": "أبوظبي",
+            "en": "Abu Dhabi"
           },
           {
-            "ar": "تاريخ التحديث أو التحقق",
-            "en": "Date updated or checked"
+            "ar": "الشارقة والإمارات الشمالية",
+            "en": "Sharjah and the Northern Emirates"
           }
         ],
         "rows": [
           [
             {
-              "ar": "سقف الولادة الطبيعية في الباقة الأساسية بدبي (EBP)",
-              "en": "Dubai EBP normal delivery cap"
+              "ar": "الولادة",
+              "en": "Delivery"
             },
             {
-              "ar": "٧٬٠٠٠ درهم إماراتي",
-              "en": "AED 7,000"
+              "ar": "حتى ١٠٬٠٠٠ درهم إماراتي، وتدفعون ١٠٪",
+              "en": "Up to AED 10,000, you pay 10%"
             },
             {
-              "ar": "١٠٬٠٠٠ درهم إماراتي (والقيصرية الضرورية والمضاعفات ١٠٬٠٠٠ درهم بتحمّل ١٠٪، والمضاعفات المهدّدة للحياة حتى ١٥٠٬٠٠٠ درهم)",
-              "en": "AED 10,000 (medically necessary C-section & complications AED 10,000 with 10% coinsurance; life-threatening up to AED 150,000)"
+              "ar": "مشمولة، وتدفعون ٥٠٠ درهم",
+              "en": "Covered, you pay AED 500"
             },
             {
-              "ar": "نُشر ٢٣ يوليو ٢٠٢٤؛ سارٍ ١ يناير ٢٠٢٥",
-              "en": "Published 23 July 2024; eff. 1 Jan 2025"
+              "ar": "غير مشمولة",
+              "en": "Not covered"
             }
           ],
           [
             {
-              "ar": "التأمين الإلزامي في الشارقة وعجمان وأم القيوين ورأس الخيمة والفجيرة",
-              "en": "Mandatory insurance in Sharjah, Ajman, UAQ, RAK & Fujairah"
+              "ar": "متابعة الحمل",
+              "en": "Antenatal care"
             },
             {
-              "ar": "لم يكن هناك إلزام اتحادي للتأمين الصحي",
-              "en": "No federal insurance mandate"
+              "ar": "٨ زيارات و٣ فحوصات سونار، وتدفعون ١٠٪",
+              "en": "8 visits and 3 ultrasound scans, you pay 10%"
             },
             {
-              "ar": "تأمين اتحادي إلزامي عبر الباقة الأساسية بقيمة ٣٢٠ درهماً سنوياً (سنتان، أعمار ١ إلى ٦٤) لكنها تستثني الحمل والولادة",
-              "en": "Mandatory federal Basic package at AED 320/year (2-year policy, ages 1 to 64, dependents eligible), excluding maternity/childbirth"
+              "ar": "مشمولة، وتدفعون ٢٠ درهماً للزيارة",
+              "en": "Covered, you pay AED 20 per visit"
             },
             {
-              "ar": "نوفمبر ٢٠٢٦ (سارٍ ١ يناير ٢٠٢٥)",
-              "en": "November 2026 (eff. 1 Jan 2025)"
+              "ar": "غير مشمولة",
+              "en": "Not covered"
+            }
+          ],
+          [
+            {
+              "ar": "فترة الانتظار",
+              "en": "Waiting period"
+            },
+            {
+              "ar": "حتى ٩ أشهر في حالات محدّدة",
+              "en": "Up to 9 months in specific cases"
+            },
+            {
+              "ar": "٦ أشهر ما لم يسبقها تأمين متصل",
+              "en": "6 months unless you had unbroken cover before"
+            },
+            {
+              "ar": "لا تنطبق",
+              "en": "Does not apply"
             }
           ]
         ]
@@ -513,7 +538,9 @@
       "cites": [
         "src1",
         "src2",
-        "src10"
+        "src10",
+        "src12",
+        "src17"
       ]
     },
     {
@@ -523,71 +550,82 @@
       },
       "body": [
         {
-          "ar": "تتأثر تكلفة الولادة في الامارات للمقيمات المشمولات بالباقة الأساسية في أبوظبي (ضمان) بإضافة رسم إلزامي لتغطية الحمل والولادة قدره ٧٥٠ درهماً إماراتياً سنوياً دون ضريبة القيمة المضافة للنساء المتزوجات بين عمر ١٨ و٥٠ عاماً، مع مبلغ تحمّل عند الولادة قدره ٥٠٠ درهم إماراتي. أما إذا كنتِ تدفعين نقداً لمتابعة الحمل قبل الولادة، فتتراوح باقات المتابعة الموثّقة ابتداءً من الأسبوع ١٢ بين ٣٬١٩٩ و٦٬٥٠٠ درهم إماراتي.",
-          "en": "For residents on the Abu Dhabi Basic Plan (Daman), maternity coverage carries a mandatory AED 750/year surcharge (excluding VAT) for married women aged 18 to 50, plus an AED 500 delivery co-payment. If you are self-paying for prenatal visits before birth, verified UAE antenatal packages starting from week 12 cost between AED 3,199 and AED 6,500."
+          "ar": "في أبوظبي، تفرض الباقة الأساسية (ضمان) رسماً إلزامياً لتغطية الحمل والولادة قدره ٧٥٠ درهماً إماراتياً سنوياً دون ضريبة القيمة المضافة على النساء المتزوجات بين ١٨ و٥٠ عاماً، مع مبلغ تحمّل عند الولادة قدره ٥٠٠ درهم إماراتي. أما عند الدفع النقدي لمتابعة الحمل، فتتراوح باقات المتابعة بين ٣٬١٩٩ و٦٬٥٠٠ درهم إماراتي.",
+          "en": "On the Abu Dhabi Basic Plan (Daman), maternity coverage carries a mandatory AED 750/year surcharge (excluding VAT) for married women aged 18 to 50, plus an AED 500 delivery co-payment. If you are self-paying for prenatal visits, UAE antenatal packages cost between AED 3,199 and AED 6,500."
         },
         {
-          "ar": "وفقاً لشركة ضمان الوطنية للتأمين الصحي لعام ٢٠٢٦ وموقع MedicalInsurance.ae (تم التحقق في ١١ نوفمبر ٢٠٢٦)، يُضاف رسم الحمل والولادة البالغ ٧٥٠ درهماً سنوياً فوق الأقساط الأساسية لعام ٢٠٢٦ (مثل ٩٩٧٫٥ درهماً للعامل أو ٢٬١٠٠ درهم للزوجة بين ١٨ و٤٠ عاماً). ويُشترط للولادة بتحمّل ٥٠٠ درهم انقضاء فترة انتظار مدتها ٦ أشهر ما لم تكن لديكِ تغطية تأمينية سابقة غير منقطعة.",
-          "en": "According to Daman (National Health Insurance Co.) for 2026 and MedicalInsurance.ae (co-pay verified 11 November 2026), the AED 750/year maternity surcharge applies on top of 2026 base premiums (for example, AED 997.5 for a worker or AED 2,100 for a wife aged 18 to 40). The AED 500 delivery co-pay applies after a 6-month waiting period unless you hold prior unbroken coverage."
+          "ar": "يُضاف هذا الرسم فوق الأقساط الأساسية لعام ٢٠٢٦ (مثل ٩٩٧٫٥ درهماً للعامل أو ٢٬١٠٠ درهم للزوجة بين ١٨ و٤٠ عاماً). ويُشترط لتغطية الولادة انقضاء فترة انتظار مدتها ٦ أشهر، ما لم تسبقها تغطية تأمينية غير منقطعة لمدة ٦ أشهر على الأقل.",
+          "en": "The surcharge applies on top of 2026 base premiums (for example, AED 997.5 for a worker or AED 2,100 for a wife aged 18 to 40). Delivery is covered after a 6-month waiting period, unless you had at least 6 months of unbroken cover before."
         },
         {
-          "ar": "قبل اختيار باقة متابعة حمل أو حجز باقة ولادة نقدية في أي إمارة، راجعي النقاط العملية التالية لمقارنة العروض بدقة.",
-          "en": "Before booking a self-pay antenatal or delivery package in any emirate, use the checklist below to compare options accurately."
+          "ar": "قبل اختيار باقة متابعة حمل أو حجز باقة ولادة نقدية في أي إمارة، راجعوا النقاط العملية التالية.",
+          "en": "Before booking a self-pay antenatal or delivery package in any emirate, use the checklist below to compare options."
         }
       ],
       "bullets": [
         {
-          "ar": "باقة متابعة الحمل في مستشفى ميديور عبر عيادة بشيرة (أبوظبي ٢٠٢٦): تبدأ من ٣٬١٩٩ درهماً إماراتياً (٨ زيارات و٣ أشعات سونار) وتصل إلى ٣٬٧٩٩ درهماً إماراتياً (١٠ زيارات و٥ أشعات سونار).",
-          "en": "Medeor Hospital antenatal packages via Bashira Clinic (Abu Dhabi, 2026): AED 3,199 (8 visits, 3 scans) to AED 3,799 (10 visits, 5 scans)."
+          "ar": "باقة متابعة الحمل في عيادة بشيرة (أبوظبي ٢٠٢٦): تبدأ من ٣٬١٩٩ درهماً إماراتياً (٨ زيارات و٣ فحوصات سونار) وتصل إلى ٣٬٧٩٩ درهماً إماراتياً (١٠ زيارات و٥ فحوصات سونار).",
+          "en": "Bashira Clinic antenatal packages (Abu Dhabi, 2026): AED 3,199 (8 visits, 3 scans) to AED 3,799 (10 visits, 5 scans)."
         },
         {
-          "ar": "باقات متابعة الحمل من الأسبوع ١٢ في دبي (قراءة أكتوبر ٢٠٢٦): ٥٬٣٩٩ درهماً في ميدكير للنساء والأطفال، و٥٬٥٥٥ درهماً في مستشفى فقيه الجامعي، و٦٬٥٠٠ درهم في مستشفى كينغز كوليدج.",
-          "en": "Dubai antenatal packages from week 12 (read October 2026): AED 5,399 at Medcare Women and Children, AED 5,555 at Fakeeh University Hospital, and AED 6,500 at King's College Hospital."
+          "ar": "باقات متابعة الحمل من الأسبوع ١٢ في دبي: ٥٬٣٩٩ درهماً في ميدكير للنساء والأطفال، و[٥٬٥٥٥ درهماً في مستشفى فقيه الجامعي](https://www.fuh.care/health-packages/antenatal-packages)، و[٦٬٥٠٠ درهم في مستشفى كينغز كوليدج](https://kingscollegehospitaldubai.com/service/obstetrics-dubai/antenatal-packages/).",
+          "en": "Dubai antenatal packages from week 12: AED 5,399 at Medcare Women and Children, [AED 5,555 at Fakeeh University Hospital](https://www.fuh.care/health-packages/antenatal-packages), and [AED 6,500 at King's College Hospital](https://kingscollegehospitaldubai.com/service/obstetrics-dubai/antenatal-packages/)."
         },
         {
-          "ar": "تأكّدي من السعر الترويجي الساري مباشرة مع المستشفى قبل الدفع، لأن المستشفيات الخاصة في الإمارات تحدّث عروضها دورياً، كما لاحظنا بين عروض فقيه المنفردة والصفحة المجمّعة ونطاق ثومبي.",
-          "en": "Confirm active promotional rates directly with the hospital before booking, as private UAE hospitals rotate seasonal offers (as seen with Fakeeh and Thumbay)."
+          "ar": "تأكّدوا من السعر الساري مباشرة مع المستشفى قبل الدفع، لأن المستشفيات الخاصة في الإمارات تحدّث أسعارها دورياً: كانت باقة الطبيعي في ثومبي ٦٬٩٩٩ درهماً في أكتوبر ٢٠٢٦ وأصبحت ٧٬٤٩٩ درهماً في ديسمبر.",
+          "en": "Confirm the current rate directly with the hospital before booking, as private UAE hospitals change prices: Thumbay's normal package was AED 6,999 in October 2026 and AED 7,499 in December."
         },
         {
-          "ar": "اسألي المستشفى خطياً عن البنود المستثناة من الباقة، مثل ضريبة القيمة المضافة وإبرة الظهر ورسوم التوأم وفحص المولود والعناية المركزة لحديثي الولادة (NICU).",
+          "ar": "اسألوا المستشفى خطياً عن البنود المستثناة من الباقة، مثل ضريبة القيمة المضافة وإبرة الظهر ورسوم التوأم وفحص المولود والعناية المركزة لحديثي الولادة (NICU).",
           "en": "Ask the hospital in writing about exclusions such as VAT, epidurals, twin surcharges, newborn screening, and daily NICU fees."
+        },
+        {
+          "ar": "احسبوا مصاريف ما بعد الولادة أيضاً، وتساعدكم في ذلك [قائمة ميزانية المولود وما يحتاجه الطفل فعلاً](/father/baby-budget).",
+          "en": "Budget for the weeks after the birth too, with our [newborn budget list of what the baby actually needs](/father/baby-budget)."
         }
       ],
       "cites": [
         "src3",
         "src5",
+        "src6",
         "src9",
         "src10",
-        "src12"
+        "src11",
+        "src12",
+        "src15"
       ]
     },
     {
       "heading": {
-        "ar": "غرامات تأخير إقامة المولود والهوية الإماراتية بعد الولادة",
-        "en": "Post-birth newborn residence visa and Emirates ID deadlines and fines"
+        "ar": "مهلة إقامة المولود والهوية الإماراتية بعد الولادة وغرامات التأخير",
+        "en": "Newborn residence visa and Emirates ID after birth: deadlines and fines"
       },
       "body": [
         {
-          "ar": "تمنحكَ الأنظمة في دولة الإمارات مهلة ١٢٠ يوماً من تاريخ ولادة طفلكَ لإصدار إقامته، وتُفرض غرامة تأخير قدرها ١٠٠ درهم إماراتي عن كل يوم تأخير بعد انقضاء المهلة، كما تُفرض غرامة تأخير على الهوية الإماراتية قدرها ٢٠ درهماً يومياً بحد أقصى ١٬٠٠٠ درهم بعد مرور ٤ أشهر. وتدخل هذه المهلة ضمن ميزانيتكَ وتخطيطكَ الإداري لمرحلة ما بعد الولادة مباشرة.",
-          "en": "UAE rules give you 120 days from your baby's birth to issue their residence visa, with a late fine of AED 100 per day after that window, alongside an Emirates ID late fine of AED 20 per day (capped at AED 1,000) after 4 months. Planning these deadlines early protects your household budget from avoidable penalties."
+          "ar": "تمنحكم الأنظمة في دولة الإمارات مهلة ١٢٠ يوماً من تاريخ الولادة لإصدار إقامة المولود، وتُفرض غرامة تأخير قدرها ١٠٠ درهم إماراتي عن كل يوم تأخير بعد انقضاء المهلة، كما تُفرض غرامة تأخير على الهوية الإماراتية قدرها ٢٠ درهماً يومياً بحد أقصى ١٬٠٠٠ درهم بعد مرور ٤ أشهر.",
+          "en": "UAE rules give you 120 days from your baby's birth to issue their residence visa, with a late fine of AED 100 per day after that window, alongside an Emirates ID late fine of AED 20 per day (capped at AED 1,000) after 4 months."
         },
         {
-          "ar": "وفقاً لموقع UAEInform في ديسمبر ٢٠٢٦ نقلاً عن بوابة حكومة الإمارات (u.ae) والهيئة الاتحادية للهوية والجنسية والجمارك وأمن المنافذ (ICP)، يرتبط تفادي هذه الغرامات بالبدء المبكر في أوراق المولود وتأمينه الصحي الخاص بعد انتهاء تغطية الثلاثين يوماً الأولى على وثيقة الأم في دبي. التزم بالمهل التالية بعد الولادة.",
-          "en": "According to UAEInform in December 2026 citing the UAE Government Portal (u.ae) and the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), starting your baby's paperwork promptly and arranging their own health insurance after the initial 30-day cover under the mother's Dubai EBP policy prevents late fees. Track the key post-birth deadlines below."
+          "ar": "وتبدأ الأوراق كلها من تبليغ الولادة الذي يسلّمه المستشفى عند الخروج، وتحتاجون معه إلى عقد زواج مصدّق. وفيما يلي المهل بالترتيب، وفقاً لموقع UAEInform في ديسمبر ٢٠٢٦ نقلاً عن بوابة حكومة الإمارات (u.ae) والهيئة الاتحادية للهوية والجنسية والجمارك وأمن المنافذ (ICP).",
+          "en": "All the paperwork starts with the birth notification the hospital hands you at discharge, and you also need an attested marriage certificate. The deadlines below are in order, according to UAEInform in December 2026 citing the UAE Government Portal (u.ae) and the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)."
         }
       ],
       "bullets": [
         {
-          "ar": "التأمين الصحي للمولود في باقة دبي الأساسية (EBP): يُغطّى طفلكَ لمدة ٣٠ يوماً على وثيقة الأم، ويجب توفير خطته التأمينية الخاصة بدءاً من اليوم ٣٠ وفق تعميم هيئة الصحة بدبي GC 03/2024.",
-          "en": "Newborn health insurance under Dubai EBP: covered for 30 days on the mother's policy, requiring the baby's own plan from day 30 per DHA Circular GC 03/2024."
+          "ar": "شهادة ميلاد المولود: خلال ٣٠ يوماً من الولادة. وفي دبي تصدرها هيئة الصحة برسم ٧٠ درهماً في يوم عمل واحد.",
+          "en": "Birth certificate: within 30 days of birth. The Dubai Health Authority charges AED 70 and issues it in one working day."
         },
         {
-          "ar": "إقامة المولود في الإمارات: يجب إتمامها خلال ١٢٠ يوماً من الولادة لتجنّب غرامة التأخير البالغة ١٠٠ درهم إماراتي يومياً بحسب بوابة حكومة الإمارات (u.ae).",
-          "en": "UAE newborn residence visa: due within 120 days of birth, with a late fine of AED 100/day per u.ae."
+          "ar": "التأمين الصحي للمولود في دبي: يُغطّى طفلكم لمدة ٣٠ يوماً على وثيقة الأم، ويجب توفير خطته التأمينية الخاصة بدءاً من اليوم ٣٠ وفق تعميم هيئة الصحة بدبي.",
+          "en": "Newborn health insurance in Dubai: covered for 30 days on the mother's policy, requiring the baby's own plan from day 30 per the DHA circular."
         },
         {
-          "ar": "الهوية الإماراتية للمولود: تُطبّق غرامة تأخير قدرها ٢٠ درهماً إماراتياً يومياً بحد أقصى ١٬٠٠٠ درهم بعد مرور ٤ أشهر وفق الهيئة الاتحادية للهوية والجنسية (ICP).",
-          "en": "Emirates ID for the newborn: late fine of AED 20/day (capped at AED 1,000) after 4 months per ICP."
+          "ar": "إقامة المولود في الإمارات: يجب إتمامها خلال ١٢٠ يوماً من الولادة لتجنّب غرامة التأخير البالغة ١٠٠ درهم إماراتي يومياً، ولا يمكن سفر المولود خارج الدولة قبل إتمامها.",
+          "en": "UAE newborn residence visa: due within 120 days of birth, with a late fine of AED 100/day, and the baby cannot leave the country until it is done."
+        },
+        {
+          "ar": "الهوية الإماراتية للمولود: تُطبّق غرامة تأخير قدرها ٢٠ درهماً إماراتياً يومياً بحد أقصى ١٬٠٠٠ درهم بعد مرور ٤ أشهر.",
+          "en": "Emirates ID for the newborn: late fine of AED 20/day (capped at AED 1,000) after 4 months."
         }
       ],
       "cites": [
@@ -602,52 +640,49 @@
       },
       "body": [
         {
-          "ar": "أعدّ فريق نواة هذه الصفحة بتلخيص المصادر الحكومية الإماراتية واللوائح التنظيمية وصفحات باقات المستشفيات الموثّقة حتى ديسمبر ٢٠٢٦، ولا تُعدّ هذه الصفحة استشارة طبية أو مالية أو قانونية. اعتمدنا على تعميم هيئة الصحة بدبي (GC 03/2024)، وبوابة حكومة دولة الإمارات (u.ae)، وشركة ضمان للتأمين الصحي، وصفحات مستشفيات ميدكير وثومبي وبرجيل وإتش إم إس مردف، إلى جانب قراءات أكتوبر وديسمبر ٢٠٢٦ لدى عيادة بشيرة وMedicalInsurance.ae وUAEInform وYallaCalculators.",
-          "en": "The Nawah team compiled this page by summarizing UAE government portals, insurance circulars, and published hospital package sheets checked through December 2026; it is not medical, legal, or financial advice. We relied on DHA Circular GC 03/2024, u.ae, Daman, Medcare, Thumbay, Burjeel, and HMS Mirdif Hospital pages, alongside October and December 2026 readings from Bashira Clinic, MedicalInsurance.ae, UAEInform, and YallaCalculators."
+          "ar": "أعدّ فريق نواة هذه الصفحة بتلخيص صفحات باقات المستشفيات والمصادر الحكومية الإماراتية حتى ديسمبر ٢٠٢٦، ولا تُعدّ هذه الصفحة استشارة طبية أو مالية أو قانونية. قرأنا الأسعار من صفحات المستشفيات نفسها، ما عدا سعر ميديور من عيادة بشيرة وسعر برجيل الملكي من موقع UAEInform. واعتمدنا في التأمين على تعميم هيئة الصحة بدبي، وشركة ضمان للتأمين الصحي، وMedicalInsurance.ae.",
+          "en": "The Nawah team compiled this page by summarizing hospital package pages and UAE government sources checked through December 2026; it is not medical, legal, or financial advice. We read the prices on the hospitals' own pages, except Medeor, whose price comes from Bashira Clinic, and Burjeel Royal, whose price comes from UAEInform. For insurance we relied on the DHA circular, Daman, and MedicalInsurance.ae."
         },
         {
-          "ar": "لا تغطي هذه الصفحة أسعار الدفع النقدي للمقيمات في المستشفيات الحكومية (مثل لطيفة والكورنيش) لعدم نشرها إلكترونياً، كما لم ندرج روابط مواقع المستشفيات التي منعت التحقق الآلي (fuh.care وkingscollegehospitaldubai.com) واكتفينا بالأرقام المقروءة عنها في أكتوبر ٢٠٢٦. قبل الحجز أو تجديد التأمين، اطلبي عرض سعر مكتوباً مباشرة من المستشفى (بما في ذلك دبي الصحية لمستشفى لطيفة وصحة/M42 لمستشفى الكورنيش)، وتحقّقي من موقع هيئة الصحة بدبي (dha.gov.ae) بشأن أي تعميم جديد لنطاق مؤشر الباقة الأساسية (٥٥٠ إلى ٧٥٠ درهماً + ضريبة القيمة المضافة).",
-          "en": "This page does not estimate expat self-pay rates at government hospitals (Latifa and Corniche) because none are published online, and omits blocked hospital domains (fuh.care and kingscollegehospitaldubai.com) while citing their October 2026 readings. Before booking or renewing cover, request a written quote directly from your hospital (including Dubai Health for Latifa and SEHA/M42 for Corniche) and check dha.gov.ae for any newer 2026/2027 EBP Index Rate circular."
+          "ar": "قبل الحجز أو تجديد التأمين، اطلبوا عرض سعر مكتوباً مباشرة من المستشفى. ولمن يقارن بين بلدين، جمعنا أيضاً [تكلفة الولادة في السعودية](/articles/birth_cost/saudi-arabia-birth-cost-2026) و[تكلفة الولادة في مصر](/articles/birth_cost/birth-cost-in-egypt).",
+          "en": "Before booking or renewing cover, request a written quote directly from your hospital. If you are comparing two countries, we also list the [cost of giving birth in Saudi Arabia](/articles/birth_cost/saudi-arabia-birth-cost-2026) and the [cost of giving birth in Egypt](/articles/birth_cost/birth-cost-in-egypt)."
         }
       ],
       "cites": [
         "src1",
-        "src2",
         "src3",
-        "src4",
-        "src11",
-        "src12"
+        "src10",
+        "src11"
       ]
     }
   ],
   "redFlags": null,
   "cta": {
     "headline": {
-      "ar": "خطّطا معاً لميزانية الولادة في الإمارات بالدرهم وبكل شفافية",
-      "en": "Plan your UAE birth budget together in AED"
+      "ar": "خطّطوا لميزانية الولادة في الإمارات قبل موعدها",
+      "en": "Plan your UAE birth budget before the due date"
     },
     "body": {
-      "ar": "بعد مقارنة باقات المستشفيات وحدود التأمين، استخدما أداة ميزانية المولود متعددة العملات (Baby Budget) في تطبيق نواة لترتيب مصاريف الولادة وفروقات التأمين وأوراق المولود معاً.",
-      "en": "Now that you have compared hospital packages and insurance caps, use Nawah's multi-currency Baby Budget tool together to plan delivery costs, co-pays, and newborn expenses."
+      "ar": "تضم ميزانية الطفل في حساب الأب داخل تطبيق نواة قائمة جاهزة من الولادة والتخدير إلى الحفاضات، وتقارن المبلغ المتوقع بما دُفع فعلاً، بعملة واحدة يختارها الأب. أما مواعيد متابعة الحمل فقائمة واحدة يراها الوالدان بعد ربط الحسابين.",
+      "en": "The baby budget in the father's account in the Nawah app is a ready list, from delivery and anaesthesia to diapers, that compares the estimate with what you actually spent in one currency of his choice. The antenatal appointments are one list that both parents see once their accounts are linked."
     },
     "button": {
-      "ar": "حمّلوا نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
     {
       "q": {
-        "ar": "كم تبلغ تكلفة الولادة الطبيعية في الامارات ٢٠٢٦؟",
+        "ar": "كم تكلفة الولادة الطبيعية في الإمارات ٢٠٢٦؟",
         "en": "How much does a natural delivery cost in the UAE in 2026?"
       },
       "a": {
-        "ar": "وفقاً لباقات المستشفيات الخاصة الموثّقة حتى ديسمبر ٢٠٢٦، تبدأ تكلفة الولادة الطبيعية من ٦٬٩٩٩ درهماً إماراتياً في مستشفيات مثل ميدكير الشارقة وثومبي عجمان، وتبلغ ٨٬٥٠٠ درهم في مستشفى ميديور بأبوظبي، وتتراوح بين ١١٬٠٠٠ و١٣٬٠٠٠ درهم في مستشفيات دبي المتوسطة، وبين ١٧٬٠٠٠ و٢٣٬٠٠٠ درهم في مستشفيات العين ودبي المتقدّمة والممتازة. أما المواطنات الإماراتيات فيلدن مجاناً في المستشفيات الحكومية عبر ثقة وعناية وهيئة الشارقة الصحية.",
-        "en": "Based on verified private hospital packages checked through December 2026, natural delivery starts at AED 6,999 at hospitals such as Medcare Sharjah and Thumbay Ajman, runs AED 8,500 at Medeor Abu Dhabi, AED 11,000 to AED 13,000 in mid-tier Dubai hospitals, and AED 17,000 to AED 23,000 in upper and premium Al Ain and Dubai hospitals. UAE nationals deliver free of charge at government hospitals via Thiqa, Enaya, and Sharjah Health Authority."
+        "ar": "تبدأ تكلفة الولادة الطبيعية من ٦٬٩٩٩ درهماً إماراتياً في ميدكير الشارقة، وتبلغ ٨٬٥٠٠ درهم في مستشفى ميديور بأبوظبي، وتتراوح بين ١١٬٠٠٠ و١٣٬٠٠٠ درهم في مستشفيات دبي المتوسطة، وبين ١٧٬٠٠٠ و٢٣٬٠٠٠ درهم في مستشفيات العين ودبي المتقدّمة والممتازة. هذه أسعار باقات منشورة حتى ديسمبر ٢٠٢٦.",
+        "en": "Natural delivery starts at AED 6,999 at Medcare Sharjah, runs AED 8,500 at Medeor Abu Dhabi, AED 11,000 to AED 13,000 in mid-tier Dubai hospitals, and AED 17,000 to AED 23,000 in upper and premium Al Ain and Dubai hospitals. These are published package prices checked through December 2026."
       },
       "cites": [
         "src4",
-        "src6",
         "src9",
         "src11",
         "src12"
@@ -655,95 +690,92 @@
     },
     {
       "q": {
-        "ar": "كم تبلغ تكلفة الولادة القيصرية في الامارات ٢٠٢٦؟",
+        "ar": "كم تكلفة الولادة القيصرية في الإمارات ٢٠٢٦؟",
         "en": "How much does a C-section cost in the UAE in 2026?"
       },
       "a": {
-        "ar": "بحسب باقات المستشفيات الخاصة الموثّقة في أكتوبر وديسمبر ٢٠٢٦، تتراوح تكلفة الولادة القيصرية بين ١٠٬٥٠٠ و١٤٬٥٠٠ درهم إماراتي في عجمان وأبوظبي والشارقة (ثومبي، ميديور، ميدكير الشارقة)، وبين ١٨٬٥٠٠ و٢٣٬٠٠٠ درهم في مستشفيات دبي المتوسطة (دبي لندن، ميدكير دبي، فقيه). وفي الفئة المتقدّمة والممتازة، تتراوح بين ٢٤٬٠٠٠ درهم في برجيل الملكي بالعين و٣٢٬٩٠٠ درهم في مستشفى كينغز كوليدج بدبي.",
-        "en": "Per verified private hospital packages in October and December 2026, C-section delivery costs AED 10,500 to AED 14,500 in Ajman, Abu Dhabi, and Sharjah (Thumbay, Medeor, Medcare Sharjah) and AED 18,500 to AED 23,000 in mid-tier Dubai hospitals (Dubai London, Medcare Dubai, Fakeeh). In upper and premium hospitals, C-sections range from AED 24,000 at Burjeel Royal Al Ain to AED 32,900 at King's College Hospital Dubai."
+        "ar": "تتراوح تكلفة الولادة القيصرية بين ١٠٬٩٩٩ و١٤٬٥٠٠ درهم إماراتي في عجمان وأبوظبي والشارقة (ثومبي، ميديور، ميدكير الشارقة)، وبين ١٨٬٥٠٠ و٢٣٬٠٠٠ درهم في مستشفيات دبي المتوسطة (دبي لندن، ميدكير دبي، فقيه). وفي الفئة المتقدّمة والممتازة، تتراوح بين ٢٤٬٠٠٠ درهم في برجيل الملكي بالعين و٣٢٬٩٠٠ درهم في مستشفى كينغز كوليدج بدبي.",
+        "en": "C-section delivery costs AED 10,999 to AED 14,500 in Ajman, Abu Dhabi, and Sharjah (Thumbay, Medeor, Medcare Sharjah) and AED 18,500 to AED 23,000 in mid-tier Dubai hospitals (Dubai London, Medcare Dubai, Fakeeh). In upper and premium hospitals, C-sections range from AED 24,000 at Burjeel Royal Al Ain to AED 32,900 at King's College Hospital Dubai."
       },
       "cites": [
         "src4",
-        "src6",
-        "src7",
-        "src9",
-        "src11",
-        "src12"
-      ]
-    },
-    {
-      "q": {
-        "ar": "ما هي أسعار الولادة في مستشفيات دبي الخاصة؟",
-        "en": "What are the maternity package prices in Dubai private hospitals?"
-      },
-      "a": {
-        "ar": "وفق قراءات أكتوبر وديسمبر ٢٠٢٦ عبر UAEInform وYallaCalculators ومستشفيات ميدكير وإتش إم إس مردف، تتراوح باقات الطبيعي في دبي بين ١١٬٠٠٠ درهم (فقيه) و١٢٬٠٠٠ درهم دون الضريبة (دبي لندن) و١٣٬٠٠٠ درهم (ميدكير) حتى ١٧٬٩٩٠ درهماً (كينغز كوليدج) و٢٣٬٠٠٠ درهم (الإمارات جميرا). وتتراوح باقات القيصري بين ١٨٬٥٠٠ درهم دون الضريبة (دبي لندن) و١٩٬٥٠٠ درهم (ميدكير) و٢٣٬٠٠٠ درهم (فقيه) حتى ٢٧٬٠٠٠ درهم (إتش إم إس مردف) و٣٠٬٠٠٠ درهم (الإمارات جميرا) و٣٢٬٩٠٠ درهم (كينغز كوليدج).",
-        "en": "Per October and December 2026 readings via UAEInform, YallaCalculators, Medcare, and HMS Mirdif, normal delivery in Dubai ranges from AED 11,000 (Fakeeh), AED 12,000 excl. VAT (Dubai London), and AED 13,000 (Medcare) up to AED 17,990 (King's College) and AED 23,000 (Emirates Hospital Jumeirah). C-section packages run from AED 18,500 excl. VAT (Dubai London), AED 19,500 (Medcare), and AED 23,000 (Fakeeh) up to AED 27,000 (HMS Mirdif), AED 30,000 (Emirates Hospital Jumeirah), and AED 32,900 (King's College)."
-      },
-      "cites": [
         "src5",
-        "src8",
+        "src6",
+        "src9",
         "src11",
         "src12"
       ]
     },
     {
       "q": {
-        "ar": "كم تبلغ تكلفة الولادة في أبوظبي والشارقة وعجمان في المستشفيات الخاصة؟",
-        "en": "How much does childbirth cost in Abu Dhabi, Sharjah, and Ajman private hospitals?"
+        "ar": "كم سعر الولادة بدون ألم (إبرة الظهر) في الإمارات؟",
+        "en": "How much does an epidural cost in the UAE?"
       },
       "a": {
-        "ar": "وفقاً لصفحة مستشفى ميدكير الشارقة، تبلغ الباقة ٦٬٩٩٩ درهماً للطبيعي و١٤٬٥٠٠ درهم للقيصري، بينما تبلغ في مستشفى ثومبي الجامعي بعجمان ٦٬٩٩٩ إلى ٧٬٤٩٩ درهماً للطبيعي و١٠٬٥٠٠ إلى ١٠٬٩٩٩ درهماً للقيصري. وفي أبوظبي، يورد دليل عيادة بشيرة ٢٠٢٦ مستشفى ميديور بسعر ٨٬٥٠٠ درهم للطبيعي و١٢٬٥٠٠ درهم للقيصري (مع إقامة يومين)، بينما تبلغ في برجيل الملكي بالعين ١٧٬٠٠٠ درهم للطبيعي و٢٤٬٠٠٠ درهم للقيصري.",
-        "en": "According to Medcare Hospital Sharjah, packages are AED 6,999 normal and AED 14,500 C-section, while Thumbay University Hospital in Ajman lists AED 6,999 to AED 7,499 normal and AED 10,500 to AED 10,999 C-section. In Abu Dhabi, Bashira Clinic's 2026 guide lists Medeor Hospital at AED 8,500 normal and AED 12,500 C-section (2-day stay), while Burjeel Royal Hospital Al Ain lists AED 17,000 normal and AED 24,000 C-section."
+        "ar": "يضيف مستشفى دبي لندن ٢٬٠٠٠ درهم لإبرة الظهر فوق باقة الولادة الطبيعية. ولا تشملها باقات فقيه الجامعي وكينغز كوليدج، بينما يشملها سعر برجيل الملكي بالعين (١٧٬٠٠٠ درهم). واسألوا شركة التأمين أيضاً، لأن جدول منافع الباقة الأساسية في دبي لا يذكر إبرة الظهر.",
+        "en": "Dubai London Hospital adds AED 2,000 for an epidural on top of its normal delivery package. The Fakeeh and King's College packages exclude it, while the Burjeel Royal Al Ain price (AED 17,000) includes it. Ask your insurer too, because Dubai's basic plan table of benefits does not mention epidurals."
       },
       "cites": [
-        "src4",
-        "src6",
-        "src7",
-        "src9",
-        "src11"
+        "src10",
+        "src11",
+        "src12",
+        "src13",
+        "src14"
       ]
     },
     {
       "q": {
-        "ar": "ماذا يغطي تأمين الولادة في الإمارات ضمن الباقة الأساسية بدبي (EBP)؟",
-        "en": "What does Dubai's Essential Benefits Plan (EBP) cover for maternity?"
+        "ar": "كم سعر الولادة في المستشفيات الحكومية للأجانب في الإمارات؟",
+        "en": "How much does it cost expats to give birth in a UAE government hospital?"
       },
       "a": {
-        "ar": "وفق تعميم هيئة الصحة بدبي GC 03/2024 (الساري من ١ يناير ٢٠٢٥)، ارتفع سقف الولادة الطبيعية إلى ١٠٬٠٠٠ درهم إماراتي (بدلاً من ٧٬٠٠٠ درهم قبل ٢٠٢٥)، كما تُغطّى القيصرية الضرورية والمضاعفات بسقف ١٠٬٠٠٠ درهم مع تحمّل ١٠٪، والمضاعفات المهدّدة للحياة حتى ١٥٠٬٠٠٠ درهم سنوياً. وتشمل الباقة ٨ زيارات متابعة و٣ فحوصات سونار بنسبة تحمّل ١٠٪، وتغطي المولود ٣٠ يوماً على وثيقة الأم.",
-        "en": "Under DHA Circular GC 03/2024 (effective 1 January 2025), the normal delivery cap rose from AED 7,000 to AED 10,000, medically necessary C-sections and complications are covered up to AED 10,000 (10% coinsurance), and life-threatening complications are covered up to the AED 150,000 annual aggregate limit. It also includes 8 PHC antenatal visits, 3 ultrasound scans (10% coinsurance), and 30 days of newborn cover on the mother's policy."
+        "ar": "لا يوجد سعر منشور. لا تعلن المستشفيات الحكومية في الإمارات سعر باقة الولادة، ومنها لطيفة في دبي والكورنيش في أبوظبي. ويقدّر موقع YallaCalculators التكلفة بنحو ٧٬٠٠٠ درهم للطبيعي و١٤٬٠٠٠ درهم للقيصري، وهو تقدير من الموقع وليس سعراً رسمياً، لذا اطلبوا عرض سعر مكتوباً من المستشفى.",
+        "en": "There is no published price. UAE government hospitals, including Latifa in Dubai and Corniche in Abu Dhabi, do not announce a delivery package price. YallaCalculators estimates about AED 7,000 for a normal delivery and AED 14,000 for a C-section, but that is the site's own estimate, so ask the hospital for a written quote."
       },
       "cites": [
-        "src1",
         "src11",
+        "src12"
+      ]
+    },
+    {
+      "q": {
+        "ar": "هل يغطي التأمين في دبي الولادة إذا بدأ الحمل قبل التأمين؟",
+        "en": "Does insurance in Dubai cover a pregnancy that started before the policy?"
+      },
+      "a": {
+        "ar": "نعم للموظفة التي يسجّلها صاحب العمل، لأن قواعد هيئة الصحة بدبي تلزم شركة التأمين بتغطية الولادة حتى لو ثبت الحمل عند التسجيل، وقد يرتفع القسط. أما الزوجة التي لا تعمل، فيحق للشركة أن تطبّق عليها فترة انتظار تصل إلى ٩ أشهر. وتبقى الحالات الطارئة مغطاة خلال فترة الانتظار، ويجب الإفصاح عن الحمل في طلب التأمين.",
+        "en": "Yes for a woman enrolled by her employer: Dubai Health Authority rules require the insurer to give maternity cover even if the pregnancy is confirmed at enrolment, though the premium may rise. For a non-working wife, the insurer can apply a waiting period of up to 9 months. Emergencies stay covered during the wait, and the pregnancy must be declared on the application."
+      },
+      "cites": [
         "src10"
       ]
     },
     {
       "q": {
-        "ar": "هل يشمل التأمين الصحي الإلزامي الجديد في الشارقة والإمارات الشمالية تكاليف الولادة؟",
-        "en": "Does the new mandatory federal health insurance in Sharjah and the Northern Emirates cover maternity?"
+        "ar": "هل يشمل التأمين الصحي الإلزامي في الشارقة والإمارات الشمالية تكاليف الولادة؟",
+        "en": "Does the mandatory federal health insurance in Sharjah and the Northern Emirates cover maternity?"
       },
       "a": {
-        "ar": "لا، وفقاً لبوابة حكومة دولة الإمارات (u.ae) وموقع MedicalInsurance.ae في نوفمبر ٢٠٢٦، فإن الباقة الاتحادية الأساسية الإلزامية المطبّقة منذ ١ يناير ٢٠٢٥ في الشارقة وعجمان وأم القيوين ورأس الخيمة والفجيرة (بقيمة ٣٢٠ درهماً سنوياً) تستثني الحمل والولادة. لذلك تحتاج المقيمات في هذه الإمارات إلى وثيقة تأمين موسّعة تشمل الولادة أو إلى حجز باقة ولادة نقدية.",
-        "en": "No. According to u.ae and MedicalInsurance.ae in November 2026, the Basic Federal insurance package rolled out on 1 January 2025 across Sharjah, Ajman, UAQ, RAK, and Fujairah (AED 320/year) excludes maternity and childbirth. Residents in these emirates need an upgraded maternity policy or a self-pay delivery package."
+        "ar": "لا. الباقة الاتحادية الأساسية الإلزامية المطبّقة منذ ١ يناير ٢٠٢٥ في الشارقة وعجمان وأم القيوين ورأس الخيمة والفجيرة (بقيمة ٣٢٠ درهماً سنوياً) تستثني الحمل والولادة. وتستثنيهما أيضاً الباقة الأعلى منها من الجهة نفسها. لذلك تحتاج الأسر المقيمة في هذه الإمارات إلى وثيقة تأمين أخرى تشمل الولادة أو إلى حجز باقة ولادة نقدية.",
+        "en": "No. The basic federal insurance package in force since 1 January 2025 across Sharjah, Ajman, UAQ, RAK, and Fujairah (AED 320/year) excludes maternity and childbirth, and so does the higher package from the same scheme. Residents in these emirates need a different policy that covers maternity or a self-pay delivery package."
       },
       "cites": [
         "src2",
-        "src10"
+        "src10",
+        "src17"
       ]
     },
     {
       "q": {
-        "ar": "ما شروط وتكلفة تأمين الولادة في الباقة الأساسية بأبوظبي (ضمان)؟",
-        "en": "What are the 2026 maternity surcharge and co-pay rules on the Abu Dhabi Basic Plan?"
+        "ar": "هل يغطي تأمين الأم المولود الجديد في دبي؟",
+        "en": "Does the mother's insurance cover the newborn in Dubai?"
       },
       "a": {
-        "ar": "وفقاً لشركة ضمان وموقع MedicalInsurance.ae (تم التحقق في نوفمبر ٢٠٢٦)، يُفرض رسم إلزامي للولادة قدره ٧٥٠ درهماً إماراتياً سنوياً (دون ضريبة القيمة المضافة) على النساء المتزوجات من عمر ١٨ إلى ٥٠ عاماً فوق الأقساط الأساسية لعام ٢٠٢٦. ويبلغ مبلغ التحمّل عند الولادة ٥٠٠ درهم إماراتي بعد فترة انتظار ٦ أشهر ما لم تتوفر تغطية تأمينية سابقة غير منقطعة.",
-        "en": "According to Daman and MedicalInsurance.ae (verified November 2026), married women aged 18 to 50 pay a mandatory AED 750/year maternity surcharge (excl. VAT) on top of 2026 base premiums. Delivery carries an AED 500 co-payment after a 6-month wait unless there was prior unbroken insurance cover."
+        "ar": "نعم، لمدة ٣٠ يوماً من الولادة بالمنافع نفسها، ومنها تطعيما السل والتهاب الكبد ب وفحوص حديثي الولادة. ثم يحتاج المولود إلى تأمين خاص به من اليوم ٣٠، ولا يحق لأي شركة تأمين أن تطبّق عليه فترة انتظار.",
+        "en": "Yes, for 30 days from birth with the same benefits, including the BCG and hepatitis B vaccines and newborn screening tests. The baby then needs their own insurance from day 30, and no insurer may apply a waiting period to a newborn."
       },
       "cites": [
-        "src3",
+        "src1",
         "src10"
       ]
     },
@@ -753,8 +785,8 @@
         "en": "What are the late fines for a newborn's UAE residence visa and Emirates ID?"
       },
       "a": {
-        "ar": "وفقاً لموقع UAEInform في ديسمبر ٢٠٢٦ نقلاً عن بوابة حكومة الإمارات (u.ae) والهيئة الاتحادية للهوية والجنسية (ICP)، يجب إصدار إقامة المولود خلال ١٢٠ يوماً من تاريخ الولادة وإلا فُرضت غرامة تأخير قدرها ١٠٠ درهم إماراتي يومياً. كما تُفرض غرامة تأخير على الهوية الإماراتية قدرها ٢٠ درهماً يومياً بحد أقصى ١٬٠٠٠ درهم بعد مرور ٤ أشهر.",
-        "en": "According to UAEInform in December 2026 citing u.ae and ICP, a newborn's residence visa is due within 120 days of birth, with a late fine of AED 100 per day thereafter. Emirates ID late fines are AED 20 per day (capped at AED 1,000) after 4 months."
+        "ar": "يجب إصدار إقامة المولود خلال ١٢٠ يوماً من تاريخ الولادة وإلا فُرضت غرامة تأخير قدرها ١٠٠ درهم إماراتي يومياً. كما تُفرض غرامة تأخير على الهوية الإماراتية قدرها ٢٠ درهماً يومياً بحد أقصى ١٬٠٠٠ درهم بعد مرور ٤ أشهر.",
+        "en": "A newborn's residence visa is due within 120 days of birth, with a late fine of AED 100 per day thereafter. Emirates ID late fines are AED 20 per day (capped at AED 1,000) after 4 months."
       },
       "cites": [
         "src11"
@@ -770,7 +802,7 @@
         "en": "DHA External Circular GC 03/2024: updated Table of Benefits for the Essential Benefits Plan (copy hosted by APRIL International)"
       },
       "url": "https://assets.april.fr/april-international/Resources/pdf-resources-dha-essential-benefits-plan.pdf",
-      "retrieved": "2026-12-17"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src2",
@@ -790,7 +822,7 @@
         "en": "Important Updates to Abu Dhabi Basic Plan 2026 - Daman"
       },
       "url": "https://www.damaninsurance.ae/products/important-updates-to-abu-dhabi-basic-plan/",
-      "retrieved": "2026-11-11"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src4",
@@ -800,7 +832,7 @@
         "en": "Maternity Package Sharjah: Normal and C-Section Delivery - Medcare Hospitals"
       },
       "url": "https://www.medcare.ae/en/health-check-packages/sharjah/maternity-delivery-package.html",
-      "retrieved": "2026-12-16"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src5",
@@ -810,7 +842,7 @@
         "en": "Normal Delivery Maternity Package in Dubai and Sharjah - Medcare Hospitals"
       },
       "url": "https://www.medcare.ae/en/health-check-packages/maternity-delivery-package-normal.html",
-      "retrieved": "2026-10-14"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src6",
@@ -820,7 +852,7 @@
         "en": "Advance Booking for Delivery Package - Thumbay University Hospital Ajman"
       },
       "url": "https://thumbayuniversityhospital.com/product/advanced-booking-for-delivery-package/",
-      "retrieved": "2026-10-03"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src7",
@@ -840,7 +872,7 @@
         "en": "C-Section Delivery Packages in Dubai - HMS Mirdif Hospital"
       },
       "url": "https://www.hmsmirdifhospital.ae/ar/package/c-section-delivery-packages-in-dubai",
-      "retrieved": "2026-10-14"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src9",
@@ -850,7 +882,7 @@
         "en": "Pregnancy Cost in Abu Dhabi 2026: Antenatal and Delivery - Bashira Clinic"
       },
       "url": "https://bashiraclinic.ae/pregnancy-cost-abu-dhabi/",
-      "retrieved": "2026-12-16"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src10",
@@ -860,7 +892,7 @@
         "en": "Maternity insurance in the UAE: cover and cost - MedicalInsurance.ae"
       },
       "url": "https://medicalinsurance.ae/maternity/",
-      "retrieved": "2026-11-11"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src11",
@@ -870,7 +902,7 @@
         "en": "Maternity in the UAE 2026: Hospitals, Costs, Insurance - UAEInform"
       },
       "url": "https://uaeinform.com/family-guide/maternity-uae",
-      "retrieved": "2026-12-14"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src12",
@@ -880,7 +912,57 @@
         "en": "UAE Maternity Cost Calculator and 2026 Hospital Package Comparison - YallaCalculators"
       },
       "url": "https://www.yallacalculators.online/maternity-cost-calculator",
-      "retrieved": "2026-10-14"
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src13",
+      "org": "Dubai London Hospital",
+      "title": {
+        "ar": "باقات الولادة الطبيعية والقيصرية - مستشفى دبي لندن",
+        "en": "Pregnancy & Maternity Packages - Dubai London Hospital"
+      },
+      "url": "https://dubailondonhospital.com/packages/maternity-packages/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src14",
+      "org": "Fakeeh University Hospital",
+      "title": {
+        "ar": "باقات الولادة في دبي - مستشفى فقيه الجامعي",
+        "en": "Maternity Packages in Dubai - Fakeeh University Hospital"
+      },
+      "url": "https://www.fuh.care/health-packages/maternity-packages",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src15",
+      "org": "Fakeeh University Hospital",
+      "title": {
+        "ar": "باقات متابعة الحمل - مستشفى فقيه الجامعي",
+        "en": "Antenatal Packages - Fakeeh University Hospital"
+      },
+      "url": "https://www.fuh.care/health-packages/antenatal-packages",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src16",
+      "org": "Emirates Hospitals Group",
+      "title": {
+        "ar": "باقة الولادة الطبيعية - مستشفى الإمارات جميرا",
+        "en": "Normal Delivery Package - Emirates Hospital Jumeirah"
+      },
+      "url": "https://emirateshospitals.ae/cost-packages/normal-delivery-package-emirates-hospital-jumeirah/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src17",
+      "org": "MedicalInsurance.ae",
+      "title": {
+        "ar": "التأمين الصحي الأساسي في الشارقة والإمارات الشمالية",
+        "en": "Basic health insurance in Sharjah and the northern emirates - MedicalInsurance.ae"
+      },
+      "url": "https://medicalinsurance.ae/guides/northern-emirates-basic-health-insurance/",
+      "retrieved": "2026-12-29"
     }
   ],
   "heroAlt": {

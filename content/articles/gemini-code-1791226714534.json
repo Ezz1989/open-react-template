@@ -3,39 +3,40 @@
   "slug": "newborn-registration-saudi-arabia",
   "primaryKeyword": "تسجيل المواليد في السعودية",
   "keywords": [
+    "تبليغ ولادة وزارة الصحة",
     "تسجيل المواليد ابشر",
     "تسجيل المواليد وزارة الصحة",
-    "تسجيل المواليد والوفيات",
     "تسجيل المواليد للمقيمين",
     "تسجيل المواليد الكترونيا",
-    "تسجيل المواليد الجدد"
+    "تسجيل المواليد الجدد",
+    "غرامة تأخير تسجيل المواليد"
   ],
   "imageQuery": "Parent's hands holding a newborn baby hand, calm, editorial, natural light, no faces",
   "related": [
-    "/ar/guide/9",
-    "/ar/father/baby-budget",
-    "/ar/names",
-    "/ar/articles/postpartum/postpartum-recovery"
+    "/ar/articles/newborn_admin/add-newborn-in-absher",
+    "/ar/articles/birth_cost/saudi-health-insurance-childbirth",
+    "/ar/articles/newborn_admin/maternity-leave-saudi-arabia",
+    "/ar/articles/father_expansion/infant-vaccination-schedule-father-guide"
   ],
   "eyebrow": {
     "ar": "المعاملات الرسمية",
     "en": "Official Paperwork"
   },
   "title": {
-    "ar": "تسجيل المواليد في السعودية: الخطوات، الشروط، والمهلة المحددة",
-    "en": "Newborn Registration in Saudi Arabia: Steps, Requirements, and Deadlines"
+    "ar": "تسجيل المواليد في السعودية: تبليغ الولادة وخطوات أبشر والمهلة والغرامة",
+    "en": "Newborn Registration in Saudi Arabia: Birth Notification, Absher Steps, and Deadlines"
   },
   "metaTitle": {
-    "ar": "تسجيل المواليد في السعودية: دليلك الشامل لعام ٢٠٢٦ | نواة",
-    "en": "Newborn Registration in Saudi Arabia: Complete 2026 Guide | Nawah"
+    "ar": "تسجيل المواليد في السعودية: الخطوات والمهلة والغرامة | نواة",
+    "en": "Saudi Birth Notification & Newborn Registration | Nawah"
   },
   "description": {
-    "ar": "تعرفي على كيفية تسجيل المواليد في السعودية عبر منصة أبشر، شروط إصدار شهادة الميلاد للمواطنين والمقيمين، المهلة الزمنية، وطريقة الربط بالتأمين الطبي.",
-    "en": "Learn how to register a newborn in Saudi Arabia via Absher, requirements for citizens and residents, deadlines, and how to link medical insurance."
+    "ar": "تسجيل المواليد في السعودية خلال ٣٠ يوماً من الولادة، وبعدها غرامة ٥٠ ريالاً عن كل عام. خطوات تبليغ الولادة وأبشر للمواطنين والمقيمين وحل رفض التبليغ.",
+    "en": "Register a newborn in Saudi Arabia within 30 days. How the birth notification works, the Absher steps, the SAR 50 fine, and what to do if it is rejected."
   },
   "standfirst": {
-    "ar": "دليل مبسط يرافقكِ خطوة بخطوة لاستخراج الأوراق الرسمية لمولودكِ الجديد وتأمين مستقبله بثقة، لتتفرغي تماماً للتعافي والعناية بصغيركِ.",
-    "en": "A simplified step-by-step guide to issuing your newborn's official documents and securing their future with confidence, leaving you completely free to recover and care for your little one."
+    "ar": "يجب تسجيل المواليد في السعودية خلال ٣٠ يوماً من الولادة. يصدر المستشفى تبليغ الولادة، ثم يكتمل التسجيل عبر أبشر. بعد ٣٠ يوماً تُحتسب غرامة ٥٠ ريالاً عن كل عام تأخير. وتُغلق الخدمة الإلكترونية عندها أمام المقيمين، وتبقى متاحة للمواطنين حتى ٣٦٠ يوماً.",
+    "en": "Register a newborn in Saudi Arabia within 30 days of birth. The hospital issues the birth notification, then you complete the registration on Absher. After 30 days there is a fine of SAR 50 for each year of delay. The online service then closes to residents and stays open to citizens up to 360 days."
   },
   "sections": [
     {
@@ -45,121 +46,137 @@
       },
       "body": [
         {
-          "ar": "تسجيل المواليد في السعودية يتم إلكترونياً بالكامل عبر منصة \"أبشر\"، ويشترط وجود تبليغ ولادة معتمد من المستشفى لإصدار شهادة الميلاد وسجل الأسرة. هذا الإجراء الأساسي يضمن حصول طفلكِ على هويته الرسمية وتأمين حقوقه الصحية والاجتماعية منذ اليوم الأول. وفقاً لمنصة أبشر الحكومية (Absher)، تُلزم الأنظمة الوالدين بإتمام هذه الخطوات عبر الإنترنت دون الحاجة لزيارة مكاتب الأحوال المدنية إطلاقاً. يمنحكِ هذا النظام الرقمي المتطور راحة كبيرة، حيث يمكنكِ التركيز على التعافي بعد الولادة بدلاً من إرهاق المعاملات الورقية والانتظار.",
-          "en": "Newborn registration in Saudi Arabia is done entirely electronically via the 'Absher' platform, and requires an approved birth notification from the hospital to issue the birth certificate and family registry. This essential procedure ensures your child receives their official identity and secures their health and social rights from day one. According to the government Absher platform, regulations require parents to complete these steps online without ever needing to visit Civil Affairs offices. This advanced digital system grants you great comfort, allowing you to focus on postpartum recovery instead of the exhaustion of paper transactions and waiting."
+          "ar": "تسجيل المواليد في السعودية يتم إلكترونياً بالكامل عبر منصة «أبشر»، ويشترط وجود تبليغ ولادة معتمد من المستشفى لإصدار شهادة الميلاد وسجل الأسرة. تصدر شهادة الميلاد للمواطنين والمقيمين، أما سجل الأسرة فيصدر للمواطنين. هذا الإجراء الأساسي يضمن حصول طفلكم على هويته الرسمية وتأمين حقوقه الصحية والاجتماعية منذ اليوم الأول. وفقاً لما أوضحته الأحوال المدنية في يناير ٢٠٢٦، يمكن للمواطنين والمواطنات والمقيمين إتمام هذه الخطوات عبر الإنترنت دون الحاجة لزيارة مكاتب الأحوال المدنية.",
+          "en": "Newborn registration in Saudi Arabia is done entirely electronically via the 'Absher' platform, and requires an approved birth notification from the hospital to issue the birth certificate and family registry. Citizens and residents receive the birth certificate; the family registry is for citizens. This essential procedure ensures your child receives their official identity and secures their health and social rights from day one. According to Civil Affairs in January 2026, citizens and residents can complete these steps online without needing to visit Civil Affairs offices."
         },
         {
-          "ar": "تبدأ الرحلة فور استلامكِ إشعاراً يفيد برفع بيانات ولادة طفلكِ بنجاح من قبل المنشأة الطبية. بمجرد تسجيل دخول الأب إلى حسابه الشخصي الموثق، يمكنه استعراض بيانات المولود وتأكيد الاسم المختار للطفل بشكل نهائي. يجب التأكد من كتابة الاسم بدقة شديدة لتجنب أي تعقيدات لاحقة تتطلب مراجعات يدوية وتعديلات قانونية معقدة. يتيح لكِ النظام أيضاً تحديد العنوان الوطني المفضل لاستلام كافة الوثائق الرسمية بأمان تام عبر خدمات البريد.",
-          "en": "The journey begins as soon as you receive a notification stating your baby's birth data was successfully uploaded by the medical facility. Once the father logs into his verified personal account, he can review the newborn's details and finalize the chosen name. You must ensure the name is typed with extreme accuracy to avoid any subsequent complications that require manual reviews and complex legal amendments. The system also allows you to select your preferred national address to securely receive all official documents via postal services."
+          "ar": "تبدأ الخطوات فور استلامكم رسالة نصية تفيد باعتماد تبليغ ولادة طفلكم من قبل المنشأة الطبية. بمجرد تسجيل دخول الأب إلى حسابه الشخصي الموثق، يمكنه استعراض بيانات المولود وتأكيدها. يجب التأكد من كتابة الاسم بدقة شديدة لتجنب أي تعقيدات لاحقة. يتيح لكم النظام أيضاً تحديد العنوان الوطني المفضل لاستلام كافة الوثائق الرسمية.",
+          "en": "The steps begin as soon as you receive a text message stating that the medical facility's notification of your baby's birth was approved. Once the father logs into his verified personal account, he can review the newborn's details and confirm them. You must ensure the name is typed with extreme accuracy to avoid any subsequent complications. The system also allows you to select your preferred national address to receive all official documents."
         },
         {
-          "ar": "يُعد هذا التطور الرقمي نقلة نوعية توفر وقتكِ وجهدكِ، خاصة في أسابيع النفاس الأولى التي تحتاجين فيها إلى أقصى درجات الراحة والدعم العاطفي. يُرجى التحقق من منصة الأحوال المدنية قبل التنفيذ لضمان عدم وجود أي تحديثات تقنية طارئة على النظام أو اشتراطات إضافية مستحدثة. التزامكم بإنجاز هذه الخطوات مبكراً يحمي طفلكِ ويضمن اندماجه السريع في سجلات الأسرة الرسمية بسلاسة.",
-          "en": "This digital advancement is a paradigm shift that saves your time and effort, especially during the first postpartum weeks when you need the utmost rest and emotional support. Please verify with the Civil Affairs platform before proceeding to ensure there are no urgent technical updates or newly introduced requirements on the system. Your commitment to completing these steps early protects your child and ensures their swift and smooth integration into the official family records."
+          "ar": "يُرجى التحقق من منصة الأحوال المدنية قبل التنفيذ لضمان عدم وجود أي تحديثات أو اشتراطات إضافية مستحدثة. آخر مراجعة للمهل والغرامات في هذه الصفحة: ديسمبر ٢٠٢٦. وبعد صدور الشهادة، تبقى خطوات الجوازات وصحتي وحساب المواطن، وهي مشروحة في دليل [إضافة مولود في أبشر بعد التسجيل](/articles/newborn_admin/add-newborn-in-absher).",
+          "en": "Please verify with the Civil Affairs platform before proceeding to ensure there are no updates or newly introduced requirements. Deadlines and fines on this page were last checked in December 2026. After the certificate is issued, the steps for Jawazat, Sehhaty and Citizen Account remain, and our guide to [finding and adding your newborn in Absher](/articles/newborn_admin/add-newborn-in-absher) explains them."
         }
       ],
       "bullets": [
         {
-          "ar": "الدخول إلى منصة أبشر أفراد عبر حساب الأب الموثق واختيار خدمات الأحوال المدنية من القائمة.",
-          "en": "Log into the Absher Individuals platform via the father's verified account and select Civil Affairs services from the menu."
+          "ar": "الدخول إلى منصة أبشر أفراد عبر حساب الأب واختيار «خدماتي»، ثم «خدمات»، ثم «الأحوال المدنية»، ثم «تسجيل المواليد».",
+          "en": "Log into the Absher Individuals platform via the father's account and select My Services, then Services, then Civil Affairs, then Newborn Registration."
         },
         {
-          "ar": "تأكيد تفاصيل تبليغ الولادة المرفوع من المستشفى ومراجعة دقة البيانات الصحية بعناية فائقة.",
-          "en": "Confirm the birth notification details submitted by the hospital and review the accuracy of the health data with extreme care."
+          "ar": "مراجعة شروط الخدمة وتفاصيل تبليغ الولادة المرفوع من المستشفى، ثم اختيار «تأكيد».",
+          "en": "Review the service conditions and the birth notification details submitted by the hospital, then select Confirm."
         },
         {
-          "ar": "إدخال اسم المولود الجديد ودفع رسوم التوصيل البريدي لإصدار الوثائق وإرسالها للمنزل.",
-          "en": "Enter the newborn's name and pay the postal delivery fees to issue the documents and have them sent home."
+          "ar": "اختيار العنوان ودفع أجور التوصيل، ثم حفظ الرقم المرجعي للطلب.",
+          "en": "Choose the address and pay the delivery fees, then save the reference number of the request."
         }
       ],
-      "cites": []
+      "cites": [
+        "okaz_jan2026",
+        "ajel_jun2026",
+        "moh_birth"
+      ]
     },
     {
       "heading": {
-        "ar": "دور المستشفى في تسجيل المواليد وزارة الصحة",
-        "en": "The Hospital's Role in Newborn Registration with the Ministry of Health"
+        "ar": "تبليغ الولادة من المستشفى ووزارة الصحة",
+        "en": "Birth Notification in Saudi Arabia: the Hospital and Ministry of Health Step"
       },
       "body": [
         {
-          "ar": "يبدأ إجراء تسجيل المواليد وزارة الصحة فوراً من داخل المستشفى عبر إدخال بيانات الأم وتاريخ الإنجاب في النظام الصحي المتصل مباشرة بالداخلية. تُعتبر المستشفى نقطة الانطلاق الأساسية التي تُبنى عليها جميع الإجراءات القانونية لطفلكِ في سجلات الدولة. وفقاً لوزارة الصحة السعودية (MOH)، يُكلف القسم الإداري المختص في المستشفى برفع تبليغ الولادة إلكترونياً وبشكل فوري بمجرد استقرار حالتكِ الصحية بعد الإنجاب. يضمن هذا الإجراء وصول بيانات الطفل بدقة عالية إلى منصات الأحوال المدنية لتسهيل وتريع إصدار شهادة الميلاد.",
-          "en": "The Ministry of Health newborn registration procedure begins immediately from within the hospital by entering the mother's data and date of birth into the health system directly connected to the Ministry of Interior. The hospital is considered the fundamental starting point upon which all your child's legal procedures in state records are built. According to the Saudi Ministry of Health (MOH), the designated administrative department in the hospital is tasked with submitting the birth notification electronically and instantly once your health condition stabilizes after delivery. This procedure ensures the child's data reaches the Civil Affairs platforms with high accuracy to facilitate and accelerate the issuance of the birth certificate."
+          "ar": "تبليغ الولادة هو الإشعار الإلكتروني الذي يوثق الولادة رسمياً، ويبدأ فوراً من داخل المستشفى عبر إدخال بيانات الأم وتاريخ الولادة في نظام وزارة الصحة. ويُعد المستشفى نقطة الانطلاق الأساسية التي تُبنى عليها جميع الإجراءات القانونية لطفلكم في سجلات الدولة. وفقاً لوزارة الصحة السعودية (MOH)، يصدر التبليغ فور اعتماد الواقعة في المستشفيات الحكومية والخاصة المصرح لها، دون طلب مسبق من ولي الأمر. تصل إليه بعد ذلك رسالة نصية فيها رقم بلاغ وزارة الصحة ورابط خدمة تسجيل المواليد في أبشر.",
+          "en": "A birth notification is the electronic notice that officially records the birth. It begins immediately from within the hospital by entering the mother's data and date of birth into the Ministry of Health system. The hospital is considered the fundamental starting point upon which all your child's legal procedures in state records are built. According to the Saudi Ministry of Health (MOH), the notification is issued as soon as the birth is approved in licensed public and private hospitals, without a prior request from the parents. The parent then receives a text message with the MOH notification number and a link to the newborn registration service on Absher."
         },
         {
-          "ar": "أثناء فترة بقائكِ في جناح التعافي، سيُطلب من مرافقكِ أو زوجكِ تقديم أصول الهويات الشخصية وعقد الزواج الرسمي لمطابقتها مع البيانات المدخلة. يقوم الموظف بإصدار مسودة أولية لبيانات التبليغ ليوقع عليها الأب للتأكد من خلوها من أي أخطاء مطبعية أو تناقضات. يجب عليكِ التأكد من تطابق اسم العائلة واسم الجد تماماً مع الوثائق الرسمية السارية لتفادي أي رفض تقني لاحق يعطل المعاملة برمتها.",
-          "en": "During your stay in the recovery ward, your companion or husband will be asked to provide original personal IDs and the official marriage contract to match them with the entered data. The clerk issues an initial draft of the notification data for the father to sign, ensuring it is free of any typographical errors or discrepancies. You must ensure the spelling of the family name and grandfather's name exactly matches the valid official documents to avoid any subsequent technical rejection that halts the entire transaction."
+          "ar": "أثناء فترة البقاء في المستشفى، يحضر ولي الأمر إلى قسم التقارير الطبية أو علاقات المرضى لاستكمال التبليغ. سيُطلب منه تقديم أصول الهويات الشخصية وعقد الزواج الرسمي لمطابقتها مع البيانات المدخلة. يُكتب في النموذج اسم المولود واسم العائلة، وأرقام هوية الأم والأب أو إقامتهما، ورقم جوال الأب. يجب التأكد من تطابق اسم العائلة تماماً مع الوثائق الرسمية السارية لتفادي أي رفض تقني لاحق يعطل المعاملة برمتها. تتحقق الوزارة من البيانات عن طريق مركز المعلومات الوطني، ثم ترسلها إلى الأحوال المدنية لإصدار شهادة الميلاد.",
+          "en": "During the hospital stay, the parent goes to the medical reports or patient relations department to complete the notification. They will be asked to provide original personal IDs and the official marriage contract to match them with the entered data. The form records the baby's name and family name, the mother's and father's ID or Iqama numbers, and the father's mobile number. You must ensure the spelling of the family name exactly matches the valid official documents to avoid any subsequent technical rejection that halts the entire transaction. The Ministry checks the data through the National Information Center, then sends it to Civil Affairs to issue the birth certificate."
         },
         {
-          "ar": "لا يحتاج هذا الإجراء المبدئي إلى أي رسوم مالية إضافية داخل المستشفيات الحكومية أو الخاصة، فهو حق أصيل ومجاني لطفلكِ يكفله النظام الصحي. تكتمل هذه المرحلة الحيوية بوصول رسالة نصية قصيرة إلى هاتف الأب المسجل مسبقاً في نظام أبشر، تؤكد نجاح نقل البيانات الطبية بنجاح. هذه الرسالة النصية هي الضوء الأخضر الذي يسمح لكم رسمياً بالانتقال إلى الخطوة التالية لإصدار الشهادة النهائية.",
-          "en": "This initial procedure does not require any additional financial fees within public or private hospitals, as it is a fundamental and free right for your child guaranteed by the health system. This vital stage is completed with the arrival of a short text message to the father's phone, previously registered in the Absher system, confirming the successful transfer of medical data. This text message is the green light that officially allows you to move to the next step to issue the final certificate."
+          "ar": "لا يحتاج هذا الإجراء المبدئي إلى أي رسوم مالية إضافية، فخدمة إصدار التبليغ مجانية بحسب وزارة الصحة. تكتمل هذه المرحلة بوصول رسالة نصية قصيرة إلى رقم الجوال المسجل في التبليغ. هذه الرسالة النصية هي الضوء الأخضر الذي يسمح لكم رسمياً بالانتقال إلى الخطوة التالية لإصدار الشهادة النهائية. ويُنشأ للمولود أيضاً رقم صحي موحد، ويظهر سجله في تطبيق «صحتي» فور اعتماد التبليغ.",
+          "en": "This initial procedure does not require any additional financial fees: the Ministry of Health lists the notification service as free. This stage is completed with the arrival of a short text message to the mobile number entered in the notification. This text message is the green light that officially allows you to move to the next step to issue the final certificate. The baby also gets a unified health number, and their record appears in the Sehhaty app as soon as the notification is approved."
         }
       ],
       "bullets": [
         {
-          "ar": "تقديم بطاقات الهوية الوطنية أو الإقامات السارية وعقد الزواج الموثق لموظف الدخول فوراً.",
-          "en": "Immediately provide valid national ID cards or Iqamas and the certified marriage contract to the admissions clerk."
+          "ar": "تقديم بطاقات الهوية الوطنية أو الإقامات السارية وعقد الزواج الموثق لموظف المستشفى.",
+          "en": "Provide valid national ID cards or Iqamas and the certified marriage contract to the hospital clerk."
         },
         {
-          "ar": "مراجعة مسودة تبليغ الولادة المطبوعة بدقة فائقة لتأكيد صحة البيانات الأساسية للأم والطفل.",
-          "en": "Review the printed birth notification draft with extreme accuracy to confirm the correct basic data of the mother and child."
+          "ar": "مراجعة تبليغ الولادة بدقة قبل طباعته لتأكيد صحة البيانات الأساسية للأم والطفل.",
+          "en": "Review the birth notification with accuracy before it is printed to confirm the correct basic data of the mother and child."
         },
         {
-          "ar": "الاحتفاظ بالرقم المرجعي أو الرسالة النصية التي تؤكد إرسال الملف لوزارة الداخلية بنجاح.",
-          "en": "Keep the reference number or text message that confirms the file was successfully sent to the Ministry of Interior."
+          "ar": "الاحتفاظ برقم البلاغ والرسالة النصية التي تؤكد اعتماد التبليغ.",
+          "en": "Keep the notification number and the text message that confirms it was approved."
         }
       ],
-      "cites": []
+      "cites": [
+        "moh_birth",
+        "moh_guide",
+        "slg_2026"
+      ]
     },
     {
       "heading": {
-        "ar": "شروط تسجيل المواليد ابشر للأم والأب",
-        "en": "Absher Newborn Registration Requirements for Mother and Father"
+        "ar": "شروط تسجيل المواليد في أبشر",
+        "en": "Birth Registration Online in Saudi Arabia: Absher Requirements"
       },
       "body": [
         {
-          "ar": "يتطلب إتمام عملية تسجيل المواليد ابشر بنجاح توفر بلاغ ولادة إلكتروني، وسريان صلاحية الهويات للوالدين، وتوفر عنوان وطني مفعل. تضع المنصة معايير تقنية دقيقة لضمان أمان البيانات واستخراج الوثائق الحساسة دون أي تدخل بشري أو تعطيل إداري. وفقاً لإدارة الأحوال المدنية، يُشترط خلو السجل المدني الخاص بالأب من أي غرامات مالية سابقة غير مسددة لصالح القطاع لضمان مرور الطلب. إذا وجدت غرامات متراكمة، سيقوم النظام تلقائياً بإيقاف الطلب المرفوع حتى يتم تسويتها بالكامل عبر القنوات البنكية المعتمدة.",
-          "en": "Successfully completing the Absher newborn registration process requires an electronic birth notification, valid IDs for the parents, and an active national address. The platform sets precise technical standards to ensure data security and the extraction of sensitive documents without any human intervention or administrative disruption. According to the Civil Affairs Administration, the father's civil record must be free of any previous unpaid financial fines owed to the sector to ensure the request goes through. If accumulated fines exist, the system will automatically suspend the submitted request until they are fully settled via approved banking channels."
+          "ar": "يتطلب إتمام عملية تسجيل المواليد في أبشر بنجاح توفر تبليغ ولادة إلكتروني، وأن تكون الولادة داخل المملكة، وتوفر عنوان وطني ضمن نطاق التوصيل. وفقاً لشروط الخدمة المنشورة في يونيو ٢٠٢٦، يُشترط أيضاً تسديد الغرامات المالية المسجلة من الأحوال المدنية لضمان مرور الطلب. إذا وجدت غرامات متراكمة، فلن يكتمل الطلب حتى يتم تسويتها بالكامل عبر القنوات البنكية المعتمدة.",
+          "en": "Successfully completing the Absher newborn registration process requires an electronic birth notification, a birth inside the Kingdom, and a national address within the delivery area. According to the service conditions published in June 2026, any financial fines registered by Civil Affairs must also be paid to ensure the request goes through. If accumulated fines exist, the request will not be completed until they are fully settled via approved banking channels."
         },
         {
-          "ar": "يُعد وجود عنوان وطني مفعل ومحدث شرطاً أساسياً لا غنى عنه لإتمام العملية، حيث ترفض المنصة إصدار الوثائق دون تحديد وجهة التوصيل النهائية. يُنصح الوالدان بالتأكد من تحديث اشتراك البريد السعودي الخاص بهم لتسهيل عملية الشحن وتجنب ضياع الأوراق المهمة في مكاتب البريد. يحافظ هذا الإجراء الصارم على سرية بيانات الأسرة ويضمن وصول الشهادات إلى أيديكم مباشرة دون وسطاء.",
-          "en": "Having an active and updated national address is a fundamental and indispensable condition to complete the process, as the platform refuses to issue documents without specifying a final delivery destination. Parents are advised to ensure their Saudi Post subscription is updated to facilitate the shipping process and avoid losing important papers at post offices. This strict measure protects family data confidentiality and ensures certificates reach your hands directly without intermediaries."
+          "ar": "يُعد وجود عنوان وطني مفعل ومحدث شرطاً أساسياً لا غنى عنه لإتمام العملية، حيث تُرسل الوثائق إلى وجهة التوصيل التي تختارونها. يُنصح بالتأكد من تحديث العنوان قبل الولادة لتسهيل عملية الشحن وتجنب ضياع الأوراق المهمة.",
+          "en": "Having an active and updated national address is a fundamental and indispensable condition to complete the process, as the documents are sent to the delivery destination you choose. You are advised to ensure the address is updated before the birth to facilitate the shipping process and avoid losing important papers."
         },
         {
-          "ar": "يُفضل دائماً مراجعة متطلبات الأحوال المدنية قبل التنفيذ لضمان سريان كافة الأوراق الثبوتية الخاصة بكما وخلوها من الإيقافات. أي انتهاء في صلاحية بطاقة الإقامة للمقيمين أو الهوية الوطنية سيمنع النظام من إكمال خطوة الإصدار حتى يتم التجديد ودفع الرسوم. تأكدي من مراجعة صلاحية أوراقكم خلال الأشهر الأخيرة من الحمل لتفادي هذا الموقف المزعج بعد الولادة.",
-          "en": "It is always preferable to review Civil Affairs requirements before proceeding to ensure all your identification documents are valid and free of suspensions. Any expiration in the validity of the resident Iqama or national ID will prevent the system from completing the issuance step until it is renewed and fees are paid. Ensure you review the validity of your papers during the final months of pregnancy to avoid this frustrating situation after birth."
+          "ar": "يُفضل دائماً مراجعة متطلبات الأحوال المدنية قبل التنفيذ لضمان سريان كافة الأوراق الثبوتية الخاصة بكم. أي انتهاء في صلاحية بطاقة الإقامة للمقيمين قد يعطل إضافة المولود لاحقاً في الجوازات حتى يتم التجديد. وإذا كان عقد الزواج صادراً من خارج السعودية، فقد تطلب بعض المكاتب تصديقه. تأكدوا من مراجعة صلاحية أوراقكم خلال الأشهر الأخيرة من الحمل لتفادي هذا الموقف المزعج بعد الولادة.",
+          "en": "It is always preferable to review Civil Affairs requirements before proceeding to ensure all your identification documents are valid. Any expiration in the validity of the resident Iqama may later hold up adding the newborn at Jawazat until it is renewed. If the marriage certificate was issued outside Saudi Arabia, some offices may ask for it to be attested. Ensure you review the validity of your papers during the final months of pregnancy to avoid this frustrating situation after birth."
         }
       ],
       "bullets": [
         {
-          "ar": "تسوية كافة الغرامات المالية المدنية المسجلة على هوية رب الأسرة مسبقاً عبر البنك.",
-          "en": "Settle all civil financial fines previously registered on the head of the household's ID via the bank."
+          "ar": "تسوية كافة الغرامات المالية المسجلة لدى الأحوال المدنية مسبقاً.",
+          "en": "Settle all financial fines registered with Civil Affairs beforehand."
         },
         {
-          "ar": "تسجيل وتفعيل عنوان وطني دقيق عبر مؤسسة البريد السعودي لتوصيل الوثائق المطبوعة للمنزل.",
-          "en": "Register and activate an accurate national address via the Saudi Post Corporation for home delivery of printed documents."
+          "ar": "تسجيل وتفعيل عنوان وطني دقيق لتوصيل الوثائق المطبوعة للمنزل.",
+          "en": "Register and activate an accurate national address for home delivery of printed documents."
         },
         {
           "ar": "التحقق من التجديد المسبق وسريان مفعول الهوية الوطنية أو رخصة الإقامة للأم والأب معاً.",
           "en": "Verify the prior renewal and validity of the national ID or residency permit for both the mother and father."
+        },
+        {
+          "ar": "اختيار اسم مقبول: أوضحت الأحوال المدنية في ديسمبر ٢٠٢٣، رداً على سؤال أحد المواطنين، أنها لا تسجل الأسماء المركبة مثل «محمد مصطفى»، ولا الألقاب.",
+          "en": "Choose an accepted name: Civil Affairs explained in December 2023, in reply to a citizen, that it does not register compound names such as Mohammed Mustafa, or titles."
         }
       ],
-      "cites": []
+      "cites": [
+        "ajel_jun2026",
+        "slg_2026",
+        "ajel_names"
+      ]
     },
     {
       "heading": {
-        "ar": "المهلة الزمنية عند تسجيل المواليد الكترونيا",
-        "en": "Time Limits When Registering Newborns Electronically"
+        "ar": "مهلة تسجيل المواليد إلكترونياً للمواطنين والمقيمين",
+        "en": "Newborn Registration Deadline for Citizens and Residents"
       },
       "body": [
         {
-          "ar": "تمنح الأنظمة المواطنين ٣٦٠ يوماً لإنهاء تسجيل المواليد الكترونيا، بينما يُلزم المقيمون باستخراج الوثائق وتحديث البيانات خلال ٣٠ يوماً فقط من الإنجاب. يختلف الإطار الزمني المسموح به لإتمام هذا الإجراء الجوهري جذرياً بناءً على جنسية الوالدين لضمان التنظيم الدقيق لبيانات المقيمين. وفقاً لمنصة أبشر، يحق للمواطنين السعوديين استكمال إصدار شهادة الميلاد وسجل الأسرة المحدث خلال عام هجري كامل دون تحمل أي غرامات مالية. ورغم هذه المهلة المريحة والطويلة، نُوصيكِ بشدة بإنجاز الأمر مبكراً لحماية حقوق طفلكِ وتسهيل مراجعاته الطبية الدورية.",
-          "en": "Regulations grant citizens 360 days to complete electronic newborn registration, while residents are obligated to issue documents and update data within just 30 days of delivery. The allowed timeframe to complete this essential procedure differs radically based on the parents' nationality to ensure precise organization of residents' data. According to the Absher platform, Saudi citizens have the right to complete the issuance of the birth certificate and updated family registry within one full Hijri year without bearing any financial fines. Despite this comfortable and long deadline, we strongly recommend completing the matter early to protect your child's rights and facilitate their routine medical visits."
+          "ar": "مهلة تسجيل المواليد هي ٣٠ يوماً من تاريخ الولادة للمواطنين والمقيمين. يختلف بعدها الإطار الزمني المسموح به لإتمام هذا الإجراء إلكترونياً بناءً على جنسية المولود. وفقاً لشروط أبشر المنشورة في يونيو ٢٠٢٦، تقبل الخدمة المولود المواطن حتى ٣٦٠ يوماً، لكن مع احتساب غرامة عند التأخر لأكثر من ٣٠ يوماً. ورغم هذه المهلة الطويلة، نُوصي بشدة بإنجاز الأمر مبكراً لحماية حقوق طفلكم وتسهيل مراجعاته الطبية الدورية.",
+          "en": "The deadline to register a newborn is 30 days from the date of birth, for citizens and residents. After that, the allowed timeframe to complete this procedure online differs based on the baby's nationality. According to the Absher conditions published in June 2026, the service accepts a citizen's newborn up to 360 days, but with a fine for a delay of more than 30 days. Despite this long deadline, we strongly recommend completing the matter early to protect your child's rights and facilitate their routine medical visits."
         },
         {
-          "ar": "بالنسبة للعائلات المقيمة، يُعد عامل الوقت حاسماً جداً ولا يحتمل التأجيل، حيث يجب إغلاق الملف واستخراج الشهادة خلال شهر واحد فقط من تاريخ الولادة الفعلي. هذا الفارق الزمني الشاسع يعود لارتباط إقامة الطفل المستقلة بالمديرية العامة للجوازات والرسوم الحكومية المتعلقة بها، وليس فقط بالأحوال المدنية. يُغلق النظام الإلكتروني في أبشر تلقائياً أمام المقيمين بعد انقضاء مدة الثلاثين يوماً، مما يضطرهم للمراجعة الشخصية للمكاتب وتحمل العناء.",
-          "en": "For resident families, the time factor is highly critical and brooks no delay, as the file must be closed and the certificate issued within exactly one month from the actual date of birth. This vast time difference is due to the linkage of the child's independent residency to the General Directorate of Passports and its related government fees, not just Civil Affairs. The electronic system in Absher automatically locks for residents after the thirty-day period elapses, forcing them to personally visit the offices and endure the hassle."
+          "ar": "بالنسبة للعائلات المقيمة، يُعد عامل الوقت حاسماً جداً ولا يحتمل التأجيل، حيث يجب إكمال الطلب خلال ٣٠ يوماً فقط من تاريخ الولادة الفعلي. تتوقف الخدمة الإلكترونية في أبشر عن قبول المولود المقيم بعد انقضاء مدة الثلاثين يوماً، مما يضطر الأسرة لحجز موعد والمراجعة الشخصية لمكاتب الأحوال المدنية.",
+          "en": "For resident families, time is critical, as the request must be completed within 30 days from the actual date of birth. The electronic service in Absher stops accepting a resident's newborn after the thirty-day period elapses, forcing the family to book an appointment and personally visit the Civil Affairs offices."
         },
         {
-          "ar": "لتنظيم هذه العملية الحساسة وفهمها بوضوح، أعددنا الجدول التالي الذي يوضح الفروقات الجوهرية بين الفئتين لتكوني على دراية كاملة بالإطار الزمني المسموح. سيساعدكِ هذا التنظيم الإداري على جدولة مهامكِ الطارئة مع زوجكِ دون الشعور بالضغط النفسي المفرط خلال أسابيع النفاس المرهقة.",
-          "en": "To organize this sensitive process and understand it clearly, we have prepared the following table illustrating the fundamental differences between the two categories so you are fully aware of the allowed timeframe. This administrative organization will help you schedule your urgent tasks with your husband without feeling excessive psychological pressure during the exhausting postpartum weeks."
+          "ar": "أعددنا الجدول التالي الذي يوضح الفروقات الجوهرية بين الفئتين.",
+          "en": "We have prepared the following table illustrating the fundamental differences between the two categories."
         }
       ],
       "table": {
@@ -169,16 +186,16 @@
             "en": "Category"
           },
           {
-            "ar": "المهلة القصوى عبر أبشر",
-            "en": "Maximum Absher Deadline"
+            "ar": "المهلة دون غرامة",
+            "en": "Deadline Without a Fine"
+          },
+          {
+            "ar": "آخر موعد عبر أبشر",
+            "en": "Last Date on Absher"
           },
           {
             "ar": "الغرامة بعد انتهاء المهلة",
             "en": "Fine After Deadline"
-          },
-          {
-            "ar": "الوثائق المستخرجة إلكترونياً",
-            "en": "Electronically Issued Documents"
           }
         ],
         "rows": [
@@ -188,16 +205,16 @@
               "en": "Citizens"
             },
             {
-              "ar": "٣٦٠ يوماً (عام كامل)",
-              "en": "360 days (one full year)"
+              "ar": "٣٠ يوماً",
+              "en": "30 days"
             },
             {
-              "ar": "٥٠ ريالاً عن كل عام تأخير إضافي",
-              "en": "50 SAR for each additional year delayed"
+              "ar": "٣٦٠ يوماً من الولادة",
+              "en": "360 days from birth"
             },
             {
-              "ar": "شهادة الميلاد الأصلية وسجل الأسرة المحدث",
-              "en": "Original Birth Certificate & Updated Family Registry"
+              "ar": "٥٠ ريالاً عن كل عام تأخير",
+              "en": "50 SAR for each year of delay"
             }
           ],
           [
@@ -206,56 +223,62 @@
               "en": "Residents"
             },
             {
+              "ar": "٣٠ يوماً",
+              "en": "30 days"
+            },
+            {
               "ar": "٣٠ يوماً فقط",
               "en": "30 days only"
             },
             {
-              "ar": "٥٠ ريالاً بالإضافة لغرامات قطاع الجوازات",
-              "en": "50 SAR plus Passports sector fines"
-            },
-            {
-              "ar": "شهادة الميلاد المستقلة للمولود",
-              "en": "Independent Birth Certificate for the Newborn"
+              "ar": "٥٠ ريالاً عن كل عام تأخير، مع مراجعة الأحوال المدنية",
+              "en": "50 SAR for each year of delay, with a visit to Civil Affairs"
             }
           ]
         ]
       },
-      "cites": []
+      "cites": [
+        "ajel_jun2026",
+        "ajel_aug2026",
+        "slg_2026"
+      ]
     },
     {
       "heading": {
-        "ar": "أهمية سرعة تسجيل المواليد للمقيمين",
-        "en": "The Importance of Speedy Newborn Registration for Residents"
+        "ar": "تسجيل المواليد للمقيمين: من شهادة الميلاد إلى الإقامة",
+        "en": "Newborn Registration for Residents: From Birth Certificate to Iqama"
       },
       "body": [
         {
-          "ar": "يؤدي تأخير تسجيل المواليد للمقيمين إلى إيقاف إصدار رقم الحدود، مما يعطل استخراج الإقامة المستقلة وربط الطفل بالتأمين الصحي الإلزامي للأسرة. يحمل مسار استخراج الأوراق لغير السعوديين طابعاً مركباً ومختلفاً يتطلب التنسيق بين أكثر من جهة حكومية خلال وقت قياسي وقصير. وفقاً للمديرية العامة للجوازات، تُعد شهادة الميلاد المستخرجة من الأحوال المدنية بمثابة الخطوة التمهيدية الأولى التي لا تكتمل إقامة الطفل النظامية بدونها إطلاقاً. بمجرد استلام الشهادة، يتوجب على الأب حجز موعد عاجل أو استخدام الخدمات الذكية المتطورة لإصدار إقامة منفصلة للمولود الجديد.",
-          "en": "Delaying newborn registration for residents leads to the suspension of issuing the border number, which stalls the extraction of the independent residency and linking the child to the family's mandatory health insurance. The pathway for extracting documents for non-Saudis holds a complex and different nature that requires coordination between multiple government entities in record, short time. According to the General Directorate of Passports, the birth certificate extracted from Civil Affairs serves as the preliminary first step, without which the child's regular residency is entirely incomplete. Once the certificate is received, the father must urgently book an appointment or use advanced smart services to issue a separate residency for the newborn."
+          "ar": "تسجيل المواليد للمقيمين ينتهي بشهادة الميلاد، ثم يبدأ مسار آخر لإصدار الإقامة المستقلة وربط الطفل بالتأمين الصحي للأسرة. يحمل مسار استخراج الأوراق لغير السعوديين طابعاً مختلفاً يتطلب التنسيق بين أكثر من جهة خلال وقت قصير. تُعد شهادة الميلاد المستخرجة من الأحوال المدنية الخطوة الأولى التي لا تكتمل إقامة الطفل النظامية بدونها. بمجرد استلام الشهادة، يتوجب استخراج جواز سفر للمولود من سفارة بلده، ثم إضافته إلى التأمين، ثم إصدار إقامة منفصلة له.",
+          "en": "Newborn registration for residents ends with the birth certificate. Another pathway then begins to issue the independent residency and link the child to the family's health insurance. The paperwork for non-Saudis is different and requires coordination between multiple entities in a short time. The birth certificate issued by Civil Affairs is the first step, without which the child's regular residency is incomplete. Once the certificate is received, you must get a passport for the newborn from their country's embassy, add them to the insurance, and then issue a separate residency."
         },
         {
-          "ar": "يُمنح طفلكِ فور تسجيله وطباعة شهادته رقم حدود مؤقت يُستخدم كمعرف أساسي في أنظمة وزارة الداخلية والمستشفيات والجهات التأمينية الطبية. أي تباطؤ في إنجاز هذه الخطوة المتسلسلة يحرم الصغير من التغطية الطبية المجانية التي توفرها شركات التأمين، مما يعرضكم كعائلة لتكاليف باهظة في حال الطوارئ المرضية. السرعة هنا ليست مجرد التزام قانوني شكلي، بل هي حماية مالية وصحية حقيقية تضمن أمن وسلامة أسرتكِ.",
-          "en": "Upon registration and printing of their certificate, your child is granted a temporary border number used as a primary identifier in the systems of the Ministry of Interior, hospitals, and medical insurance entities. Any slowdown in completing this sequential step deprives the little one of the free medical coverage provided by insurance companies, exposing you as a family to exorbitant costs in case of medical emergencies. Speed here is not just a nominal legal obligation, but real financial and health protection ensuring the safety and security of your family."
+          "ar": "جواز السفر هو أطول خطوة عادةً. يذكر دليل SaudiLifeGuide المحدّث في يوليو ٢٠٢٦ أن بعض السفارات تصدره خلال ٣ إلى ١٠ أيام عمل، وأن سفارات أخرى تحتاج إلى ٤ حتى ٨ أسابيع. لذلك يُنصح بحجز موعد السفارة فور صدور الشهادة، مع الاحتفاظ بإيصال الطلب.",
+          "en": "The passport is usually the longest step. The SaudiLifeGuide guide, updated in July 2026, says some embassies issue it within 3 to 10 working days, while others need 4 to 8 weeks. Book the embassy appointment as soon as the certificate is issued, and keep the application receipt."
         },
         {
-          "ar": "في حال تأخرت الإجراءات وتجاوزت إقامات الوالدين الأساسية تاريخ الصلاحية الساري، ستتعقد عملية إضافة الطفل بشكل كبير وتتطلب مراجعات يدوية واستثناءات. يُرجى التحقق من لوائح الجوازات الدورية قبل التنفيذ لضمان معرفة أي متطلبات إضافية لرسوم المرافقين والتابعين. التزامكم التام بالمدة المحددة يضمن استمرار إقامتكم القانونية في المملكة دون معوقات مهنية أو استقطاعات مالية مفاجئة.",
-          "en": "If procedures are delayed and the parents' primary residencies exceed their valid expiration date, the process of adding the child becomes highly complicated, requiring manual reviews and exceptions. Please verify with periodic Passports regulations before proceeding to ensure awareness of any additional requirements for dependents' fees. Your strict adherence to the specified timeframe ensures the continuation of your legal residency in the Kingdom without professional hindrances or sudden financial deductions."
+          "ar": "في حال تأخرت الإجراءات، يذكر الدليل نفسه أن غرامة إضافة المولود لدى الجوازات قد تصل إلى ١٠٠٠ ريال بعد ٣٠ يوماً بحسب الحالة. لم نجد صفحة رسمية تنشر هذا الرقم، لذلك يُرجى التحقق من المبلغ في أبشر أو سداد قبل الدفع. خطوات إصدار الهوية مشروحة في دليل [إضافة مولود في أبشر للمقيمين](/articles/newborn_admin/add-newborn-in-absher).",
+          "en": "If procedures are delayed, the same guide says the penalty for adding a newborn late at Jawazat can reach SAR 1,000 after 30 days, depending on the case. We found no official page that publishes this figure, so please verify the amount in Absher or SADAD before paying. The steps to issue the Resident ID are in our guide to [adding a resident's newborn in Absher](/articles/newborn_admin/add-newborn-in-absher)."
         }
       ],
       "bullets": [
         {
-          "ar": "إصدار شهادة الميلاد الرقمية والورقية كشرط أساسي وجوهري لفتح ملف الطفل في الجوازات.",
-          "en": "Issuing the digital and paper birth certificate as a fundamental and essential condition to open the child's file in Passports."
+          "ar": "إصدار شهادة الميلاد كشرط أساسي لفتح ملف الطفل في الجوازات.",
+          "en": "Issuing the birth certificate as an essential condition to open the child's file in Passports."
         },
         {
-          "ar": "استخراج رقم الحدود المؤقت لتمكين ربط المولود بملف الأب في منصة مقيم والأنظمة الطبية.",
-          "en": "Extracting the temporary border number to enable linking the newborn to the father's file in the Muqeem platform and medical systems."
+          "ar": "استخراج جواز سفر المولود وإضافته إلى التأمين الصحي قبل طلب الإقامة.",
+          "en": "Getting the newborn's passport and adding them to the health insurance before requesting the residency."
         },
         {
-          "ar": "دفع رسوم المرافقين المقررة نظامياً لضمان طباعة رخصة الإقامة وتفعيلها بنجاح تام للمولود.",
-          "en": "Paying the statutorily scheduled dependents' fees to ensure the printing and full, successful activation of the newborn's residency permit."
+          "ar": "مراجعة الرسوم الظاهرة في أبشر أو سداد قبل الدفع، لأنها تختلف بحسب حالة الأسرة.",
+          "en": "Checking the fees shown in Absher or SADAD before paying, because they differ by family situation."
         }
       ],
-      "cites": []
+      "cites": [
+        "slg_2026"
+      ]
     },
     {
       "heading": {
@@ -264,118 +287,121 @@
       },
       "body": [
         {
-          "ar": "يتطلب تفعيل التأمين الصحي للمولود الجديد في السعودية تقديم شهادة الميلاد ورقم الهوية فوراً لجهة عمل الأب لاعتماد التغطية المالية. تُعد الرعاية الصحية الشاملة أولوية قصوى لصغيركِ في أيامه الأولى التي تتطلب فحوصات طبية دقيقة وتطعيمات مجدولة بانتظام للحفاظ على نموه السليم. وفقاً لمجلس الضمان الصحي (CCHI)، يحصل طفلكِ على تغطية مبدئية تلقائية على بوليصة تأمين الأم لمدة ٣٠ يوماً كحد أقصى منذ لحظة الولادة. هذه الميزة التنظيمية توفر لكِ الطمأنينة الكاملة وتسمح للأطباء بمتابعة صحته دون أي عوائق مالية أو إدارية في البداية.",
-          "en": "Activating medical insurance for a newborn in Saudi Arabia requires immediately submitting the birth certificate and ID number to the father's workplace to approve financial coverage. Comprehensive healthcare is a top priority for your little one in their early days, which require precise medical checkups and regularly scheduled vaccinations to maintain healthy growth. According to the Council of Cooperative Health Insurance (CCHI), your child receives automatic initial coverage on the mother's insurance policy for a maximum of 30 days from the moment of birth. This regulatory feature provides you with complete peace of mind and allows doctors to monitor their health initially without any financial or administrative hurdles."
+          "ar": "يتطلب تفعيل التأمين الصحي للمولود الجديد في السعودية تقديم شهادة الميلاد فوراً لجهة عمل الأب أو الأم لاعتماد التغطية المالية. تُعد الرعاية الصحية أولوية قصوى لصغيركم في أيامه الأولى التي تتطلب فحوصات طبية دقيقة وتطعيمات مجدولة. وفقاً لمجلس الضمان الصحي (CHI) في سبتمبر ٢٠٢٦، يحصل طفلكم على تغطية ضمن وثيقة تأمين الأم منذ تاريخ الولادة، بشرط إتمام إضافته خلال ٣٠ يوماً كحد أقصى. وتخضع هذه التغطية للحد الأقصى المعتمد في الوثيقة الأساسية.",
+          "en": "Activating medical insurance for a newborn in Saudi Arabia requires immediately submitting the birth certificate to the father's or mother's workplace to approve financial coverage. Healthcare is a top priority for your little one in their early days, which require precise medical checkups and scheduled vaccinations. According to the Council of Health Insurance (CHI) in September 2026, your child receives coverage under the mother's insurance policy from the date of birth, provided they are added within a maximum of 30 days. This coverage follows the maximum limit of the main policy."
         },
         {
-          "ar": "بعد انقضاء هذا الشهر الأول، تسقط هذه التغطية التلقائية ويصبح المولود بحاجة فورية إلى بوليصة مستقلة أو إضافة رسمية كفرد معال في الشبكة. يجب على الأب تسليم نسخة من الوثائق الجديدة لقسم الموارد البشرية في شركته بأسرع وقت ممكن لضمان استمرار سريان التأمين دون انقطاع. أي تأخير من جانبكم يعني دفع تكاليف العيادات الخاصة، زيارات طب الأطفال، والتطعيمات الإلزامية من مالكم الخاص.",
-          "en": "After this first month elapses, this automatic coverage drops, and the newborn immediately requires an independent policy or formal addition as a dependent within the network. The father must hand over a copy of the new documents to the Human Resources department at his company as quickly as possible to ensure the continuation of active insurance without interruption. Any delay on your part means paying for private clinic costs, pediatric visits, and mandatory vaccinations out of your own pocket."
+          "ar": "بعد انقضاء هذا الشهر الأول، يسقط الأثر الرجعي لهذه التغطية. يجب على الأب تسليم نسخة من الوثائق الجديدة لقسم الموارد البشرية في شركته بأسرع وقت ممكن لضمان استمرار سريان التأمين دون انقطاع. أي تأخير من جانبكم قد يعني دفع تكاليف العيادات الخاصة وزيارات طب الأطفال من مالكم الخاص.",
+          "en": "After this first month elapses, the retroactive effect of this coverage drops. The father must hand over a copy of the new documents to the Human Resources department at his company as quickly as possible to ensure the continuation of active insurance without interruption. Any delay on your part may mean paying for private clinic costs and pediatric visits out of your own pocket."
         },
         {
-          "ar": "يُنصح بشدة بعدم الانتظار حتى الأسبوع الأخير من الشهر الأول للبدء في إجراءات الرفع والتواصل مع شركة التأمين الخاصة بكم. تتطلب بعض شركات التأمين الكبرى أياماً لعمليات الموافقة الإدارية وإدراج اسم الطفل فعلياً في شبكة المستشفيات والمراكز المعتمدة. هذا التنظيم الأسري المبكر يزيح عن كاهلكِ عبئاً كبيراً ويضمن استمرار رعاية طفلكِ الطبية بأعلى جودة متوفرة.",
-          "en": "It is strongly advised not to wait until the final week of the first month to begin the submission procedures and communicate with your insurance company. Some major insurance companies require days for administrative approval processes and to actually list the child's name within the network of approved hospitals and centers. This early family organization lifts a massive burden off your shoulders and ensures the continuity of your child's medical care at the highest available quality."
+          "ar": "يُنصح بشدة بعدم الانتظار حتى الأسبوع الأخير من الشهر الأول للبدء في إجراءات الرفع والتواصل مع شركة التأمين الخاصة بكم. قد تحتاج بعض شركات التأمين إلى أيام لعمليات الموافقة الإدارية وإدراج اسم الطفل فعلياً. تجدون حدود التغطية في دليل [تأمين الولادة في السعودية](/articles/birth_cost/saudi-health-insurance-childbirth)، والأسعار دون تأمين في دليل [تكلفة الولادة في السعودية](/articles/birth_cost/saudi-arabia-birth-cost-2026).",
+          "en": "It is strongly advised not to wait until the final week of the first month to begin the submission procedures and communicate with your insurance company. Some insurance companies may require days for administrative approval processes and to actually list the child's name. Coverage limits are in our guide to [childbirth insurance in Saudi Arabia](/articles/birth_cost/saudi-health-insurance-childbirth), and prices without insurance are in our guide to [birth costs in Saudi Arabia](/articles/birth_cost/saudi-arabia-birth-cost-2026)."
         }
       ],
       "bullets": [
         {
-          "ar": "الاستفادة من التغطية التلقائية المجانية المرفقة بوثيقة تأمين الأم خلال أول ٣٠ يوماً فقط.",
-          "en": "Benefit from the free automatic coverage attached to the mother's insurance policy during the first 30 days only."
+          "ar": "الاستفادة من التغطية المرفقة بوثيقة تأمين الأم بإضافة المولود خلال أول ٣٠ يوماً.",
+          "en": "Benefit from the coverage attached to the mother's insurance policy by adding the newborn during the first 30 days."
         },
         {
-          "ar": "رفع شهادة الميلاد وبطاقة الهوية أو إقامة الطفل لجهة العمل فور استلامها لتحديث البيانات طبياً.",
-          "en": "Submit the birth certificate and the child's ID card or Iqama to the workplace immediately upon receipt to update the medical data."
+          "ar": "رفع شهادة الميلاد لجهة العمل فور استلامها لتحديث البيانات.",
+          "en": "Submit the birth certificate to the workplace immediately upon receipt to update the data."
         },
         {
-          "ar": "متابعة منصة مجلس الضمان الصحي الإلكترونية للتأكد من تفعيل البوليصة وربطها بالمستشفيات.",
-          "en": "Monitor the electronic Council of Cooperative Health Insurance platform to ensure policy activation and linkage to hospitals."
+          "ar": "متابعة شركة التأمين للتأكد من تفعيل الوثيقة وربطها بالمستشفيات.",
+          "en": "Follow up with the insurance company to ensure policy activation and linkage to hospitals."
         }
       ],
-      "cites": []
+      "cites": [
+        "chi_sep2026"
+      ]
     },
     {
       "heading": {
-        "ar": "غرامة تأخير تسجيل المواليد والوفيات",
-        "en": "Fine for Delayed Registration of Newborns and Deaths"
+        "ar": "غرامة تأخير تسجيل المواليد",
+        "en": "Fine for Late Birth Registration"
       },
       "body": [
         {
-          "ar": "تُطبق غرامة تأخير تسجيل المواليد والوفيات بقيمة ٥٠ ريالاً سعودياً عن كل عام تتأخر فيه الأسرة بعد انتهاء المهلة المحددة نظامياً. يضع النظام المالي ضوابط صارمة لضمان التزام الأسر بتحديث سجلات الدولة الحيوية وتجنب الإهمال الإداري الذي يضر بحقوق الطفل مستقبلاً. وفقاً لوكالة الأحوال المدنية، تُحتسب هذه الغرامة تلقائياً عبر النظام الإلكتروني بمجرد تجاوز المواطن للعام الأول، أو تجاوز المقيم ليومه الثلاثين المسموح به. تُعد هذه الرسوم عقوبة مالية لا تُسقط أو تُلغى إلا في حالات قاهرة وموثقة تثبت لجان متخصصة تعذر الوصول للخدمة.",
-          "en": "A fine for delayed registration of newborns and deaths amounting to 50 Saudi Riyals is applied for every year the family delays after the statutory deadline expires. The financial system sets strict controls to ensure families commit to updating the state's vital records and avoid administrative negligence that harms the child's rights in the future. According to the Civil Affairs Agency, this fine is calculated automatically via the electronic system as soon as a citizen exceeds the first year, or a resident exceeds their allowed thirtieth day. These fees are considered a financial penalty that is not waived or canceled except in documented force majeure cases where specialized committees prove inability to access the service."
+          "ar": "تُطبق غرامة تأخير تسجيل المواليد بقيمة ٥٠ ريالاً سعودياً عن كل عام تتأخر فيه الأسرة بعد انتهاء المهلة المحددة نظامياً، وهي ٣٠ يوماً من تاريخ الولادة. وفقاً لوكالة الأحوال المدنية، تُحتسب هذه الغرامة بمجرد تجاوز اليوم الثلاثين، للمواطن والمقيم. وقد أعادت صحيفة عاجل نشر المبلغ نفسه نقلاً عن الأحوال المدنية في أغسطس ٢٠٢٦.",
+          "en": "A fine for delayed registration of newborns amounting to 50 Saudi Riyals is applied for every year the family delays after the statutory deadline expires, which is 30 days from the date of birth. According to the Civil Affairs Agency, this fine is calculated as soon as the thirtieth day is exceeded, for citizens and residents. Ajel News published the same amount again in August 2026, quoting Civil Affairs."
         },
         {
-          "ar": "يُوقف النظام التقني استكمال أي خطوة في المعاملة كلياً حتى يظهر سداد الغرامة المستحقة في سجلات وزارة الداخلية بشكل نهائي وواضح ومسجل. يمكنكم سداد هذه المستحقات المتراكمة بكل راحة عبر قنوات الدفع البنكية الإلكترونية الذكية باختيار قطاع الأحوال المدنية تحت تبويب المدفوعات الحكومية. يُسهل هذا الإجراء المالي تسوية الوضع دون الحاجة لزيارة مقرات البنوك المزدحمة أو الانتظار طويلاً لتحديث النظام.",
-          "en": "The technical system completely halts the completion of any step in the transaction until the payment of the due fine definitively and clearly appears registered in the Ministry of Interior's records. You can comfortably pay these accumulated dues via smart electronic bank payment channels by selecting the Civil Affairs sector under the government payments tab. This financial procedure makes it easy to settle the situation without the need to visit crowded bank branches or wait long for the system to update."
+          "ar": "يتوقف استكمال المعاملة حتى سداد الغرامة المستحقة، لأن تسديد غرامات الأحوال المدنية من شروط الخدمة. يمكنكم سداد هذه المستحقات المتراكمة عبر قنوات الدفع البنكية الإلكترونية. يُسهل هذا الإجراء المالي تسوية الوضع دون الحاجة لزيارة البنوك.",
+          "en": "The transaction stops until the due fine is paid, because settling Civil Affairs fines is one of the service conditions. You can pay these accumulated dues via electronic bank payment channels. This financial procedure makes it easy to settle the situation without the need to visit a bank branch."
         },
         {
-          "ar": "لا يتوقف التأثير السلبي للتأخير عند الغرامة المالية الزهيدة فقط، بل يمتد لتعطيل خدمات حكومية أخرى أساسية مرتبطة بهوية الأب المدنية وحساباته. يُرجى التحقق من الأحوال المدنية قبل التنفيذ لضمان عدم استحداث لوائح إضافية تخص غرامات التأخير المركبة في الفترات القادمة. سداد الغرامة يفتح الباب التقني مجدداً لإكمال خطوات طباعة الشهادة واستلامها بسلام عبر البريد.",
-          "en": "The negative impact of delay does not stop merely at the trivial financial fine, but extends to disrupting other essential government services linked to the father's civil identity and accounts. Please verify with Civil Affairs before proceeding to ensure no additional regulations regarding compounding late fines have been introduced for upcoming periods. Paying the fine technically reopens the door to complete the steps of printing the certificate and receiving it safely via mail."
+          "ar": "إذا كان التأخير بسبب المستشفى، فاطلبوا منه خطاباً مختوماً يوضح تاريخ إرسال التبليغ أو سبب تصحيحه. لا يُلغي الخطاب الغرامة تلقائياً، لكنه يساعد الموظف على فهم سبب التأخير. يُرجى التحقق من الأحوال المدنية قبل التنفيذ لضمان عدم استحداث لوائح إضافية تخص غرامات التأخير.",
+          "en": "If the delay was caused by the hospital, ask it for a stamped letter showing the date the notification was sent or why it was corrected. The letter does not cancel the fine automatically, but it helps the officer understand the reason for the delay. Please verify with Civil Affairs before proceeding to ensure no additional regulations regarding late fines have been introduced."
         }
       ],
       "bullets": [
         {
-          "ar": "تطبيق غرامة ٥٠ ريالاً تلقائياً عبر الأنظمة البنكية المرتبطة بهوية الأب بعد انتهاء المهلة المتاحة.",
-          "en": "Applying an automatic 50 SAR fine via banking systems linked to the father's ID after the available deadline expires."
+          "ar": "تطبيق غرامة ٥٠ ريالاً بعد انتهاء المهلة المتاحة، وهي ٣٠ يوماً للجميع.",
+          "en": "Applying a 50 SAR fine after the available deadline expires, which is 30 days for everyone."
         },
         {
-          "ar": "مضاعفة الرسوم بمقدار ٥٠ ريالاً إضافية عن كل سنة تأخير لاحقة دون سقف أعلى للإعفاء القانوني.",
-          "en": "Doubling the fees by an additional 50 SAR for each subsequent delayed year without a maximum cap for legal exemption."
-        },
-        {
-          "ar": "إيقاف بعض الخدمات الحكومية الخاصة برب الأسرة لحين تسوية وتصفية كافة الغرامات المعلقة.",
-          "en": "Suspending certain government services specific to the head of the household until all pending fines are settled and cleared."
+          "ar": "احتساب ٥٠ ريالاً إضافية عن كل سنة تأخير لاحقة.",
+          "en": "Adding 50 SAR for each subsequent delayed year."
         }
       ],
-      "cites": []
+      "cites": [
+        "ajel_aug2026",
+        "ajel_jun2026",
+        "ajel_pay",
+        "slg_2026"
+      ]
     },
     {
       "heading": {
-        "ar": "استلام الوثائق وتحديث بيانات تسجيل المواليد الجدد",
-        "en": "Receiving Documents and Updating Registration Data for New Births"
+        "ar": "استلام شهادة الميلاد وتصحيح بياناتها",
+        "en": "Receiving the Birth Certificate and Correcting Its Details"
       },
       "body": [
         {
-          "ar": "يتم توصيل الوثائق المطبوعة بعد تسجيل المواليد الجدد مباشرة إلى العنوان الوطني المعتمد للأب عبر البريد السعودي خلال أيام عمل معدودة. تتوج هذه الرحلة الرقمية بخطوة مريحة تضمن وصول الأوراق الرسمية الحساسة إلى عتبة منزلكِ دون عناء المراجعات البدنية أو تعب الانتظار. وفقاً لمؤسسة البريد السعودي (سبل)، يستغرق توصيل شهادة الميلاد الأصلية وسجل الأسرة المحدث من ٣ إلى ٥ أيام عمل كحد أقصى بعد تأكيد سداد رسوم الشحن. تتيح لكِ هذه الخدمة اللوجستية المميزة متابعة خط سير الشحنة لحظة بلحظة عبر التطبيق الذكي للتأكد من موعد استلامها الدقيق.",
-          "en": "Printed documents are delivered directly to the father's approved national address via Saudi Post within a few working days after registering new births. This digital journey culminates in a comfortable step ensuring sensitive official papers arrive at your doorstep without the hassle of physical visits or the fatigue of waiting. According to the Saudi Post Corporation (SPL), delivering the original birth certificate and updated family registry takes a maximum of 3 to 5 working days after confirming payment of shipping fees. This premium logistical service allows you to track the shipment's route moment by moment via the smart app to ascertain its exact delivery time."
+          "ar": "يتم توصيل الوثائق المطبوعة بعد تسجيل المواليد الجدد مباشرة إلى العنوان الوطني الذي تختارونه في أبشر. تظهر تفاصيل أجور التوصيل قبل الدفع، ثم يُنشئ النظام رقماً مرجعياً للطلب.",
+          "en": "Printed documents are delivered directly to the national address you choose in Absher after registering new births. The delivery fees are shown before you pay, then the system creates a reference number for the request."
         },
         {
-          "ar": "تُطبع كافة الوثائق الحكومية الصادرة من الداخلية باستخدام تقنيات أمنية معقدة وورق خاص يحتوي على علامات مائية دقيقة تمنع محاولات التزوير كلياً. عندما تستلمين المغلف البريدي المغلق، يجب عليكِ مراجعة كافة البيانات المطبوعة للمرة الأخيرة للتأكد من عدم وجود أي خطأ مطبعي نادر حدث أثناء الإصدار. في حال اكتشاف خطأ، يتوجب على الأب حجز موعد عاجل لاستبدال الوثيقة في الأحوال المدنية قبل استخدامها رسمياً في أي معاملة.",
-          "en": "All government documents issued by the Ministry of Interior are printed using complex security technologies and special paper containing precise watermarks that completely prevent forgery attempts. When you receive the sealed postal envelope, you must review all printed data one last time to ensure no rare typographical error occurred during issuance. If an error is discovered, the father must urgently book an appointment to replace the document at Civil Affairs before using it officially in any transaction."
+          "ar": "عندما تستلمون المغلف البريدي المغلق، يجب عليكم مراجعة كافة البيانات المطبوعة للمرة الأخيرة للتأكد من عدم وجود أي خطأ مطبعي نادر حدث أثناء الإصدار. في حال اكتشاف خطأ، تتيح الأحوال المدنية منذ صيف ٢٠٢٦ خدمة تعديل بيانات شهادة الميلاد عبر أبشر. تشمل الخدمة تاريخ الميلاد ووقته ومدينته ودولته، وتتطلب إرفاق المستندات التي تثبت صحة التعديل.",
+          "en": "When you receive the sealed postal envelope, you must review all printed data one last time to ensure no rare typographical error occurred during issuance. If an error is discovered, Civil Affairs has offered a service since summer 2026 to edit birth certificate details on Absher. It covers the date, time, city and country of birth, and requires attaching documents that prove the correction."
         },
         {
-          "ar": "استلامكِ لهذه الأوراق الهامة يعني إتمامكِ بنجاح لواحدة من أهم مسؤولياتكِ القانونية تجاه صغيركِ، لتتفرغي كلياً لمنحه الحب والرعاية التي يحتاجها. احتفظي دائماً بنسخ رقمية واضحة من الشهادة في هاتفكِ لتسهيل المعاملات السريعة وتقديمها للمراكز الصحية عند طلبها في زيارات التطعيم الروتينية.",
-          "en": "Receiving these important papers means you have successfully completed one of your most critical legal responsibilities towards your little one, freeing you entirely to give them the love and care they need. Always keep clear digital copies of the certificate on your phone to facilitate quick transactions and present them to health centers when requested during routine vaccination visits."
+          "ar": "احتفظوا دائماً بنسخ رقمية واضحة من الشهادة في هواتفكم لتسهيل المعاملات السريعة وتقديمها للمراكز الصحية عند طلبها في زيارات التطعيم الروتينية. وللأم الموظفة، يوضح دليل [إجازة الوضع في السعودية](/articles/newborn_admin/maternity-leave-saudi-arabia) المدة والتعويض.",
+          "en": "Always keep clear digital copies of the certificate on your phones to facilitate quick transactions and present them to health centers when requested during routine vaccination visits. For a working mother, our guide to [maternity leave in Saudi Arabia](/articles/newborn_admin/maternity-leave-saudi-arabia) explains the length and the pay."
         }
       ],
       "bullets": [
         {
-          "ar": "سداد رسوم التوصيل البريدي المقررة عبر منصة أبشر باستخدام البطاقات البنكية لتأكيد الطلب.",
-          "en": "Pay the scheduled postal delivery fees via the Absher platform using bank cards to confirm the request."
-        },
-        {
-          "ar": "استخدام تطبيق البريد السعودي الموحد لتتبع مسار الشحنة البريدية الحساسة حتى وصولها للمنزل.",
-          "en": "Use the unified Saudi Post app to track the path of the sensitive postal shipment until it reaches home."
+          "ar": "سداد أجور التوصيل المقررة عبر منصة أبشر لتأكيد الطلب.",
+          "en": "Pay the scheduled delivery fees via the Absher platform to confirm the request."
         },
         {
           "ar": "حفظ الوثائق الأصلية في مكان آمن ومحمي من التلف مع ضرورة الاحتفاظ بنسخ رقمية احتياطية.",
-          "en": "Keep the original documents in a safe place protected from damage, with the necessity of keeping backup digital copies."
+          "en": "Keep the original documents in a safe place protected from damage, and keep backup digital copies."
         }
       ],
-      "cites": []
+      "cites": [
+        "ajel_jun2026",
+        "okaz_aug2026",
+        "ajel_edit"
+      ]
     }
   ],
   "redFlags": null,
   "cta": {
     "headline": {
-      "ar": "لا تنسي أي خطوة بعد الولادة",
-      "en": "Don't Miss a Step After Birth"
+      "ar": "مواعيدكم بعد الولادة في قائمة واحدة",
+      "en": "Your appointments after birth in one list"
     },
     "body": {
-      "ar": "يوفر لكِ تطبيق نواة قائمة مهام مخصصة لمتابعة جدول تطعيمات صغيركِ وأوراقه الرسمية خطوة بخطوة، براحة بال تامة ودون أي قلق.",
-      "en": "The Nawah app provides you with a customized task list to track your little one's vaccination schedule and official paperwork step by step, with complete peace of mind and zero anxiety."
+      "ar": "يجمع تطبيق نواة المواعيد في قائمة مشتركة يراها الأب والأم، ويستطيع كل منهما الإضافة إليها. أضيفوا موعد الأحوال المدنية أو السفارة، ويصل التذكير قبله بيوم ثم قبله بساعتين.",
+      "en": "Nawah keeps appointments in one shared list that both parents see and can add to. Add your Civil Affairs or embassy appointment, and a reminder arrives the day before and two hours before."
     },
     "button": {
-      "ar": "حمّلي نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
@@ -385,39 +411,82 @@
         "en": "Can newborns be registered after 30 days for residents?"
       },
       "a": {
-        "ar": "يُغلق نظام أبشر الإلكتروني أمام المقيمين بعد ٣٠ يوماً بالضبط. لتسجيل الطفل بعد هذه المدة، يجب دفع غرامة مالية قدرها ٥٠ ريالاً وحجز موعد استثنائي لمراجعة مكاتب الأحوال المدنية والجوازات شخصياً.",
-        "en": "The Absher electronic system locks for residents after exactly 30 days. To register the child after this period, a financial fine of 50 Riyals must be paid, and an exceptional appointment booked to visit the Civil Affairs and Passports offices in person."
-      }
+        "ar": "نعم، لكن الخدمة الإلكترونية في أبشر لا تقبل المولود المقيم بعد ٣٠ يوماً. لتسجيل الطفل بعد هذه المدة، يجب دفع غرامة التأخير وحجز موعد لمراجعة مكتب الأحوال المدنية شخصياً.",
+        "en": "Yes, but the Absher online service does not accept a resident's newborn after 30 days. To register the child after this period, the late fine must be paid and an appointment booked to visit the Civil Affairs office in person."
+      },
+      "cites": [
+        "ajel_jun2026",
+        "slg_2026"
+      ]
     },
     {
       "q": {
-        "ar": "كيف استلم شهادة الميلاد بعد تسجيل المواليد الكترونيا؟",
-        "en": "How do I receive the birth certificate after registering the newborn electronically?"
+        "ar": "كيف نستلم شهادة الميلاد بعد تسجيل المواليد إلكترونياً؟",
+        "en": "How do we receive the birth certificate after registering the newborn electronically?"
       },
       "a": {
-        "ar": "يتم إرسال كافة الوثائق الرسمية والمطبوعة، بما فيها شهادة الميلاد، مباشرة إلى عنوانكِ الوطني المحدث والمسجل في أبشر عبر خدمة البريد السعودي (سبل) بعد سداد أجور التوصيل إلكترونياً.",
-        "en": "All official and printed documents, including the birth certificate, are sent directly to your updated national address registered in Absher via the Saudi Post (SPL) service after electronically paying the delivery fees."
-      }
+        "ar": "يتم إرسال شهادة الميلاد مباشرة إلى عنوانكم الوطني المسجل في أبشر بعد سداد أجور التوصيل إلكترونياً. ويصل معها سجل الأسرة المحدث للمواطنين.",
+        "en": "The birth certificate is sent directly to your national address registered in Absher after electronically paying the delivery fees. Citizens also receive the updated family registry with it."
+      },
+      "cites": [
+        "okaz_jan2026",
+        "ajel_jun2026"
+      ]
     },
     {
       "q": {
-        "ar": "هل يحتاج الأب لزيارة مكتب الأحوال المدنية إطلاقاً؟",
-        "en": "Does the father need to visit the Civil Affairs office at all?"
+        "ar": "ما الفرق بين تبليغ الولادة وشهادة الميلاد؟",
+        "en": "What is the difference between a birth notification and a birth certificate?"
       },
       "a": {
-        "ar": "لا يحتاج لذلك إطلاقاً إذا تم تقديم الطلب بنجاح عبر منصة أبشر خلال المهلة المحددة وكانت الشروط مستوفاة بالكامل. التأخير أو وجود خطأ في البيانات هما الحالتان اللتان تستوجبان حجز موعد حضوري.",
-        "en": "He does not need to at all if the request is successfully submitted via the Absher platform within the specified deadline and requirements are fully met. Delay or data errors are the two cases that necessitate booking an in-person appointment."
-      }
+        "ar": "تبليغ الولادة يصدر من المستشفى عبر نظام وزارة الصحة، وشهادة الميلاد تصدر من الأحوال المدنية. لا يمكن إصدار الشهادة دون تبليغ معتمد، ولا يغني التبليغ عن إكمال التسجيل في أبشر.",
+        "en": "The birth notification comes from the hospital through the Ministry of Health system, and the birth certificate comes from Civil Affairs. The certificate cannot be issued without an approved notification, and the notification does not replace completing the registration on Absher."
+      },
+      "cites": [
+        "moh_birth",
+        "ajel_jun2026"
+      ]
     },
     {
       "q": {
-        "ar": "ما علاقة المستشفى بإجراءات تسجيل المواليد وزارة الصحة؟",
-        "en": "What is the hospital's connection to Ministry of Health newborn registration procedures?"
+        "ar": "تم رفض تبليغ الولادة من وزارة الصحة، ما الخطوة التالية؟",
+        "en": "MOH rejected the birth notification: what is next?"
       },
       "a": {
-        "ar": "المستشفى هي الجهة الوحيدة المخولة طبياً وقانونياً بإرسال التبليغ الإلكتروني لوزارة الصحة لحظة الولادة، وهو الشرط التقني الأساسي الذي يفتح ملف الطفل في أبشر لتتمكني من استكمال باقي الخطوات.",
-        "en": "The hospital is the only entity medically and legally authorized to send the electronic notification to the Ministry of Health at the moment of birth, which is the fundamental technical requirement that opens the baby's file in Absher so you can complete the remaining steps."
-      }
+        "ar": "راجعوا قسم التقارير الطبية أو علاقات المرضى في مستشفى الولادة، لأن التصحيح يتم من داخل المستشفى. تذكر وزارة الصحة أن الطبيب أو القابلة قد يرفض التبليغ لوجود خطأ في البيانات أو لأنه أُرسل إلى الشخص الخطأ، ثم يُعدَّل ويُرسل إلى المسجل. وللاستفسار، رقم وزارة الصحة هو ٩٣٧.",
+        "en": "Go to the medical reports or patient relations department of the hospital where the baby was born, because the correction is made inside the hospital. The Ministry of Health says a doctor or midwife may reject a notification because of an error in the data or because it was sent to the wrong person. It is then corrected and sent to the registrar. For questions, the Ministry of Health number is 937."
+      },
+      "cites": [
+        "moh_birth"
+      ]
+    },
+    {
+      "q": {
+        "ar": "ماذا نفعل إذا تأخر المستشفى في رفع تبليغ الولادة للوزارة؟",
+        "en": "What should we do if the hospital delays submitting the birth notification to the Ministry?"
+      },
+      "a": {
+        "ar": "يجب مراجعة قسم التقارير الطبية أو علاقات المرضى في المستشفى فوراً لطلب إرسال بيانات الطفل، وذلك لتفادي احتساب غرامة مالية لانتهاء المهلة. يذكر دليل SaudiLifeGuide أن معظم المستشفيات ترسل التبليغ خلال ٢٤ إلى ٧٢ ساعة، وقد يحتاج إلى خمسة أيام عمل في أوقات الازدحام.",
+        "en": "Check immediately with the medical reports or patient relations department at the hospital and ask them to send the baby's data, in order to avoid a financial fine due to deadline expiration. SaudiLifeGuide says most hospitals submit the notification within 24 to 72 hours, and it can take five working days in busy periods."
+      },
+      "cites": [
+        "moh_birth",
+        "slg_2026"
+      ]
+    },
+    {
+      "q": {
+        "ar": "هل يحتاج الأب لزيارة مكتب الأحوال المدنية؟",
+        "en": "Does the father need to visit the Civil Affairs office?"
+      },
+      "a": {
+        "ar": "لا يحتاج لذلك إذا تم تقديم الطلب بنجاح عبر منصة أبشر خلال المهلة المحددة وكانت الشروط مستوفاة. تأخر المقيم أكثر من ٣٠ يوماً، أو المواطن أكثر من ٣٦٠ يوماً، يستوجب حجز موعد حضوري.",
+        "en": "He does not need to if the request is successfully submitted via the Absher platform within the specified deadline and requirements are met. A delay of more than 30 days for a resident, or more than 360 days for a citizen, means booking an in-person appointment."
+      },
+      "cites": [
+        "okaz_jan2026",
+        "ajel_jun2026"
+      ]
     },
     {
       "q": {
@@ -425,34 +494,164 @@
         "en": "Can I electronically modify the baby's name after confirming it in Absher?"
       },
       "a": {
-        "ar": "لا يُتاح تعديل الاسم عبر المنصة إطلاقاً بعد إصدار الشهادة واعتمادها تقنياً. يتطلب أي تعديل جديد حجز موعد رسمي ومراجعة مكتب الأحوال المدنية شخصياً لتقديم طلب ورقي وتغيير الأوراق.",
-        "en": "Modifying the name via the platform is not allowed at all after the certificate is issued and technically approved. Any new modification requires booking an official appointment and personally visiting the Civil Affairs office to submit a paper request and change the documents."
-      }
+        "ar": "نعم، أعلنت منصة أبشر في يناير ٢٠٢٦ خدمة تغيير الاسم الأول للأبناء دون ١٨ سنة دون زيارة الأحوال المدنية. أما قبل طباعة شهادة الميلاد، فيكون تعديل الاسم عن طريق المستشفى. ولم يوضح الإعلان هل تشمل الخدمة أبناء المقيمين.",
+        "en": "Yes. Absher announced in January 2026 a service to change the first name of children under 18 without visiting Civil Affairs. Before the birth certificate is printed, the name is changed through the hospital. The announcement did not say whether the service covers residents' children."
+      },
+      "cites": [
+        "sayidaty_jan2026",
+        "ajel_names"
+      ]
     },
     {
       "q": {
-        "ar": "متى يتم تفعيل تأمين طفلي الطبي للبدء في استخدامه للمراجعات؟",
-        "en": "When is my baby's medical insurance activated to start using it for visits?"
+        "ar": "هل يجب التبليغ إذا بقي المولود في المستشفى أكثر من شهر؟",
+        "en": "Must we register if the baby stays in hospital for more than a month?"
       },
       "a": {
-        "ar": "يُغطى طفلكِ بشكل مؤقت وتلقائي على بوليصة الأم لأول ٣٠ يوماً. بعد انقضاء هذه الفترة القصيرة، يجب تسليم نسخة من شهادة الميلاد فوراً لجهة عمل الأب لإضافته رسمياً في وثيقة التأمين كفرد مستقل.",
-        "en": "Your baby is temporarily and automatically covered under the mother's policy for the first 30 days. After this short period elapses, a copy of the birth certificate must be immediately handed over to the father's workplace to formally add him to the insurance policy as an independent member."
-      }
-    },
-    {
-      "q": {
-        "ar": "ماذا أفعل إذا تأخر المستشفى في رفع تبليغ الولادة للوزارة؟",
-        "en": "What should I do if the hospital delays submitting the birth notification to the Ministry?"
+        "ar": "نعم، شددت الأحوال المدنية على ضرورة التبليغ عن الولادة حتى إذا بقي المولود منوماً لفترة تتجاوز الشهر. تُحسب مدة الثلاثين يوماً من تاريخ الولادة، وليس من تاريخ الخروج من المستشفى.",
+        "en": "Yes. Civil Affairs stressed that the birth must be reported even if the baby is kept in hospital for more than a month. The thirty days are counted from the date of birth, not from the date of discharge."
       },
-      "a": {
-        "ar": "يجب على الأب مراجعة قسم شؤون المرضى أو إدارة الدخول في المستشفى فوراً لحثهم على الإرسال الفوري لبيانات الطفل لوزارة الصحة، وذلك لتفادي احتساب أي غرامات مالية لانتهاء المهلة.",
-        "en": "The father must immediately check with the Patient Affairs department or the Admissions Administration at the hospital to urge them to instantly send the baby's data to the Ministry of Health, in order to avoid the calculation of any financial fines due to deadline expiration."
-      }
+      "cites": [
+        "okaz_2021",
+        "ajel_jun2026"
+      ]
     }
   ],
-  "citations": [],
+  "citations": [
+    {
+      "id": "moh_birth",
+      "org": "Saudi Ministry of Health (MOH)",
+      "title": {
+        "ar": "إصدار تبليغ ولادة: بطاقة الخدمة، وزارة الصحة السعودية",
+        "en": "Birth notification service card, Saudi Ministry of Health"
+      },
+      "url": "https://www.moh.gov.sa/eServices/cards/Pages/Reporting-Delivery-Case.aspx",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "moh_guide",
+      "org": "Saudi Ministry of Health (MOH)",
+      "title": {
+        "ar": "دليل استخدام نظام تبليغ الولادة، وزارة الصحة السعودية (٢٠٢٥)",
+        "en": "Birth Notification System user guide, Saudi Ministry of Health (2025)"
+      },
+      "url": "https://www.moh.gov.sa/eServices/cards/Documents/Birth-Notification-System.pdf",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "okaz_jan2026",
+      "org": "Okaz (quoting Civil Affairs)",
+      "title": {
+        "ar": "«الأحوال المدنية» توضح طريقة تسجيل المواليد إلكترونياً عبر أبشر، عكاظ، يناير ٢٠٢٦",
+        "en": "Civil Affairs explains electronic newborn registration via Absher, Okaz, January 2026"
+      },
+      "url": "https://www.okaz.com.sa/local/na/2230123",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "ajel_jun2026",
+      "org": "Ajel (Absher conditions)",
+      "title": {
+        "ar": "خطوات تسجيل المواليد إلكترونياً عبر منصة أبشر وشروطها، عاجل، يونيو ٢٠٢٦",
+        "en": "Steps and conditions for registering newborns via Absher, Ajel, June 2026"
+      },
+      "url": "https://ajel.sa/thehour/aukfn1xkau",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "ajel_aug2026",
+      "org": "Ajel News (quoting Civil Affairs)",
+      "title": {
+        "ar": "غرامة ٥٠ ريالاً عن كل عام تأخير في تسجيل المواليد، عاجل، أغسطس ٢٠٢٦",
+        "en": "Newborn registration: 30 days, then SAR 50 for each year of delay, Ajel News, August 2026"
+      },
+      "url": "https://english.ajel.sa/news/39p85gxhf",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "ajel_pay",
+      "org": "Ajel (quoting Civil Affairs)",
+      "title": {
+        "ar": "سداد مخالفة تأخير تسجيل المواليد عبر القنوات الإلكترونية، عاجل، مارس ٢٠٢٢",
+        "en": "Paying the late birth registration fine through electronic channels, Ajel, March 2022"
+      },
+      "url": "https://ajel.sa/local/civil-status-payment-of-a-violation-for-delaying-birth-registration-is-through-one-of-the-electronic-channels",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "ajel_names",
+      "org": "Ajel (quoting Civil Affairs)",
+      "title": {
+        "ar": "الأحوال المدنية توضح ضوابط تسجيل الأسماء، عاجل، ديسمبر ٢٠٢٣",
+        "en": "Civil Affairs explains the rules for registering names, Ajel, December 2023"
+      },
+      "url": "https://ajel.sa/thehour/om3t811c09",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "okaz_aug2026",
+      "org": "Okaz (quoting Civil Affairs)",
+      "title": {
+        "ar": "ضوابط تعديل بيانات الميلاد إلكترونياً، عكاظ، أغسطس ٢٠٢٦",
+        "en": "Rules for editing birth details online, Okaz, August 2026"
+      },
+      "url": "https://www.okaz.com.sa/local/na/2261133",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "ajel_edit",
+      "org": "Ajel News (quoting Civil Affairs)",
+      "title": {
+        "ar": "خدمة تعديل بيانات شهادة الميلاد عبر أبشر، عاجل، أغسطس ٢٠٢٦",
+        "en": "How to update birth certificate details via Absher, Ajel News, August 2026"
+      },
+      "url": "https://english.ajel.sa/news/tiiuxmwgj",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "sayidaty_jan2026",
+      "org": "Sayidaty (quoting Absher)",
+      "title": {
+        "ar": "منصة أبشر تكشف عن آلية تغيير الاسم الأول إلكترونياً، سيدتي، يناير ٢٠٢٦",
+        "en": "Absher explains how to change a first name online, Sayidaty, January 2026"
+      },
+      "url": "https://www.sayidaty.net/%D8%A8%D9%84%D8%B3/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/1828172-%D8%A3%D8%A8%D8%B4%D8%B1-%D8%AA%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%A2%D9%84%D9%8A%D8%A9-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D9%8B",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "okaz_2021",
+      "org": "Okaz (quoting Civil Affairs)",
+      "title": {
+        "ar": "تبليغ الولادة عبر «أبشر» الخاص بالأب، عكاظ، سبتمبر ٢٠٢١",
+        "en": "Birth reporting through the father's Absher account, Okaz, September 2021"
+      },
+      "url": "https://www.okaz.com.sa/ampArticle/2080923",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "chi_sep2026",
+      "org": "Council of Health Insurance (CHI) via Jehat",
+      "title": {
+        "ar": "٣٠ يوماً مهلة لإضافة حديثي الولادة بوثيقة التأمين الصحي للأم، جهات الإخبارية، سبتمبر ٢٠٢٦",
+        "en": "30 days to add newborns to the mother's health insurance policy, Jehat, September 2026"
+      },
+      "url": "https://jehat.net/?act=artc&id=140710",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "slg_2026",
+      "org": "SaudiLifeGuide",
+      "title": {
+        "ar": "دليل تسجيل المولود في السعودية: شهادة الميلاد والإقامة، يوليو ٢٠٢٦",
+        "en": "Newborn Registration in Saudi Arabia: Birth Certificate & Iqama, July 2026"
+      },
+      "url": "https://saudilifeguide.org/article/newborn-registration-saudi",
+      "retrieved": "2026-12-29"
+    }
+  ],
   "heroAlt": {
     "ar": "يدا الأب والأم تحتضنان قدمي رضيع صغيرتين",
     "en": "A father's and mother's hands cradling a baby's tiny feet"
-  }
+  },
+  "updated": "2026-12-29"
 }

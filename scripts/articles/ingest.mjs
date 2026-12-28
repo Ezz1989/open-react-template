@@ -99,7 +99,7 @@ function seoCheck(a) {
   if (n < 900) E.push(`only ${n} Arabic words (want 1,200–1,800)`);
   else if (n < 1200) W.push(`${n} Arabic words (want 1,200–1,800)`);
   if (a.faqs.length < 6) W.push(`${a.faqs.length} FAQs (want 6–8)`);
-  if (/[0-9]/.test(arText.replace(/https?:\S+/g, ""))) W.push("Latin digits in Arabic prose (use ٠-٩)");
+  if (/[0-9]/.test(arText.replace(/https?:\S+|\]\(\/[^)]*\)/g, ""))) W.push("Latin digits in Arabic prose (use ٠-٩)");
 
   const everyAr = [], everyText = [];
   (function walk(o) {
@@ -135,25 +135,41 @@ const BOT_BLOCKING_HOSTS = [
   "www.bupa.com.sa", "u.ae", "burjeel.com",
 ];
 
-async function linkCheck(a) {
-  const E = [];
-  await Promise.all(a.citations.map(async (c) => {
-    if (BOT_BLOCKING_HOSTS.includes(new URL(c.url).hostname)) {
-      console.log(`    warn   not fetchable by script (owner-approved host): ${c.url}`);
-      return;
-    }
+const checked = new Map(); // url → problem or null; one answer per page, however many articles cite it
+const waiting = [];
+let open = 0;
+
+/** At most 24 pages open at once; a slow page gets a second, longer try before it counts as unreachable. */
+function checkUrl(url) {
+  if (!checked.has(url)) checked.set(url, (async () => {
+    if (open >= 24) await new Promise((go) => waiting.push(go));
+    open++;
     try {
-      const res = await fetch(c.url, {
-        redirect: "follow",
-        headers: { "User-Agent": "Mozilla/5.0 (compatible; NawahLinkCheck/1.0)" },
-        signal: AbortSignal.timeout(15000),
-      });
-      if (res.status >= 400) E.push(`dead source ${res.status}: ${c.url}`);
-    } catch (e) {
-      E.push(`source unreachable (${e.name}): ${c.url}`);
+      for (const ms of [15000, 25000]) {
+        try {
+          const res = await fetch(url, {
+            redirect: "follow",
+            headers: { "User-Agent": "Mozilla/5.0 (compatible; NawahLinkCheck/1.0)" },
+            signal: AbortSignal.timeout(ms),
+          });
+          return res.status >= 400 ? `dead source ${res.status}: ${url}` : null;
+        } catch (e) {
+          if (ms === 25000) return `source unreachable (${e.name}): ${url}`;
+        }
+      }
+    } finally {
+      open--;
+      waiting.shift()?.();
     }
-  }));
-  return E;
+  })());
+  return checked.get(url);
+}
+
+const scriptable = (c) => !BOT_BLOCKING_HOSTS.includes(new URL(c.url).hostname);
+
+async function linkCheck(a) {
+  for (const c of a.citations) if (!scriptable(c)) console.log(`    warn   not fetchable by script (owner-approved host): ${c.url}`);
+  return (await Promise.all(a.citations.filter(scriptable).map((c) => checkUrl(c.url)))).filter(Boolean);
 }
 
 function pexelsKey() {
@@ -199,6 +215,14 @@ const files = readdirSync(IN_DIR).filter((f) => f.endsWith(".json"));
 const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : [];
 const out = [];
 let failed = 0;
+
+// Open every page now, so the loop below waits for the slowest one instead of for all of them in turn.
+for (const f of files) {
+  try {
+    const a = parseFile(join(IN_DIR, f));
+    if (CLUSTERS[a.cluster] && (!ONLY || a.slug === ONLY) && !seoCheck(a).E.length) a.citations.filter(scriptable).forEach((c) => checkUrl(c.url));
+  } catch { /* the loop below reports a broken file */ }
+}
 
 for (const f of files) {
   let a;

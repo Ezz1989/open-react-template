@@ -1,6 +1,7 @@
 {
   "cluster": "birth_cost",
   "slug": "saudi-health-insurance-childbirth",
+  "updated": "2026-12-29",
   "primaryKeyword": "تأمين الولادة في السعودية",
   "keywords": [
     "هل التأمين يغطى الولادة القيصرية",
@@ -13,8 +14,8 @@
   "imageQuery": "white baby blanket and tiny knitted socks wooden table soft daylight minimal",
   "related": [
     "/ar/articles/birth_cost/saudi-arabia-birth-cost-2026",
+    "/ar/articles/newborn_admin/add-newborn-in-absher",
     "/ar/father/baby-budget",
-    "/ar/articles/newborn_admin/newborn-registration-saudi-arabia",
     "/ar/articles/csection/c-section-vs-vaginal-birth"
   ],
   "eyebrow": {
@@ -23,38 +24,38 @@
   },
   "title": {
     "ar": "تأمين الولادة في السعودية ٢٠٢٦: حدود التغطية والولادة القيصرية وإضافة المولود خلال ٣٠ يوماً",
-    "en": "Apply to Saudi health insurance for newborn using birth certificate: 2026 childbirth coverage, limits, and 30-day rule"
+    "en": "Saudi health insurance for childbirth 2026: coverage limits and how to add a newborn using a birth certificate"
   },
   "metaTitle": {
     "ar": "تأمين الولادة في السعودية: التغطية وإضافة المولود | نواة",
     "en": "Saudi health insurance for newborn & maternity | Nawah"
   },
   "description": {
-    "ar": "دليل تأمين الولادة في السعودية ٢٠٢٦: حدود التغطية ١٥ ألف ريال للطبيعي والقيصري، ونسب التحمل، وتأمين الزيارة، وإضافة المولود خلال ٣٠ يوماً.",
-    "en": "Saudi maternity health insurance in 2026: SAR 15,000 maternity floor, C-section and complication caps, 0% inpatient co-pay, and the 30-day newborn rule."
+    "ar": "يغطي تأمين الولادة في السعودية حتى ١٥ ألف ريال للطبيعية والقيصرية. الحدود لعام ٢٠٢٦، ونسبة التحمل، وتأمين الزيارة، وإضافة المولود خلال ٣٠ يوماً.",
+    "en": "Saudi health insurance covers childbirth up to SAR 15,000. See 2026 limits, C-section and visit visa cover, co-pay, and how to add a newborn in 30 days."
   },
   "standfirst": {
-    "ar": "دليلكِ العملي إلى ما تغطيه وثيقة الضمان الصحي الموحدة للولادة الطبيعية والقيصرية، ومتى تدفعين نسبة تحمل، وكيف تُضيفين طفلكِ إلى التأمين خلال ٣٠ يوماً.",
-    "en": "Your clear guide to Unified Health Insurance Policy maternity caps, C-section and complication coverage, co-payment rules, visitor plans, and adding your newborn within 30 days."
+    "ar": "يغطي تأمين الولادة في السعودية متابعة الحمل والولادة الطبيعية والقيصرية حتى ١٥٬٠٠٠ ريال في الوثيقة الأساسية، ولا تُدفع نسبة تحمل عند التنويم. ويُغطى المولود على وثيقة الأم حتى ٣٠ يوماً، وخلالها يُبلَّغ صاحب العمل لإضافته. أما تأمين الزيارة فيغطي الولادة الطارئة فقط حتى ٥٬٠٠٠ ريال.",
+    "en": "Saudi health insurance covers prenatal care and birth, natural or C-section, up to SAR 15,000 under the basic policy, with no co-payment for the hospital stay. The newborn is covered on the mother's policy for 30 days, so tell the employer within that time. Visit visa insurance covers only emergency birth, up to SAR 5,000."
   },
   "sections": [
     {
       "heading": {
         "ar": "تأمين الولادة في السعودية وحدود التغطية الموحدة ٢٠٢٦",
-        "en": "Saudi health insurance for childbirth and 2026 Unified Policy limits"
+        "en": "Saudi health insurance for childbirth and 2026 basic policy limits"
       },
       "body": [
         {
-          "ar": "يغطي تأمين الولادة في السعودية بموجب وثيقة الضمان الصحي الموحدة متابعة الحمل والولادة الطبيعية والقيصرية الضرورية طبياً بحد أدنى للمنفعة يبلغ ١٥٬٠٠٠ ريال سعودي لكل فترة وثيقة، ضمن حد منفعة سنوي إجمالي قدره ٥٠٠٬٠٠٠ ريال سعودي لكل مؤمّن عليه. كما يشمل التأمين مولودكِ تلقائياً من لحظة الولادة على وثيقتكِ لمدة تصل إلى ٣٠ يوماً. جميع القواعد والحدود في هذا الدليل تمثل بيانات محدّثة حتى ديسمبر ٢٠٢٦.",
-          "en": "Health insurance for childbirth in Saudi Arabia under the Unified Health Insurance Policy covers prenatal care, natural delivery, and medically necessary C-sections with a SAR 15,000 minimum maternity sub-limit per policy period, within a SAR 500,000 overall annual limit per insured individual. Your newborn is also covered automatically from birth under your policy for up to 30 days. All rules and limits in this guide reflect data checked as of December 2026."
+          "ar": "يغطي تأمين الولادة في السعودية بموجب وثيقة الضمان الصحي الموحدة متابعة الحمل والولادة الطبيعية والقيصرية الضرورية طبياً حتى ١٥٬٠٠٠ ريال سعودي لكل فترة وثيقة، ضمن حد منفعة سنوي إجمالي يصل إلى مليون ريال سعودي لكل مؤمّن عليه. كما يشمل التأمين المولود من لحظة الولادة على وثيقة الأم لمدة تصل إلى ٣٠ يوماً. آخر مراجعة للأسعار والقواعد: ديسمبر ٢٠٢٦.",
+          "en": "Health insurance for childbirth in Saudi Arabia under the Unified Health Insurance Policy covers prenatal care, natural delivery, and medically necessary C-sections up to SAR 15,000 per policy period, within an overall annual limit of up to SAR 1,000,000 per insured individual. Your newborn is also covered from birth under the mother's policy for up to 30 days. Prices and rules last checked: December 2026."
         },
         {
-          "ar": "تُعرّف وثيقة الضمان الصحي الموحدة بأنها الوثيقة الإلزامية الأساسية التي تحدّد الحد الأدنى للمنافع الطبية الواجب على أصحاب العمل توفيرها للمقيمين وعائلاتهم في المملكة. وتنص هيئة التأمين في صياغتها الرسمية على الآتي: «تغطي وثيقة الضمان الصحي الموحدة تكاليف الحمل والولادة بحد أقصى ١٥ ألف ريال سعودي، وتشمل متابعة الحمل والولادة الطبيعية / القيصرية.»",
-          "en": "The Unified Health Insurance Policy is the mandatory baseline policy defining minimum medical benefits that employers must provide to residents and their dependents in Saudi Arabia. The Insurance Authority states verbatim: \"The Unified Health Insurance Policy covers pregnancy and childbirth costs up to a maximum of SAR 15,000, including pregnancy follow-up and natural / C-section delivery.\""
+          "ar": "وثيقة الضمان الصحي الموحدة هي الوثيقة الإلزامية الأساسية التي تحدّد الحد الأدنى للمنافع الطبية الواجب على أصحاب العمل توفيرها للمقيمين وعائلاتهم في المملكة. ويدفع صاحب العمل القسط كاملاً، وقد يختار وثيقة ترفع حد الولادة فوق ١٥٬٠٠٠ ريال، لذا راجعوا جدول المنافع في وثيقة العمل أولاً.",
+          "en": "The Unified Health Insurance Policy is the mandatory baseline policy defining minimum medical benefits that employers must provide to residents and their dependents in Saudi Arabia. The employer pays the whole premium and may choose a policy with a maternity limit above SAR 15,000, so check the benefit schedule of your work policy first."
         },
         {
-          "ar": "وفقاً لجداول منافع بوبا العربية للشركات وفئات الفضة والذهب لدى الراجحي للتكافل (المؤكّدة في ٢٠٢٦)، يُعدّ مبلغ ١٥٬٠٠٠ ريال سعودي أرضية التغطية الأساسية لمنافع الحمل والولادة في الوثائق الموحدة. وبحسب دليل Truescho للتأمين الصحي للمقيمين الصادر في أبريل ٢٠٢٦ نقلاً عن وثيقة مجلس الضمان الصحي الموحدة، يبلغ الحد السنوي الإجمالي للوثيقة ٥٠٠٬٠٠٠ ريال سعودي لكل فرد سنوياً ويشمل التنويم والعيادات الخارجية والأدوية والحمل والولادة. ولمعرفة أسعار باقات المستشفيات النقدية خارج التأمين، راجعي دليل تكلفة الولادة في السعودية ٢٠٢٦ على نواة.",
-          "en": "According to Bupa Arabia corporate benefit schedules and Al Rajhi Takaful Silver and Gold plans (corroborated in 2026), SAR 15,000 serves as the minimum maternity floor corresponding to the Unified Policy. Per the April 2026 Truescho expat guide citing the Council of Health Insurance (CHI) Unified Policy, the annual overall benefit limit is SAR 500,000 per insured person per policy year, covering inpatient care, outpatient visits, medications, and maternity, and employer coverage is mandatory for residents. For cash hospital delivery package prices, see Nawah's 2026 Saudi birth cost guide."
+          "ar": "ورُفع الحد السنوي الإجمالي من ٥٠٠٬٠٠٠ ريال إلى مليون ريال في وثائق الشركات الكبيرة، وفق [الأسئلة الشائعة لهيئة التأمين](https://www.ia.gov.sa/en/help-and-supports/faqs). أما في المنشآت الصغيرة والمتوسطة، فيُدعم ما يزيد على ٥٠٠٬٠٠٠ ريال ببرنامج تغطية المستفيدين. ويشرح [دليل Truescho للتأمين الصحي للمقيمين](https://truescho.com/blog/tameen-sehhi-saudia-mukimin) المحدّث في ديسمبر ٢٠٢٦ بقية الحدود. ولمعرفة أسعار باقات المستشفيات النقدية خارج التأمين، اقرأوا [تكلفة الولادة في السعودية ٢٠٢٦](/articles/birth_cost/saudi-arabia-birth-cost-2026).",
+          "en": "The overall annual limit was raised from SAR 500,000 to SAR 1,000,000 in the policies of large companies, according to the [Insurance Authority FAQ](https://www.ia.gov.sa/en/help-and-supports/faqs). For small and medium firms, costs above SAR 500,000 are supported by a beneficiaries' coverage programme. The [Truescho expat guide](https://truescho.com/blog/tameen-sehhi-saudia-mukimin), updated in December 2026, lists the other limits. For cash hospital delivery package prices, see the [2026 birth cost in Saudi Arabia](/articles/birth_cost/saudi-arabia-birth-cost-2026)."
         }
       ],
       "table": {
@@ -64,35 +65,35 @@
             "en": "Insurance benefit item"
           },
           {
-            "ar": "الحد أو القاعدة الموثّقة",
-            "en": "Verified limit or rule"
+            "ar": "الحد أو القاعدة",
+            "en": "Limit or rule"
           },
           {
             "ar": "المصدر أو الجهة",
             "en": "Source or authority"
           },
           {
-            "ar": "تاريخ التحديث أو التحقق",
-            "en": "Date updated or checked"
+            "ar": "تاريخ التحقق",
+            "en": "Date checked"
           }
         ],
         "rows": [
           [
             {
               "ar": "حد منفعة الحمل والولادة (طبيعي وقيصري ضروري طبياً)",
-              "en": "Maternity coverage floor (natural and medically necessary C-section)"
+              "en": "Maternity coverage limit (natural and medically necessary C-section)"
             },
             {
-              "ar": "١٥٬٠٠٠ ريال سعودي كحد أدنى لمنفعة الحمل والولادة في الوثيقة الموحدة",
-              "en": "SAR 15,000 minimum maternity sub-limit per policy period under the Unified Policy"
+              "ar": "حتى ١٥٬٠٠٠ ريال سعودي لكل فترة وثيقة، شاملة متابعة الحمل",
+              "en": "Up to SAR 15,000 per policy period, including pregnancy follow-up"
             },
             {
-              "ar": "بوبا العربية والراجحي للتكافل (متوافق مع وثيقة هيئة التأمين)",
-              "en": "Bupa Arabia & Al Rajhi Takaful (matching IA Unified Policy floor)"
+              "ar": "هيئة التأمين عبر دليل Truescho",
+              "en": "Insurance Authority via Truescho"
             },
             {
-              "ar": "صفحات غير مؤرّخة (مؤكّدة في ٢٠٢٦)",
-              "en": "Undated insurer pages (corroborated 2026)"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
@@ -101,22 +102,22 @@
               "en": "Annual overall benefit limit (Unified Policy)"
             },
             {
-              "ar": "٥٠٠٬٠٠٠ ريال سعودي لكل فرد مؤمّن عليه في السنة التأمينية",
-              "en": "SAR 500,000 per insured individual per policy year"
+              "ar": "حتى مليون ريال سعودي لكل فرد مؤمّن عليه في السنة التأمينية",
+              "en": "Up to SAR 1,000,000 per insured individual per policy year"
             },
             {
-              "ar": "دليل Truescho نقلاً عن وثيقة مجلس الضمان الصحي",
-              "en": "Truescho citing CHI Unified Policy"
+              "ar": "هيئة التأمين عبر دليل Truescho",
+              "en": "Insurance Authority via Truescho"
             },
             {
-              "ar": "أبريل ٢٠٢٦",
-              "en": "April 2026"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
             {
-              "ar": "التغطية التلقائية للمولود من الولادة",
-              "en": "Automatic newborn coverage from birth"
+              "ar": "تغطية المولود من الولادة",
+              "en": "Newborn coverage from birth"
             },
             {
               "ar": "تبدأ فور الولادة على وثيقة الأم لمدة أقصاها ٣٠ يوماً حتى حد منفعة الأم",
@@ -127,8 +128,8 @@
               "en": "Council of Health Insurance (CHI) via Jehat & CCHI Charter"
             },
             {
-              "ar": "سبتمبر وديسمبر ٢٠٢٦",
-              "en": "September & December 2026"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
@@ -145,18 +146,53 @@
               "en": "CCHI Beneficiaries' Rights Charter (hosted by Tawuniya)"
             },
             {
-              "ar": "ميثاق سارٍ (مؤكّد ٢٠٢٦)",
-              "en": "Active Charter (verified 2026)"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
+            }
+          ],
+          [
+            {
+              "ar": "ختان المولود الذكر",
+              "en": "Male newborn circumcision"
+            },
+            {
+              "ar": "حتى ٥٠٠ ريال سعودي",
+              "en": "Up to SAR 500"
+            },
+            {
+              "ar": "هيئة التأمين عبر دليل Truescho",
+              "en": "Insurance Authority via Truescho"
+            },
+            {
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
+            }
+          ],
+          [
+            {
+              "ar": "طوارئ الحمل والولادة بتأمين الزيارة",
+              "en": "Emergency pregnancy and birth on visitor insurance"
+            },
+            {
+              "ar": "حتى ٥٬٠٠٠ ريال سعودي",
+              "en": "Up to SAR 5,000"
+            },
+            {
+              "ar": "مجلس الضمان الصحي عبر سعودي جازيت",
+              "en": "CHI via Saudi Gazette"
+            },
+            {
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ]
         ]
       },
       "cites": [
         "src2",
-        "src3",
-        "src5",
         "src8",
-        "src10"
+        "src10",
+        "src6"
       ]
     },
     {
@@ -166,16 +202,16 @@
       },
       "body": [
         {
-          "ar": "تغطي وثائق الشركات والوثيقة الموحدة الولادة القيصرية الضرورية طبياً، كما تغطي مضاعفات الولادة والأطفال الخدج داخل المملكة حتى الحد السنوي الكامل للوثيقة، بينما تقيّد الخطط العائلية الفردية المضاعفات داخل سقف منفعة الحمل والولادة فقط. ويعني هذا الفارق أن نوع وثيقتكِ يغيّر حجم الحماية المالية بشكل جوهري إذا احتاجت الولادة إلى تدخل طارئ أو رعاية للخدج.",
-          "en": "Corporate and Unified employer policies cover medically necessary C-sections, and cover premature babies and childbirth complications inside Saudi Arabia up to the full annual policy limit, whereas individual family plans cap complications inside the maternity sub-limit. This distinction significantly affects your financial protection if complications or neonatal care arise."
+          "ar": "تغطي الوثيقة الموحدة الولادة القيصرية الضرورية طبياً ضمن حد الولادة نفسه، أي حتى ١٥٬٠٠٠ ريال. أما علاج الأطفال الخدج فيُحسب على وثيقة الأم حتى الحد السنوي الكامل، لمدة أقصاها ٣٠ يوماً من الولادة، وفق [توضيح مجلس الضمان الصحي](https://ajel.sa/local/vbcdzw).",
+          "en": "The Unified Policy covers medically necessary C-sections within the same maternity limit, up to SAR 15,000. Care for premature babies is charged to the mother's policy up to the full annual limit, for a maximum of 30 days from birth, according to the [Council of Health Insurance](https://ajel.sa/local/vbcdzw)."
         },
         {
-          "ar": "وفقاً لجداول منافع بوبا العربية (خطة الشركات الدولية وخطة بوبا للعائلة) والمقارنة المؤكّدة في ٢٠٢٦، تتحمّل وثائق الشركات والوثيقة الموحدة تكاليف مضاعفات الولادة ورعاية الأطفال الخدج داخل السعودية حتى كامل السقف السنوي للوثيقة. أما في التأمين الفردي مثل خطة بوبا للعائلة، فتُحتسب مضاعفات الحمل والولادة ضمن السقف الفرعي المخصّص للولادة فقط، ما قد يستنفد الحد مبكراً في الحالات المعقّدة.",
-          "en": "According to Bupa Arabia's corporate and family benefit schedules (corroborated in 2026), employer Unified policies cover childbirth complications and premature infants inside Saudi Arabia up to the full annual benefit limit. In self-paid individual family plans such as Bupa Family, complications are capped within the maternity sub-limit, which can be exhausted quickly during complex deliveries."
+          "ar": "ووفقاً لجداول منافع بوبا العربية، تتحمّل وثائقها للشركات تكاليف مضاعفات الولادة ورعاية الأطفال الخدج داخل السعودية حتى كامل السقف السنوي للوثيقة. أما في التأمين الفردي مثل خطة بوبا للعائلة، فتُحتسب مضاعفات الحمل والولادة ضمن السقف المخصّص للولادة فقط، ما قد يستنفد الحد مبكراً في الحالات المعقّدة. ولم نجد نصاً منشوراً يحدّد سقف مضاعفات الأم في الوثيقة الموحدة، لذا اسألوا شركة التأمين عنه.",
+          "en": "According to Bupa Arabia's corporate and family benefit schedules, its employer policies cover childbirth complications and premature infants inside Saudi Arabia up to the full annual benefit limit. In self-paid individual family plans such as Bupa Family, complications are capped within the maternity limit, which can be exhausted quickly during complex deliveries. We found no published text that sets the limit for the mother's complications under the Unified Policy, so ask your insurer."
         },
         {
-          "ar": "يوضّح الجدول التالي الفروق الأساسية بين وثائق الشركات الإلزامية والخطط الفردية والعائلية المدفوعة ذاتياً في السعودية.",
-          "en": "The table below compares employer group Unified policies against self-paid individual family plans in Saudi Arabia."
+          "ar": "يوضّح الجدول التالي الفروق الأساسية بين وثائق الشركات الإلزامية والخطط الفردية والعائلية المدفوعة ذاتياً في السعودية. ولمعرفة الفروق الطبية بين الطريقتين، اقرأوا [الفرق بين الولادة القيصرية والطبيعية](/articles/csection/c-section-vs-vaginal-birth).",
+          "en": "The table below compares employer policies against self-paid individual family plans in Saudi Arabia. For the medical side, read [C-section or vaginal birth](/articles/csection/c-section-vs-vaginal-birth)."
         }
       ],
       "table": {
@@ -193,8 +229,8 @@
             "en": "Self-paid individual / family plans"
           },
           {
-            "ar": "تاريخ التحديث أو التحقق",
-            "en": "Date updated or checked"
+            "ar": "تاريخ التحقق",
+            "en": "Date checked"
           }
         ],
         "rows": [
@@ -204,16 +240,16 @@
               "en": "Premature babies and childbirth complications inside KSA"
             },
             {
-              "ar": "حتى كامل الحد السنوي للوثيقة (٥٠٠٬٠٠٠ ريال في الوثيقة الموحدة)",
-              "en": "Up to the full annual policy limit (SAR 500,000 on Unified Policy)"
+              "ar": "الخدج حتى كامل الحد السنوي للوثيقة (حتى مليون ريال في الوثيقة الموحدة)، والمضاعفات حتى الحد نفسه في وثائق بوبا العربية للشركات",
+              "en": "Premature babies up to the full annual policy limit (up to SAR 1,000,000 on the Unified Policy); complications up to the same limit on Bupa Arabia corporate policies"
             },
             {
-              "ar": "محدودة داخل السقف الفرعي للحمل والولادة (مثل بوبا للعائلة)",
-              "en": "Capped within the maternity sub-limit (e.g., Bupa Family)"
+              "ar": "المضاعفات محدودة داخل سقف الحمل والولادة (مثل بوبا للعائلة)، وتختلف تغطية الخدج من خطة إلى أخرى",
+              "en": "Complications capped within the maternity limit (e.g., Bupa Family); cover for premature babies varies by plan"
             },
             {
-              "ar": "أبريل ٢٠٢٦ / صفحات شركات مؤكّدة ٢٠٢٦",
-              "en": "April 2026 / insurer pages corroborated 2026"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
@@ -226,12 +262,12 @@
               "en": "Mandatory employer coverage for residents"
             },
             {
-              "ar": "تُطبّق فترات انتظار (مثل ٣٠ يوماً لبدء وثيقة عائلتي من التعاونية، وفترات انتظار للحمل والولادة في الراجحي للتكافل)",
-              "en": "Waiting periods apply (e.g., 30-day policy start wait on Tawuniya My Family; maternity waiting periods on Al Rajhi Takaful)"
+              "ar": "تختلف من شركة إلى أخرى (مثل ٣٠ يوماً لبدء وثيقة عائلتي من التعاونية)",
+              "en": "Vary by insurer (e.g., 30-day policy start wait on Tawuniya My Family)"
             },
             {
-              "ar": "صفحات شركات غير مؤرّخة (مؤكّدة ٢٠٢٦)",
-              "en": "Undated insurer pages (corroborated 2026)"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ],
           [
@@ -244,12 +280,12 @@
               "en": "Newborn added within 30 days retroactively from birth"
             },
             {
-              "ar": "تقيّد الإضافات أثناء مدة الوثيقة بالمولود الجديد أو الزوجة الجديدة فقط (التعاونية والراجحي للتكافل)",
-              "en": "Restrict mid-term additions to a newborn or new wife only (Tawuniya & Al Rajhi Takaful)"
+              "ar": "تقتصر في وثيقة عائلتي من التعاونية على المولود الجديد أو الزوجة الجديدة",
+              "en": "Tawuniya My Family limits mid-term additions to a newborn or new wife"
             },
             {
-              "ar": "صفحات شركات غير مؤرّخة (مؤكّدة ٢٠٢٦)",
-              "en": "Undated insurer pages (corroborated 2026)"
+              "ar": "ديسمبر ٢٠٢٦",
+              "en": "December 2026"
             }
           ]
         ]
@@ -257,9 +293,9 @@
       "cites": [
         "src3",
         "src4",
-        "src5",
         "src7",
-        "src10"
+        "src10",
+        "src11"
       ]
     },
     {
@@ -269,39 +305,40 @@
       },
       "body": [
         {
-          "ar": "تبلغ نسبة التحمل في تأمين الولادة في السعودية ٠٪ لحالات الطوارئ والتنويم بالمستشفى، ولا يحق للمستشفى مطالبتكِ بأي مبالغ إضافية ما لم يُستنفد حد المنفعة المغطّى في وثيقتكِ. وتُعرّف نسبة التحمل بأنها الجزء المالي المقرّر نظاماً الذي يدفعه المستفيد عند تلقي الخدمة في العيادات الخارجية فقط.",
+          "ar": "تبلغ نسبة التحمل في تأمين الولادة في السعودية ٠٪ لحالات الطوارئ والتنويم بالمستشفى، ولا يحق للمستشفى مطالبة الأسرة بأي مبالغ إضافية ما لم يُستنفد حد المنفعة المغطّى في الوثيقة. ونسبة التحمل هي الجزء المالي المقرّر نظاماً الذي يدفعه المستفيد عند تلقي الخدمة في العيادات الخارجية فقط.",
           "en": "Co-payment for childbirth hospitalization and emergencies in Saudi Arabia is 0%, and hospitals cannot charge you extra fees unless your policy's benefit limit is exhausted. A co-payment (deductible) is the statutory share paid by an insured beneficiary for outpatient clinic visits only."
         },
         {
-          "ar": "وفقاً لميثاق حقوق المستفيدين الصادر عن مجلس الضمان الصحي (المنشور عبر التعاونية)، لا تُطبّق أي نسبة تحمل على حالات الطوارئ أو العلاج داخل المستشفى بالتنويم، وتنحصر نسبة التحمل في زيارات العيادات الخارجية فقط. ويحظر الميثاق على مقدمي الخدمة الصحية مطالبتكِ بدفع رسوم إضافية فوق التغطية ما دام رصيد المنفعة لم يُستنفد.",
-          "en": "According to the CCHI Beneficiaries' Rights Charter (CCHI-08-BL-02-1/0, hosted by Tawuniya), emergencies and inpatient treatment carry a 0% co-payment, and deductibles apply strictly to outpatient visits. Healthcare providers are prohibited from demanding extra payments unless the benefit limit has been exhausted."
+          "ar": "وتستند هذه القاعدة إلى ميثاق حقوق المستفيدين الصادر عن مجلس الضمان الصحي (المنشور عبر التعاونية). مثال حسابي: إذا بلغت فاتورة المتابعة والولادة ١٨٬٠٠٠ ريال وكان حد الوثيقة ١٥٬٠٠٠ ريال، فالفرق على الأسرة هو ٣٬٠٠٠ ريال.",
+          "en": "This rule comes from the CCHI Beneficiaries' Rights Charter (hosted by Tawuniya). A worked example: if prenatal care and delivery cost SAR 18,000 and the policy limit is SAR 15,000, the family pays the SAR 3,000 difference."
         },
         {
-          "ar": "أما في زيارات متابعة الحمل بالعيادات الخارجية، فبحسب مقال مكتب الجبيري للمحاماة في مايو ٢٠٢٦ نقلاً عن تذكير مجلس الضمان الصحي، تقتصر مساهمتكِ على نسبة التحمل النظامية للعيادات الخارجية، كما يحق لكِ الحصول على زيارة مراجعة مجانية خلال ١٤ يوماً لنفس الحالة الطبية دون دفع نسبة تحمل جديدة. التزمي بالنقاط التالية لحماية حقوقكِ المالية في العيادة والمستشفى.",
-          "en": "For outpatient prenatal visits, Al-Jubairi Law in May 2026 (citing a May 2026 CHI reminder) confirms that you pay only the statutory outpatient co-payment and are entitled to a free follow-up visit within 14 days for the same condition. Keep the following billing protections in mind during prenatal visits and delivery."
+          "ar": "أما في زيارات متابعة الحمل بالعيادات الخارجية، فبحسب مقال مكتب الجبيري للمحاماة نقلاً عن تذكير مجلس الضمان الصحي في مايو ٢٠٢٦، تقتصر مساهمة الأسرة على نسبة التحمل النظامية، ويحق لها الحصول على زيارة مراجعة مجانية خلال ١٤ يوماً لنفس الحالة الطبية. وتساعد النقاط التالية على مراجعة الفواتير في العيادة والمستشفى.",
+          "en": "For outpatient prenatal visits, Al-Jubairi Law (citing a May 2026 CHI reminder) confirms that you pay only the statutory outpatient co-payment and are entitled to a free follow-up visit within 14 days for the same condition. Keep the following billing protections in mind during prenatal visits and delivery."
         }
       ],
       "bullets": [
         {
-          "ar": "لا تدفعي أي نسبة تحمل عند دخولكِ المستشفى للتنويم للولادة أو في حالات الطوارئ، لأن النسبة المقرّرة نظاماً هي ٠٪.",
+          "ar": "لا تُدفع أي نسبة تحمل عند دخول المستشفى للتنويم للولادة أو في حالات الطوارئ، لأن النسبة المقرّرة نظاماً هي ٠٪.",
           "en": "Do not pay a co-payment for inpatient delivery admission or emergencies, as the statutory rate is 0%."
         },
         {
-          "ar": "تأكّدي قبل سداد أي فاتورة إضافية في المستشفى أن الفاتورة ناتجة فعلاً عن تجاوز سقف منفعة الحمل والولادة المحدّد في وثيقتكِ، وليس رسوماً إضافية غير نظامية.",
+          "ar": "تأكّدوا قبل سداد أي فاتورة إضافية في المستشفى أنها ناتجة فعلاً عن تجاوز سقف منفعة الحمل والولادة المحدّد في وثيقتكم.",
           "en": "Before paying any extra hospital bill, confirm it reflects exceeding your policy's maternity limit rather than unauthorized extra charges."
         },
         {
-          "ar": "احرصي على استخدام حقكِ في المراجعة المجانية بالعيادة الخارجية خلال ١٤ يوماً من الزيارة الأولى لنفس الحالة الطبية دون تحمّل رسوم جديدة.",
+          "ar": "استخدموا حقكم في المراجعة المجانية بالعيادة الخارجية خلال ١٤ يوماً من الزيارة الأولى لنفس الحالة الطبية.",
           "en": "Use your right to a free outpatient follow-up visit within 14 days for the same medical condition without paying a second co-pay."
         },
         {
-          "ar": "راجعي جدول منافع وثيقتكِ الرسمية بصيغة PDF لدى شركة التأمين لمعرفة سقف التحمل الدقيق لعيادتكِ الخارجية والأدوية قبل بدء المتابعة.",
-          "en": "Review your insurer's official policy schedule PDF before starting prenatal care to confirm your exact outpatient and medication co-pay caps."
+          "ar": "راجعوا جدول منافع وثيقتكم لدى شركة التأمين لمعرفة سقف التحمل الدقيق للعيادات الخارجية والأدوية قبل بدء المتابعة.",
+          "en": "Review your insurer's official policy schedule before starting prenatal care to confirm your exact outpatient and medication co-pay caps."
         }
       ],
       "cites": [
         "src2",
-        "src9"
+        "src9",
+        "src10"
       ]
     },
     {
@@ -311,41 +348,40 @@
       },
       "body": [
         {
-          "ar": "يُغطى مولودكِ الجديد تلقائياً منذ يوم الولادة على وثيقة التأمين الصحي للأم لمدة أقصاها ٣٠ يوماً وبحد أقصى يعادل سقف منفعة الأم، بشرط إبلاغ جهة العمل لإضافته بشكل مستقل قبل مرور ٣٠ يوماً لتفعيل التغطية بأثر رجعي من تاريخ الميلاد. ويُعدّ الالتزام بنافذة الثلاثين يوماً حاسماً لضمان عدم انقطاع الرعاية الطبية لطفلكِ.",
-          "en": "Your newborn is covered automatically from the date of birth under the mother's health insurance policy for up to 30 days, up to the mother's maximum benefit limit, provided the employer is notified within 30 days to enroll the baby separately with retroactive effect from the birth date. Meeting this 30-day deadline protects uninterrupted medical care for your baby."
+          "ar": "يُغطى المولود الجديد تلقائياً منذ يوم الولادة على وثيقة التأمين الصحي للأم لمدة أقصاها ٣٠ يوماً وبحد أقصى يعادل سقف منفعة الأم، بشرط إبلاغ جهة العمل لإضافته بشكل مستقل قبل مرور ٣٠ يوماً لتفعيل التغطية بأثر رجعي من تاريخ الميلاد. ومن دون هذا الإبلاغ قد تنقطع تغطية علاج الطفل بعد اليوم الثلاثين.",
+          "en": "Your newborn is covered automatically from the date of birth under the mother's health insurance policy for up to 30 days, up to the mother's maximum benefit limit, provided the employer is notified within 30 days to enroll the baby separately with retroactive effect from the birth date. Without that notice, the baby's cover may stop after day 30."
         },
         {
-          "ar": "وفقاً لما أكده مجلس الضمان الصحي عبر موقع جهات في سبتمبر ٢٠٢٦ (والمحدّث في ديسمبر ٢٠٢٦) وميثاق حقوق المستفيدين لمجلس الضمان الصحي، يجب عليكَ بصفتكَ المستفيد الرئيسي إبلاغ صاحب عملكَ خلال مدة لا تتجاوز ٣٠ يوماً بعد الولادة لإضافة المولود بشكل مستقل عن الأم وإخطار شركة التأمين، فتسري تغطية المولود بأثر رجعي منذ تاريخ ميلاده. كما تتيح بعض الوثائق منافع إضافية للمواليد؛ إذ تغطي خطة بوبا للعائلة ختان المولود الذكر بحد أقصى ٥٠٠ ريال سعودي.",
-          "en": "According to the Council of Health Insurance (CHI) via Jehat in September 2026 (updated December 2026) and the CCHI Beneficiaries' Rights Charter, as the primary beneficiary you must notify your employer within a maximum of 30 days after birth to add the newborn separately from the mother and inform the insurer, taking effect retroactively from the birth date. Some policies also include newborn add-ons; for example, Bupa Family covers male newborn circumcision up to SAR 500."
+          "ar": "وفقاً لما أكده [مجلس الضمان الصحي عبر موقع جهات](https://jehat.net/?act=artc&id=140710) في سبتمبر ٢٠٢٦ وميثاق حقوق المستفيدين، يُبلِّغ الموظف صاحب عمله خلال مدة لا تتجاوز ٣٠ يوماً بعد الولادة لإضافة المولود بشكل مستقل عن الأم وإخطار شركة التأمين. أما في الوثيقة الفردية أو العائلية، فيكون التواصل مع شركة التأمين مباشرة.",
+          "en": "According to the [Council of Health Insurance (CHI) via Jehat](https://jehat.net/?act=artc&id=140710) in September 2026 and the CCHI Beneficiaries' Rights Charter, the employee must notify the employer within a maximum of 30 days after birth to add the newborn separately from the mother and inform the insurer. With an individual or family policy, contact the insurer directly."
         },
         {
-          "ar": "إذا كنتَ تبحث عن كيفية التقديم باستخدام شهادة الميلاد أو تبليغ الولادة، فتأكّد مباشرة من قسم الموارد البشرية أو شركة التأمين أو مجلس الضمان الصحي (١٩٩٧٧) من المستند المقبول حالياً لديهم، لأن صفحة الأسئلة الشائعة لهيئة التأمين (ia.gov.sa) لم تسمح بالتحقق الآلي من قائمة الأوراق التفصيلية. اتّبع الخطوات التالية فور ولادة طفلكَ.",
-          "en": "If you are applying to Saudi health insurance for your newborn using a birth certificate or birth notification, confirm directly with your HR department, your insurer, or CHI (19977) which document copy is currently accepted, as the Insurance Authority FAQ page (ia.gov.sa) blocked automated verification of the exact document list. Follow the steps below right after your baby is born."
+          "ar": "ويُقبل تبليغ الولادة أو شهادة الميلاد لإضافة المولود، فلا حاجة إلى انتظار صدور الشهادة، بحسب [شرح أفق السعودية](https://afqksa.com/newborn-health-insurance/) نقلاً عن هيئة التأمين. وتجدون خطوات استخراج الشهادة في [تسجيل المواليد في السعودية](/articles/newborn_admin/newborn-registration-saudi-arabia).",
+          "en": "You can apply to Saudi health insurance for a newborn using a birth certificate or the hospital's birth notification, so there is no need to wait for the certificate, according to [Afq KSA](https://afqksa.com/newborn-health-insurance/) citing the Insurance Authority. For the certificate itself, see [newborn registration in Saudi Arabia](/articles/newborn_admin/newborn-registration-saudi-arabia)."
         }
       ],
       "bullets": [
         {
-          "ar": "استفد من التغطية التلقائية للمولود على وثيقة الأم فور الولادة طوال الأيام الأولى وحتى حد أقصى ٣٠ يوماً.",
-          "en": "Use your baby's automatic coverage under the mother's policy immediately from birth for up to 30 days."
+          "ar": "استلموا تبليغ الولادة من المستشفى، وراجعوا اسم الأم وتاريخ الولادة فيه.",
+          "en": "Collect the birth notification from the hospital and check the mother's name and the date of birth on it."
         },
         {
-          "ar": "أبلغ صاحب عملكَ رسمياً بواقعة الولادة خلال مدة أقصاها ٣٠ يوماً لرفع طلب إضافة المولود بشكل مستقل عن الأم وإخطار شركة التأمين.",
-          "en": "Notify your employer within a maximum of 30 days of birth to add the newborn separately from the mother and notify the insurer."
+          "ar": "أبلغوا صاحب العمل كتابياً خلال مدة أقصاها ٣٠ يوماً لرفع طلب إضافة المولود بشكل مستقل عن الأم وإخطار شركة التأمين، واطلبوا رقم الطلب.",
+          "en": "Notify your employer in writing within a maximum of 30 days of birth to add the newborn separately from the mother and notify the insurer, and ask for the request number."
         },
         {
-          "ar": "تحقّق مع الموارد البشرية وشركة التأمين من المستندات المطلوبة لملف المولود (مثل نسخة تبليغ الولادة أو شهادة الميلاد) لضمان تفعيل التغطية بأثر رجعي من يوم الولادة.",
-          "en": "Confirm required newborn documents (such as a birth notification or birth certificate copy) with HR and your insurer so enrollment activates retroactively from the birth date."
+          "ar": "أرفقوا تبليغ الولادة أو شهادة الميلاد مع هوية الأم ورقم وثيقتها وهوية الموظف.",
+          "en": "Attach the birth notification or birth certificate with the mother's ID, her policy number, and the employee's ID."
         },
         {
-          "ar": "تابع تفعيل الربط الإلكتروني مع مجلس الضمان الصحي خلال ٢٤ إلى ٤٨ ساعة بعد قيام شركة التأمين بإصدار وثيقة المولود.",
-          "en": "Monitor electronic linking with CHI within 24 to 48 hours after the insurer processes your newborn's enrollment."
+          "ar": "استعلموا بعد ذلك عن تأمين المولود، وتأكّدوا من أن تاريخ بدء التغطية هو يوم الولادة.",
+          "en": "Then check the newborn's insurance status and make sure the cover starts on the date of birth."
         }
       ],
       "cites": [
         "src2",
-        "src4",
-        "src8",
-        "src10"
+        "src5",
+        "src8"
       ]
     },
     {
@@ -355,60 +391,62 @@
       },
       "body": [
         {
-          "ar": "يقتصر تأمين تأشيرة الزيارة في السعودية على رعاية طوارئ الحمل والولادة فقط بشرط الإفصاح عن الحالة الاجتماعية كمتزوجة قبل إصدار الوثيقة، ويستثني متابعة الحمل الروتينية. أما الخطط الفردية والعائلية الذاتية فتخضع لفترات انتظار محدّدة وتقيّد الإضافات أثناء مدة الوثيقة.",
-          "en": "Visit visa health insurance in Saudi Arabia covers emergency maternity care only if marital status was declared as married before policy issuance, and excludes routine prenatal care. Self-paid individual family plans apply waiting periods and restrict mid-term additions."
+          "ar": "يقتصر تأمين تأشيرة الزيارة في السعودية على رعاية طوارئ الحمل والولادة حتى ٥٬٠٠٠ ريال خلال مدة الوثيقة، ولا يشمل متابعة الحمل الروتينية. أما الخطط الفردية والعائلية الذاتية فقد تخضع لفترات انتظار وتقيّد الإضافات أثناء مدة الوثيقة.",
+          "en": "Visit visa health insurance in Saudi Arabia covers emergency maternity care only, up to SAR 5,000 during the policy period, and does not include routine prenatal care. Self-paid individual family plans may apply waiting periods and restrict mid-term additions."
         },
         {
-          "ar": "وفقاً لصفحة تأمين تمديد تأشيرة الزيارة لدى الراجحي للتكافل، لا تُغطّى رعاية الولادة الطارئة للزائرة إلا إذا سُجّلت الحالة الاجتماعية بوصفها متزوجة قبل صدور الوثيقة، مع استثناء المراجعات الدورية لمتابعة الحمل. وبسبب تعذّر الفحص الآلي لصفحة الأسئلة الشائعة لهيئة التأمين (ia.gov.sa)، تحقّقي مباشرة من شركة التأمين أو مجلس الضمان الصحي (١٩٩٧٧) بشأن السقف المالي الحالي لطوارئ الولادة للزائرات والاستثناءات التفصيلية مثل علاجات الخصوبة.",
-          "en": "According to Al Rajhi Takaful's visit visa extension insurance page, emergency maternity care is covered only if marital status was declared as married before the policy was issued, while routine prenatal care is excluded. Because the Insurance Authority FAQ page (ia.gov.sa) blocked automated verification, confirm the current visitor emergency maternity financial cap and specific exclusions directly with your insurer or CHI (19977)."
+          "ar": "ويبلغ الحد الأقصى لوثيقة الزائر ١٠٠٬٠٠٠ ريال لجميع الحالات الطارئة، وفق ما نقلته [سعودي جازيت](https://www.saudigazette.com.sa/article/621650) عن مجلس الضمان الصحي. وصاحب العمل غير ملزم بتأمين زوجة الموظف القادمة بتأشيرة زيارة. وإذا كانت الولادة متوقعة أثناء الزيارة، فاطلبوا من المستشفى عرض سعر مكتوباً قبل السفر.",
+          "en": "The visitor policy has an overall maximum of SAR 100,000 for all emergencies, as [Saudi Gazette](https://www.saudigazette.com.sa/article/621650) reported from the Council of Health Insurance. Employers do not have to insure an employee's wife who comes on a visit visa. If the birth is expected during the visit, ask the hospital for a written quote before travelling."
         },
         {
-          "ar": "في حال شرائكِ وثيقة عائلية أو فردية بشكل شخصي خارج نطاق صاحب العمل، توضّح صفحات التعاونية (وثيقة عائلتي) والراجحي للتكافل وجود فترات انتظار، منها فترة انتظار مدتها ٣٠ يوماً لبدء سريان وثيقة عائلتي من التعاونية وفترات انتظار للحمل والولادة لدى الراجحي للتكافل. كما تقتصر إمكانية إضافة أفراد جدد أثناء سريان هذه الوثائق الفردية على المولود الجديد أو الزوجة الجديدة فقط.",
-          "en": "If you buy a self-paid family plan outside an employer group scheme, Tawuniya (My Family Insurance) and Al Rajhi Takaful state that waiting periods apply, including a 30-day policy start wait on Tawuniya My Family and maternity waiting periods on Al Rajhi Takaful. Both insurers also restrict mid-term additions on individual family plans to a newborn or a new wife only."
+          "ar": "وعند شراء وثيقة عائلية خارج نطاق صاحب العمل، توضّح صفحة التعاونية (وثيقة عائلتي) وجود فترة انتظار مدتها ٣٠ يوماً لبدء سريان الوثيقة. كما تقتصر إمكانية إضافة أفراد جدد أثناء سريانها على المولود الجديد أو الزوجة الجديدة فقط. واسألوا شركة التأمين عن فترة انتظار الحمل والولادة قبل الشراء.",
+          "en": "If you buy a self-paid family plan outside an employer group scheme, Tawuniya (My Family Insurance) states a 30-day policy start wait. It also restricts mid-term additions to a newborn or a new wife only. Ask every insurer about its maternity waiting period before you buy."
         }
       ],
       "cites": [
-        "src5",
         "src6",
-        "src7"
+        "src7",
+        "src10"
       ]
     },
     {
       "heading": {
-        "ar": "التحقق من وثيقة التأمين والربط الإلكتروني والاعتراض على الرفض",
-        "en": "Checking active insurance, CHI electronic linking, and claim objections"
+        "ar": "التحقق من وثيقة التأمين والاعتراض على الرفض",
+        "en": "Checking active insurance and objecting to a rejected claim"
       },
       "body": [
         {
-          "ar": "يمكنكِ التحقق من سريان تأمينكِ الصحي وفئته وشركة التأمين عبر منصة أبشر أو بوابة مجلس الضمان الصحي (chi.gov.sa)، بينما يستغرق الربط الإلكتروني من ٢٤ إلى ٤٨ ساعة، وتمنحكِ الأنظمة مهلة ١٥ يوماً للاعتراض على أي مطالبة مرفوضة. ويُقصد بالربط الإلكتروني تحديث بيانات وثيقتكِ أو وثيقة مولودكِ في قاعدة بيانات مجلس الضمان الصحي لتظهر فعّالة لدى المستشفيات والجهات الرسمية.",
-          "en": "You can verify your active insurer and policy class through Absher or the Council of Health Insurance portal (chi.gov.sa), while CHI electronic linking takes 24 to 48 hours and you have a 15-day window to object to rejected claims. CHI electronic linking is the digital sync of your policy record to the Council of Health Insurance database so hospitals and official portals recognize active coverage."
+          "ar": "يمكن التحقق من سريان التأمين الصحي عبر منصة أبشر أو تطبيق مجلس الضمان الصحي، وتُرفع الشكوى على شركة التأمين إلى هيئة التأمين مجاناً. فقد انتقلت اختصاصات التأمين الصحي من مجلس الضمان الصحي إلى هيئة التأمين ابتداءً من ٤ مارس ٢٠٢٤، وما زال تطبيق المجلس يعرض الوثيقة وشبكة المستشفيات.",
+          "en": "You can verify active insurance through Absher or the Council of Health Insurance app, and complaints about an insurer go to the Insurance Authority free of charge. Health insurance powers moved from the Council of Health Insurance to the Insurance Authority from 4 March 2024, while the Council's app still shows your policy and hospital network."
         },
         {
-          "ar": "وفقاً لدليل Truescho للتأمين الصحي للمقيمين الصادر في أبريل ٢٠٢٦ وبطاقة مجلس الضمان الصحي على المنصة الوطنية الموحدة (my.gov.sa)، يمكنكِ متابعة حالة تأمينكِ وتقديم الشكاوى أو الاستفسارات عبر القنوات الرسمية التالية.",
-          "en": "According to the April 2026 Truescho expat guide and the Council of Health Insurance profile on the National Platform (my.gov.sa), follow the steps below to verify active insurance or challenge a rejected claim."
+          "ar": "اتبعوا الخطوات التالية لمعرفة حالة التأمين أو الاعتراض على مطالبة مرفوضة.",
+          "en": "Follow the steps below to verify active insurance or challenge a rejected claim."
         }
       ],
       "bullets": [
         {
-          "ar": "افتحي حسابكِ في منصة أبشر وانتقلي إلى «خدماتي» ثم «التأمين الصحي»، أو استعلمي مباشرة عبر بوابة مجلس الضمان الصحي (chi.gov.sa) لمعرفة اسم الشركة وفئة الوثيقة.",
-          "en": "Log in to Absher and go to My Services (Khadamati) then Health Insurance, or check directly on chi.gov.sa to confirm your insurer and benefit class."
+          "ar": "يستعلم المقيمون في [منصة أبشر](https://afqksa.com/resident-health-insurance-inquiry-absher/) من: «الخدمات الإلكترونية»، ثم «استعلامات أفراد الأسرة»، ثم «الاستعلام عن التأمين الصحي».",
+          "en": "Residents can check in [Absher](https://afqksa.com/resident-health-insurance-inquiry-absher/): go to e-services, then family member enquiries, then the health insurance enquiry."
         },
         {
-          "ar": "انتظري من ٢٤ إلى ٤٨ ساعة لإتمام الربط الإلكتروني في أنظمة مجلس الضمان الصحي بعد إصدار الوثيقة أو إضافة المولود.",
-          "en": "Allow 24 to 48 hours for CHI electronic linking after issuing a policy or adding your newborn."
+          "ar": "إذا رُفضت مطالبة أو موافقة طبية مرتبطة بالحمل أو الولادة، اطلبوا من شركة التأمين سبب الرفض مكتوباً وقدّموا لها شكوى واحتفظوا برقمها.",
+          "en": "If a maternity claim or approval is rejected, ask the insurer for the reason in writing, file a complaint with it, and keep the complaint number."
         },
         {
-          "ar": "إذا رُفضت مطالبة أو موافقة طبية مرتبطة بالحمل أو الولادة، قدّمي اعتراضاً رسمياً خلال مهلة ١٥ يوماً من تاريخ الرفض.",
-          "en": "If a maternity claim or approval is rejected, submit an objection within the 15-day objection window."
+          "ar": "إذا لم تُحل المشكلة، ارفعوا [شكوى إلى هيئة التأمين](https://afqksa.com/insurance-company-complaint-saudi/) عبر موقعها بالدخول عن طريق نفاذ، أو على الرقم ٨٠٠١٢٤٠٥٥١.",
+          "en": "If that does not solve it, file a [complaint with the Insurance Authority](https://afqksa.com/insurance-company-complaint-saudi/) on its website using Nafath, or call 8001240551."
         },
         {
-          "ar": "تواصلي مع مجلس الضمان الصحي عند الحاجة إلى شكوى أو استفسار رسمي عبر الرقم الموحّد ١٩٩٧٧ أو البريد الإلكتروني info@chi.gov.sa.",
-          "en": "Contact the Council of Health Insurance for official inquiries or complaints at 19977 or info@chi.gov.sa."
+          "ar": "إذا بقي الخلاف على مبلغ التعويض، تنظر فيه لجان الفصل في المنازعات والمخالفات التأمينية.",
+          "en": "If the dispute over the amount remains, the Committees for Resolution of Insurance Disputes and Violations decide it."
         }
       ],
       "cites": [
         "src1",
-        "src10"
+        "src10",
+        "src12",
+        "src13"
       ]
     },
     {
@@ -418,12 +456,12 @@
       },
       "body": [
         {
-          "ar": "أعدّ فريق نواة هذه الصفحة بتلخيص المصادر الرسمية السعودية وجداول منافع شركات التأمين الموثّقة حتى ديسمبر ٢٠٢٦، ولا تُعدّ هذه الصفحة استشارة قانونية أو مالية أو تأمينية. اعتمدنا على بطاقة مجلس الضمان الصحي في المنصة الوطنية الموحدة (my.gov.sa)، وميثاق حقوق المستفيدين لمجلس الضمان الصحي المنشور عبر التعاونية، وتصريحات مجلس الضمان الصحي عبر جهات ومكتب الجبيري للمحاماة، إلى جانب صفحات بوبا العربية والراجحي للتكافل والتعاونية ودليل Truescho الصادر في أبريل ٢٠٢٦.",
-          "en": "The Nawah team compiled this page by summarizing official Saudi health insurance sources and insurer benefit schedules checked through December 2026; it is not legal, financial, or brokerage advice. We relied on the Council of Health Insurance page on the National Platform (my.gov.sa), the CCHI Beneficiaries' Rights Charter hosted by Tawuniya, CHI statements via Jehat and Al-Jubairi Law, insurer pages from Bupa Arabia, Al Rajhi Takaful, and Tawuniya, and the April 2026 Truescho guide."
+          "ar": "أعدّ فريق نواة هذه الصفحة بتلخيص المصادر السعودية وجداول منافع شركات التأمين حتى ديسمبر ٢٠٢٦، ولا تُعدّ هذه الصفحة استشارة قانونية أو مالية أو تأمينية. اعتمدنا على ميثاق حقوق المستفيدين لمجلس الضمان الصحي المنشور عبر التعاونية، وتصريحات المجلس في الصحف السعودية، إلى جانب صفحات بوبا العربية والتعاونية ودليل Truescho وموقع أفق السعودية اللذين ينقلان عن هيئة التأمين.",
+          "en": "The Nawah team compiled this page by summarizing Saudi health insurance sources and insurer benefit schedules checked through December 2026; it is not legal, financial, or brokerage advice. We relied on the CCHI Beneficiaries' Rights Charter hosted by Tawuniya, CHI statements in the Saudi press, insurer pages from Bupa Arabia and Tawuniya, and the Truescho guide and Afq KSA, which both cite the Insurance Authority."
         },
         {
-          "ar": "لا تغطي هذه الصفحة أسعار باقات الولادة النقدية في المستشفيات (المتوفرة في دليلنا المستقل لتكلفة الولادة في السعودية)، كما لم ندرج بنوداً تعذّر التحقق الآلي منها وقت المراجعة مثل تفاصيل صفحة الأسئلة الشائعة لهيئة التأمين (ia.gov.sa) حول سقف طوارئ الزائرات أو موانع الحمل أو استثناءات الخصوبة أو المستندات المقبولة لإضافة المولود، ولا تعميم منع الإفصاح الطبي للمولود، ولا القيم التي ظهر بجانبها رمز عملة غير مطابق في صفحة بلسم العربية بالتعاونية. قبل الاعتماد على أي تغطية، تحقّقي مباشرة من نص وثيقتكِ لدى شركة التأمين، أو تواصلي مع مجلس الضمان الصحي (١٩٩٧٧ / chi.gov.sa) وهيئة التأمين (ia.gov.sa).",
-          "en": "This page does not cover hospital cash delivery packages (covered in our separate Saudi birth cost guide), nor does it include items that blocked automated verification at review time, including Insurance Authority FAQ (ia.gov.sa) rules on visitor emergency caps, contraceptives, IVF exclusions, and accepted newborn enrollment copies, the newborn medical-disclosure ban, or Tawuniya Balsam's Arabic figures displaying a mismatched currency symbol. Before relying on coverage, confirm your exact policy PDF with your insurer or verify with CHI (19977 / chi.gov.sa) and the Insurance Authority (ia.gov.sa)."
+          "ar": "ما زالت بعض الصفحات تذكر حداً سنوياً قدره ٥٠٠٬٠٠٠ ريال، وهو الحد السابق. وقبل الاعتماد على أي تغطية، تحقّقوا مباشرة من نص وثيقتكم لدى شركة التأمين. وتجدون حقوق الأم العاملة في صفحة [إجازة الوضع في السعودية](/articles/newborn_admin/maternity-leave-saudi-arabia)، وخطوات ما بعد تسجيل المولود في صفحة [إضافة المولود في أبشر](/articles/newborn_admin/add-newborn-in-absher).",
+          "en": "Some pages still show an annual limit of SAR 500,000, which is the earlier figure. Before relying on coverage, confirm your exact policy wording with your insurer. We also explain [maternity leave in Saudi Arabia](/articles/newborn_admin/maternity-leave-saudi-arabia) for working mothers, and [adding a newborn in Absher](/articles/newborn_admin/add-newborn-in-absher) after registration."
         }
       ],
       "cites": [
@@ -443,61 +481,59 @@
   "redFlags": null,
   "cta": {
     "headline": {
-      "ar": "خطّطا معاً لتكاليف الولادة خارج سقف التأمين",
-      "en": "Plan your out-of-pocket birth costs together"
+      "ar": "رتّبوا ما تبقى من تكاليف الولادة بعد التأمين",
+      "en": "Plan the birth costs your insurance does not cover"
     },
     "body": {
-      "ar": "بعد معرفة حدود تغطية التأمين، استخدما أداة ميزانية المولود متعددة العملات (Baby Budget) في تطبيق نواة لترتيب مصاريف الولادة وأي فروقات مالية معاً خطوة بخطوة.",
-      "en": "Now that you know what insurance covers, use Nawah's multi-currency Baby Budget tool together to plan any out-of-pocket delivery and newborn expenses."
+      "ar": "في حساب الأب داخل تطبيق نواة ميزانية جاهزة للطفل، تبدأ بالولادة والتخدير وتقارن المبلغ المتوقع بما دُفع فعلاً بعملة واحدة. وبعد ربط الحسابين، يرى الوالدان مواعيد متابعة الحمل في قائمة واحدة.",
+      "en": "The father's account in the Nawah app has a ready baby budget that starts with delivery and anaesthesia and compares the estimate with what you actually paid, in one currency. Once the two accounts are linked, both parents see the antenatal appointments in one list."
     },
     "button": {
-      "ar": "حمّلوا نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
     {
       "q": {
-        "ar": "هل التامين يغطى الولادة في السعودية؟",
+        "ar": "هل التأمين يغطي الولادة في السعودية؟",
         "en": "Does health insurance cover childbirth in Saudi Arabia?"
       },
       "a": {
-        "ar": "نعم، وفقاً لهيئة التأمين وجداول بوبا العربية والراجحي للتكافل (المؤكّدة في ٢٠٢٦)، تغطي وثيقة الضمان الصحي الموحدة تكاليف متابعة الحمل والولادة الطبيعية والقيصرية الضرورية طبياً بحد أدنى للمنفعة يبلغ ١٥٬٠٠٠ ريال سعودي لكل فترة وثيقة. ويشترط على أصحاب العمل توفير التأمين الصحي للمقيمين ضمن حد سنوي إجمالي قدره ٥٠٠٬٠٠٠ ريال سعودي وفق دليل Truescho في أبريل ٢٠٢٦.",
-        "en": "Yes. According to the Insurance Authority and Bupa Arabia and Al Rajhi Takaful schedules (corroborated 2026), the Unified Health Insurance Policy covers prenatal care, natural birth, and medically necessary C-sections with a SAR 15,000 minimum maternity floor per policy period. Employers must provide coverage for residents within a SAR 500,000 overall annual limit per Truescho (April 2026)."
+        "ar": "نعم، تغطي وثيقة الضمان الصحي الموحدة تكاليف متابعة الحمل والولادة الطبيعية والقيصرية الضرورية طبياً حتى ١٥٬٠٠٠ ريال سعودي لكل فترة وثيقة. ويلتزم صاحب العمل في القطاع الخاص بتأمين الموظف وأفراد أسرته المشمولين بالنظام.",
+        "en": "Yes. The Unified Health Insurance Policy covers prenatal care, natural birth, and medically necessary C-sections up to SAR 15,000 per policy period. Private-sector employers must insure the employee and the family members covered by the law."
       },
       "cites": [
-        "src3",
-        "src5",
         "src10"
       ]
     },
     {
       "q": {
-        "ar": "هل التأمين يغطى الولادة القيصرية في السعودية؟",
+        "ar": "هل التأمين يغطي الولادة القيصرية في السعودية؟",
         "en": "Does health insurance cover C-sections in Saudi Arabia?"
       },
       "a": {
-        "ar": "نعم، تغطي وثيقة الضمان الصحي الموحدة الولادة القيصرية الضرورية طبياً ضمن منفعة الحمل والولادة التي تبدأ من حد ١٥٬٠٠٠ ريال سعودي، وذلك بحسب هيئة التأمين وجداول بوبا العربية والراجحي للتكافل. كما لا تُفرض أي نسبة تحمل على التنويم بالمستشفى للولادة بموجب ميثاق حقوق المستفيدين لمجلس الضمان الصحي.",
-        "en": "Yes. Medically necessary C-sections are covered under the Unified Health Insurance Policy maternity benefit starting at the SAR 15,000 floor, per the Insurance Authority, Bupa Arabia, and Al Rajhi Takaful. Under the CCHI Beneficiaries' Rights Charter, inpatient delivery hospitalization carries a 0% co-payment."
+        "ar": "نعم، تغطي وثيقة الضمان الصحي الموحدة الولادة القيصرية الضرورية طبياً ضمن منفعة الحمل والولادة نفسها، وليس لها حد منفصل. كما لا تُفرض أي نسبة تحمل على التنويم بالمستشفى للولادة بموجب ميثاق حقوق المستفيدين لمجلس الضمان الصحي.",
+        "en": "Yes. Medically necessary C-sections are covered under the same maternity benefit of the Unified Health Insurance Policy, with no separate limit. Under the CCHI Beneficiaries' Rights Charter, inpatient delivery hospitalization carries a 0% co-payment."
       },
       "cites": [
         "src2",
-        "src3",
-        "src5"
+        "src10"
       ]
     },
     {
       "q": {
-        "ar": "هل التأمين الصحى يغطى الولادة ومضاعفاتها والأطفال الخدج؟",
+        "ar": "هل التأمين الصحي يغطي مضاعفات الولادة والأطفال الخدج؟",
         "en": "Does health insurance cover childbirth complications and premature babies?"
       },
       "a": {
-        "ar": "وفقاً لجداول بوبا العربية المؤكّدة في ٢٠٢٦، تغطي وثائق الشركات والوثيقة الموحدة مضاعفات الولادة ورعاية الأطفال الخدج داخل السعودية حتى الحد السنوي الكامل للوثيقة. أما في الخطط العائلية الفردية مثل بوبا للعائلة، فتُقيّد المضاعفات داخل سقف منفعة الحمل والولادة فقط.",
-        "en": "According to Bupa Arabia schedules corroborated in 2026, corporate and Unified policies cover childbirth complications and premature babies inside Saudi Arabia up to the full annual policy limit. In individual family plans such as Bupa Family, complications are capped within the maternity sub-limit."
+        "ar": "نعم، يُغطى علاج الأطفال الخدج على وثيقة الأم حتى الحد السنوي الكامل للوثيقة. أما مضاعفات الولادة فيختلف سقفها من وثيقة إلى أخرى، وتُقيّد في الخطط العائلية الفردية مثل بوبا للعائلة داخل سقف منفعة الحمل والولادة.",
+        "en": "Yes. Care for premature babies is covered on the mother's policy up to the full annual policy limit. The limit for childbirth complications differs by policy, and individual family plans such as Bupa Family cap them within the maternity limit."
       },
       "cites": [
         "src3",
-        "src4"
+        "src4",
+        "src11"
       ]
     },
     {
@@ -506,54 +542,67 @@
         "en": "Does Saudi health insurance pay all private-sector childbirth costs?"
       },
       "a": {
-        "ar": "بموجب ميثاق حقوق المستفيدين لمجلس الضمان الصحي، تبلغ نسبة التحمل ٠٪ عند التنويم للولادة أو في الطوارئ، ولا يجوز للمستشفى طلب رسوم إضافية إلا إذا تجاوزت الفاتورة حد المنفعة المغطّى في وثيقتكِ (الذي يبدأ من ١٥٬٠٠٠ ريال سعودي في الوثيقة الموحدة). أما في زيارات متابعة الحمل بالعيادات الخارجية فتُدفع نسبة التحمل النظامية فقط، مع أحقيتكِ في مراجعة مجانية خلال ١٤ يوماً لنفس الحالة وفق تذكير مجلس الضمان الصحي المنقول عبر مكتب الجبيري في مايو ٢٠٢٦.",
-        "en": "Under the CCHI Beneficiaries' Rights Charter, inpatient delivery and emergencies carry a 0% co-payment, and hospitals cannot charge extra unless costs exceed your policy's maternity benefit limit (which starts at SAR 15,000 on the Unified Policy). Outpatient prenatal visits carry only the statutory outpatient co-pay, plus a free follow-up within 14 days for the same condition per Al-Jubairi Law citing CHI (May 2026)."
+        "ar": "لا يتحملها كاملة إلا إذا بقيت الفاتورة ضمن حد الوثيقة، وتدفع الأسرة ما يزيد عليه مع نسبة التحمل في زيارات العيادة. وتختلف تكاليف الولادة في القطاع الخاص حسب المدينة والمستشفى ونوع الولادة، والأسعار في صفحة [تكلفة الولادة في السعودية](/articles/birth_cost/saudi-arabia-birth-cost-2026).",
+        "en": "Only if the bill stays within the policy limit. The family pays anything above it, plus the co-payment for clinic visits. Private-sector prices differ by city, hospital, and type of birth, and we list them in [birth cost in Saudi Arabia](/articles/birth_cost/saudi-arabia-birth-cost-2026)."
       },
       "cites": [
         "src2",
-        "src3",
-        "src9"
+        "src10"
       ]
     },
     {
       "q": {
-        "ar": "كيف يمكن التقديم لإضافة المولود إلى التأمين الصحي في السعودية خلال ٣٠ يوماً؟",
-        "en": "How do I apply to Saudi health insurance for newborn using birth certificate?"
+        "ar": "كيف يمكن التقديم لإضافة المولود إلى التأمين الصحي بشهادة الميلاد؟",
+        "en": "How do I apply to Saudi health insurance for a newborn using a birth certificate?"
       },
       "a": {
-        "ar": "وفقاً لمجلس الضمان الصحي عبر جهات (سبتمبر وديسمبر ٢٠٢٦) وميثاق حقوق المستفيدين، يُغطى المولود تلقائياً على وثيقة الأم من تاريخ الولادة لمدة أقصاها ٣٠ يوماً، ويجب إبلاغ صاحب العمل خلال ٣٠ يوماً لإضافته بشكل مستقل وإخطار شركة التأمين لتفعيل التغطية بأثر رجعي من يوم الولادة. ونظراً لتعذّر التحقق الآلي من صفحة الأسئلة الشائعة لهيئة التأمين (ia.gov.sa)، تأكّدي من صاحب العمل أو شركة التأمين أو الرقم ١٩٩٧٧ من قبول نسخة تبليغ الولادة أو شهادة الميلاد لإتمام الرفع.",
-        "en": "According to CHI via Jehat (Sept/Dec 2026) and the CCHI Beneficiaries' Rights Charter, your newborn is covered automatically on the mother's policy from birth for up to 30 days, and you must notify your employer within 30 days to enroll the baby separately and notify the insurer with retroactive effect from the birth date. Because the Insurance Authority FAQ page (ia.gov.sa) blocked automated verification, confirm directly with your employer, insurer, or CHI (19977) whether a copy of the birth notification or birth certificate is required to submit the enrollment."
+        "ar": "تُرسل شهادة الميلاد أو تبليغ الولادة إلى صاحب العمل خلال ٣٠ يوماً من الولادة، وهو يرفع طلب الإضافة إلى شركة التأمين. وإذا احتاج الطفل إلى علاج قبل ظهور تأمينه، تُقدَّم للمستشفى بطاقة تأمين الأم مع تبليغ الولادة.",
+        "en": "Send the birth certificate or birth notification to the employer within 30 days of birth, and the employer files the request with the insurer. If the baby needs care before the new cover appears, show the hospital the mother's insurance card with the birth notification."
       },
       "cites": [
-        "src2",
+        "src5",
         "src8"
       ]
     },
     {
       "q": {
-        "ar": "هل التامين يغطى تكاليف الولادة لحاملات تأشيرة الزيارة في السعودية؟",
+        "ar": "هل يغطي تأمين الزيارة تكاليف الولادة في السعودية؟",
         "en": "Does visit visa insurance cover childbirth costs in Saudi Arabia?"
       },
       "a": {
-        "ar": "وفقاً لصفحة تأمين تمديد تأشيرة الزيارة في الراجحي للتكافل، يغطي تأمين الزيارة رعاية الولادة الطارئة فقط بشرط الإفصاح عن الحالة الاجتماعية كمتزوجة قبل إصدار الوثيقة، بينما تُستثنى متابعة الحمل الروتينية. وللتحقق من الحد المالي الحالي لطوارئ الولادة على تأشيرة الزيارة، راجعي شركة التأمين مباشرة أو تواصلي مع مجلس الضمان الصحي على ١٩٩٧٧.",
-        "en": "According to Al Rajhi Takaful's visit visa extension page, visit visa insurance covers emergency maternity care only if marital status was declared as married before policy issuance, and excludes routine prenatal care. Confirm the current financial cap for visitor emergency maternity directly with your insurer or CHI at 19977."
+        "ar": "يغطي الولادة الطارئة فقط حتى ٥٬٠٠٠ ريال، ولا يغطي متابعة الحمل. أما الولادة المخطط لها أثناء الزيارة فتكون على حساب الأسرة.",
+        "en": "It covers emergency birth only, up to SAR 5,000, and not prenatal care. The family pays for a planned birth during the visit."
       },
       "cites": [
-        "src6"
+        "src6",
+        "src10"
       ]
     },
     {
       "q": {
-        "ar": "كيف أتحقق من سريان التأمين الصحي وأعترض على رفض مطالبة الولادة؟",
-        "en": "How do I check active insurance status and object to a rejected maternity claim?"
+        "ar": "هل تطلب شركة التأمين إفصاحاً طبياً لإضافة المولود؟",
+        "en": "Can the insurer ask for a medical disclosure form for a newborn?"
       },
       "a": {
-        "ar": "وفقاً لدليل Truescho الصادر في أبريل ٢٠٢٦ والمنصة الوطنية الموحدة (my.gov.sa)، يمكنكِ التحقق من شركة التأمين والفئة عبر منصة أبشر (خدماتي ثم التأمين الصحي) أو عبر بوابة مجلس الضمان الصحي (chi.gov.sa)، ويستغرق الربط الإلكتروني من ٢٤ إلى ٤٨ ساعة. وفي حال رفض مطالبة، يمنحكِ النظام مهلة ١٥ يوماً لتقديم اعتراض، ويمكنكِ التواصل مع مجلس الضمان الصحي على ١٩٩٧٧ أو info@chi.gov.sa.",
-        "en": "Per Truescho (April 2026) and the National Platform (my.gov.sa), check your insurer and policy class via Absher (My Services > Health Insurance) or chi.gov.sa, allowing 24 to 48 hours for CHI electronic linking. You have a 15-day window to object to rejected claims and can contact CHI at 19977 or info@chi.gov.sa."
+        "ar": "لا يحق لها ذلك عند إضافة المولود إلى وثيقة سارية، وفق [مجلس الضمان الصحي عبر عكاظ](https://www.okaz.com.sa/ampArticle/2126405). ولا يحق لها أيضاً طلبه عند التجديد ممن مضى على تأمينه ١١ شهراً، حتى إذا حدث الحمل خلال مدة الوثيقة.",
+        "en": "No, not when the newborn is added to an active policy, according to the [Council of Health Insurance via Okaz](https://www.okaz.com.sa/ampArticle/2126405). It also cannot ask for the form at renewal from someone insured for 11 months, even if the pregnancy began during the policy."
       },
       "cites": [
-        "src1",
-        "src10"
+        "src14"
+      ]
+    },
+    {
+      "q": {
+        "ar": "ما رقم شكاوى التأمين الصحي في السعودية؟",
+        "en": "What is the number for health insurance complaints in Saudi Arabia?"
+      },
+      "a": {
+        "ar": "الرقم هو ٨٠٠١٢٤٠٥٥١ ويتبع هيئة التأمين، وهي الجهة المختصة بالشكاوى بدلاً من مجلس الضمان الصحي. ويسأل نموذج الشكوى عن رقم الشكوى السابقة لدى شركة التأمين، لذا تبدأ الأسرة بالشركة أولاً.",
+        "en": "The number is 8001240551 at the Insurance Authority, which now handles complaints instead of the Council of Health Insurance. The form asks for the number of your earlier complaint to the insurer, so start with the insurer."
+      },
+      "cites": [
+        "src10",
+        "src12"
       ]
     }
   ],
@@ -600,23 +649,23 @@
     },
     {
       "id": "src5",
-      "org": "Al Rajhi Takaful",
+      "org": "Afq KSA (citing the Insurance Authority)",
       "title": {
-        "ar": "التأمين الصحي للعائلة في السعودية - الراجحي للتكافل",
-        "en": "Saudi Family Health Insurance - Al Rajhi Takaful"
+        "ar": "إضافة المولود للتأمين الصحي: مهلة ٣٠ يوماً والتغطية والخطوات",
+        "en": "Adding a newborn to health insurance: the 30-day window, cover and steps"
       },
-      "url": "https://www.alrajhitakaful.com/en/personal/saudi-family-health",
-      "retrieved": "2026-12-16"
+      "url": "https://afqksa.com/newborn-health-insurance/",
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src6",
-      "org": "Al Rajhi Takaful",
+      "org": "Saudi Gazette (citing CHI)",
       "title": {
-        "ar": "تأمين تمديد تأشيرة الزيارة - الراجحي للتكافل",
-        "en": "Visit Visa Extension Insurance - Al Rajhi Takaful"
+        "ar": "وثيقة تأمين الزائر تغطي الحالات الطارئة حتى ١٠٠٬٠٠٠ ريال",
+        "en": "Visitor insurance policy covers emergency cases with a maximum of SR100,000"
       },
-      "url": "https://www.alrajhitakaful.com/en/visit-visa-extension",
-      "retrieved": "2026-12-16"
+      "url": "https://www.saudigazette.com.sa/article/621650",
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src7",
@@ -636,7 +685,7 @@
         "en": "CHI clarification on automatic 30-day newborn coverage on mother's policy"
       },
       "url": "https://jehat.net/?act=artc&id=140710",
-      "retrieved": "2026-12-16"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src9",
@@ -646,17 +695,57 @@
         "en": "Outpatient co-payment and 14-day free follow-up right citing CHI"
       },
       "url": "https://aljubairi.com/ar/insights/blogs/medical-liability-saudi-arabia",
-      "retrieved": "2026-05-01"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src10",
-      "org": "Truescho (citing CHI Unified Policy)",
+      "org": "Truescho (citing the Insurance Authority)",
       "title": {
-        "ar": "التأمين الصحي في السعودية للمقيمين: حدود التغطية والربط الإلكتروني",
-        "en": "Health Insurance in Saudi Arabia for Residents: Unified Policy Limits & CHI Linking"
+        "ar": "التأمين الصحي للمقيمين في السعودية: من يدفع وما تغطيه الوثيقة",
+        "en": "Health insurance for residents in Saudi Arabia: who pays and what the policy covers"
       },
       "url": "https://truescho.com/blog/tameen-sehhi-saudia-mukimin",
-      "retrieved": "2026-04-25"
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src11",
+      "org": "Ajel (citing CHI)",
+      "title": {
+        "ar": "الضمان الصحي: تكلفة ولادة الأطفال الخدج مشمولة بوثيقة التأمين",
+        "en": "CHI: the cost of premature babies is covered by the insurance policy"
+      },
+      "url": "https://ajel.sa/local/vbcdzw",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src12",
+      "org": "Afq KSA",
+      "title": {
+        "ar": "شكوى على شركة التأمين لدى هيئة التأمين: الخطوات",
+        "en": "Complaint against an insurer at the Insurance Authority: the steps"
+      },
+      "url": "https://afqksa.com/insurance-company-complaint-saudi/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src13",
+      "org": "Afq KSA",
+      "title": {
+        "ar": "الاستعلام عن التأمين الصحي للمقيم عبر أبشر",
+        "en": "Checking a resident's health insurance through Absher"
+      },
+      "url": "https://afqksa.com/resident-health-insurance-inquiry-absher/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src14",
+      "org": "Okaz (citing CHI)",
+      "title": {
+        "ar": "الضمان الصحي: لا يحق لشركة التأمين طلب إفصاح طبي للمواليد الجدد",
+        "en": "CHI: insurers may not ask for a medical disclosure form for newborns"
+      },
+      "url": "https://www.okaz.com.sa/ampArticle/2126405",
+      "retrieved": "2026-12-29"
     }
   ],
   "heroAlt": {

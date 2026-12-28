@@ -16,53 +16,63 @@
     "العقيقه هل يجوز توزيعها",
     "العقيقة هل يجوز الاكل منها",
     "متى العقيقة للمولود",
-    "ماحكم العقيقة في الاسلام"
+    "ماحكم العقيقة في الاسلام",
+    "سنة التحنيك",
+    "التحنيك للمولود الجديد",
+    "العقيقة يوم السابع",
+    "العقيقة بالبقر"
   ],
   "imageQuery": "traditional dates on a small plate next to a silver spoon soft lighting newborn celebration",
   "related": [
     "/ar/names",
-    "/ar/father/baby-budget",
-    "/ar/articles/postpartum/postpartum-recovery"
+    "/ar/articles/postpartum/postpartum-recovery",
+    "/ar/articles/father_expansion/newborn-umbilical-cord-care",
+    "/ar/father/baby-budget"
   ],
   "eyebrow": {
     "ar": "العقيقة والتحنيك",
     "en": "Aqiqah and Tahnik"
   },
   "title": {
-    "ar": "العقيقة: شروطها، وقتها، والدليل الشامل لسنة التحنيك لمولودكِ",
-    "en": "Aqiqah: Conditions, Timing, and the Comprehensive Guide to Tahnik for Your Baby"
+    "ar": "العقيقة للمولود: شروطها، وقتها، وسنة التحنيك وسلامتها",
+    "en": "Aqiqah for a newborn: conditions, timing, and how to keep tahnik safe"
   },
   "metaTitle": {
     "ar": "العقيقة: شروطها ووقتها وسنة التحنيك للمولود | نواة",
     "en": "Aqiqah: Conditions, Timing, and Newborn Tahnik | Nawah"
   },
   "description": {
-    "ar": "العقيقة هي ذبيحة تُذبح شكراً لله على قدوم طفلكِ. تعرفي على شروط العقيقة للولد والبنت، متى تذبح، وكيفية أداء سنة التحنيك بأمان وبدون مخاطر.",
-    "en": "Aqiqah is a sacrifice offered in gratitude for your baby's arrival. Learn the conditions for boys and girls, timing, and how to perform Tahnik safely."
+    "ar": "العقيقة ذبيحة تُذبح شكراً لله على المولود، ووقتها المستحب اليوم السابع. شروط العقيقة للولد والبنت، ومتى تذبح، وتوزيعها، وسلامة التحنيك.",
+    "en": "Aqiqah is a sacrifice of thanks for a newborn, best offered on the seventh day. See the conditions, number of sheep, meat sharing and tahnik safety."
   },
   "standfirst": {
-    "ar": "كل ما تحتاجين معرفته عن طقوس استقبال طفلكِ في الثقافة الإسلامية والعربية، بدءاً من شروط الذبيحة وتوزيعها، وصولاً إلى كيفية أداء تقليد التحنيك بصورة صحيحة وآمنة.",
-    "en": "Everything you need to know about welcoming your baby in Islamic and Arab culture, from sacrifice conditions and distribution to safely performing the Tahnik tradition."
+    "ar": "العقيقة ذبيحة تُذبح شكراً لله على المولود في اليوم السابع من ولادته، والأكمل فيها شاتان عن الولد وشاة عن البنت. وهي سنة مؤكدة عند جمهور الفقهاء، ولا إثم في تركها. أما التحنيك فسنة عند الولادة، ولا يُستخدم فيه العسل لأنه خطر على الرضيع قبل إتمام عامه الأول.",
+    "en": "Aqiqah is a sacrifice of thanks for a newborn, offered on the seventh day after birth: ideally two sheep for a boy and one for a girl. Most jurists call it a confirmed Sunnah, with no sin in leaving it. Tahnik is a Sunnah at birth, but never with honey, which is dangerous before age one."
   },
   "sections": [
     {
       "heading": {
-        "ar": "العقيقة في الاسلام: ما هي وما معناها؟",
+        "ar": "العقيقة في الاسلام: ما هي وما معناها",
         "en": "Aqiqah in Islam: What is it and what does it mean?"
       },
       "body": [
         {
-          "ar": "العقيقة هي ذبيحة من الأنعام تُذبح تقرباً إلى الله وشكراً له على نعمة ولادة طفلكِ الجديد، سواء كان ذكراً أو أنثى. تُمثل هذه الشعيرة إعلاناً مجتمعياً للفرح والسرور بانضمام فرد جديد إلى عائلتكِ، وهي فرصة عظيمة لاجتماع الأهل والأحباب لمشاركتكِ هذه اللحظات السعيدة وتوثيق الروابط الأسرية.",
-          "en": "Aqiqah is a livestock sacrifice made to draw near to God and give thanks for the blessing of your new baby, whether male or female. This ritual represents a communal declaration of joy for the new member joining your family, and it is a great opportunity for loved ones to gather, share these happy moments, and strengthen family bonds."
+          "ar": "العقيقة هي ذبيحة من الأنعام تُذبح تقرباً إلى الله وشكراً له على نعمة ولادة الطفل الجديد، سواء كان ذكراً أو أنثى. وهي فرصة لاجتماع الأهل والأحباب لمشاركة هذه اللحظات السعيدة وتوثيق الروابط الأسرية.",
+          "en": "Aqiqah is a livestock sacrifice made to draw near to God and give thanks for the blessing of your new baby, whether male or female. It is a great opportunity for loved ones to gather, share these happy moments, and strengthen family bonds."
         },
         {
-          "ar": "تاريخياً، ترتبط هذه الممارسة ارتباطاً وثيقاً بالثقافة العربية والإسلامية، حيث تُنفذ كجزء أساسي من طقوس استقبال المولود. تترافق هذه المناسبة عادةً مع خطوات أخرى محببة مثل اختيار اسم جميل لطفلكِ وحلق شعر رأسه، وهي خطوات تضفي أجواءً من البهجة والاحتفال في محيطكِ الاجتماعي.",
-          "en": "Historically, this practice is deeply tied to Arab and Islamic culture, performed as an essential part of newborn welcoming rituals. This occasion is usually accompanied by other beloved steps like choosing a beautiful name for your baby and shaving their head, adding an atmosphere of joy and celebration to your social circle."
+          "ar": "تاريخياً، ترتبط هذه الممارسة ارتباطاً وثيقاً بالثقافة العربية والإسلامية. فقد عرفها العرب قبل الإسلام، ثم أقرّها النبي ﷺ وفعلها وأمر بها، وفق دار الإفتاء المصرية. وفي الحديث الذي رواه أبو داود: «كل غلام رهينة بعقيقته، تُذبح عنه يوم سابعه ويُحلق ويُسمّى».",
+          "en": "Historically, this practice is deeply tied to Arab and Islamic culture. Arabs knew it before Islam, and the Prophet (peace be upon him) then approved it, practised it and told people to do it, according to Egypt's Dar al-Ifta. A hadith narrated by Abu Dawud says that every boy is in pledge for his aqiqah: it is sacrificed for him on his seventh day, his head is shaved and he is named."
         },
         {
-          "ar": "إلى جانب قيمتها الدينية، تحمل هذه العادة بعداً نفسياً مهماً لكِ ولزوجكِ. فهي تمثل نقطة انتقال رسمية لمرحلة الأمومة والأبوة، وتمنحكِ شعوراً بالدعم والمساندة من مجتمعكِ الذي يشارككِ طعام الاحتفال ويدعو لطفلكِ بالصلاح والبركة في بداية حياته.",
-          "en": "Besides its religious value, this tradition carries an important psychological dimension for you and your husband. It marks an official transition into motherhood and fatherhood, giving you a sense of support from your community as they share the celebratory meal and pray for your child's righteousness and blessing at the start of their life."
+          "ar": "تترافق هذه المناسبة عادةً مع خطوات أخرى محببة مثل اختيار اسم جميل للطفل وحلق شعر رأسه، والتصدق بوزن الشعر فضة إن تيسر ذلك. وتساعد صفحة [أسماء المواليد ومعانيها](/names) على الاتفاق على الاسم قبل اليوم السابع.",
+          "en": "This occasion is usually accompanied by other beloved steps like choosing a beautiful name for your baby and shaving their head, then giving the weight of the hair in silver to charity if possible. The [baby names guide](/names) can help you agree on a name before the seventh day."
         }
+      ],
+      "cites": [
+        "da-16501",
+        "da-17402",
+        "iqa-171377"
       ]
     },
     {
@@ -72,16 +82,16 @@
       },
       "body": [
         {
-          "ar": "العقيقة وشروطها تتطابق تماماً مع الشروط المعروفة للأضحية في الأعياد الإسلامية، لضمان تقديم أفضل ما يمكن في هذه المناسبة. يُشترط في الذبيحة أن تكون سليمة تماماً من أي عيوب أو أمراض ظاهرة، مثل العرج البين أو العور أو الهزال الشديد، مما يعكس الاحترام والتقدير لهذه الشعيرة.",
-          "en": "Aqiqah and its conditions match perfectly with the known rules for sacrifices during Islamic Eids, ensuring the best is offered on this occasion. The sacrificed animal must be completely free of visible defects or illnesses, such as obvious limping, blindness in one eye, or severe emaciation, reflecting respect for this ritual."
+          "ar": "العقيقة وشروطها تتطابق مع الشروط المعروفة للأضحية في السن والسلامة، كما ينقل موقع «إسلام ويب» عن ابن قدامة. يُشترط في الذبيحة أن تكون سليمة من أي عيوب أو أمراض ظاهرة، مثل العرج البيّن أو العور البيّن أو الهزال الشديد.",
+          "en": "Aqiqah and its conditions match the known rules for the Eid sacrifice in age and health, as Islamweb quotes from Ibn Qudamah. The sacrificed animal must be free of visible defects or illnesses, such as obvious limping, obvious blindness in one eye, or severe emaciation."
         },
         {
-          "ar": "يجب عند اختيار الذبيحة أن تبلغ السن المحددة شرعاً، وهو أمر يختلف باختلاف نوع الحيوان الذي تختارينه. يضمن لكِ الالتزام بهذه المعايير الحصول على لحم ناضج وصحي يناسب إعداد وليمة تليق بضيوفكِ وتحتفي بقدوم طفلكِ بأفضل صورة.",
-          "en": "When choosing the animal, it must reach the age specified by religious tradition, which varies depending on the type of animal you select. Adhering to these standards ensures you get mature, healthy meat suitable for preparing a feast worthy of your guests and celebrating your baby's arrival in the best way."
+          "ar": "يجب عند اختيار الذبيحة أن تبلغ السن المحددة شرعاً، وهو أمر يختلف باختلاف نوع الحيوان. وفي سن الضأن خلاف: ستة أشهر عند الحنفية والحنابلة، وسنة كاملة على الأصح عند الشافعية، كما تذكر دار الإفتاء المصرية في فتوى عن الأضحية.",
+          "en": "When choosing the animal, it must reach the age specified by religious tradition, which varies depending on the type of animal you select. Schools differ on sheep: 6 months for the Hanafis and Hanbalis, and a full year in the stronger Shafi'i view, as Egypt's Dar al-Ifta notes in a fatwa on the Eid sacrifice."
         },
         {
-          "ar": "يمكنكِ الاستعانة بالجزّار الموثوق في منطقتكِ لمساعدتكِ في فحص الذبيحة والتأكد من مطابقتها لهذه الشروط. تحرص الكثير من الأسر على اختيار الحيوان بأنفسهم لضمان الجودة، بينما تفضل أسر أخرى توكيل جمعيات خيرية موثوقة للقيام بهذه المهمة نيابة عنهم.",
-          "en": "You can rely on a trusted local butcher to help inspect the animal and ensure it meets these conditions. Many families prefer choosing the animal themselves to guarantee quality, while others prefer delegating trusted charitable organizations to perform this task on their behalf."
+          "ar": "يمكن الاستعانة بجزّار موثوق للمساعدة في فحص الذبيحة والتأكد من مطابقتها لهذه الشروط. تحرص الكثير من الأسر على اختيار الحيوان بنفسها، بينما تفضل أسر أخرى توكيل جمعيات خيرية موثوقة للقيام بهذه المهمة نيابة عنها. ولا يُشترط أن يكون الذبح في البيت.",
+          "en": "You can rely on a trusted local butcher to help inspect the animal and ensure it meets these conditions. Many families prefer choosing the animal themselves, while others prefer delegating trusted charitable organizations to perform this task on their behalf. Slaughtering at home is not a condition."
         }
       ],
       "table": {
@@ -102,8 +112,8 @@
               "en": "Sheep"
             },
             {
-              "ar": "أتم ستة أشهر فأكثر",
-              "en": "Completed 6 months or older"
+              "ar": "أتم ستة أشهر فأكثر (سنة على الأصح عند الشافعية)",
+              "en": "Completed 6 months or older (1 year in the stronger Shafi'i view)"
             }
           ],
           [
@@ -137,66 +147,78 @@
             }
           ]
         ]
-      }
+      },
+      "cites": [
+        "iw-92278",
+        "iqa-202306",
+        "da-18961"
+      ]
     },
     {
       "heading": {
-        "ar": "العقيقة للولد والبنت: ما الفرق في العدد؟",
+        "ar": "العقيقة للولد والبنت: الفرق في العدد",
         "en": "Aqiqah for a boy and a girl: What is the difference in number?"
       },
       "body": [
         {
-          "ar": "العقيقة للولد والبنت تختلف في عدد الذبائح المستحبة وفقاً لما استقر عليه التراث الإسلامي والسنة النبوية. يُستحب أن يُذبح عن الولد شاتان متقاربتان في الحجم والشكل والسن، بينما يُكتفى بشاة واحدة فقط عن البنت، وهذا هو التطبيق الشائع الذي تتوارثه الأجيال.",
-          "en": "Aqiqah for a boy and a girl differs in the recommended number of sacrifices according to established Islamic heritage and prophetic tradition. It is recommended to sacrifice two sheep of similar size, appearance, and age for a boy, while one sheep suffices for a girl, which is the common practice passed down through generations."
+          "ar": "العقيقة للولد والبنت تختلف في عدد الذبائح المستحبة عند الشافعية والحنابلة. يُستحب أن يُذبح عن الولد شاتان متقاربتان، بينما يُكتفى بشاة واحدة فقط عن البنت، لحديث أم كرز الذي أخرجه أبو داود والترمذي: «عن الغلام شاتان مكافئتان، وعن الجارية شاة».",
+          "en": "Aqiqah for a boy and a girl differs in the recommended number of sacrifices in the Shafi'i and Hanbali schools. It is recommended to sacrifice two similar sheep for a boy, while one sheep suffices for a girl. The basis is the hadith of Umm Kurz, recorded by Abu Dawud and al-Tirmidhi: two equal sheep for a boy, and one for a girl."
         },
         {
-          "ar": "إذا كانت ميزانيتكِ لا تسمح بذبح شاتين عن الولد، فلا حرج أبداً في الاكتفاء بشاة واحدة، وقد أقر الكثير من علماء الدين بصحة ذلك. الهدف الأساسي من هذه الشعيرة هو إظهار الفرح والشكر بقدوم طفلكِ، ويميل التراث الديني دائماً إلى التيسير وعدم التكليف بما يفوق طاقتكِ.",
-          "en": "If your budget does not allow for two sheep for a boy, there is absolutely no harm in settling for one, and many religious scholars have validated this. The primary goal of this ritual is to show joy and gratitude for your baby's arrival, and religious tradition always leans towards ease and not demanding beyond your capacity."
+          "ar": "إذا كانت ميزانية الأسرة لا تسمح بذبح شاتين عن الولد، فلا حرج في الاكتفاء بشاة واحدة. فالحنفية والمالكية يرون أن الولد والبنت سواء، شاة عن كل منهما، وبإجزاء الشاة الواحدة تفتي دار الإفتاء المصرية.",
+          "en": "If your budget does not allow for two sheep for a boy, there is no harm in settling for one. The Hanafi and Maliki schools treat boys and girls alike, with one sheep for each, and Egypt's Dar al-Ifta also rules that one sheep is enough."
         },
         {
-          "ar": "من المهم ألا تشعري بالضغط الاجتماعي لمجاراة احتفالات الآخرين إذا كانت تكلفة الذبيحتين مرهقة مادياً لأسرتكِ. ركزي على الفرحة البسيطة ولمّ شمل العائلة، فالتعبير عن الامتنان لله لا يُقاس بحجم الوليمة، بل بصدق النية ومشاركة الطعام بحب.",
-          "en": "It is important not to feel social pressure to match others' celebrations if the cost of two sacrifices is financially burdensome for your family. Focus on the simple joy and gathering the family, as expressing gratitude to God is not measured by the feast's size, but by sincere intention and lovingly sharing food."
+          "ar": "من المهم ألا تشعر الأسرة بالضغط الاجتماعي لمجاراة احتفالات الآخرين إذا كانت تكلفة الذبيحتين مرهقة مادياً. ويمكن حساب العقيقة مبكراً ضمن [ميزانية المولود](/father/baby-budget).",
+          "en": "It is important not to feel social pressure to match others' celebrations if the cost of two sacrifices is financially burdensome for your family. You can count the aqiqah early in the [newborn budget](/father/baby-budget)."
         }
+      ],
+      "cites": [
+        "da-16501"
       ]
     },
     {
       "heading": {
-        "ar": "العقيقة متى تذبح وتحسب أيامها؟",
+        "ar": "العقيقة متى تذبح وتحسب أيامها",
         "en": "When is the Aqiqah sacrificed and how are its days calculated?"
       },
       "body": [
         {
-          "ar": "العقيقة متى تذبح هو سؤال يحدد توقيت احتفالكِ، واليوم المستحب والمتفق عليه لأدائها هو اليوم السابع من ولادة طفلكِ. يُحسب يوم الولادة ضمن هذه الأيام السبعة إذا وُلد الطفل نهاراً، لتتزامن الذبيحة مع طقوس تسمية المولود رسمياً وسط عائلتكِ.",
-          "en": "When the Aqiqah is sacrificed is a question that determines your celebration's timing, and the recommended and agreed-upon day to perform it is the seventh day after your baby's birth. The day of birth is counted within these seven days if the child is born during the day, so the sacrifice coincides with officially naming the newborn among your family."
+          "ar": "العقيقة تذبح في اليوم السابع من ولادة الطفل، وهو اليوم المستحب لأدائها. يُحسب يوم الولادة ضمن هذه الأيام السبعة عند جمهور الفقهاء إذا وُلد الطفل نهاراً، فمن وُلد يوم الخميس تكون عقيقته يوم الأربعاء. وإذا وُلد ليلاً يُحسب اليوم الذي يلي تلك الليلة. أما المالكية فلا يحسبون يوم الولادة إذا كانت بعد الفجر.",
+          "en": "The Aqiqah is sacrificed on the seventh day after your baby's birth, which is the recommended day to perform it. The day of birth is counted within these seven days by most jurists if the child is born during the day, so a baby born on a Thursday has the Aqiqah on Wednesday. If the birth is at night, the day after that night is counted. The Maliki school does not count the day of birth if it was after dawn."
         },
         {
-          "ar": "في حال لم تتمكني من القيام بها في اليوم السابع بسبب انشغالكِ بتعافيكِ بعد الولادة أو لاحتياجكم لترتيبات مالية، يمكنكِ تأجيلها بكل راحة. تتيح لكِ التقاليد إقامتها في اليوم الرابع عشر أو اليوم الحادي والعشرين، مما يمنحكِ مرونة كبيرة للتخطيط.",
-          "en": "If you cannot do it on the seventh day because you are busy recovering postpartum or need financial arrangements, you can comfortably postpone it. Traditions allow you to perform it on the fourteenth or twenty-first day, giving you great flexibility to plan."
+          "ar": "في حال لم يتيسر القيام بها في اليوم السابع بسبب [التعافي بعد الولادة](/articles/postpartum/postpartum-recovery) أو الحاجة إلى ترتيبات مالية، يمكن تأجيلها إلى اليوم الرابع عشر أو اليوم الحادي والعشرين، مما يمنح الأسرة مرونة كبيرة للتخطيط.",
+          "en": "If you cannot do it on the seventh day because of [postpartum recovery](/articles/postpartum/postpartum-recovery) or the need for financial arrangements, you can postpone it to the fourteenth or twenty-first day, giving you great flexibility to plan."
         },
         {
-          "ar": "إذا مرت هذه الأسابيع الثلاثة ولم تتيسر الظروف، يظل بإمكانكِ أداء هذه الشعيرة في أي وقت لاحق من عمر طفلكِ عندما تتحسن ظروفكم المادية. بل إن بعض الأشخاص يقومون بعملها عن أنفسهم عندما يكبرون إذا لم يقم آباؤهم بذلك، مما يعكس سعة هذا التقليد ومرونته.",
-          "en": "If these three weeks pass and circumstances don't allow, you can still perform this ritual at any later time in your child's life when your financial situation improves. In fact, some people perform it for themselves when they grow up if their parents didn't, reflecting the breadth and flexibility of this tradition."
+          "ar": "إذا مرت هذه الأسابيع الثلاثة ولم تتيسر الظروف، يظل بالإمكان أداء هذه الشعيرة في أي يوم لاحق من عمر الطفل عندما تتحسن ظروف الأسرة المادية.",
+          "en": "If these three weeks pass and circumstances don't allow, you can still perform this ritual on any later day in your child's life when your financial situation improves."
         }
+      ],
+      "cites": [
+        "da-17402",
+        "iqa-171377"
       ]
     },
     {
       "heading": {
-        "ar": "العقيقة ماعز ام خروف: أيهما تختارين؟",
-        "en": "Aqiqah goat or sheep: Which do you choose?"
+        "ar": "العقيقة ماعز ام خروف، والعقيقة بالبقر",
+        "en": "Aqiqah goat or sheep, and aqiqah with a cow"
       },
       "body": [
         {
-          "ar": "العقيقة ماعز ام خروف كلاهما خيار صحيح ومقبول شرعاً، ويعتمد الأمر بالكامل على تفضيلات أسرتكِ وميزانيتكم المتاحة. يميل الكثيرون في مجتمعاتنا العربية لاختيار الضأن (الخروف) لجودة لحمه العالية وطعمه الدسم المألوف للضيوف في الولائم الكبيرة.",
-          "en": "Aqiqah goat or sheep are both correct and religiously acceptable choices, depending entirely on your family's preferences and available budget. Many in our Arab communities lean towards choosing a sheep for its high meat quality and rich taste familiar to guests in large feasts."
+          "ar": "العقيقة ماعز ام خروف كلاهما خيار صحيح ومقبول شرعاً، ويعتمد الأمر على تفضيلات الأسرة وميزانيتها المتاحة. وتصح العقيقة أيضاً بالبقر والإبل عند جمهور الفقهاء، ويرى الشافعية أن البقرة الواحدة تجزئ عن سبعة أولاد.",
+          "en": "Aqiqah goat or sheep are both correct and religiously acceptable choices, depending on your family's preferences and available budget. Cows and camels are also valid for the majority of jurists, and Shafi'i jurists hold that one cow is enough for seven children."
         },
         {
-          "ar": "من ناحية أخرى، يُعد الماعز خياراً ممتازاً وبديلاً شائعاً جداً، خاصة للعائلات التي تفضل اللحوم الأقل دسماً. كما أن تكلفة الماعز قد تكون أحياناً أكثر ملاءمة لميزانية بعض الأسر، مما يجعله خياراً عملياً لا يقلل من قيمة الاحتفال أو الأجر.",
-          "en": "On the other hand, a goat is an excellent and very common alternative, especially for families who prefer leaner meats. The cost of a goat can sometimes be more suitable for some families' budgets, making it a practical choice that doesn't diminish the celebration's value or reward."
-        },
-        {
-          "ar": "الأهم في هذا الاختيار هو أن تتوافر في الذبيحة الشروط الصحية والعمرية المطلوبة بغض النظر عن نوعها. يمكنكِ ببساطة تقييم الخيارات المتاحة في الأسواق المحلية لديكِ، ومناقشة زوجكِ لاختيار الأنسب لترتيباتكم واستعداداتكم لاستقبال ضيوفكم.",
-          "en": "The most important thing in this choice is that the animal meets the required health and age conditions regardless of its type. You can simply evaluate the options available in your local markets and discuss with your husband to choose the most suitable for your arrangements and preparations to receive guests."
+          "ar": "الأهم في هذا الاختيار هو أن تتوافر في الذبيحة الشروط الصحية والعمرية المطلوبة بغض النظر عن نوعها. ويمكن تقييم الخيارات المتاحة في الأسواق المحلية ومناقشتها بين الزوجين لاختيار الأنسب لترتيبات الأسرة واستقبال الضيوف.",
+          "en": "The most important thing in this choice is that the animal meets the required health and age conditions regardless of its type. You can simply evaluate the options available in your local markets and discuss them together to choose the most suitable for your arrangements and preparations to receive guests."
         }
+      ],
+      "cites": [
+        "iw-92278",
+        "iw-116795"
       ]
     },
     {
@@ -206,47 +228,53 @@
       },
       "body": [
         {
-          "ar": "العقيقة في افريقيا والدول العربية تأخذ طابعاً احتفالياً مميزاً يختلف في تفاصيله الثقافية من بلد لآخر، رغم اتفاق الجميع على جوهر الشعيرة. في دول الشمال الأفريقي، تُرافَق الذبيحة غالباً بإعداد أطباق الكسكسي التقليدية، وتجتمع نساء العائلة لإطلاق الزغاريد وترديد الأهازيج الشعبية ترحيباً بطفلكِ.",
-          "en": "Aqiqah in Africa and Arab countries takes on a distinct celebratory nature that varies in cultural details from one country to another, despite everyone agreeing on the ritual's core. In North African countries, the sacrifice is often accompanied by preparing traditional couscous dishes, and female family members gather to ululate and sing folk songs welcoming your baby."
+          "ar": "العقيقة في افريقيا والدول العربية تأخذ طابعاً احتفالياً مميزاً يختلف في تفاصيله الثقافية من بلد لآخر. ففي مصر تحتفل الأسر المسلمة والقبطية بـ«السبوع» في اليوم السابع: يوضع المولود في غربال، ويُدق الهاون النحاسي، وتخطو النساء فوق الغربال سبع خطوات.",
+          "en": "Aqiqah in Africa and Arab countries takes on a distinct celebratory nature that varies in cultural details from one country to another. In Egypt, Muslim and Coptic families celebrate the \"sebou\" on the seventh day: the baby is placed in a sieve, copper pestles are beaten, and the women take seven steps over the sieve."
         },
         {
-          "ar": "أما في منطقة الخليج العربي، فتتحول المناسبة إلى ولائم كبيرة تُقدم فيها أطباق المندي والكبسة المطهوة بلحم الذبيحة. تُنصب الخيام أحياناً لاستقبال المهنئين من الأقارب والجيران، ويُوزع البخور والعود كجزء من كرم الضيافة والاحتفاء بالمولود الجديد.",
-          "en": "In the Arabian Gulf region, the occasion turns into large banquets where Mandi and Kabsa dishes cooked with the sacrificed meat are served. Tents are sometimes set up to receive well-wishers from relatives and neighbors, and incense and oud are distributed as part of hospitality and celebrating the new baby."
-        },
-        {
-          "ar": "في مناطق أخرى من القارة الأفريقية، تتسم الاحتفالات بالبساطة والمشاركة المجتمعية الواسعة، حيث يُدعى كل أفراد القرية أو الحي لتناول الطعام معاً. هذا التنوع الجميل يعكس كيف تتكيف التقاليد الدينية مع الثقافات المحلية لتخلق ذكريات دافئة تدوم مدى الحياة.",
-          "en": "In other parts of the African continent, celebrations are characterized by simplicity and broad community participation, where all village or neighborhood members are invited to eat together. This beautiful diversity reflects how religious traditions adapt to local cultures to create warm, lifelong memories."
+          "ar": "وفي غامبيا والسنغال يُقام حفل التسمية «نجينتي» بعد سبعة أيام من الولادة. يُحلق شعر المولود ويُعلن اسمه، ثم تُذبح العقيقة ويُوزع لحمها على الضيوف والمحتاجين. هذا التنوع الجميل يعكس كيف تتكيف التقاليد الدينية مع الثقافات المحلية، وهي عادات ترافق العقيقة وليست من شروطها.",
+          "en": "In Gambia and Senegal, the \"ngente\" naming ceremony is held seven days after the birth. The baby's hair is shaved and the name announced, then the Aqiqah is sacrificed and its meat shared with guests and people in need. This beautiful diversity reflects how religious traditions adapt to local cultures; these customs go with the Aqiqah and are not conditions for it."
         }
+      ],
+      "cites": [
+        "es-sebou",
+        "aa-ngente"
       ]
     },
     {
       "heading": {
-        "ar": "العقيقة ماذا يقال عند ذبحها؟",
+        "ar": "العقيقة ماذا يقال عند ذبحها",
         "en": "What is said when sacrificing the Aqiqah?"
       },
       "body": [
         {
-          "ar": "العقيقة ماذا يقال عند تقديمها يرتكز على إخلاص النية لله والدعاء الصادق بأن يُنبت طفلكِ نباتاً حسناً ويجعله قرة عين لكِ. من المستحب أن يتولى الذابح، سواء كان زوجكِ أو الجزّار، التسمية والتكبير بصوت مسموع لتوثيق اللحظة روحانياً.",
-          "en": "What is said when offering the Aqiqah centers on sincere intention to God and earnest prayer that your child grows up well and brings you joy. It is recommended for the slaughterer, whether your husband or the butcher, to say the Basmalah and Takbeer audibly to spiritualize the moment."
+          "ar": "يقول الذابح عند ذبح العقيقة: «بسم الله، والله أكبر»، ثم يذكر اسم الطفل ويدعو بالقبول. ويتولى التسمية والتكبير من يباشر الذبح، سواء كان الأب أو الجزّار. وذكر اسم الطفل ليس شرطاً لصحة العقيقة.",
+          "en": "When sacrificing the Aqiqah, the slaughterer says \"In the name of Allah, and Allah is the greatest\", then mentions your child's name and prays for acceptance. The Basmalah and Takbeer are said by the slaughterer, whether the father or the butcher. Mentioning the child's name is not a condition for a valid Aqiqah."
         },
         {
-          "ar": "يُنصح بأن يُذكر اسم طفلكِ صراحةً عند الدعاء لربط هذه الذبيحة المباركة بالمولود بشكل مباشر. هذه الكلمات البسيطة تضفي طابعاً من السكينة والطمأنينة على قلبكِ، وتشعركِ بأنكِ أودعتِ طفلكِ في حفظ الله ورعايته منذ أيامه الأولى.",
-          "en": "It is advised to explicitly mention your child's name during the prayer to directly link this blessed sacrifice to the newborn. These simple words bring a sense of peace and tranquility to your heart, making you feel you have entrusted your baby to God's care from their earliest days."
+          "ar": "وردت عبارة «هذه عقيقة فلان» في حديث عن عائشة رضي الله عنها، واختلف علماء الحديث فيها. فقد حسّن النووي إسناده في «المجموع»، بينما عدّ كتاب «الجامع الكامل في الحديث الصحيح الشامل» هذه الزيادة شاذة أو منكرة، مع ثبوت التسمية والتكبير.",
+          "en": "The phrase \"this is the Aqiqah of so-and-so\" comes in a hadith from Aisha, and hadith scholars differ on it. Al-Nawawi graded its chain as good in al-Majmu', while the hadith collection al-Jami' al-Kamil treats this addition as irregular or rejected, with the Basmalah and Takbeer confirmed."
         }
       ],
       "bullets": [
         {
-          "ar": "التسمية بوضوح تام قبل البدء بقول: \"بسم الله، والله أكبر\".",
+          "ar": "التسمية بوضوح تام قبل البدء بقول: «بسم الله، والله أكبر».",
           "en": "Saying clearly before starting: 'In the name of Allah, and Allah is the greatest'."
         },
         {
-          "ar": "الدعاء بقبول الذبيحة بقول: \"اللهم لك وإليك، هذه عقيقة (اسم طفلكِ)\".",
+          "ar": "الدعاء بقبول الذبيحة بقول: «اللهم لك وإليك، هذه عقيقة (اسم الطفل)».",
           "en": "Praying for the sacrifice's acceptance by saying: 'O Allah, to You and for You, this is the Aqiqah of (your child's name)'."
         },
         {
-          "ar": "الدعاء للطفل بالبركة والصلاح وحسن الخلق وتمني مستقبل مشرق ومحفوظ له.",
-          "en": "Praying for the child to have blessings, righteousness, good character, and wishing them a bright and protected future."
+          "ar": "ويجوز الدعاء أيضاً بقول: «اللهم تقبّل من (اسم الطفل)».",
+          "en": "It is also fine to pray: 'O Allah, accept it from (your child's name)'."
         }
+      ],
+      "cites": [
+        "iw-139677",
+        "iqa-202306",
+        "sq-40818",
+        "jk-shamela"
       ]
     },
     {
@@ -256,21 +284,21 @@
       },
       "body": [
         {
-          "ar": "توزيع العقيقة يخضع لتقسيم محبب يضمن مشاركة الفرحة مع مختلف فئات مجتمعكِ، ويوازن بين احتياجات أسرتكِ وعمل الخير. جرت العادة أن يُقسم لحمها إلى ثلاثة أجزاء متساوية، وهو تقسيم يعزز روح التكافل الاجتماعي ويجعل للمناسبة أثراً طيباً يمتد لخارج حدود منزلكِ.",
-          "en": "Distributing the Aqiqah follows a favored division that ensures sharing joy with various groups in your community, balancing your family's needs with charity. It is customary to divide its meat into three equal parts, a division that enhances social solidarity and gives the occasion a positive impact beyond your home."
+          "ar": "توزيع العقيقة كتوزيع الأضحية، فيجوز الأكل منها والإهداء والصدقة والادخار، وفق دار الإفتاء المصرية. والسنة عند الحنابلة أن يُقسم لحمها إلى ثلاثة أجزاء متساوية، وهو تقسيم يوازن بين احتياجات الأسرة وعمل الخير.",
+          "en": "Distributing the Aqiqah follows the same rule as the Eid sacrifice: you may eat from it, gift it, give it in charity and store it, according to Egypt's Dar al-Ifta. In the Hanbali school, the Sunnah is to divide its meat into three equal parts, balancing your family's needs with charity."
         },
         {
-          "ar": "يمكنكِ اختيار توزيع اللحم وهو نيء في أكياس مجهزة بعناية وإرسالها لمستحقيها، أو طهيه بالكامل وإعداد وليمة كبيرة تدعين إليها من تحبين. الطهى وتقديم الطعام المجهز يوفر على المحتاجين عناء الطبخ، ويُعد شكلاً من أشكال الكرم البالغ الذي تُشكرين عليه.",
-          "en": "You can choose to distribute the raw meat in carefully prepared bags and send it to the deserving, or cook it entirely and prepare a large feast inviting those you love. Cooking and serving prepared food spares the needy the effort of cooking and is considered a form of profound generosity for which you are thanked."
+          "ar": "يمكن توزيع اللحم وهو نيء في أكياس مجهزة بعناية وإرسالها لمستحقيها، أو طهيه بالكامل وإعداد وليمة كبيرة للأهل والأحباب. فالعقيقة تصح مطبوخة ونيئة، والطهي يوفر على المحتاجين عناء الطبخ.",
+          "en": "You can choose to distribute the raw meat in carefully prepared bags and send it to the deserving, or cook it entirely and prepare a large feast inviting those you love. The Aqiqah is valid cooked or raw, and serving prepared food spares the needy the effort of cooking."
         },
         {
-          "ar": "لا توجد قواعد صارمة تجبركِ على الالتزام الحرفي بهذا التقسيم؛ فإذا فضلتم طهي الذبيحة كاملة ودعوة الأهل والفقراء لتناولها في بيتكم، فهذا عمل رائع ومقبول. المقصد النهائي هو إطعام الطعام ونشر أجواء الفرح بسلامة وصول طفلكِ.",
-          "en": "There are no strict rules forcing you to literally adhere to this division; if you prefer to cook the entire sacrifice and invite family and the poor to eat at your home, this is wonderful and acceptable. The ultimate goal is feeding people and spreading joy for your baby's safe arrival."
+          "ar": "لا توجد قواعد صارمة تجبر الأسرة على الالتزام الحرفي بهذا التقسيم، فالأكل منها أكثر من الثلث جائز عند الحنابلة. وإذا فضلت الأسرة طهي الذبيحة كاملة ودعوة الأهل والفقراء لتناولها في البيت، فهذا مقبول أيضاً.",
+          "en": "There are no strict rules forcing you to literally adhere to this division; eating more than a third is allowed in the Hanbali school. If you prefer to cook the entire sacrifice and invite family and the poor to eat at your home, this is also acceptable."
         }
       ],
       "bullets": [
         {
-          "ar": "الثلث الأول: يُخصص لأهل بيتكِ للاستمتاع به وطهيه خلال احتفالكم الخاص بالمولود.",
+          "ar": "الثلث الأول: يُخصص لأهل البيت للاستمتاع به وطهيه خلال الاحتفال بالمولود.",
           "en": "The first third: Dedicated to your household to enjoy and cook during your private celebration for the newborn."
         },
         {
@@ -281,137 +309,157 @@
           "ar": "الثلث الثالث: يُتصدق به على الفقراء والمحتاجين كنوع من الشكر العملي لله.",
           "en": "The third third: Given as charity to the poor and needy as a practical form of gratitude to God."
         }
+      ],
+      "cites": [
+        "da-16501"
       ]
     },
     {
       "heading": {
-        "ar": "سنة التحنيك: معناها وكيفية تطبيقها بأمان",
-        "en": "The tradition of Tahnik: Its meaning and how to apply it safely"
+        "ar": "سنة التحنيك: معناها ودليلها وكيفية تطبيقها",
+        "en": "The tradition of Tahnik: Its meaning, evidence, and how to apply it"
       },
       "body": [
         {
-          "ar": "التحنيك هو ممارسة تراثية تعتمد على تليين جزء صغير جداً من التمر وتمريره بلطف شديد على سقف حلق طفلكِ حديث الولادة. يُنفذ هذا التقليد عادةً في الساعات الأولى بعد الولادة وقبل أن يبدأ الطفل بالرضاعة، ويُعد تعبيراً رمزياً عن الترحيب بالمولود وتمني الحلاوة لحياته القادمة.",
-          "en": "Tahnik is a heritage practice relying on softening a tiny piece of date and rubbing it very gently on the roof of your newborn's mouth. This tradition is usually performed in the first hours after birth before the baby starts nursing, and is considered a symbolic expression of welcoming the newborn and wishing sweetness for their future life."
+          "ar": "التحنيك هو تليين جزء صغير جداً من التمر بمضغه، ثم وضعه في فم الطفل حديث الولادة ودلك حنكه به بلطف شديد. وتصفه دار الإفتاء المصرية بأنه سنة مستحبة عند الولادة، بشرط أن يقوم به شخص من ذوي الخبرة حتى لا يؤذي المولود.",
+          "en": "Tahnik means softening a tiny piece of date by chewing it, then placing it in your newborn's mouth and rubbing it very gently on the palate. Egypt's Dar al-Ifta describes it as a recommended Sunnah at birth, on condition that an experienced person does it so the baby is not harmed."
         },
         {
-          "ar": "تاريخياً، كان يقوم بهذه الخطوة شخص يُشهد له بالصلاح وكبر السن في العائلة، تبركاً به وأملاً في أن يقتدي الطفل بأخلاقه. تتم العملية بمضغ قطعة التمر لتصبح لينة تماماً، ثم وضع جزء يسير منها على طرف الإصبع ومسح فم الطفل من الداخل بهدوء.",
-          "en": "Historically, this step was performed by an elderly, righteous family member, seeking blessings and hoping the child emulates their character. The process involves chewing a piece of date until completely soft, then placing a tiny bit on the fingertip and gently wiping the inside of the baby's mouth."
+          "ar": "ودليله حديث أبي موسى الأشعري في صحيحي البخاري ومسلم: وُلد له غلام فأتى به النبي ﷺ، فسمّاه إبراهيم وحنّكه بتمرة. وفي صحيح مسلم أيضاً أن النبي ﷺ حنّك عبد الله بن أبي طلحة بتمر مضغه بنفسه عند ولادته.",
+          "en": "The evidence is the hadith of Abu Musa al-Ash'ari in Sahih al-Bukhari and Sahih Muslim: he brought his newborn son to the Prophet (peace be upon him), who named him Ibrahim and did his Tahnik with a date. Sahih Muslim also reports that the Prophet did the Tahnik of Abdullah ibn Abi Talha at birth with dates he chewed himself."
         },
         {
-          "ar": "عند رغبتكِ في أداء هذا التقليد، يجب أن تكون الأولوية القصوى للنظافة التامة لحماية مناعة طفلكِ الضعيفة. تأكدي من غسل اليدين جيداً بالماء والصابون، أو يفضل استخدام قفاز طبي معقم، واستخدام كمية لا تُذكر من التمر لمنع حدوث أي خطر للاختناق.",
-          "en": "When wishing to perform this tradition, strict hygiene must be the top priority to protect your baby's weak immune system. Ensure thorough hand washing with soap and water, or preferably use a sterile medical glove, and use a negligible amount of date to prevent any choking hazard."
+          "ar": "عند الرغبة في أداء هذا التقليد، يجب أن تكون الأولوية القصوى للنظافة التامة لحماية مناعة الطفل الضعيفة. ويلزم غسل اليدين جيداً بالماء والصابون، واستخدام كمية لا تُذكر من التمر لمنع حدوث أي خطر للاختناق.",
+          "en": "When wishing to perform this tradition, strict hygiene must be the top priority to protect your baby's weak immune system. Ensure thorough hand washing with soap and water, and use a negligible amount of date to prevent any choking hazard."
         }
+      ],
+      "cites": [
+        "da-17961",
+        "nhs-herpes"
       ]
     },
     {
       "heading": {
-        "ar": "التحنيك والطب: هل هناك فوائد صحية مثبتة؟",
+        "ar": "التحنيك والطب: هل هناك فوائد صحية مثبتة",
         "en": "Tahnik and Medicine: Are there proven health benefits?"
       },
       "body": [
         {
-          "ar": "لا يوجد دليل طبي منشور يثبت أن للتحنيك فوائد صحية لمولودكِ. وتوصي منظمة الصحة العالمية (WHO) بالاقتصار التام على الرضاعة الطبيعية خلال الأشهر الستة الأولى. يُعتقد شعبياً في بعض المجتمعات أن هذه الخطوة تقوي عضلات فك الطفل وتساعده على الرضاعة، لكن هذا الاعتقاد لا يستند إلى أساس علمي.",
-          "en": "There is no published medical evidence that Tahnik has health benefits for your newborn. The World Health Organization (WHO) recommends exclusive breastfeeding for the first 6 months. It is popularly believed in some communities that this step strengthens the baby's jaw muscles and helps with nursing, but this belief lacks scientific basis."
+          "ar": "لا يوجد دليل طبي منشور، بحسب ما وجدناه، يثبت أن للتحنيك فوائد صحية للمولود. وقد انتهت في مايو ٢٠١٩ تجربة سريرية في جدة على ٣٢٤ مولوداً معرضين لنقص السكر، ولا نتائج لها في سجل التجارب حتى ديسمبر ٢٠٢٦.",
+          "en": "There is no published medical evidence that we could find that Tahnik has health benefits for your newborn. A clinical trial in Jeddah with 324 newborns at risk of low blood sugar ended in May 2019, and the trial registry shows no results as of December 2026."
         },
         {
-          "ar": "يجب التعامل مع التحنيك على أنه ممارسة ثقافية ودينية بحتة، وليس بديلاً عن الرضاعة أو علاجاً لأي حالة طبية. إدخال أي سكريات أو أطعمة صلبة لحديثي الولادة قبل اكتمال نمو جهازهم الهضمي قد يحمل مخاطر صحية إذا لم يتم بحذر شديد وبكميات متناهية الصغر.",
-          "en": "Tahnik should be treated as a purely cultural and religious practice, not a substitute for nursing or a treatment for any medical condition. Introducing any sugars or solid foods to newborns before their digestive system fully develops can carry health risks if not done with extreme caution and in microscopic amounts."
+          "ar": "وتوصي منظمة الصحة العالمية (WHO) بالاقتصار التام على الرضاعة الطبيعية خلال الأشهر الستة الأولى، دون أي طعام أو شراب آخر، حتى الماء، إلا لضرورة طبية. ويشمل ذلك التمر، لذلك يُسأل طبيب الأطفال قبل التحنيك. ويجب التعامل معه على أنه ممارسة دينية، وليس بديلاً عن الرضاعة أو علاجاً لأي حالة طبية.",
+          "en": "The World Health Organization (WHO) recommends exclusive breastfeeding for the first 6 months, with no other food or drink, even water, unless medically necessary. That includes dates, so ask the pediatrician before Tahnik. It should be treated as a religious practice, not a substitute for nursing or a treatment for any medical condition."
         },
         {
-          "ar": "إذا كان طفلكِ يعاني من مشاكل صحية عند الولادة مثل الخداج أو نقص السكر في الدم، فإن التدخل الطبي وإرشادات طبيب الأطفال هما المسار الوحيد المعتمد للتعامل مع حالته. يمكنكِ ممارسة التقاليد الثقافية بأمان طالما أنها لا تتعارض مع التوصيات الطبية المباشرة لحالة طفلكِ الخاصة.",
-          "en": "If your baby suffers from health issues at birth like prematurity or hypoglycemia, medical intervention and pediatrician guidelines are the only approved path to manage their condition. You can safely practice cultural traditions as long as they don't conflict with direct medical recommendations for your baby's specific case."
+          "ar": "إذا كان الطفل يعاني من مشاكل صحية عند الولادة مثل الخداج أو نقص السكر في الدم، فإن التدخل الطبي وإرشادات طبيب الأطفال هما المسار الوحيد المعتمد للتعامل مع حالته. فجل الدكستروز الذي راجعته كوكرين لعلاج نقص السكر هو سكر طبي بتركيز محدد، وليس تمراً. وهذه أهم محاذير السلامة:",
+          "en": "If your baby suffers from health issues at birth like prematurity or hypoglycemia, medical intervention and pediatrician guidelines are the only approved path to manage their condition. The dextrose gel that Cochrane reviewed for low blood sugar is a medical sugar of a set strength, not dates. These are the main safety warnings:"
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "لا يُعطى الطفل العسل أبداً قبل إتمام السنة الأولى، ولا في التحنيك، حتى إن ذكرته بعض الفتاوى مع التمر. فقد يسبب التسمم الوشيقي (البوتولزم)، وهو مرض خطير جداً.",
+          "en": "Never give honey before the first birthday, including in Tahnik, even if some fatwas mention it alongside dates. It can cause infant botulism, a very serious illness."
+        },
+        {
+          "ar": "لا يمضغ التمر ولا يقبّل المولود من لديه قرحة برد أو أصيب بها حديثاً، لأن فيروس الهربس ينتقل بالتقبيل وقد يكون خطيراً جداً على المولود.",
+          "en": "Nobody with a current or recent cold sore should chew the date or kiss the baby: the herpes virus passes through kissing and can be very serious for a newborn."
+        },
+        {
+          "ar": "لا يؤخر التحنيك الرضعة الأولى، فالمنظمة توصي ببدء الرضاعة الطبيعية خلال ساعة من الولادة.",
+          "en": "Do not let Tahnik delay the first feed: WHO recommends starting breastfeeding within one hour of birth."
         }
       ],
       "cites": [
-        "who-infant-feeding"
+        "ct-tahneek",
+        "who-infant-feeding",
+        "cochrane-gel",
+        "nhs-honey",
+        "nhs-herpes"
       ]
     }
   ],
   "redFlags": null,
   "cta": {
     "headline": {
-      "ar": "خططي لميزانية استقبال طفلكِ",
-      "en": "Plan your baby's welcoming budget"
+      "ar": "اسم المولود قبل اليوم السابع",
+      "en": "Choose a name before the seventh day"
     },
     "body": {
-      "ar": "تجهيزات المولود وإعداد وليمة العقيقة تتطلب تخطيطاً مالياً مسبقاً لتجنب الإرهاق المادي. استخدمي أداة حاسبة الميزانية في تطبيق نواة لتنظيم نفقاتكِ بسهولة وتتبع كل ما يخص طفلكِ.",
-      "en": "Baby preparations and preparing the Aqiqah feast require advance financial planning to avoid financial strain. Use the budget calculator tool in the Nawah app to organize your expenses easily and track everything related to your baby."
+      "ar": "يعرض تطبيق نواة أسماء المواليد مع معنى كل اسم، ويختار كل من الأم والأب ما يعجبه على هاتفه. وعندما يعجبكم الاسم نفسه يظهر لكم «تطابق!».",
+      "en": "Nawah shows baby names with the meaning of each one, and each parent picks favourites on their own phone. When you both like the same name, you get a match."
     },
     "button": {
-      "ar": "حمّلي نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
     {
       "q": {
-        "ar": "ماحكم العقيقة في الاسلام؟",
-        "en": "What is the ruling on Aqiqah in Islam?"
+        "ar": "ماحكم العقيقة في الاسلام، هل هي واجبة أم سنة؟",
+        "en": "What is the ruling on Aqiqah in Islam: obligatory or a Sunnah?"
       },
       "a": {
-        "ar": "تُعتبر العقيقة سنة مؤكدة عن النبي محمد لمن يمتلك القدرة المالية. ليست فرضاً ولا يأثم من تركها، لكنها مستحبة بشدة لإظهار الشكر لله والفرح بقدوم طفلكِ، وتقوية الروابط المجتمعية.",
-        "en": "Aqiqah is considered a confirmed Sunnah of Prophet Muhammad for those with financial ability. It is not obligatory and there is no sin in omitting it, but it is highly recommended to show gratitude to God, joy for your baby's arrival, and strengthen community bonds."
-      }
+        "ar": "تُعتبر العقيقة سنة مؤكدة عند المالكية والشافعية والحنابلة، وتطوعاً عند الحنفية. ليست فرضاً ولا يأثم من تركها، سواء بعذر أو بغير عذر، وفق دار الإفتاء المصرية، لكن المستطيع يفوته ثوابها.",
+        "en": "Aqiqah is considered a confirmed Sunnah in the Maliki, Shafi'i and Hanbali schools, and voluntary in the Hanafi school. It is not obligatory and there is no sin in omitting it, with or without an excuse, according to Egypt's Dar al-Ifta, but those who can afford it miss its reward."
+      },
+      "cites": [
+        "da-16501"
+      ]
     },
     {
       "q": {
-        "ar": "العقيقة هل هي واجبة أم سنة؟",
-        "en": "Is Aqiqah obligatory or a Sunnah?"
+        "ar": "على من تكون العقيقة، الأب أم الأم؟",
+        "en": "Who is responsible for the Aqiqah, the father or the mother?"
       },
       "a": {
-        "ar": "العقيقة ليست واجبة أو ملزمة على الوالدين. هي سنة محببة ومستحبة فقط، يمكنكم القيام بها إذا كانت ميزانية الأسرة تسمح بذلك دون تحميلكم ديوناً أو أعباءً مالية إضافية ترهقكم.",
-        "en": "Aqiqah is not obligatory or binding on parents. It is only a beloved and recommended Sunnah, which you can perform if the family budget allows without burdening you with debts or extra financial strain."
-      }
+        "ar": "العقيقة سنة على الوالد، وفق فتوى دار الإفتاء المصرية، وتُذبح شاة عن كل مولود على حدة.",
+        "en": "It is a Sunnah for the father, according to a fatwa of Egypt's Dar al-Ifta, with one sheep sacrificed for each child separately."
+      },
+      "cites": [
+        "da-17402"
+      ]
     },
     {
       "q": {
-        "ar": "العقيقة هل هي فرض؟",
-        "en": "Is Aqiqah mandatory?"
+        "ar": "هل تجوز العقيقة قبل اليوم السابع؟",
+        "en": "Can the Aqiqah be done before the seventh day?"
       },
       "a": {
-        "ar": "لا، العقيقة ليست فرضاً بأي حال من الأحوال. عدم القيام بها لا يترتب عليه أي إثم شرعي، والدين الإسلامي يُيسر على الأسر ولا يكلفها فوق طاقتها المادية.",
-        "en": "No, Aqiqah is not mandatory under any circumstances. Not performing it incurs no religious sin, and the Islamic religion brings ease to families and does not burden them beyond their financial capacity."
-      }
+        "ar": "نعم، تجزئ إذا ذُبحت بعد الولادة وقبل اليوم السابع، كما قال النووي في «المجموع». أما الذبح قبل الولادة فلا يجزئ عن العقيقة.",
+        "en": "Yes, it is valid if it is sacrificed after the birth and before the seventh day, as al-Nawawi says in al-Majmu'. A sacrifice before the birth does not count as Aqiqah."
+      },
+      "cites": [
+        "iqa-171377"
+      ]
     },
     {
       "q": {
-        "ar": "متى العقيقة للمولود وما هو أفضل وقت؟",
-        "en": "When is the Aqiqah for the newborn and what is the best time?"
+        "ar": "هل تجوز العقيقة عن طفل كبير؟",
+        "en": "Can Aqiqah be done for an older child?"
       },
       "a": {
-        "ar": "الوقت الأفضل والمستحب لعمل العقيقة هو اليوم السابع من ولادة طفلكِ. إذا تعذر ذلك لظروف صحية أو مالية، يمكن فعلها في اليوم الرابع عشر، أو الحادي والعشرين، أو تأجيلها لأي وقت لاحق.",
-        "en": "The best and recommended time to perform the Aqiqah is the seventh day after your baby's birth. If not possible due to health or financial circumstances, it can be done on the 14th day, the 21st day, or postponed to any later time."
-      }
+        "ar": "نعم. سأل أب دار الإفتاء المصرية عن ثلاث بنات لم يعقّ عنهن وقت ميلادهن، فأجابت بأن العقيقة تكون في أي يوم إذا لم تتيسر في الأسابيع الثلاثة الأولى.",
+        "en": "Yes. A father asked Egypt's Dar al-Ifta about three daughters who had no Aqiqah when they were born. It answered that Aqiqah can be done on any day if it was not possible in the first three weeks."
+      },
+      "cites": [
+        "da-17402"
+      ]
     },
     {
       "q": {
-        "ar": "العقيقة هل يجوز الاكل منها لأسرتي؟",
-        "en": "Aqiqah, is it permissible for my family to eat from it?"
+        "ar": "العقيقة هل يجوز الاكل منها، أم يجب توزيعها كلها؟",
+        "en": "Aqiqah, is it permissible for my family to eat from it, or must it all be distributed?"
       },
       "a": {
-        "ar": "نعم بالتأكيد، يجوز لكِ ولأسرتكِ الأكل من لحم العقيقة. بل يُستحب أن تأكلوا منها وتستمتعوا بها، وتطعموا الأقارب والأصدقاء احتفالاً بقدوم طفلكِ ونشر الفرحة في محيطكم.",
-        "en": "Yes, absolutely, it is permissible for you and your family to eat from the Aqiqah meat. In fact, it is recommended that you eat and enjoy it, and feed relatives and friends to celebrate your baby's arrival and spread joy in your circle."
-      }
-    },
-    {
-      "q": {
-        "ar": "العقيقه هل يجب توزيعها كلها؟",
-        "en": "Aqiqah, must it all be distributed?"
+        "ar": "نعم، يجوز للأسرة الأكل من لحم العقيقة. ولا يجب توزيعها كلها للفقراء، فهذا ليس شرطاً لصحّتها. ويمكن أن تستفيد منها الأسرة والأقارب والجيران والمحتاجون.",
+        "en": "Yes, it is permissible for you and your family to eat from the Aqiqah meat. It does not have to be entirely distributed to the poor, as this is not a condition for its validity. Your family, relatives, neighbors, and the needy can all benefit."
       },
-      "a": {
-        "ar": "لا يجب توزيعها كلها للفقراء، فهذا ليس شرطاً لصحّتها. الأفضل هو تقسيمها بحيث تستفيد منها أسرتكِ، وأقاربكِ، والمحتاجون، مما يحقق التوازن بين الاحتفال وعمل الخير.",
-        "en": "It does not have to be entirely distributed to the poor, as this is not a condition for its validity. It is best to divide it so your family, relatives, and the needy benefit, striking a balance between celebration and charity."
-      }
-    },
-    {
-      "q": {
-        "ar": "العقيقه هل يجوز توزيعها نيئة؟",
-        "en": "Aqiqah, is it permissible to distribute it raw?"
-      },
-      "a": {
-        "ar": "نعم، يجوز تماماً توزيع اللحم نيئاً على المحتاجين أو الأقارب ليقوموا بطهيه بطريقتهم. ومع ذلك، يُفضل الكثيرون طهيه وتقديمه جاهزاً لرفع مشقة الطبخ عن الفقراء وكرم ضيافة للأقارب.",
-        "en": "Yes, it is perfectly permissible to distribute raw meat to the needy or relatives for them to cook their way. However, many prefer cooking and serving it ready to spare the poor the effort of cooking and as hospitality for relatives."
-      }
+      "cites": [
+        "da-16501"
+      ]
     },
     {
       "q": {
@@ -419,9 +467,27 @@
         "en": "Can the Aqiqah for a boy and a girl be combined in one sacrifice?"
       },
       "a": {
-        "ar": "إذا رُزقتِ بتوأم (ولد وبنت) أو أردتِ عمل عقيقة لطفلين في وقت واحد، تُحسب لكل طفل ذبيحته المستقلة بناءً على جنسه ولا تُجزئ ذبيحة واحدة عنهما معاً، لكن يمكن التيسير بالاكتفاء بشاة واحدة لكل منهما.",
-        "en": "If you are blessed with twins (boy and girl) or want to perform Aqiqah for two children simultaneously, each child's independent sacrifice is calculated based on their gender, and one sacrifice does not suffice for both together, but ease can be taken by sufficing with one sheep for each."
-      }
+        "ar": "عند إنجاب توأم (ولد وبنت) أو عمل عقيقة لطفلين في وقت واحد، تُحسب لكل طفل ذبيحته المستقلة، ولا تُجزئ شاة واحدة عنهما معاً. ويرى الشافعية أن البقرة تجزئ عن سبعة أولاد، فتكفي عندهم عن الاثنين.",
+        "en": "If you are blessed with twins (boy and girl) or want to perform Aqiqah for two children simultaneously, each child has an independent sacrifice, and one sheep does not suffice for both together. Shafi'i jurists hold that a cow is enough for seven children, so in their view it covers both."
+      },
+      "cites": [
+        "da-17402",
+        "iw-116795"
+      ]
+    },
+    {
+      "q": {
+        "ar": "متى يُسمّى المولود، يوم الولادة أم اليوم السابع؟",
+        "en": "When is the baby named, at birth or on the seventh day?"
+      },
+      "a": {
+        "ar": "وردت السنة بالأمرين. ففي الصحيحين سمّى النبي ﷺ ابن أبي موسى إبراهيم حين أتى به بعد ولادته، وفي حديث أبي داود يُسمّى المولود يوم السابع. ويبقى للتسجيل الرسمي موعد مستقل في كل بلد، مثل [تسجيل المولود في مصر](/articles/newborn_admin/registering-newborn-in-egypt).",
+        "en": "Both are found in the Sunnah. In al-Bukhari and Muslim, the Prophet (peace be upon him) named Abu Musa's son Ibrahim when he was brought after his birth, and in the hadith of Abu Dawud the baby is named on the seventh day. Official registration has its own deadline in each country, such as [registering a newborn in Egypt](/articles/newborn_admin/registering-newborn-in-egypt)."
+      },
+      "cites": [
+        "da-17961",
+        "iqa-171377"
+      ]
     }
   ],
   "citations": [
@@ -433,11 +499,182 @@
         "en": "Infant and young child feeding"
       },
       "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
-      "retrieved": "2026-10-06"
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "da-16501",
+      "org": "Dar al-Ifta al-Misriyyah (Egypt)",
+      "title": {
+        "ar": "العقيقة عن الذكر والأنثى وطريقة توزيعها وحكم تركها للمستطيع",
+        "en": "Aqiqah for boys and girls, distributing it, and leaving it (Arabic)"
+      },
+      "url": "https://www.dar-alifta.org/ar/fatwa/details/16501/%d8%a7%d9%84%d8%b9%d9%82%d9%8a%d9%82%d8%a9-%d8%b9%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%b1-%d9%88%d8%a7%d9%84%d8%a3%d9%86%d8%ab%d9%89-%d9%88%d8%b7%d8%b1%d9%8a%d9%82%d8%a9-%d8%aa%d9%88%d8%b2%d9%8a%d8%b9%d9%87%d8%a7-%d9%88%d8%ad%d9%83%d9%85-%d8%aa%d8%b1%d9%83%d9%87%d8%a7-%d9%84%d9%84%d9%85%d8%b3%d8%aa%d8%b7%d9%8a%d8%b9",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "da-17402",
+      "org": "Dar al-Ifta al-Misriyyah (Egypt)",
+      "title": {
+        "ar": "حكم العقيقة وما ينبغي فعله على من تأخر في أدائها",
+        "en": "Aqiqah and what to do if it was delayed (Arabic)"
+      },
+      "url": "https://www.dar-alifta.org/ar/fatwa/details/17402/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D9%82%D8%A9-%D9%88%D9%85%D8%A7-%D9%8A%D9%86%D8%A8%D8%BA%D9%8A-%D9%81%D8%B9%D9%84%D9%87-%D8%B9%D9%84%D9%89-%D9%85%D9%86-%D8%AA%D8%A7%D8%AE%D8%B1-%D9%81%D9%8A-%D8%A7%D8%AF%D8%A7%D9%8A%D9%87%D8%A7",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "da-18961",
+      "org": "Dar al-Ifta al-Misriyyah (Egypt)",
+      "title": {
+        "ar": "بيان السن المعتبرة للأضاحي من الضأن",
+        "en": "The minimum age of sheep for the Eid sacrifice (Arabic)"
+      },
+      "url": "https://www.dar-alifta.org/ar/fatwa/details/18961/%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D8%A8%D8%B1%D8%A9-%D9%84%D9%84%D8%A3%D8%B6%D8%A7%D8%AD%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%B6%D8%A3%D9%86",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "da-17961",
+      "org": "Dar al-Ifta al-Misriyyah (Egypt)",
+      "title": {
+        "ar": "حكم تحنيك المولود",
+        "en": "The ruling on tahnik for a newborn (Arabic)"
+      },
+      "url": "https://www.dar-alifta.org/ar/fatwa/details/17961/%D8%AD%D9%83%D9%85-%D8%AA%D8%AD%D9%86%D9%8A%D9%83-%D8%A7%D9%84%D9%85%D9%88%D9%84%D9%88%D8%AF",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "iw-92278",
+      "org": "Islamweb",
+      "title": {
+        "ar": "أنواع الأنعام التي تصح في العقيقة وأسنانها (بالإنجليزية)",
+        "en": "Kinds and age of animals slaughtered in Aqeeqah"
+      },
+      "url": "https://www.islamweb.net/en/fatwa/92278/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "iw-116795",
+      "org": "Islamweb",
+      "title": {
+        "ar": "ذبح بقرة عقيقة عن ولدين (بالإنجليزية)",
+        "en": "Slaughtering a cow for Aqeeqah of two boys"
+      },
+      "url": "https://www.islamweb.net/en/fatwa/116795/Slaughtering-a-cow-for-Aqeeqah-of-two-boys",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "iw-139677",
+      "org": "Islamweb",
+      "title": {
+        "ar": "ما يقال عند ذبح العقيقة (بالإنجليزية)",
+        "en": "What to say when slaughtering the Aqeeqah"
+      },
+      "url": "https://www.islamweb.net/en/fatwa/139677/What-to-say-when-slaughtering-the-Aqeeqah",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "iqa-202306",
+      "org": "Islam Question & Answer",
+      "title": {
+        "ar": "شروط العقيقة كشروط الأضحية في السن والسلامة من العيوب (بالإنجليزية)",
+        "en": "The same conditions are stipulated for the aqeeqah as for the udhiyah"
+      },
+      "url": "https://islamqa.info/en/answers/202306",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "iqa-171377",
+      "org": "Islam Question & Answer",
+      "title": {
+        "ar": "حساب اليوم السابع لذبح العقيقة",
+        "en": "Counting the seventh day for the aqiqah (Arabic)"
+      },
+      "url": "https://islamqa.info/ar/answers/171377",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "sq-40818",
+      "org": "Al-Majmu' by al-Nawawi (surahquran.com)",
+      "title": {
+        "ar": "حديث «بسم الله والله أكبر، اللهم لك وإليك، هذه عقيقة فلان»",
+        "en": "Hadith on the words said at the aqiqah, graded by al-Nawawi (Arabic)"
+      },
+      "url": "https://surahquran.com/Hadith-40818.html",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "jk-shamela",
+      "org": "Al-Jami' al-Kamil (Shamela library)",
+      "title": {
+        "ar": "الجامع الكامل في الحديث الصحيح الشامل: عقيقة الحسن والحسين",
+        "en": "Al-Jami' al-Kamil: the aqiqah of al-Hasan and al-Husayn (Arabic)"
+      },
+      "url": "https://shamela.ws/book/47/4409",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "nhs-honey",
+      "org": "NHS",
+      "title": {
+        "ar": "أطعمة يجب تجنبها للرضع وصغار الأطفال",
+        "en": "Foods to avoid giving babies and young children"
+      },
+      "url": "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "nhs-herpes",
+      "org": "NHS",
+      "title": {
+        "ar": "الهربس عند حديثي الولادة",
+        "en": "Neonatal herpes"
+      },
+      "url": "https://www.nhs.uk/conditions/neonatal-herpes/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "cochrane-gel",
+      "org": "Cochrane",
+      "title": {
+        "ar": "جل الدكستروز الفموي لعلاج نقص السكر عند المواليد",
+        "en": "Oral dextrose gel for newborn infants with low blood glucose levels"
+      },
+      "url": "https://www.cochrane.org/CD011027/NEONATAL_oral-dextrose-gel-treatment-newborn-infants-low-blood-glucose-levels",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "ct-tahneek",
+      "org": "ClinicalTrials.gov",
+      "title": {
+        "ar": "تجربة أثر التحنيك على نقص السكر عند المواليد (NCT03726697)",
+        "en": "Effect of Tahneek on hypoglycemia in newborns (NCT03726697)"
+      },
+      "url": "https://clinicaltrials.gov/study/NCT03726697",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "es-sebou",
+      "org": "Egyptian Streets",
+      "title": {
+        "ar": "السبوع في مصر",
+        "en": "Al Sebou': the Egyptian baby shower"
+      },
+      "url": "https://egyptianstreets.com/?p=80263",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "aa-ngente",
+      "org": "Anadolu Agency",
+      "title": {
+        "ar": "«نجينتي»: حفل تسمية المولود في غامبيا",
+        "en": "Ngente: Gambia's traditional newborn naming ceremony"
+      },
+      "url": "https://www.aa.com.tr/en/africa/ngente-gambia-s-traditional-newborn-naming-ceremony/3493524",
+      "retrieved": "2026-12-29"
     }
   ],
   "heroAlt": {
     "ar": "يد طفل صغير بجوار ملعقة وسكين فضيين على مفرش أبيض في مائدة احتفال عائلي",
     "en": "A small child's hand beside a silver spoon and knife on a white tablecloth at a family celebration table"
-  }
+  },
+  "updated": "2026-12-29"
 }
