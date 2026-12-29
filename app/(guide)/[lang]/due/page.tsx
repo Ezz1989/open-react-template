@@ -74,7 +74,7 @@ export default async function DueHubPage({
     <>
       <GuideHeader locale={locale} altPath={`/${locale === "en" ? "ar" : "en"}/due`} variant="neutral" />
 
-      <main className="container g-hub">
+      <main id="main" className="container g-hub">
         <h1 className="display-md">{HUB.title[locale]}</h1>
         <p className="g-hub-stand">{HUB.description[locale]}</p>
 

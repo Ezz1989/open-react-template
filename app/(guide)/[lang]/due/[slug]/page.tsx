@@ -127,7 +127,7 @@ export default async function DueCohortPage({
 
       <GuideHeader locale={locale} altPath={`/${locale === "en" ? "ar" : "en"}/due/${cohortSlug(cohort)}`} variant="mother" />
 
-      <main className="container g-wrap">
+      <main id="main" className="container g-wrap">
         <article>
           <p className="eyebrow">{locale === "ar" ? "متى موعد ولادتك؟" : "When are you due?"}</p>
           <h1 className="display-md g-h1">

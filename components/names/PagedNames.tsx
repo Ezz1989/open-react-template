@@ -193,7 +193,7 @@ export function PagedNames({ items, locale, where }: { items: NameItem[]; locale
 
         @media (max-width: 640px) {
           .np-sq { gap: 8px; box-shadow: inset 0 0 0 6px var(--bg-elev), inset 0 0 0 7px color-mix(in srgb, var(--frame) 45%, transparent); }
-          .np-badge { top: 12px; inset-inline-start: 12px; font-size: 10px; padding: 2px 8px; }
+          .np-badge { top: 12px; inset-inline-start: 12px; font-size: 12px; padding: 2px 8px; }
           .np-step span { display: none; }
           .np-step { padding: 0 12px; }
         }

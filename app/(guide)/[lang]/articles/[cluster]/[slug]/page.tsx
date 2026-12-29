@@ -210,7 +210,7 @@ export default async function ClusterArticlePage({
 
       <GuideHeader locale={locale} altPath={altPath} />
 
-      <main className="container g-wrap">
+      <main id="main" className="container g-wrap">
         <article>
           <p className="eyebrow">{doc.eyebrow[locale]}</p>
           <h1 className="display-md g-h1">{doc.title[locale]}</h1>

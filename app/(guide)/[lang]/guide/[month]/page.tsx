@@ -226,7 +226,7 @@ export default async function GuideMonthPage({
 
       <GuideHeader locale={locale} altPath={altPath} variant="mother" />
 
-      <main className="container g-wrap">
+      <main id="main" className="container g-wrap">
         <article>
           <p className="eyebrow">
             {MONTH_LABEL[doc.month][locale]} · {weekRange(doc, locale)}

@@ -72,7 +72,7 @@ export default async function ArticlesHubPage({
     <>
       <GuideHeader locale={locale} altPath={`/${locale === "en" ? "ar" : "en"}/articles`} />
 
-      <main className="container g-hub">
+      <main id="main" className="container g-hub">
         <h1 className="display-md">{ARTICLES_HUB.title[locale]}</h1>
         <p className="g-hub-stand">{ARTICLES_HUB.standfirst[locale]}</p>
 

@@ -97,7 +97,7 @@ export default async function FaqPage({ params }: { params: Promise<{ lang: stri
 
       <GuideHeader locale={locale} altPath={`/${locale === "en" ? "ar" : "en"}/faq`} />
 
-      <main className="container q-wrap">
+      <main id="main" className="container q-wrap">
         <h1 className="display-md">{FAQ.title[locale]}</h1>
         <p className="q-intro">{FAQ.intro[locale]}</p>
         <Stores locale={locale} where="top" />

@@ -15,6 +15,7 @@ import {
   MONTH_WEEKS,
   getMonth,
 } from "@/lib/guide-content";
+import { RichText } from "@/components/guide/RichText";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
 
 /**
@@ -85,7 +86,7 @@ export default async function GuideHubPage({
     <>
       <GuideHeader locale={locale} altPath={`/${locale === "en" ? "ar" : "en"}/guide`} variant="mother" />
 
-      <main className="container g-hub">
+      <main id="main" className="container g-hub">
         <h1 className="display-md">{GUIDE_HUB.title[locale]}</h1>
         <p className="g-hub-stand">{GUIDE_HUB.standfirst[locale]}</p>
 
@@ -97,6 +98,14 @@ export default async function GuideHubPage({
           <Link href={`/${locale}/due`}>
             {locale === "ar" ? "معرفة شهر الحمل من موعد الولادة ←" : "Not sure which month you're in? Find it by your due date →"}
           </Link>
+        </p>
+        <p className="g-hub-due-link">
+          <RichText
+            text={locale === "ar"
+              ? "لتحويل الأسابيع: [أسابيع الحمل كم شهر](/tools/weeks-months). ولمعاني الكلمات الطبية: [قاموس الحمل](/glossary)."
+              : "To turn weeks into months, use [the converter](/tools/weeks-months). For medical words, see [the pregnancy glossary](/glossary)."}
+            locale={locale}
+          />
         </p>
 
         <ol className="g-hub-list">

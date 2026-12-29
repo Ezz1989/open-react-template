@@ -69,7 +69,7 @@ export default async function NamesHubPage({
     <>
       <GuideHeader locale={locale} altPath={`/${locale === "en" ? "ar" : "en"}/names`} variant="neutral" />
 
-      <main className="container g-hub">
+      <main id="main" className="container g-hub">
         <h1 className="display-md">{NAMES_HUB.title[locale]}</h1>
         <p className="g-hub-stand">{NAMES_HUB.description[locale]}</p>
 

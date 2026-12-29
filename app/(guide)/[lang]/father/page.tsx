@@ -74,7 +74,7 @@ export default async function FatherHubPage({
     <div className="f-mode" data-mode="father">
       <GuideHeader locale={locale} altPath={`/${locale === "en" ? "ar" : "en"}/father`} variant="father" />
 
-      <main className="container f-hub">
+      <main id="main" className="container f-hub">
         <h1 className="display-md">{FATHER_HUB.title[locale]}</h1>
         <p className="f-hub-stand">{FATHER_HUB.standfirst[locale]}</p>
 

@@ -194,7 +194,7 @@ export default async function FatherArticlePage({
       <div className="f-mode" data-mode="father">
         <GuideHeader locale={locale} altPath={altPath} variant="father" />
 
-        <main className="container g-wrap">
+        <main id="main" className="container g-wrap">
           <article>
             <p className="eyebrow">{FATHER_HUB.title[locale]}</p>
             <h1 className="display-md g-h1">{doc.title[locale]}</h1>

@@ -67,7 +67,7 @@ export default async function GlossaryHubPage({ params }: { params: Promise<{ la
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       <GuideHeader locale={locale} altPath={`/${ar ? "en" : "ar"}/glossary`} />
-      <main className="container q-hub">
+      <main id="main" className="container q-hub">
         <h1 className="display-md">{GLOSSARY_HUB.title[locale]}</h1>
         <p className="q-stand">{GLOSSARY_HUB.description[locale]}</p>
         <ul className="q-index">

@@ -58,7 +58,7 @@ export default async function BoyNamesPage({
   return (
     <>
       <GuideHeader locale={locale} altPath={`/${locale === "en" ? "ar" : "en"}/names/boys`} variant="neutral" />
-      <main className="container g-hub">
+      <main id="main" className="container g-hub">
         <NamesIntro locale={locale} active="boys" />
         <div style={{ marginTop: 40 }}>
           <NameGrid names={boys} locale={locale} />

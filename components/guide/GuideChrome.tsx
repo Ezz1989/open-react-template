@@ -17,6 +17,7 @@ import { FAQ } from "@/lib/faq-content";
  */
 
 const T = {
+  skip: { en: "Skip to content", ar: "تخطَّ إلى المحتوى" },
   home: { en: "Nawah", ar: "نواة" },
   homeLink: { en: "Home", ar: "الرئيسية" },
   guide: { en: "Mother's guide", ar: "دليل الأم" },
@@ -53,6 +54,7 @@ export function GuideHeader({
   const other: Locale = locale === "en" ? "ar" : "en";
   return (
     <header className={`guide-head guide-head-${variant}`}>
+      <a href="#main" className="skip-link">{T.skip[locale]}</a>
       <div className="container guide-head-inner">
         <Link href="/" className="nav-logo" aria-label={T.home[locale]}>
           <Image

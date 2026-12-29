@@ -315,8 +315,8 @@ const month1: GuideMonth = {
           ar: "يُحسب عمر حملكِ بالأسابيع من اليوم الأول لآخر دورة شهرية، لا من يوم حدوث الحمل. سبب ذلك بسيط: يوم الإخصاب لا يمكن تحديده بدقة، أما اليوم الأول لدورتكِ فتاريخ تعرفينه.",
         },
         {
-          en: "One consequence follows immediately. In weeks 1 and 2 your body is preparing to release an egg, and no pregnancy exists yet. Ovulation falls near the end of the second week, so fertilisation happens around week 2 or 3 of a count that began a fortnight earlier.",
-          ar: "ويترتب على ذلك أمر مهم. في الأسبوعين الأول والثاني يكون جسمكِ يستعد لإطلاق البويضة، ولا يوجد حمل بعد. تحدث الإباضة قرب نهاية الأسبوع الثاني، فيقع الإخصاب في حدود الأسبوع الثاني أو الثالث من عدٍّ بدأ قبله بأسبوعين.",
+          en: "One consequence follows immediately. In weeks 1 and 2 your body is preparing to release an egg, and no pregnancy exists yet. [Ovulation](/tools/ovulation) falls near the end of the second week, so fertilisation happens around week 2 or 3 of a count that began a fortnight earlier.",
+          ar: "ويترتب على ذلك أمر مهم. في الأسبوعين الأول والثاني يكون جسمكِ يستعد لإطلاق البويضة، ولا يوجد حمل بعد. تحدث [الإباضة](/tools/ovulation) قرب نهاية الأسبوع الثاني، فيقع الإخصاب في حدود الأسبوع الثاني أو الثالث من عدٍّ بدأ قبله بأسبوعين.",
         },
         {
           en: "This is why you may be told you are four or five weeks pregnant on the very day you find out. The pregnancy did not start four weeks ago. The counting did.",
@@ -1198,6 +1198,10 @@ const month4: GuideMonth = {
         {
           en: "The brief one-sided pain is usually round ligament pain, the muscles supporting the uterus stretching as it grows. It passes in seconds. Pain that is severe, constant, or comes with bleeding is a different thing and is in the list below.",
           ar: "الألم القصير في جهة واحدة هو غالباً ألم الرباط المستدير، أي تمدّد العضلات التي تحمل الرحم مع كبره. ويزول خلال ثوانٍ. أما الألم الشديد أو المستمر أو المصحوب بنزيف فأمر آخر، وهو في القائمة أدناه.",
+        },
+        {
+          en: "If you put off colouring your hair until after week 12, the steps for doing it safely are in [the guide to hair dye in pregnancy](/articles/mother_expansion/hair-dye-during-pregnancy).",
+          ar: "وإذا أجّلتِ صبغ شعركِ إلى ما بعد الأسبوع ١٢، فخطوات الصبغ الآمن في [دليل صبغة الشعر للحامل](/articles/mother_expansion/hair-dye-during-pregnancy).",
         },
       ],
     },

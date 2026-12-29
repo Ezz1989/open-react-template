@@ -107,7 +107,7 @@ export default async function FatherMonthPage({ params }: { params: Promise<{ la
       <div className="f-mode" data-mode="father">
         <GuideHeader locale={locale} altPath={`/${ar ? "en" : "ar"}/father/months/${doc.month}`} variant="father" />
 
-        <main className="container fm-wrap">
+        <main id="main" className="container fm-wrap">
           <article>
             <p className="eyebrow">
               <Link href={`/${locale}/father`}>{FATHER_HUB.title[locale]}</Link>

@@ -142,7 +142,7 @@ export default async function ToolPage({
 
       <GuideHeader locale={locale} altPath={`/${locale === "en" ? "ar" : "en"}/tools/${doc.slug}`} variant="neutral" />
 
-      <main className="container t-wrap">
+      <main id="main" className="container t-wrap">
         <article>
           <p className="eyebrow">{locale === "ar" ? "أدوات الحمل" : "Pregnancy tools"}</p>
           <h1 className="display-md g-h1">{doc.title[locale]}</h1>
@@ -274,7 +274,7 @@ export default async function ToolPage({
         .t-tab.is-active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 
         .t-hint { margin-top: 12px; font-size: 13px; color: var(--fg-soft); }
-        .t-hint-warn { color: var(--accent-strong); font-weight: 500; }
+        .t-hint-warn { color: var(--accent-strong); font-weight: 500; font-size: 16px; line-height: 1.6; }
         .t-hint-good { color: var(--sage); font-weight: 500; }
 
         .t-result {

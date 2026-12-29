@@ -98,8 +98,8 @@ export const NAMES_QA: Record<"hub" | "boys" | "girls", { q: Localized; a: Local
     {
       q: { en: "When must the name be ready?", ar: "متى يجب أن يكون الاسم جاهزاً؟" },
       a: {
-        en: "Before you register the birth. The deadline is [15 days in Egypt](/articles/newborn_admin/registering-newborn-in-egypt) and [30 days in Saudi Arabia](/articles/newborn_admin/newborn-registration-saudi-arabia).",
-        ar: "قبل تسجيل المولود. والمهلة [١٥ يوماً في مصر](/articles/newborn_admin/registering-newborn-in-egypt) و[٣٠ يوماً في السعودية](/articles/newborn_admin/newborn-registration-saudi-arabia).",
+        en: "Before you register the birth. The deadline is [15 days in Egypt](/articles/newborn_admin/registering-newborn-in-egypt) and [30 days in Saudi Arabia](/articles/newborn_admin/newborn-registration-saudi-arabia). Families who celebrate the seventh day will find it in [aqiqah, tahnik and the Sebou'](/articles/aqiqah/aqiqah-and-tahnik-traditions).",
+        ar: "قبل تسجيل المولود. والمهلة [١٥ يوماً في مصر](/articles/newborn_admin/registering-newborn-in-egypt) و[٣٠ يوماً في السعودية](/articles/newborn_admin/newborn-registration-saudi-arabia). ومن يحتفل باليوم السابع يجد التفاصيل في مقال [العقيقة والتحنيك والسبوع](/articles/aqiqah/aqiqah-and-tahnik-traditions).",
       },
     },
     {

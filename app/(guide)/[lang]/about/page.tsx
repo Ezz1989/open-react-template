@@ -108,7 +108,7 @@ export default async function AboutPage({
 
       <GuideHeader locale={locale} altPath={`/${locale === "en" ? "ar" : "en"}/about`} />
 
-      <main className="container a-wrap">
+      <main id="main" className="container a-wrap">
         <p className="eyebrow">{ABOUT_META.kicker[locale]}</p>
         {/* The brand renders in the reader's script. A Latin "Nawah" as the h1
             of an Arabic page is the exact "translated from English" impression

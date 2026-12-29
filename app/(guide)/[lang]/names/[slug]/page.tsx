@@ -124,7 +124,7 @@ export default async function NameDetailPage({
 
       <GuideHeader locale={locale} altPath={`/${locale === "en" ? "ar" : "en"}/names/${slug}`} variant="neutral" />
 
-      <main className="container t-wrap">
+      <main id="main" className="container t-wrap">
         <article>
           <p className="eyebrow">
             <Link href={`/${locale}/names/${list.seg}`}>{list.title[locale]}</Link>
