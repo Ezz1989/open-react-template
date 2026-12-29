@@ -20,13 +20,13 @@
   ],
   "imageQuery": "stack of folded white towels on bathroom shelf",
   "related": [
-    "/ar/guide/1",
     "/ar/guide/9",
     "/ar/father/labour-signs",
+    "/ar/articles/mother_expansion/constipation-during-pregnancy-treatment",
     "/ar/articles/gender_prediction/baby-gender-prediction-myths"
   ],
   "eyebrow": {
-    "ar": "دليل الأم: أعراض الحمل وصحتكِ",
+    "ar": "دليل الأم: أعراض الحمل وصحة الأم",
     "en": "Mother's guide: pregnancy symptoms and health"
   },
   "title": {
@@ -34,16 +34,16 @@
     "en": "Normal pregnancy discharge: types, color meanings, and when to see a doctor"
   },
   "metaTitle": {
-    "ar": "إفرازات الحمل الطبيعية ومتى تستشيرين الطبيب | نواة",
+    "ar": "إفرازات الحمل: الألوان الطبيعية وعلامات الخطر | نواة",
     "en": "Normal pregnancy discharge & when to see a doctor | Nawah"
   },
   "description": {
-    "ar": "تعرّفي على أنواع إفرازات الحمل الطبيعية باللون والقوام من الشهر الأول للتاسع، والفرق بينها وبين إفرازات الدورة، ومتى تستدعي الطبيب فوراً.",
-    "en": "Learn about normal pregnancy discharge types, colors, and textures from the first month to the ninth, how they differ from period discharge, and when to see a doctor."
+    "ar": "إفرازات الحمل الطبيعية شفافة أو بيضاء حليبية بلا رائحة كريهة. جدول بدلالة كل لون، ومعنى الإفرازات الصفراء والبنية، والعلامات التي تستدعي الطبيب فوراً.",
+    "en": "Normal pregnancy discharge is thin, clear or milky white. See what yellow, green, brown or watery discharge means and which signs need a doctor right away."
   },
   "standfirst": {
-    "ar": "دليلكِ الواضح للتفريق بين الإفرازات المهبلية الطبيعية خلال أسابيع حملكِ وبين العلامات التي تشير إلى التهاب أو تحتاج إلى تقييم طبي عاجل.",
-    "en": "Your clear guide to telling normal vaginal discharge during your pregnancy weeks apart from signs of infection or symptoms that need urgent medical evaluation."
+    "ar": "إفرازات الحمل الطبيعية خفيفة، شفافة أو بيضاء حليبية، ولا رائحة كريهة لها، وتزداد مع اقتراب الولادة. اللون الأصفر أو الأخضر والحكة والرائحة الكريهة علامات التهاب محتمل تحتاج إلى مراجعة الطبيب. أما الدم أو نزول الماء فيستدعي الاتصال بالطبيب فوراً.",
+    "en": "Normal pregnancy discharge is thin, clear or milky white, with no unpleasant smell, and there is more of it as birth gets closer. Yellow or green discharge, itching or a bad smell can mean an infection and need a doctor's visit. Bleeding or leaking water needs a call to the doctor right away."
   },
   "sections": [
     {
@@ -53,76 +53,82 @@
       },
       "body": [
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تزداد إفرازات الحمل الطبيعية بشكل ملحوظ منذ الأسابيع الأولى وتكون خفيفة القوام وشفافة أو بيضاء حليبية من دون رائحة كريهة. يُعرف هذا السائل طبياً باسم الثَرّ الأبيض، وهو إفراز مهبلي طبيعي يتكون من سوائل وخلايا متجددة من جدار المهبل وعنق الرحم لحماية المجرى التناسلي. تلاحظين هذه الزيادة مبكراً لأن جسمكِ يتفاعل فوراً مع التغيرات الهرمونية التي تلي انغراس البويضة المخصبة.",
-          "en": "According to the UK National Health Service (NHS), normal pregnancy discharge increases noticeably from the first weeks and is thin, clear, or milky white without an unpleasant smell. Medically known as leukorrhoea, this natural fluid consists of secretions and shed cells from the vaginal walls and cervix that protect the reproductive tract. You notice this increase early because your body responds right away to the hormonal shifts that follow implantation."
+          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، زيادة إفرازات الحمل أمر طبيعي، وقد تكون من علامات الحمل الأولى. تكون الإفرازات الطبيعية خفيفة القوام وشفافة أو بيضاء حليبية من دون رائحة كريهة.",
+          "en": "According to the UK National Health Service (NHS), having more discharge in pregnancy is normal, and it can be one of the first signs of pregnancy. Normal pregnancy discharge is thin, clear, or milky white without an unpleasant smell."
         },
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يؤدي الحمل إلى ليونة عنق الرحم وجدران المهبل، مما يدفع الجسم إلى إفراز كمية أكبر من السوائل لمنع انتقال أي عدوى من المهبل إلى داخل الرحم. يعمل هذا الحاجز الطبيعي بالتكامل مع السدادة المخاطية التي تتشكل في عنق الرحم لعزل الجنين عن البكتيريا الخارجية. لذلك فإن ملاحظة رطوبة يومية أكثر من المعتاد في الشهر الأول تُعد علامة صحية على قيام جسمكِ بدوره الوقائي.",
-          "en": "According to the NHS, pregnancy causes the cervix and vaginal walls to soften, prompting the body to produce more fluid to help prevent infections from travelling up from the vagina into the womb. This natural barrier works alongside the mucus plug forming in the cervix to shield the baby from outside bacteria. Seeing more daily moisture than usual in the first month is therefore a healthy sign that your body is performing its protective role."
+          "ar": "تساعد هذه الزيادة على منع انتقال أي عدوى من المهبل إلى داخل الرحم. ووفقاً لمستشفى كليفلاند كلينك، يرفع هرمون البروجسترون كمية الإفرازات، وتتشكل في بداية الحمل سدادة مخاطية تغلق عنق الرحم وتمنع وصول البكتيريا إلى الجنين. لذلك فإن ملاحظة رطوبة يومية أكثر من المعتاد في [الشهر الأول من الحمل](/guide/1) لا تدعو إلى القلق.",
+          "en": "The extra fluid helps prevent infections from travelling up from the vagina into the womb. According to Cleveland Clinic, the hormone progesterone raises the amount of discharge, and a mucus plug forms in the cervix in early pregnancy to keep bacteria away from the baby. Seeing more daily moisture than usual in the [first month of pregnancy](/guide/1) is therefore no cause for concern."
         },
         {
-          "ar": "يرتبط هذا النشاط أيضاً بزيادة تدفق الدم إلى منطقة الحوض وارتفاع مستويات هرمون الإستروجين في دمكِ منذ بداية الثلث الأول. قد تشعرين بأن هذه الإفرازات تزداد عند المشي أو بذل مجهود يومي بسيط نتيجة تحرك السوائل المتجمعة في القناة المهبلية. طالما بقيت الإفرازات فاتحة اللون وخالية من الحكة أو الحرقان، فإنها لا تدعو إلى القلق ولا تحتاج إلى أي تدخل دوائي.",
-          "en": "This activity is also linked to increased blood flow to your pelvic area and rising oestrogen levels in your bloodstream from the start of the first trimester. You may feel that this discharge increases when walking or doing light daily tasks as fluid pooled in the vaginal canal moves outward. As long as the discharge stays light in color and free of itching or burning, it is no cause for concern and needs no medication."
+          "ar": "طالما بقيت الإفرازات فاتحة اللون وخالية من الحكة أو الحرقان أو الرائحة الكريهة، فإنها لا تحتاج إلى أي تدخل دوائي. أما تغيّر اللون أو الرائحة أو ظهور الحكة أو الألم أثناء التبول فيستدعي الاتصال بالطبيب أو القابلة.",
+          "en": "As long as the discharge stays light in color and free of itching, burning or a bad smell, it needs no medication. A change in color or smell, itching, or pain when urinating is a reason to call the doctor or midwife."
         }
       ],
       "bullets": [
         {
-          "ar": "اللون الطبيعي: شفاف تماماً أو أبيض حليبي فاتح يميل أحياناً إلى البيج الفاتح عند جفافه على الملابس الداخلية.",
-          "en": "Normal color: completely clear or milky white, sometimes drying to a pale cream shade on underwear."
+          "ar": "اللون الطبيعي: شفاف تماماً أو أبيض حليبي، وقد يميل إلى الأبيض المطفي.",
+          "en": "Normal color: clear, milky white or off-white."
         },
         {
           "ar": "القوام المعتاد: سائل خفيف أو مخاطي ناعم وغير متكتل.",
           "en": "Typical texture: thin liquid or smooth, non-clumpy mucus."
         },
         {
-          "ar": "الرائحة: عديمة الرائحة أو ذات رائحة خفيفة جداً ومعتادة غير نفاذة.",
-          "en": "Odor: odorless or carrying only a very mild, familiar scent that is never pungent."
+          "ar": "الرائحة: عديمة الرائحة أو ذات رائحة خفيفة ومعتادة غير كريهة.",
+          "en": "Odor: none, or a mild and familiar scent that is not unpleasant."
         },
         {
-          "ar": "الأعراض المصاحبة: لا يصاحبها احمرار أو تهيج جلدي أو ألم أثناء التبول.",
-          "en": "Accompanying symptoms: free of redness, skin irritation, or pain when urinating."
+          "ar": "الأعراض المصاحبة: لا يصاحبها احمرار أو حكة أو ألم أثناء التبول.",
+          "en": "Accompanying symptoms: free of redness, itching, or pain when urinating."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "src12",
+        "src7",
+        "src8"
       ]
     },
     {
       "heading": {
-        "ar": "افرازات الحمل وافرازات ما قبل الدوره والفرق بينهما",
+        "ar": "إفرازات الحمل وإفرازات ما قبل الدورة والفرق بينهما",
         "en": "Pregnancy discharge vs pre-period discharge and how they differ"
       },
       "body": [
         {
-          "ar": "تتشابه افرازات الحمل وافرازات ما قبل الدوره في الشكل واللون إلى حد كبير لأن كليهما ينتج عن ارتفاع هرمون البروجسترون بعد الإباضة. في الأيام التي تسبق موعد الحيض المتوقع، يفرز المهبل مخاطاً أبيض أو كريمياً في الحالتين سواء حدث حمل أم لم يحدث. لهذا السبب لا يمكن الاعتماد على شكل الإفرازات وحده لتأكيد الحمل قبل فوات موعد الدورة الشهرية.",
-          "en": "Pregnancy discharge and pre-period discharge look very similar in appearance and color because both are driven by rising progesterone after ovulation. In the days leading up to an expected period, the vagina produces white or creamy mucus whether or not conception has occurred. For this reason, appearance alone cannot confirm pregnancy before a missed period."
+          "ar": "تتشابه إفرازات الحمل وإفرازات ما قبل الدورة في الشكل واللون إلى حد كبير. ووفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تزداد الإفرازات عادة قبل موعد الدورة مباشرة، وتزداد كذلك مع الحمل. لهذا السبب لا يمكن الاعتماد على شكل الإفرازات أو كميتها لتأكيد الحمل قبل فوات موعد الدورة الشهرية.",
+          "en": "Pregnancy discharge and pre-period discharge look very similar in appearance and color. According to the NHS, discharge usually gets heavier just before a period, and it also increases in pregnancy. For this reason, neither its look nor its amount can confirm pregnancy before a missed period."
         },
         {
-          "ar": "يكمن الفرق الأساسي في استمرارية الغزارة مع مرور الأيام بعد تأخر الحيض عن موعده المعتاد. قبل نزول الدورة الشهرية بيوم أو يومين، تقل الإفرازات البيضاء عادة وتصبح أكثر جفافاً مع هبوط مستويات الهرمونات استعداداً للحيض. أما في حال حدوث الحمل، فيستمر إنتاج هرموني الإستروجين والبروجسترون في الارتفاع، فتلاحظين بقاء الإفرازات البيضاء الرطبة وازدياد كميتها تدريجياً.",
-          "en": "The main difference lies in how the amount continues to build once your period is late. One or two days before menstruation starts, white discharge usually decreases and feels drier as hormone levels drop. When pregnancy occurs, oestrogen and progesterone keep rising, so you notice the moist white discharge staying present and gradually increasing."
+          "ar": "وسيلة التأكيد هي اختبار الحمل المنزلي، وتكون نتيجته أدق من أول يوم يتأخر فيه الحيض. وإذا كان موعد الدورة غير معروف، تنصح الهيئة بإجراء الاختبار بعد ٢١ يوماً على الأقل من آخر علاقة زوجية من دون وسيلة منع حمل.",
+          "en": "The way to know is a home pregnancy test, which is most reliable from the first day of a missed period. If the date of the next period is not known, the NHS advises testing at least 21 days after the last unprotected sex."
         },
         {
-          "ar": "قد تلاحظ بعض الأمهات مسحة وردية أو بنية خفيفة جداً تدوم ليوم واحد أو يومين في وقت قريب من موعد الدورة، وتُعرف بنزيف الانغراس عند التصاق البويضة بجدار الرحم. ومع ذلك، وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يجب إبلاغ الطبيب أو القابلة عند ملاحظة أي نزيف مهبلي أثناء الحمل للاطمئنان على سلامة الحمل. وتبقى وسيلة التأكيد الدقيقة هي إجراء اختبار الحمل المنزلي بعد تأخر الدورة بيوم واحد على الأقل.",
-          "en": "Some mothers notice a very light pink or brown smudge lasting one or two days around the time their period is due, known as implantation spotting when the fertilized egg attaches to the uterine wall. Still, according to the NHS, any vaginal bleeding during pregnancy should be reported to a doctor or midwife to check that the pregnancy is progressing safely. The reliable way to confirm pregnancy remains taking a home pregnancy test at least one day after a missed period."
+          "ar": "قد تلاحظ بعض الأمهات مسحة وردية أو بنية خفيفة جداً تدوم ليوم واحد أو يومين في وقت قريب من موعد الدورة، وتُعرف بنزيف الانغراس عند التصاق البويضة المخصبة بجدار الرحم. ومع ذلك، يجب إبلاغ الطبيب أو القابلة عند ملاحظة أي نزيف مهبلي أثناء الحمل للاطمئنان على سلامة الحمل.",
+          "en": "Some mothers notice a very light pink or brown smudge lasting one or two days around the time their period is due, known as implantation bleeding, when the fertilized egg attaches to the wall of the uterus. Still, any vaginal bleeding during pregnancy should be reported to a doctor or midwife to check that the pregnancy is progressing safely."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "src13",
+        "src9",
+        "src2"
       ]
     },
     {
       "heading": {
-        "ar": "افرازات الحمل ما لونها وما دلالة كل لون وقوام",
+        "ar": "لون إفرازات الحمل ودلالة كل لون وقوام",
         "en": "Pregnancy discharge colors and what each shade and texture means"
       },
       "body": [
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن إجابة سؤال افرازات الحمل ما لونها في الحالة السليمة تنحصر في اللون الشفاف أو الأبيض الحليبي، بينما تشير الألوان الصفراء أو الخضراء أو الرمادية أو المتجبنة إلى احتمال وجود عدوى مهبلية. يساعدكِ الانتباه إلى لون السائل وقوامه على التمييز السريع بين التغيرات الفسيولوجية المعتادة وبين الالتهابات الفطرية أو البكتيرية. يوضح الجدول التالي دلالة كل لون وقوام وما ينبغي لكِ فعله عند ملاحظته.",
-          "en": "According to the NHS, healthy pregnancy discharge is strictly clear or milky white, whereas yellow, green, grey, or cottage-cheese textures point to a possible vaginal infection. Paying attention to fluid color and consistency helps you quickly distinguish normal physiological changes from fungal or bacterial infections. The table below outlines what each color and texture means and what step you should take."
+          "ar": "لون إفرازات الحمل السليمة شفاف أو أبيض حليبي. ووفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يشير اللون الأصفر أو الأخضر، أو الرائحة الكريهة، أو القوام المتكتل المصحوب بحكة إلى احتمال وجود عدوى مهبلية. يوضح الجدول التالي دلالة كل لون وقوام وما ينبغي فعله عند ملاحظته.",
+          "en": "Healthy pregnancy discharge is clear or milky white. According to the NHS, a yellow or green color, an unpleasant smell, or a cottage-cheese texture with itching points to a possible vaginal infection. The table below outlines what each color and texture means and what step to take."
         },
         {
-          "ar": "تُعد العدوى الفطرية المعروفة بالمبيضات أو القلاع المهبلي من أكثر أسباب تغير قوام الإفرازات شيوعاً أثناء الحمل بسبب تغير توازن الحموضة في المهبل. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تسبب هذه الفطريات إفرازات بيضاء سميكة تشبه الجبن القريش مع حكة أو التهاب حول المهبل، وهي حالة يسهل علاجها بأمان تحت إشراف الطبيب. في المقابل، قد تدل الإفرازات المائية ذات الرائحة الكريهة الشبيهة برائحة السمك على التهاب المهبل البكتيري الذي يتطلب علاجاً طبياً مخصصاً.",
-          "en": "Yeast infection, or vaginal thrush, is one of the most common reasons for changed discharge texture during pregnancy due to shifting vaginal acidity. According to the NHS, thrush causes thick, white, cottage-cheese-like discharge alongside itching or soreness around the vagina, and can be safely treated under medical guidance. By contrast, watery discharge with an unpleasant fishy smell may indicate bacterial vaginosis, which requires targeted medical prescription."
+          "ar": "العدوى الفطرية (القلاع المهبلي) من أسباب تغيّر الإفرازات أثناء الحمل، وتسبب إفرازات بيضاء سميكة تشبه الجبن القريش مع حكة أو تهيج حول المهبل، ويسهل علاجها تحت إشراف الطبيب. في المقابل، قد تدل الإفرازات المائية الرمادية ذات الرائحة القوية الشبيهة برائحة السمك على التهاب المهبل البكتيري. وترى الهيئة أن علاجه مهم في الحمل، لأنه يرتبط باحتمال ضئيل لحدوث مضاعفات مثل الولادة المبكرة أو الإجهاض.",
+          "en": "Vaginal thrush, a yeast infection, is one reason discharge changes during pregnancy. It causes thick, white, cottage-cheese-like discharge alongside itching or irritation around the vagina, and it can easily be treated under medical guidance. By contrast, thin greyish discharge with a strong fishy smell may indicate bacterial vaginosis. The NHS says treatment matters in pregnancy, because there is a small chance of complications such as premature birth or miscarriage."
         }
       ],
       "table": {
@@ -132,12 +138,12 @@
             "en": "Color and texture"
           },
           {
-            "ar": "ماذا يعني لكِ في الحمل",
+            "ar": "ماذا يعني في الحمل",
             "en": "What it means in pregnancy"
           },
           {
-            "ar": "التصرف الطبي الموصى به",
-            "en": "Recommended medical action"
+            "ar": "ما ينبغي فعله",
+            "en": "What to do"
           }
         ],
         "rows": [
@@ -147,12 +153,12 @@
               "en": "Clear or thin milky white"
             },
             {
-              "ar": "إفرازات الحمل الطبيعية الناتجة عن زيادة الإستروجين وليونة جدران المهبل لحماية الرحم.",
-              "en": "Normal pregnancy discharge caused by rising oestrogen and softer vaginal walls protecting the womb."
+              "ar": "إفرازات الحمل الطبيعية التي تساعد على حماية الرحم من العدوى.",
+              "en": "Normal pregnancy discharge that helps protect the womb from infection."
             },
             {
-              "ar": "لا يحتاج إلى علاج؛ حافظي على النظافة اليومية بالماء الفاتر والملابس القطنية.",
-              "en": "Needs no treatment; maintain daily hygiene with plain water and cotton underwear."
+              "ar": "لا يحتاج إلى علاج، وتكفي النظافة اليومية والملابس القطنية.",
+              "en": "Needs no treatment; daily hygiene and cotton underwear are enough."
             }
           ],
           [
@@ -161,26 +167,26 @@
               "en": "Thick, clumpy white like cottage cheese"
             },
             {
-              "ar": "علامة شائعة على التهاب فطري مهبلي، وغالباً ما يترافق مع حكة أو حرقان.",
-              "en": "Common sign of vaginal thrush (yeast infection), often accompanied by itching or burning."
+              "ar": "علامة شائعة على التهاب فطري مهبلي، وغالباً ما يترافق مع حكة أو تهيج.",
+              "en": "Common sign of vaginal thrush (yeast infection), often accompanied by itching or irritation."
             },
             {
-              "ar": "استشيري الطبيب أو الصيدلي لوصف مضاد فطريات آمن للحمل، ولا تستخدمي أدوية دون استشارة.",
-              "en": "Consult your doctor or pharmacist for a pregnancy-safe antifungal; do not self-medicate."
+              "ar": "استشارة الطبيب أو الصيدلي قبل استخدام أي علاج، فبعض أدوية الفطريات لا تناسب الحمل.",
+              "en": "Consult your doctor or pharmacist before using any treatment; some thrush medicines are not suitable in pregnancy."
             }
           ],
           [
             {
-              "ar": "أصفر داكن أو أخضر",
-              "en": "Dark yellow or green"
+              "ar": "أصفر أو أخضر",
+              "en": "Yellow or green"
             },
             {
-              "ar": "قد يشير إلى عدوى بكتيرية أو التهاب مهبلي يحتاج إلى فحص مخبري وتحديد المسبب.",
-              "en": "May indicate a bacterial or vaginal infection that requires a swab test to identify the cause."
+              "ar": "قد يشير إلى عدوى مهبلية أو عدوى منقولة جنسياً تحتاج إلى فحص لتحديد المسبب.",
+              "en": "May indicate a vaginal or sexually transmitted infection that needs a test to identify the cause."
             },
             {
-              "ar": "راجعي طبيبكِ في أقرب وقت لتشخيص الحالة ووصف العلاج المناسب.",
-              "en": "See your doctor promptly for diagnosis and targeted prescription treatment."
+              "ar": "مراجعة الطبيب في أقرب وقت لتشخيص الحالة ووصف العلاج المناسب.",
+              "en": "See your doctor promptly for diagnosis and the right treatment."
             }
           ],
           [
@@ -189,12 +195,12 @@
               "en": "Watery grey with an unpleasant fishy smell"
             },
             {
-              "ar": "يرتبط غالباً بالتهاب المهبل البكتيري الناتج عن اختلال توازن البكتيريا الطبيعية في المهبل.",
-              "en": "Often linked to bacterial vaginosis caused by an imbalance in natural vaginal bacteria."
+              "ar": "يرتبط غالباً بالتهاب المهبل البكتيري الناتج عن اختلال توازن البكتيريا في المهبل.",
+              "en": "Often linked to bacterial vaginosis caused by an imbalance in vaginal bacteria."
             },
             {
-              "ar": "تواصلي مع الطبيب لوصف مضاد حيوي آمن خلال الحمل.",
-              "en": "Contact your doctor for a pregnancy-safe antibiotic prescription."
+              "ar": "التواصل مع الطبيب، فقد يصف مضاداً حيوياً يناسب الحمل.",
+              "en": "Contact your doctor, who may prescribe an antibiotic that suits pregnancy."
             }
           ],
           [
@@ -207,28 +213,74 @@
               "en": "Often represents the mucus plug ('show') in late pregnancy as the cervix prepares for birth."
             },
             {
-              "ar": "طبيعي في نهاية الشهر التاسع، لكن أبلغي الطبيب فوراً إذا ظهر قبل الأسبوع ٣٧.",
-              "en": "Normal at the end of month 9, but contact your doctor urgently if it appears before week 37."
+              "ar": "معتاد في الأسبوع الأخير تقريباً، لكن يجب إبلاغ الطبيب فوراً إذا ظهر قبل إتمام الأسبوع ٣٧.",
+              "en": "Normal in the last week or so, but contact your doctor urgently if it appears before week 37."
             }
           ],
           [
             {
-              "ar": "أحمر صريح أو بني مصحوب بدم",
-              "en": "Bright red or brown mixed with blood"
+              "ar": "سائل مائي شفاف ينزل ببطء أو يتدفق فجأة",
+              "en": "Clear, watery fluid in a slow trickle or a sudden gush"
             },
             {
-              "ar": "يُعد نزيفاً مهبلياً يستوجب التقييم الطبي لاستبعاد أي مضاعفات تتعلق بالمشيمة أو عنق الرحم.",
-              "en": "Considered vaginal bleeding requiring medical assessment to rule out placental or cervical issues."
+              "ar": "قد يكون ماء الجنين (السائل الأمنيوسي).",
+              "en": "May be the water breaking (amniotic fluid)."
             },
             {
-              "ar": "تواصلي مع طبيبكِ أو توجهي إلى المستشفى فوراً للاطمئنان على الجنين.",
-              "en": "Contact your doctor or go to the hospital right away to check on your baby."
+              "ar": "الاتصال بالطبيب أو المستشفى فوراً في أي أسبوع من الحمل.",
+              "en": "Call the doctor or hospital right away at any week of pregnancy."
+            }
+          ],
+          [
+            {
+              "ar": "أحمر أو وردي أو بني",
+              "en": "Red, pink or brown"
+            },
+            {
+              "ar": "يُعد نزيفاً مهبلياً حتى لو كان بقعاً قليلة، وله أسباب كثيرة بعضها خطير.",
+              "en": "Counts as vaginal bleeding even when it is only spotting; it has many causes, some of them serious."
+            },
+            {
+              "ar": "الاتصال بالطبيب أو التوجه إلى المستشفى فوراً.",
+              "en": "Contact your doctor or go to the hospital right away."
             }
           ]
         ]
       },
       "cites": [
-        "src1"
+        "src1",
+        "src5",
+        "src6",
+        "src8",
+        "src7",
+        "src3",
+        "src2"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "الإفرازات الصفراء والبنية للحامل: الأسباب ودرجة الخطورة",
+        "en": "Yellow and brown discharge in pregnancy: causes and urgency"
+      },
+      "body": [
+        {
+          "ar": "اللون الأصفر أو الأخضر سبب كافٍ للاتصال بالطبيب في أي شهر من الحمل، وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، لأنه قد يكون علامة عدوى مهبلية. ويذكر كليفلاند كلينك أن الإفرازات الخفيفة قد تميل إلى الأصفر الفاتح في الحمل، بينما يشير الأصفر الداكن أو الأخضر أو الرمادي إلى مشكلة محتملة، منها العدوى المنقولة جنسياً.",
+          "en": "Yellow or green discharge is reason enough to call the doctor in any month of pregnancy, according to the NHS, because it can be a sign of a vaginal infection. Cleveland Clinic notes that thin discharge can be light yellow in pregnancy, while dark yellow, green or grey may mean a problem, including a sexually transmitted infection."
+        },
+        {
+          "ar": "أما الإفرازات البنية أو الوردية فتعدّها الهيئة نزيفاً، حتى لو كانت بقعاً صغيرة ولا يصاحبها ألم، وتطلب استشارة طبية عاجلة. قد يكون السبب بسيطاً مثل نزيف الانغراس في بداية الحمل، وقد يكون خطيراً مثل الحمل خارج الرحم أو مشكلة في المشيمة، ولا يمكن التفريق بينهما في المنزل.",
+          "en": "Brown or pink discharge is counted by the NHS as bleeding, even when it is only small spots without pain, and it calls for urgent advice. The cause can be simple, such as implantation bleeding in early pregnancy, or serious, such as an ectopic pregnancy or a problem with the placenta, and the two cannot be told apart at home."
+        },
+        {
+          "ar": "يجب طلب الإسعاف فوراً إذا كان النزيف غزيراً يبلل الفوطة الصحية بسرعة، أو صاحبه ألم شديد في البطن، أو ألم في الكتف، أو دوخة أو إغماء.",
+          "en": "Call an ambulance right away if the bleeding is heavy enough to soak a pad soon after putting it on, or comes with severe belly pain, shoulder pain, dizziness or fainting."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src8",
+        "src7",
+        "src2"
       ]
     },
     {
@@ -238,20 +290,23 @@
       },
       "body": [
         {
-          "ar": "تستمر إفرازات الحمل في الشهر الثاني باللون الأبيض الحليبي أو الشفاف مع زيادة تدريجية في الكمية نتيجة تضاعف إنتاج الهرمونات وتكون السدادة المخاطية بالكامل. في هذه المرحلة من الثلث الأول، يعمل عنق الرحم على بناء طبقة مخاطية سميكة تغلق قناة العنق لحماية كيس الحمل. قد تلاحظين أثناء ذلك خروج جزء بسيط من المخاط الأبيض اللزج على ملابسكِ الداخلية، وهو أمر طبيعي تماماً.",
-          "en": "Pregnancy discharge in the second month remains milky white or clear with a gradual increase in volume as hormone production rises and the mucus plug fully forms. At this stage of the first trimester, the cervix builds a thick mucus barrier that seals the cervical canal to protect the gestational sac. You may notice small amounts of sticky white mucus on your underwear during this process, which is completely normal."
+          "ar": "تبقى إفرازات الحمل في الشهر الثاني بيضاء حليبية أو شفافة، وكميتها أكبر مما كانت عليه قبل الحمل. وفي هذه الأسابيع المبكرة تتشكل السدادة المخاطية، وهي طبقة مخاطية سميكة تغلق قناة عنق الرحم وتمنع وصول البكتيريا إلى الجنين.",
+          "en": "Pregnancy discharge in the second month stays milky white or clear, and there is more of it than before pregnancy. In these early weeks the mucus plug forms: a thick mucus barrier that seals the cervical canal and keeps bacteria away from the baby."
         },
         {
-          "ar": "مع انتقالكِ إلى الثلث الثاني من الحمل بين الشهر الرابع والشهر السادس، يستقر جسمكِ هرمونياً لكن تدفق الدم في منطقة الحوض يظل مرتفعاً. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تبقى الإفرازات المهبلية غزيرة طوال أشهر الحمل مقارنة بما كانت عليه قبل الحمل، وتستمر في أداء وظيفتها في تنظيف المهبل ذاتياً. تساعد هذه البيئة الرطبة على الحفاظ على البكتيريا النافعة ومنع تكاثر الجراثيم الضارة.",
-          "en": "As you move into the second trimester between months four and six, your hormones stabilize while pelvic blood flow remains high. According to the NHS, vaginal discharge stays heavier throughout pregnancy compared to pre-pregnancy levels and continues its self-cleaning function. This moist environment helps preserve beneficial bacteria and prevents harmful germs from multiplying."
+          "ar": "ولا تتغير هذه الصفات في الثلث الثاني من الحمل بين الشهر الرابع والشهر السادس. تبقى الإفرازات المهبلية أكثر من المعتاد، وتساعد على منع انتقال العدوى إلى الرحم.",
+          "en": "This does not change in the second trimester, between months four and six. Vaginal discharge stays heavier than before pregnancy and keeps helping to stop infections from reaching the womb."
         },
         {
-          "ar": "من المهم في هذه الأشهر التفرقة بين الرطوبة المهبلية المعتادة وبين تسرب السائل الأمنيوسي المحيط بالجنين. الإفرازات الطبيعية تكون ذات قوام حليبي أو مخاطي خفيف وتظهر على فترات متقطعة خلال اليوم. أما إذا شعرتِ بتدفق سائل مائي شفاف ينزل باستمرار أو يبلل الفوطة الصحية بسرعة، فعليكِ مراجعة الطبيب في الحال للتأكد من سلامة كيس الماء.",
-          "en": "During these months, it is important to distinguish normal vaginal moisture from leaking amniotic fluid surrounding the baby. Normal discharge has a milky or lightly mucous consistency and appears intermittently through the day. If you feel a clear, watery fluid trickling continuously or soaking through a pad quickly, see your doctor right away to confirm the amniotic sac is intact."
+          "ar": "من المهم في هذه الأشهر التفرقة بين الرطوبة المهبلية المعتادة وبين تسرب السائل الأمنيوسي المحيط بالجنين. ماء الجنين شفاف وفاتح، ينزل ببطء أو يتدفق فجأة ولا يمكن التحكم فيه، وقد يصعب تمييزه عن البول. عند الشك تُستخدم فوطة صحية وليس سدادة قطنية (تامبون) حتى يرى الطبيب لون السائل، ويجب الاتصال به في الحال.",
+          "en": "During these months, it is important to distinguish normal vaginal moisture from leaking amniotic fluid surrounding the baby. Amniotic fluid is clear and pale, comes as a slow trickle or a sudden gush that cannot be controlled, and can be hard to tell from urine. If in doubt, use a period pad rather than a tampon so the doctor can check the color, and call right away."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "src7",
+        "src3",
+        "src4"
       ]
     },
     {
@@ -261,16 +316,20 @@
       },
       "body": [
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تزداد إفرازات الحمل في الشهر السابع وخلال الثلث الأخير من الحمل لتصل إلى أعلى مستوياتها مع اقتراب موعد الولادة. يعود ذلك إلى زيادة وزن الجنين وضغط رأسه على عنق الرحم والحوض، مما يحفز الغدد العنقية على إفراز المزيد من السوائل. قد تحتاجين في الأشهر السابع والثامن والتاسع إلى استخدام الفوط اليومية القطنية وتبديلها بانتظام للحفاظ على جفاف المنطقة وراحتكِ.",
-          "en": "According to the NHS, pregnancy discharge in the seventh month and throughout the third trimester increases further, reaching its highest volume as your due date approaches. This happens because the growing baby places more weight and pressure on the cervix and pelvis, stimulating cervical glands to secrete more fluid. During months seven, eight, and nine, you may find it helpful to wear unscented panty liners and change them regularly to stay dry and comfortable."
+          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تزداد إفرازات الحمل أكثر كلما اقتربت نهاية الحمل. لذلك قد تحتاج الحامل من الشهر السابع إلى [الشهر التاسع](/guide/9) إلى استخدام الفوط اليومية غير المعطرة وتبديلها بانتظام.",
+          "en": "According to the NHS, the amount of pregnancy discharge increases further towards the end of pregnancy. From the seventh month to the [ninth month](/guide/9), unscented panty liners changed regularly can help the mother stay comfortable."
         },
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، قد تلاحظين في الأسبوع الأخير أو الأسابيع القليلة التي تسبق الولادة ظهور إفرازات تحتوي على خيوط من مخاط هلامي لزج بلون وردي. تُعرف هذه الظاهرة طبياً باسم العلامة أو نزول السدادة المخاطية التي كانت تغلق عنق الرحم طوال فترة الحمل. تخرج هذه السدادة دفعة واحدة على شكل كتلة هلامية صغيرة أو على دفعات متفرقة لعدة أيام عندما يبدأ عنق الرحم باللين والاتساع استعداداً للمخاض.",
-          "en": "According to the NHS, in the last week or so of pregnancy you may notice discharge containing streaks of sticky, jelly-like pink mucus. Medically called a 'show', this happens when the mucus plug that sealed your cervix throughout pregnancy comes away. It may pass as a single small jelly-like blob or in smaller pieces over several days as the cervix begins to soften and widen for labour."
+          "ar": "في الأسبوع الأخير تقريباً قبل الولادة، قد تظهر إفرازات تحتوي على خيوط من مخاط هلامي لزج بلون وردي. تُعرف هذه الظاهرة طبياً باسم العلامة أو نزول السدادة المخاطية التي كانت تغلق عنق الرحم طوال فترة الحمل. تخرج هذه السدادة دفعة واحدة على شكل كتلة هلامية صغيرة أو على دفعات متفرقة، ومعناها أن عنق الرحم بدأ ينفتح استعداداً للمخاض.",
+          "en": "In the last week or so of pregnancy, discharge may contain streaks of sticky, jelly-like pink mucus. Medically called a 'show', this happens when the mucus plug that sealed the cervix throughout pregnancy comes away. It may pass as a single small jelly-like blob or in smaller pieces, and it means the cervix is starting to open for labor."
         },
         {
-          "ar": "يُعد نزول السدادة المخاطية في نهاية الشهر التاسع إشارة طبيعية ومطمئنة على أن جسمكِ يستعد للولادة خلال أيام أو ساعات. لكن إذا لاحظتِ هذا المخاط الهلامي الوردي أو المدمم في الشهر السابع أو الثامن قبل إتمام الأسبوع ٣٧ من الحمل، فقد يكون ذلك مؤشراً على ولادة مبكرة. في هذه الحالة يجب التواصل الفوري مع طبيبكِ لفحص عنق الرحم والاطمئنان على وضع الجنين.",
-          "en": "Losing the mucus plug at the end of the ninth month is a normal, reassuring sign that your body is getting ready for birth within hours or days. However, if you spot this pink or blood-streaked jelly-like mucus in the seventh or eighth month before completing week 37 of pregnancy, it can be a sign of preterm labour. In that situation, contact your doctor immediately to have your cervix checked and ensure your baby is safe."
+          "ar": "قد يبدأ المخاض بعد نزول السدادة بساعات أو أيام، وقد يتأخر بضعة أسابيع. ويساعدكم مقال [علامات المخاض ومتى يجب الذهاب إلى المستشفى](/father/labour-signs) على معرفة الخطوة التالية. لكن ظهور هذا المخاط الهلامي الوردي أو المدمم قبل إتمام الأسبوع ٣٧ من الحمل قد يكون مؤشراً على ولادة مبكرة، ويجب عندها التواصل الفوري مع الطبيب.",
+          "en": "Labor may follow within hours or days, or take a few more weeks. Our article on [signs of labor and when to go to hospital](/father/labour-signs) explains the next step. However, this pink or blood-streaked jelly-like mucus before completing week 37 of pregnancy can be a sign of preterm labor, so contact the doctor immediately."
+        },
+        {
+          "ar": "أما ماء الجنين (السائل الأمنيوسي) فسائل شفاف مائي ينزل من دون تحكم إرادي، ويجب الاتصال بالطبيب أو المستشفى فور نزوله. وإذا كانت رائحته كريهة أو لونه متغيراً أو صاحبه دم، فقد تحتاج الأم والجنين إلى رعاية عاجلة.",
+          "en": "Amniotic fluid (the water breaking) is a clear watery liquid that flows without control, and it means calling the doctor or hospital as soon as it happens. If the fluid is smelly or colored, or there is blood, mother and baby could need urgent care."
         }
       ],
       "bullets": [
@@ -279,57 +338,62 @@
           "en": "Normal late-pregnancy discharge: heavy milky-white fluid that is not watery and is not accompanied by pain or regular contractions."
         },
         {
-          "ar": "السدادة المخاطية (العلامة): مخاط سميك هلامي القوام تشوبه خيوط وردية أو بنية خفيفة نتيجة تمدد الشعيرات الدموية في عنق الرحم.",
-          "en": "The mucus plug ('show'): thick, jelly-like mucus tinged with pink or light brown streaks from tiny capillaries stretching in the cervix."
-        },
-        {
-          "ar": "ماء الجنين (السائل الأمنيوسي): سائل شفاف مائي تماماً يتدفق دون تحكم إرادي ويستمر في النزول، ويتطلب التوجه للمستشفى فوراً.",
-          "en": "Amniotic fluid (waters breaking): completely watery clear liquid that flows involuntarily and keeps trickling or gushing, requiring immediate hospital care."
+          "ar": "السدادة المخاطية (العلامة) بعد إتمام الأسبوع ٣٧: مخاط سميك هلامي القوام تشوبه خيوط وردية أو بنية خفيفة.",
+          "en": "The mucus plug ('show') after week 37: thick, jelly-like mucus tinged with pink or light brown streaks."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "src3",
+        "src7",
+        "src4"
       ]
     },
     {
       "heading": {
-        "ar": "علاج افرازات الحمل وطرق العناية اليومية الآمنة",
+        "ar": "علاج إفرازات الحمل وطرق العناية اليومية الآمنة",
         "en": "Treating pregnancy discharge and safe daily hygiene practices"
       },
       "body": [
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، لا تحتاج الإفرازات البيضاء أو الشفافة الطبيعية إلى أي علاج دوائي، بينما يعتمد علاج افرازات الحمل غير الطبيعية على تشخيص الطبيب لنوع العدوى ووصف الدواء الآمن للحامل. تحذّر الهيئة من تناول أي أدوية مضادة للفطريات أو استخدام التحاميل والكريمات المهبلية المتاحة دون وصفة طبية قبل استشارة الطبيب أو الصيدلي. فبعض الأدوية الفموية الشائعة لعلاج الفطريات خارج أوقات الحمل لا تناسب المرأة الحامل، في حين تتوفر كريمات وتحاميل موضعية آمنة تماماً يحددها الطبيب.",
-          "en": "According to the NHS, normal clear or white discharge needs no medication, whereas treating abnormal pregnancy discharge depends on a doctor diagnosing the infection and prescribing pregnancy-safe medicine. The NHS advises against using over-the-counter thrush treatments, pessaries, or creams without speaking to a doctor, midwife, or pharmacist first. Certain oral antifungal tablets commonly used outside pregnancy are unsuitable during pregnancy, while specific topical creams and pessaries prescribed by your doctor are completely safe."
+          "ar": "لا تحتاج الإفرازات البيضاء أو الشفافة الطبيعية إلى أي علاج دوائي، بينما يعتمد علاج إفرازات الحمل غير الطبيعية على تشخيص الطبيب لنوع العدوى. وتطلب هيئة الخدمات الصحية البريطانية (NHS) استشارة الطبيب أو الصيدلي أو القابلة قبل استخدام أي علاج للفطريات في الحمل، لأن بعض أدويتها لا تناسب الحامل. فأقراص فلوكونازول مثلاً لا يُنصح بها عادة أثناء الحمل، أما كلوتريمازول فيمكن استخدامه عادة بعد سؤال الطبيب أو الصيدلي.",
+          "en": "Normal clear or white discharge needs no medication, whereas treating abnormal pregnancy discharge depends on a doctor diagnosing the infection. The NHS asks you to talk to a doctor, pharmacist or midwife before using any thrush treatment in pregnancy, because some of these medicines are unsuitable. Fluconazole tablets, for example, are not usually recommended in pregnancy, while clotrimazole can usually be used after checking with a doctor or pharmacist."
         },
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكنكِ الوقاية من الالتهابات المهبلية وتخفيف الانزعاج الناتج عن رطوبة الإفرازات اليومية باتباع عادات عناية بسيطة تحافظ على التوازن البكتيري الطبيعي للمهبل. يمتلك المهبل قدرة ذاتية على تنظيف نفسه، وأي محاولة لغسله من الداخل بمواد كيميائية أو معطرة تؤدي إلى قتل البكتيريا النافعة وزيادة خطر العدوى. التزمي بالخطوات اليومية التالية للحفاظ على صحة المنطقة الحساسة طوال أشهر حملكِ.",
-          "en": "According to the NHS, you can help prevent vaginal infections and ease discomfort from daily moisture by following simple care habits that protect the vagina's natural bacterial balance. The vagina cleans itself naturally, and washing inside it with chemical or scented products destroys helpful bacteria and raises infection risk. Follow these daily steps to keep your intimate area healthy throughout pregnancy."
+          "ar": "يمكن تقليل خطر الالتهابات المهبلية باتباع عادات عناية بسيطة. أهمها عدم غسل المهبل من الداخل، إذ يربط مكتب صحة المرأة في وزارة الصحة الأمريكية بين الدش المهبلي والعدوى المهبلية. وتساعد الخطوات اليومية التالية طوال أشهر الحمل.",
+          "en": "Simple care habits lower the risk of vaginal infections. The most important is not to wash inside the vagina: the US Office on Women's Health links douching to vaginal infections. These daily steps help throughout pregnancy."
         }
       ],
       "bullets": [
         {
-          "ar": "اغسلي المنطقة الخارجية بالماء الفاتر فقط، وتجنبي الصابون المعطر أو جل الاستحمام أو المطهرات القوية.",
-          "en": "Wash the outer area with plain warm water only, avoiding perfumed soaps, shower gels, or harsh antiseptics."
+          "ar": "غسل المنطقة الخارجية فقط بالماء، وتجنب الصابون المعطر وجل الاستحمام ومنتجات الاستحمام المعطرة.",
+          "en": "Wash the outer area only, with water, avoiding perfumed soaps, shower gels and perfumed bath products."
         },
         {
-          "ar": "امتنعي تماماً عن استخدام الدش المهبلي (غسل المهبل من الداخل) أو المناديل المعطرة ومزيلات العرق النسائية.",
-          "en": "Completely avoid vaginal douching (washing inside the vagina), scented wipes, and feminine deodorants."
+          "ar": "الامتناع تماماً عن الدش المهبلي (غسل المهبل من الداخل) ومزيلات العرق النسائية.",
+          "en": "Completely avoid vaginal douching (washing inside the vagina) and vaginal deodorants."
         },
         {
-          "ar": "ارتدي ملابس داخلية قطنية فضفاضة تسمح بمرور الهواء وتمنع احتباس الرطوبة والحرارة.",
-          "en": "Wear loose cotton underwear that allows airflow and prevents trapped moisture and heat."
+          "ar": "ارتداء ملابس داخلية قطنية فضفاضة.",
+          "en": "Wear loose cotton underwear."
         },
         {
-          "ar": "استخدمي الفوط اليومية غير المعطرة عند زيادة الإفرازات، واحرصي على عدم استخدام السدادات القطنية (التامبون) أثناء الحمل.",
-          "en": "Use unscented panty liners or pads when discharge is heavy, and never use tampons during pregnancy."
+          "ar": "استخدام الفوط اليومية غير المعطرة عند زيادة الإفرازات، وليس السدادات القطنية (التامبون).",
+          "en": "Use unscented panty liners or pads when discharge is heavy, not tampons."
         },
         {
-          "ar": "جففي المنطقة الحساسة بلطف من الأمام إلى الخلف بعد استخدام دورة المياه لمنع انتقال البكتيريا إلى المهبل.",
-          "en": "Pat the area dry gently from front to back after using the toilet to prevent bacteria from spreading to the vagina."
+          "ar": "المسح من الأمام إلى الخلف بعد استخدام دورة المياه لتقليل خطر التهاب المسالك البولية.",
+          "en": "Wipe from front to back after using the toilet to lower the risk of a urinary tract infection."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "src5",
+        "src6",
+        "src10",
+        "src17",
+        "src11",
+        "src18"
       ]
     },
     {
@@ -339,141 +403,149 @@
       },
       "body": [
         {
-          "ar": "لا توجد أي علاقة علمية أو طبية بين إفرازات الحمل في الشهر الثاني ونوع الجنين أو في الشهر الرابع، إذ تتحدد خصائص الإفرازات بفعل هرمونات الأم وليس جنس الطفل. تنتشر في المنتديات النسائية أقاويل تربط بين اللون الأبيض أو الأصفر أو البني للإفرازات وبين الحمل بولد أو بنت، وهي اعتقادات شعبية لا تستند إلى أي أساس فسيولوجي. يتحدد جنس الجنين كروموسومياً منذ لحظة الإخصاب ولا يغير من طبيعة سوائل عنق الرحم أو المهبل.",
-          "en": "There is no scientific or medical link between pregnancy discharge in the second or fourth month and the baby's sex, as discharge traits are governed by maternal hormones rather than fetal gender. Popular claims circulate in online forums connecting white, yellow, or brown discharge to carrying a boy or a girl, but these beliefs have no physiological basis. A baby's chromosomal sex is set at fertilization and does not alter cervical or vaginal secretions."
+          "ar": "لا يدل لون إفرازات الحمل في الشهر الثاني أو الرابع على نوع الجنين. فجنس الجنين تحدده الكروموسومات (XX للبنت وXY للولد)، بينما يتغير لون الإفرازات بفعل الهرمونات أو العدوى أو الدم. وما ينتشر في المنتديات من ربط بين اللون الأبيض أو الأصفر أو البني وبين الحمل بولد أو بنت [اعتقاد شعبي لا يستند إلى أساس علمي](/articles/gender_prediction/baby-gender-prediction-myths).",
+          "en": "The color of pregnancy discharge in the second or fourth month says nothing about the baby's sex. Chromosomes decide the sex (XX for a girl, XY for a boy), while hormones, infection or blood change the color of discharge. Claims in online forums connecting white, yellow, or brown discharge to a boy or a girl are [popular beliefs with no scientific basis](/articles/gender_prediction/baby-gender-prediction-myths)."
         },
         {
-          "ar": "قد يؤدي تصديق هذه الموروثات إلى إهمال عرض طبي يحتاج إلى علاج، كأن تظن الحامل أن تحول لون الإفرازات إلى الأصفر أو المائل للبني إشارة إلى جنس الجنين بينما هو في الواقع التهاب مهبلي أو نزيف خفيف. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن أي تغير في اللون إلى الأصفر أو الأخضر أو ظهور دم يستلزم تقييماً طبياً. أما الكشف الدقيق عن نوع الجنين فيتم عبر فحص السونار الطبي في منتصف الحمل، وتحديداً حول الأسبوع ٢٠ من الحمل.",
-          "en": "Believing these myths can lead to overlooking a medical symptom that needs care, such as assuming yellow or brownish discharge signals the baby's sex when it is actually a vaginal infection or light bleeding. According to the NHS, any shift toward yellow or green discharge or the presence of blood requires medical assessment. Identifying your baby's sex accurately is done through the mid-pregnancy ultrasound scan around week 20."
+          "ar": "قد يؤدي تصديق هذه الأقاويل إلى إهمال عرض طبي يحتاج إلى علاج، كأن تظن الحامل أن تحول لون الإفرازات إلى الأصفر أو البني إشارة إلى جنس الجنين بينما هو في الواقع التهاب مهبلي أو نزيف خفيف. أما معرفة نوع الجنين فممكنة في سونار منتصف الحمل، الذي يُجرى عادة بين الأسبوع ١٨ والأسبوع ٢١.",
+          "en": "Believing these myths can lead to overlooking a medical symptom that needs care, such as assuming yellow or brownish discharge signals the baby's sex when it is actually a vaginal infection or light bleeding. The baby's sex can be seen at the mid-pregnancy ultrasound scan, usually done between weeks 18 and 21."
         }
       ],
       "cites": [
-        "src1"
+        "src14",
+        "src1",
+        "src2",
+        "src15"
       ]
     }
   ],
   "redFlags": {
     "intro": {
-      "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تواصلي مع طبيبكِ أو توجهي إلى المستشفى فوراً إذا لاحظتِ أياً من الأعراض التالية مع الإفرازات المهبلية في أي أسبوع من حملكِ:",
-      "en": "According to the NHS, contact your doctor or go to the hospital right away if you notice any of the following symptoms alongside vaginal discharge at any week of your pregnancy:"
+      "ar": "يجب الاتصال بالطبيب أو التوجه إلى المستشفى فوراً، في أي أسبوع من الحمل، عند ظهور أي من الأعراض التالية:",
+      "en": "Contact the doctor or go to the hospital right away, at any week of pregnancy, if any of the following appear:"
     },
     "items": [
       {
-        "ar": "نزيف مهبلي أحمر أو إفرازات ممزوجة بالدم في أي مرحلة من مراحل الحمل.",
-        "en": "Bright red vaginal bleeding or blood-mixed discharge at any stage of pregnancy."
+        "ar": "أي نزيف مهبلي أو إفرازات ممزوجة بالدم، سواء كانت حمراء أو وردية أو بنية.",
+        "en": "Any vaginal bleeding or blood-mixed discharge, whether red, pink or brown."
       },
       {
-        "ar": "تدفق سائل مائي شفاف بشكل مستمر أو مفاجئ لا يمكنكِ التحكم فيه (احتمال تسرب ماء الجنين).",
-        "en": "A continuous trickle or sudden gush of clear, watery fluid you cannot control (possible leaking amniotic fluid)."
+        "ar": "نزيف غزير، أو نزيف مع ألم شديد في البطن أو ألم في الكتف أو دوخة أو إغماء: يجب طلب الإسعاف.",
+        "en": "Heavy bleeding, or bleeding with severe belly pain, shoulder pain, dizziness or fainting: call an ambulance."
       },
       {
-        "ar": "تغير لون الإفرازات إلى الأصفر الداكن أو الأخضر أو الرمادي.",
-        "en": "Discharge turning dark yellow, green, or grey."
-      },
-      {
-        "ar": "انبعاث رائحة كريهة أو نفاذة تشبه رائحة السمك من الإفرازات.",
-        "en": "An unpleasant, strong, or fishy odor coming from the discharge."
-      },
-      {
-        "ar": "إفرازات بيضاء سميكة متجبنة يصاحبها حكة، احمرار، أو تورم حول المهبل.",
-        "en": "Thick, cottage-cheese-like white discharge accompanied by itching, redness, or soreness around the vagina."
-      },
-      {
-        "ar": "شعور بالألم أو الحرقان أثناء التبول، أو ألم وضغط مستمر أسفل البطن والحوض.",
-        "en": "Pain or burning when urinating, or persistent lower abdominal and pelvic pain."
+        "ar": "تدفق سائل مائي شفاف بشكل مستمر أو مفاجئ لا يمكن التحكم فيه (احتمال نزول ماء الجنين)، وخصوصاً إذا كان كريه الرائحة أو ملوناً.",
+        "en": "A continuous trickle or sudden gush of clear, watery fluid that cannot be controlled (possible water breaking), especially if it is smelly or colored."
       },
       {
         "ar": "خروج مخاط هلامي وردي أو مدمم (السدادة المخاطية) قبل إتمام الأسبوع ٣٧ من الحمل.",
         "en": "Passing sticky, jelly-like pink or blood-streaked mucus before completing week 37 of pregnancy."
+      },
+      {
+        "ar": "تغير لون الإفرازات إلى الأصفر أو الأخضر أو الرمادي، أو انبعاث رائحة كريهة أو رائحة تشبه السمك.",
+        "en": "Discharge turning yellow, green, or grey, or an unpleasant or fishy smell."
+      },
+      {
+        "ar": "إفرازات بيضاء سميكة متجبنة يصاحبها حكة أو احمرار أو تورم حول المهبل.",
+        "en": "Thick, cottage-cheese-like white discharge accompanied by itching, redness, or soreness around the vagina."
+      },
+      {
+        "ar": "الشعور بالألم أو الحرقان أثناء التبول، أو ألم وضغط مستمر أسفل البطن والحوض.",
+        "en": "Pain or burning when urinating, or persistent lower abdominal and pelvic pain."
       }
     ],
     "cites": [
-      "src1"
+      "src1",
+      "src2",
+      "src3",
+      "src4",
+      "src6",
+      "src7"
     ]
   },
   "cta": {
     "headline": {
-      "ar": "تابعي تغيرات جسمكِ بدقة مع سجل الأعراض والمزاج في تطبيق نواة",
-      "en": "Track your body's changes accurately with the symptom and mood log in Nawah"
+      "ar": "علامات الخطر وأرقام الطوارئ في شاشة واحدة",
+      "en": "Warning signs and emergency contacts on one screen"
     },
     "body": {
-      "ar": "أعدّ فريق نواة هذا المقال لأغراض التثقيف الصحي، علماً بأنه لم تتم كتابته أو مراجعته من قِبل طبيب ولا يغني عن استشارة طبيبكِ المتابع. لتسهيل متابعتكِ الطبية، استخدمي ميزة سجل الأعراض والمزاج في تطبيق نواة لتدوين أي تغير تلاحظينه في لون الإفرازات أو قوامها أو الأعراض المصاحبة يومياً على هاتفكِ بخصوصية تامة، حتى تتذكري جميع التفاصيل والتواريخ بدقة عند موعدكِ القادم مع الطبيب.",
-      "en": "The Nawah team prepared this article for health education; no clinician wrote or reviewed this page, and it does not replace your doctor's advice. To make medical follow-up easier, use the symptom and mood log in the Nawah app to privately record any changes in discharge color, texture, or accompanying symptoms by day on your phone, so you have exact details and dates ready at your next doctor's visit."
+      "ar": "تعرض شاشة الطوارئ في تطبيق نواة ٧ علامات تستدعي الذهاب إلى المستشفى فوراً، منها النزيف ونزول الماء قبل الأسبوع ٣٧. ويسجل كل من الأم والأب على هاتفه رقمين للطوارئ يتصل بهما بضغطة مطوّلة.",
+      "en": "The emergency screen in Nawah shows 7 signs that mean going to the hospital right away, including bleeding and water breaking before week 37. Each parent saves two emergency contacts on their own phone and holds a button to call."
     },
     "button": {
-      "ar": "حمّلي نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
     {
       "q": {
-        "ar": "افرازات الحمل متى تبدا ومتى تزداد غزارتها؟",
+        "ar": "متى تبدأ إفرازات الحمل ومتى تزداد؟",
         "en": "When does pregnancy discharge start and when does it get heavier?"
       },
       "a": {
-        "ar": "تبدأ إفرازات الحمل في الزيادة منذ الأسبوع الأول أو الثاني بعد انغراس البويضة نتيجة الارتفاع السريع في هرمون الإستروجين وليونة جدران المهبل. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تستمر هذه الإفرازات طوال أشهر الحمل وتبلغ أشد غزارتها في الثلث الأخير مع اقتراب موعد الولادة.",
-        "en": "Pregnancy discharge begins increasing within the first week or two after implantation due to rapidly rising oestrogen and softening vaginal walls. According to the NHS, this discharge continues throughout pregnancy and becomes heaviest in the third trimester as birth approaches."
+        "ar": "قد تبدأ زيادة إفرازات الحمل مبكراً جداً، إذ تذكرها هيئة الخدمات الصحية البريطانية (NHS) بين العلامات الأولى التي قد تدل على الحمل. وتستمر الإفرازات طوال أشهر الحمل وتزداد أكثر مع اقتراب موعد الولادة.",
+        "en": "It can start very early: the NHS lists more vaginal discharge among the first signs that might mean you are pregnant. The discharge continues throughout pregnancy and gets heavier as birth approaches."
       }
     },
     {
       "q": {
-        "ar": "هل افرازات الحمل شفافه دائماً أم يتغير لونها؟",
+        "ar": "هل إفرازات الحمل شفافة دائماً أم يتغير لونها؟",
         "en": "Is pregnancy discharge always clear or does its color change?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تكون إفرازات الحمل الطبيعية إما شفافة أو بيضاء حليبية خفيفة. قد تميل إلى اللون الأبيض الكريمي أو الأصفر الباهت جداً عند جفافها على الملابس الداخلية، لكن تحولها إلى اللون الأصفر الفاقع أو الأخضر أو الرمادي يعد علامة غير طبيعية تستدعي فحص الطبيب.",
-        "en": "According to the NHS, normal pregnancy discharge is either clear or thin and milky white. It may look slightly creamy or pale off-white when dry on underwear, but turning bright yellow, green, or grey is abnormal and requires a doctor's evaluation."
+        "ar": "لا، قد تكون شفافة أو بيضاء حليبية أو بيضاء مطفية، وكلها طبيعية ما دامت بلا رائحة كريهة أو حكة. أما تحولها إلى الأصفر أو الأخضر أو الرمادي أو البني فيحتاج إلى رأي الطبيب.",
+        "en": "No. It can be clear, milky white or off-white, and all of these are normal as long as there is no bad smell or itching. Turning yellow, green, grey or brown needs a doctor's opinion."
       }
     },
     {
       "q": {
-        "ar": "هل افرازات الحمل مطاطية في جميع شهور الحمل؟",
+        "ar": "هل إفرازات الحمل مطاطية في جميع شهور الحمل؟",
         "en": "Is pregnancy discharge stretchy in all months of pregnancy?"
       },
       "a": {
-        "ar": "في معظم أسابيع الحمل تكون الإفرازات الطبيعية سائلة خفيفة أو كريمية ناعمة وليست شديدة المطاطية. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تتحول الإفرازات إلى قوام مخاطي هلامي لزج ومطاطي ممزوج بخيوط وردية في أواخر الحمل عند نزول السدادة المخاطية قبيل الولادة.",
-        "en": "During most weeks of pregnancy, normal discharge is thin and liquid or smoothly lotion-like rather than very stretchy. According to the NHS, discharge takes on a sticky, jelly-like, stretchy mucus consistency tinged with pink streaks at the end of pregnancy when the mucus plug passes before labour."
+        "ar": "ليس بالضرورة، فالإفرازات الطبيعية قد تكون سائلة خفيفة أو زلقة. وفي أواخر الحمل قد تتحول إلى قوام مخاطي هلامي لزج ممزوج بخيوط وردية عند نزول السدادة المخاطية قبيل الولادة.",
+        "en": "Not necessarily. Normal discharge can be thin and liquid or slippery. At the end of pregnancy it can take on a sticky, jelly-like consistency with pink streaks when the mucus plug passes before labor."
       }
     },
     {
       "q": {
-        "ar": "هل افرازات الحمل صفراء تعتبر طبيعية أم علامة التهاب؟",
-        "en": "Is yellow pregnancy discharge normal or a sign of infection?"
+        "ar": "كيف نفرّق بين إفرازات الحمل ونزول ماء الجنين؟",
+        "en": "How do you tell pregnancy discharge from water breaking?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن الإفرازات الصفراء الواضحة أو المائلة للخضرة ليست من علامات الحمل الطبيعية بل تشير غالباً إلى وجود عدوى مهبلية. يجب عليكِ مراجعة الطبيب عند ملاحظة اللون الأصفر، لا سيما إذا صاحبه حكة أو حرقان أو رائحة غير معتادة.",
-        "en": "According to the NHS, noticeably yellow or greenish discharge is not a normal sign of pregnancy and usually points to a vaginal infection. You should see your doctor if you notice yellow discharge, especially if accompanied by itching, burning, or an unusual smell."
+        "ar": "الإفرازات عادة بيضاء أو مخاطية القوام، أما ماء الجنين فسائل شفاف كالماء ينزل باستمرار أو يتدفق فجأة ولا يمكن إيقافه. عند الشك يجب الاتصال بالطبيب أو المستشفى فوراً، ولا يُنتظر حتى الصباح.",
+        "en": "Discharge is usually white or mucus-like, while amniotic fluid is clear like water and keeps trickling or gushes without control. If in doubt, call the doctor or hospital right away, even in the middle of the night."
       }
     },
     {
       "q": {
-        "ar": "هل افرازات الحمل لها رائحه كريهه في الحالات الطبيعية؟",
+        "ar": "هل إفرازات الحمل لها رائحة كريهة في الحالات الطبيعية؟",
         "en": "Does normal pregnancy discharge have an unpleasant smell?"
       },
       "a": {
-        "ar": "لا، وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن إفرازات الحمل الطبيعية لا ينبغي أن تكون لها رائحة كريهة على الإطلاق. وجود رائحة كريهة أو نفاذة تشبه رائحة السمك يدل غالباً على التهاب المهبل البكتيري ويحتاج إلى علاج طبي يصفه الطبيب.",
-        "en": "No. According to the NHS, normal pregnancy discharge should never smell unpleasant. A strong, unpleasant, or fishy odor usually indicates bacterial vaginosis and requires medical treatment prescribed by your doctor."
+        "ar": "لا، إفرازات الحمل الطبيعية ليست لها رائحة كريهة. الرائحة القوية الشبيهة برائحة السمك تدل غالباً على التهاب المهبل البكتيري، وتنصح هيئة الخدمات الصحية البريطانية (NHS) بمراجعة الطبيب عند ملاحظتها في الحمل.",
+        "en": "No. Normal pregnancy discharge does not smell unpleasant. A strong fishy smell usually points to bacterial vaginosis, and the NHS advises seeing a doctor or midwife about it in pregnancy."
       }
     },
     {
       "q": {
-        "ar": "ما هي افرازات الحمل التي تدل على اقتراب موعد الولادة؟",
-        "en": "What type of pregnancy discharge signals that labour is approaching?"
+        "ar": "ما هي إفرازات الحمل التي تدل على اقتراب موعد الولادة؟",
+        "en": "What type of pregnancy discharge signals that labor is approaching?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تدل الإفرازات المخاطية الهلامية اللزجة الممزوجة بخيوط وردية أو بنية في نهاية الشهر التاسع على نزول السدادة المخاطية وتهيؤ عنق الرحم للولادة. كما أن تدفق سائل مائي شفاف بغزارة يدل على نزول ماء الجنين ويتطلب التوجه إلى المستشفى فوراً.",
-        "en": "According to the NHS, sticky, jelly-like mucus discharge streaked with pink or brown at the end of the ninth month indicates the passing of the mucus plug as the cervix prepares for birth. A gush or steady trickle of clear watery fluid indicates your waters breaking and requires going to the hospital right away."
+        "ar": "المخاط الهلامي اللزج الممزوج بخيوط وردية أو بنية في نهاية الشهر التاسع يدل على نزول السدادة المخاطية واستعداد عنق الرحم للولادة. أما تدفق سائل مائي شفاف فيدل على نزول ماء الجنين، ويجب الاتصال بالمستشفى فوراً.",
+        "en": "Sticky, jelly-like mucus streaked with pink or brown at the end of the ninth month means the mucus plug has passed as the cervix prepares for birth. A gush or steady trickle of clear watery fluid means the water is breaking, so call the hospital right away."
       }
     },
     {
       "q": {
-        "ar": "افرازات الحمل هل تنقض الوضوء وتؤثر على صحة الصلاة؟",
-        "en": "Does pregnancy discharge break wudu and affect prayer validity?"
+        "ar": "هل تنقض إفرازات الحمل الوضوء؟",
+        "en": "Does pregnancy discharge break wudu?"
       },
       "a": {
-        "ar": "من الناحية الطبية، تخرج إفرازات الحمل من القناة المهبلية وعنق الرحم بشكل طبيعي ومستمر دون تحكم إرادي من الأم. أما من الناحية الفقهية، فننصحكِ بالرجوع إلى دار الإفتاء الرسمية في بلدكِ لمعرفة الحكم الشرعي الدقيق المتعلق برطوبات فرج المرأة وكيفية الوضوء عند استمرار نزولها.",
-        "en": "Medically, pregnancy discharge flows naturally and involuntarily from the cervical and vaginal canal. For religious rulings on ritual purity and prayer when discharge is continuous, consult the official fatwa authority in your country for qualified Islamic jurisprudence guidance."
+        "ar": "نعم، فبحسب [فتوى دار الإفتاء المصرية](https://www.dar-alifta.org/ar/Fatwa/Details/14316/%D8%B1%D8%B7%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B1%D8%AC-%D9%88%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9-%D9%85%D9%86%D9%87%D8%A7) هذه الرطوبات طاهرة ولا يجب غسل الثوب منها، لكنها تنقض الوضوء. وإذا كانت مستمرة لا تنقطع، فيُرجع في حكم الصلاة إلى دار الإفتاء في بلدكم.",
+        "en": "Yes. According to [a fatwa from Egypt's Dar al-Ifta](https://www.dar-alifta.org/ar/Fatwa/Details/14316/%D8%B1%D8%B7%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B1%D8%AC-%D9%88%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9-%D9%85%D9%86%D9%87%D8%A7), this fluid is pure and clothes do not have to be washed, but it does break wudu. If it never stops, ask the official fatwa authority in your country about prayer."
       }
     }
   ],
@@ -485,12 +557,173 @@
         "ar": "الإفرازات المهبلية في الحمل - هيئة الخدمات الصحية البريطانية",
         "en": "Vaginal discharge in pregnancy - NHS"
       },
-      "url": "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vaginal-discharge/",
-      "retrieved": "2026-10-28"
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-discharge/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src2",
+      "org": "NHS",
+      "title": {
+        "ar": "النزيف المهبلي في الحمل - هيئة الخدمات الصحية البريطانية",
+        "en": "Vaginal bleeding in pregnancy - NHS"
+      },
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src3",
+      "org": "NHS",
+      "title": {
+        "ar": "علامات بدء المخاض - هيئة الخدمات الصحية البريطانية",
+        "en": "Signs that labour has begun - NHS"
+      },
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src4",
+      "org": "NHS",
+      "title": {
+        "ar": "المخاض والولادة المبكرة - هيئة الخدمات الصحية البريطانية",
+        "en": "Premature labour and birth - NHS"
+      },
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src5",
+      "org": "NHS",
+      "title": {
+        "ar": "القلاع (العدوى الفطرية) - هيئة الخدمات الصحية البريطانية",
+        "en": "Thrush - NHS"
+      },
+      "url": "https://www.nhs.uk/conditions/thrush-in-men-and-women/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src6",
+      "org": "NHS",
+      "title": {
+        "ar": "التهاب المهبل البكتيري - هيئة الخدمات الصحية البريطانية",
+        "en": "Bacterial vaginosis - NHS"
+      },
+      "url": "https://www.nhs.uk/conditions/bacterial-vaginosis/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src7",
+      "org": "Cleveland Clinic",
+      "title": {
+        "ar": "السدادة المخاطية - كليفلاند كلينك",
+        "en": "Mucus Plug - Cleveland Clinic"
+      },
+      "url": "https://my.clevelandclinic.org/health/body/21606-mucus-plug",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src8",
+      "org": "Cleveland Clinic",
+      "title": {
+        "ar": "الإفرازات المهبلية - كليفلاند كلينك",
+        "en": "Vaginal Discharge - Cleveland Clinic"
+      },
+      "url": "https://my.clevelandclinic.org/health/symptoms/4719-vaginal-discharge",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src9",
+      "org": "Cleveland Clinic",
+      "title": {
+        "ar": "نزيف الانغراس - كليفلاند كلينك",
+        "en": "Implantation Bleeding - Cleveland Clinic"
+      },
+      "url": "https://my.clevelandclinic.org/health/diseases/24536-implantation-bleeding",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src10",
+      "org": "NHS",
+      "title": {
+        "ar": "فلوكونازول - هيئة الخدمات الصحية البريطانية",
+        "en": "Fluconazole - NHS"
+      },
+      "url": "https://www.nhs.uk/medicines/fluconazole/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src17",
+      "org": "NHS",
+      "title": {
+        "ar": "كلوتريمازول - هيئة الخدمات الصحية البريطانية",
+        "en": "Clotrimazole - NHS"
+      },
+      "url": "https://www.nhs.uk/medicines/clotrimazole/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src11",
+      "org": "Office on Women's Health",
+      "title": {
+        "ar": "الدش المهبلي - مكتب صحة المرأة، وزارة الصحة الأمريكية",
+        "en": "Douching - US Office on Women's Health"
+      },
+      "url": "https://womenshealth.gov/a-z-topics/douching",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src12",
+      "org": "NHS",
+      "title": {
+        "ar": "علامات قد تدل على الحمل - هيئة الخدمات الصحية البريطانية",
+        "en": "Signs and symptoms that might mean you're pregnant - NHS"
+      },
+      "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/signs-and-symptoms-that-might-mean-youre-pregnant/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src13",
+      "org": "NHS",
+      "title": {
+        "ar": "اختبار الحمل - هيئة الخدمات الصحية البريطانية",
+        "en": "Doing a pregnancy test - NHS"
+      },
+      "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src14",
+      "org": "MedlinePlus",
+      "title": {
+        "ar": "عدد الكروموسومات لدى الإنسان - ميدلاين بلس",
+        "en": "How many chromosomes do people have? - MedlinePlus"
+      },
+      "url": "https://medlineplus.gov/genetics/understanding/basics/howmanychromosomes/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src15",
+      "org": "NHS",
+      "title": {
+        "ar": "سونار الأسبوع العشرين - هيئة الخدمات الصحية البريطانية",
+        "en": "20-week screening scan - NHS"
+      },
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/20-week-scan/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src18",
+      "org": "NHS",
+      "title": {
+        "ar": "التهابات المسالك البولية - هيئة الخدمات الصحية البريطانية",
+        "en": "Urinary tract infections (UTIs) - NHS"
+      },
+      "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+      "retrieved": "2026-12-29"
     }
   ],
   "heroAlt": {
     "ar": "مناشف رمادية مطوية ومُلفوفة على رف في حمام",
     "en": "Folded and rolled grey towels on a bathroom shelf"
-  }
+  },
+  "updated": "2026-12-30"
 }

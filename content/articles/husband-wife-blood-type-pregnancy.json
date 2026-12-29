@@ -26,57 +26,53 @@
     "en": "Father's guide — Medical tests"
   },
   "title": {
-    "ar": "فصيلة دم الحامل وزوجها: متى تهمّ الفصائل وما الذي تفعله كأب",
-    "en": "Blood type of the pregnant wife and her husband: when blood groups matter and what to do as a father"
+    "ar": "فصيلة دم الحامل وزوجها: متى تهمّ، وما الذي تفعله كأب",
+    "en": "Husband and wife blood types in pregnancy: when they matter and what to do"
   },
   "metaTitle": {
     "ar": "فصيلة دم الحامل وزوجها: جدول التوافق وحقنة Rh | نواة",
     "en": "Wife and Husband Blood Types in Pregnancy | Nawah"
   },
   "description": {
-    "ar": "دليلك كأب لفهم فصيلة دم الحامل وزوجها: متى يستدعي اختلاف عامل ريسوس حقنة Anti-D في الأسبوع ٢٨، وجدول توافق الفصائل لحماية طفلك.",
-    "en": "Your father's guide to the blood type of a pregnant wife and her husband: when Rh incompatibility requires an Anti-D shot at week 28 and the compatibility chart."
+    "ar": "متى تهمّ فصيلة دم الحامل وزوجها؟ جدول التوافق بين السالب والموجب، وموعد حقنة Anti-D في الأسبوع ٢٨ وبعد الولادة، وعلامات اصفرار المولود التي تستدعي الطوارئ.",
+    "en": "When do husband and wife blood types matter in pregnancy? A compatibility table, when the Anti-D shot is given, and newborn jaundice signs that need help."
   },
   "standfirst": {
-    "ar": "معرفتكَ المبكرة بفصيلة دمكَ وفصيلة دم زوجتكَ في أول زيارة متابعة تختصر عليكما القلق، وتضع أمامكَ خطة وقاية واضحة بمواعيد محددة لحماية طفلكَ القادم.",
-    "en": "Knowing your blood type and your wife's blood type at the first prenatal visit removes guesswork and gives you a clear, timed prevention plan to protect your baby."
+    "ar": "تحتاج الحامل إلى حقنة وقائية في حالة واحدة: أن تكون فصيلتها سالبة وفصيلة زوجها موجبة. تُعطى الحقنة عادة في الأسبوع ٢٨، ثم خلال ٧٢ ساعة بعد الولادة إذا كان المولود موجباً. أما اختلاف الحروف (A وB وO) فنادراً ما يسبب مشكلة.",
+    "en": "A pregnant woman needs a preventive shot in one case: she is Rh-negative and her husband is Rh-positive. The shot is usually given at week 28, then within 72 hours after birth if the baby is Rh-positive. Different letters (A, B, O) rarely cause a problem."
   },
   "sections": [
     {
       "heading": {
-        "ar": "فصيلة دم الحامل وزوجها وعامل ريسوس في الحمل",
-        "en": "Blood type of the pregnant wife and her husband and the Rh factor in pregnancy"
+        "ar": "فصيلة دم الحامل وزوجها وعامل ريسوس",
+        "en": "Husband and wife blood types and the Rh factor"
       },
       "body": [
         {
-          "ar": "تُحدّد فصيلة دم الحامل وزوجها ما إذا كان الجنين معرّضاً لعدم توافق عامل ريسوس، وهي حالة طبية تحدث فقط عندما تكون فصيلة دم زوجتكَ سالبة وفصيلة دمكَ موجبة وفقاً لكليفلاند كلينك (Cleveland Clinic). في هذه الحالة الوحيدة قد يرث الجنين العامل الموجب منكَ، فتحتاج زوجتكَ إلى حقنة وقائية في الأسبوع ٢٨ من الحمل وخلال ٧٢ ساعة بعد الولادة لمنع جسمها من تكوين أجسام مضادة. أمّا إذا كانت فصيلة دم زوجتكَ موجبة، أو كنتما معاً سالبَين، فلا يوجد أي خطر من عامل ريسوس على الحمل.",
-          "en": "The blood type of a pregnant wife and her husband determines whether the fetus is at risk of Rh incompatibility, a medical condition that occurs only when your wife is Rh-negative and you are Rh-positive, according to Cleveland Clinic. In this single combination, the fetus may inherit the positive factor from you, requiring your wife to receive a preventive injection at week 28 of pregnancy and within 72 hours after delivery to stop her body from forming antibodies. If your wife is Rh-positive, or if both of you are Rh-negative, there is no Rh factor risk to the pregnancy."
+          "ar": "تهمّ فصيلة دم الحامل وزوجها عندما تكون فصيلة الأم سالبة وفصيلة الأب موجبة. قد يرث الجنين العامل الموجب من أبيه، فتحتاج الأم إلى حقنة تمنع جسمها من تكوين أجسام مضادة، وفقاً لكليفلاند كلينك (Cleveland Clinic). أما إذا كانت فصيلة الأم موجبة، أو كانت فصيلة الأب سالبة أيضاً، فلا خطر من عامل ريسوس.",
+          "en": "Husband and wife blood types matter when the mother is Rh-negative and the father is Rh-positive. The baby may inherit the positive factor from the father, so the mother needs a shot that stops her body from making antibodies, according to Cleveland Clinic. If the mother is Rh-positive, or the father is Rh-negative too, there is no Rh risk."
         },
         {
-          "ar": "عامل ريسوس (Rh factor) هو بروتين وراثي يوجد على سطح خلايا الدم الحمراء، ووجوده يعني أن فصيلة الدم موجبة بينما غيابه يعني أن الفصيلة سالبة وفقاً لكليفلاند كلينك (Cleveland Clinic). يتكوّن تصنيف الدم عند كل إنسان من شقّين: الحروف الأبجدية (A أو B أو AB أو O) وعلامة العامل الريسوسي (موجب أو سالب). في متابعة الحمل، تتركز الأولوية الطبية القصوى على علامة الموجب والسالب لأنها المسؤولة عن تفاعلات المناعة القوية التي تحتاج إلى تدخل وقائي.",
-          "en": "The Rhesus factor (Rh factor) is an inherited protein found on the surface of red blood cells; its presence means the blood type is positive and its absence means the blood type is negative, according to Cleveland Clinic. Every person's blood classification consists of two parts: the letter group (A, B, AB, or O) and the Rh sign (positive or negative). In prenatal care, medical priority centers on the positive or negative sign because it drives the strong immune reactions that require preventive intervention."
+          "ar": "عامل ريسوس (Rh) بروتين وراثي على سطح خلايا الدم الحمراء. وجوده يجعل الفصيلة موجبة، وغيابه يجعلها سالبة. وتتكوّن كل فصيلة من جزأين: الحرف (A أو B أو AB أو O) والعلامة (+ أو −). والعلامة هي الأهم في متابعة الحمل.",
+          "en": "The Rh factor is an inherited protein on the surface of red blood cells. If it is there, the blood type is positive; if not, it is negative. Every blood type has two parts: the letter (A, B, AB or O) and the sign (+ or −). In pregnancy care, the sign matters most."
         },
         {
-          "ar": "وتوضح هيئة الخدمات الصحية البريطانية (NHS) أن هذا الفحص الروتيني يُجرى عادةً بين الأسبوع ٨ والأسبوع ١٢ من الحمل لاكتشاف فصيلة دم الأم والبحث عن أي أجسام مضادة في دمها مبكراً.",
-          "en": "The UK National Health Service (NHS) states that this routine screening is typically offered between week 8 and week 12 of pregnancy to identify the mother's blood type and check for any red cell antibodies early."
-        },
-        {
-          "ar": "يبدأ دوركَ العملي كأب من هذه الزيارة الأولى عبر التثبت من فصيلة دمكَ أنتَ أيضاً بورقة مختبر رسمية وعدم الاعتماد على الذاكرة. عندما تضع نتيجة فصيلة دمكَ بجانب نتيجة زوجتكَ في ملف متابعة الحمل، يعرف الطبيب فوراً ما إذا كان الحمل يحتاج إلى جدول متابعة عادي أم إلى خطة وقاية بحقنة مضاد (D) في الثلث الثالث من الحمل.",
-          "en": "Your practical role as a father begins at this first appointment by confirming your own blood type with an official lab record rather than relying on memory. When you place your blood group result next to your wife's in the maternity file, the doctor immediately knows whether the pregnancy needs standard routine care or a preventive Anti-D injection plan in the third trimester."
+          "ar": "يُجرى فحص الفصيلة في أول موعد متابعة، بين الأسبوع ٨ والأسبوع ١٢، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). ويبحث الفحص أيضاً عن أجسام مضادة في دم الأم. وتجد ما يحدث في هذه الأسابيع في صفحة [الشهر الثالث للأب](/father/months/3).",
+          "en": "The blood type test is done at the first antenatal appointment, between week 8 and week 12, according to the UK National Health Service (NHS). It also looks for antibodies in the mother's blood. See what else happens in these weeks in [month 3 for fathers](/father/months/3)."
         }
       ],
       "bullets": [
         {
-          "ar": "احجز لزوجتكَ فحص الدم الأول بين الأسبوع ٨ والأسبوع ١٢ من الحمل لتحديد الفصيلة وعامل ريسوس وفحص الأجسام المضادة وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
-          "en": "Book your wife's first blood test between week 8 and week 12 of pregnancy to determine her blood group, Rh status, and antibody screen, per the NHS."
+          "ar": "احجز لزوجتكَ فحص الدم الأول بين الأسبوع ٨ والأسبوع ١٢.",
+          "en": "Book your wife's first blood test between week 8 and week 12."
         },
         {
-          "ar": "أجرِ تحليل فصيلة الدم لنفسكَ في نفس المختبر إذا كانت زوجتكَ تحمل فصيلة دم سالبة ولم تكن متأكداً من فصيلتكَ بالوثائق.",
-          "en": "Take a blood type test yourself at the same lab if your wife has Rh-negative blood and you do not have documented proof of your own blood type."
+          "ar": "إذا كانت فصيلتها سالبة، فأجرِ تحليل الفصيلة لنفسكَ ولا تعتمد على الذاكرة.",
+          "en": "If she is Rh-negative, take a blood type test yourself and do not rely on memory."
         },
         {
-          "ar": "احفظ صورة واضحة من نتيجة فصيلة دم زوجتكَ وفصيلة دمكَ على هاتفكَ وداخل حافظة أوراق المتابعة الطبية.",
-          "en": "Save a clear photo of both your wife's blood group result and your own on your phone and inside her physical maternity folder."
+          "ar": "احفظ صورة من النتيجتين على هاتفكَ وفي ملف المتابعة.",
+          "en": "Keep a photo of both results on your phone and in the pregnancy file."
         }
       ],
       "cites": [
@@ -86,21 +82,21 @@
     },
     {
       "heading": {
-        "ar": "جدول توافق فصيلة دم الحامل وزوجها واحتمالات الجنين",
-        "en": "Compatibility table for the blood type of the pregnant wife and her husband"
+        "ar": "جدول توافق فصيلة دم الحامل وزوجها",
+        "en": "Husband and wife blood type compatibility table"
       },
       "body": [
         {
-          "ar": "يُظهر جدول توافق فصيلة دم الحامل وزوجها أن الخطر المناعي ينحصر في حالة واحدة فقط من أصل أربع حالات، وهي اجتماع أم سالبة العامل الريسوسي مع أب موجب العامل الريسوسي وفقاً لكليفلاند كلينك (Cleveland Clinic). في الحالات الثلاث الأخرى لا يتكوّن أي تعارض في عامل ريسوس بين الأم والجنين، ويسير الحمل دون الحاجة إلى إبر وقائية خاصة بالفصيلة.",
-          "en": "The compatibility chart for the blood type of a pregnant wife and her husband shows that immune risk is limited to just one out of four combinations: an Rh-negative mother with an Rh-positive father, according to Cleveland Clinic. In the other three combinations, no Rh conflict arises between mother and fetus, and the pregnancy proceeds without needing preventive blood-group injections."
+          "ar": "في الجدول أربع حالات، والخطر في واحدة منها فقط: أم سالبة وأب موجب. في الحالات الثلاث الأخرى لا تحتاج الحامل إلى حقنة خاصة بالفصيلة، وفقاً لكليفلاند كلينك.",
+          "en": "The table has four cases, and only one carries a risk: an Rh-negative mother with an Rh-positive father. In the other three, the mother needs no blood type shot, according to Cleveland Clinic."
         },
         {
-          "ar": "يتساءل كثير من الآباء عن حالة فصيلة دم الأم موجب والأب سالب، والحقيقة الطبية المطمئنة هي أن هذه الحالة آمنة تماماً ولا تسبّب أي حساسية دموية للجنين وفقاً لكليفلاند كلينك (Cleveland Clinic). عندما تكون زوجتكَ موجبة العامل الريسوسي، فإن جهازها المناعي يتعرّف بطبيعته على بروتين ريسوس ولا يهاجم دم الجنين سواء ورث الجنين الفصيلة الموجبة من أمه أو السالبة من أبيه.",
-          "en": "Many fathers ask about the case where the mother is Rh-positive and the father is Rh-negative, and the reassuring medical fact is that this combination is completely safe and causes no Rh sensitization to the fetus, according to Cleveland Clinic. When your wife is Rh-positive, her immune system naturally recognizes the Rh protein and does not attack the baby's blood whether the baby inherits positive blood from her or negative blood from you."
+          "ar": "هل تقلق لأن فصيلة دم الأم موجب والأب سالب؟ لا خطر من عامل ريسوس هنا. جسم الأم يعرف هذا البروتين ولا يهاجمه، سواء كانت فصيلة الجنين موجبة أو سالبة.",
+          "en": "Worried because the mother is positive and the father negative? There is no Rh risk here. The mother's body already knows this protein and does not attack it, whether the baby is positive or negative."
         },
         {
-          "ar": "أمّا عند تشابه فصيلة دم الحامل وزوجها، مثل أن تكونا معاً (O موجب) أو معاً (A سالب)، فإن التطابق في عامل ريسوس يمنع حدوث أي تعارض مناعي على الإطلاق وفقاً لكليفلاند كلينك (Cleveland Clinic). حتّى إذا كنتما تحملان الفصيلة السالبة معاً، فإن الجنين سيرث الفصيلة السالبة حتماً منكما، ولن تحتاج زوجتكَ إلى حقنة (Anti-D) لأن دم الجنين خالٍ من البروتين الموجب.",
-          "en": "When the blood type of the pregnant wife and her husband are identical, such as both being O-positive or both being A-negative, matching Rh factors prevent any immune conflict altogether, according to Cleveland Clinic. Even if both of you are Rh-negative, the baby will definitely inherit Rh-negative blood, so your wife will not need an Anti-D injection because the baby's blood lacks the positive protein."
+          "ar": "وتشابه فصيلة دم الحامل وزوجها لا يسبب مشكلة أيضاً. فإذا كانت الفصيلتان سالبتين، جاءت فصيلة الجنين سالبة مثلهما.",
+          "en": "Having the same blood type is not a problem either. If both parents are Rh-negative, the baby is Rh-negative too."
         }
       ],
       "table": {
@@ -204,43 +200,43 @@
     },
     {
       "heading": {
-        "ar": "فصيلة دم الأم سالب والأب موجب وآلية تكوّن الأجسام المضادة",
-        "en": "Rh-negative mother and Rh-positive father and how antibodies form"
+        "ar": "فصيلة دم الأم سالب والأب موجب: ماذا يحدث؟",
+        "en": "Rh-negative mother and Rh-positive father: what happens?"
       },
       "body": [
         {
-          "ar": "تؤدي حالة فصيلة دم الأم سالب والأب موجب إلى احتمال تكوّن أجسام مضادة في دم الأم إذا انتقلت قطرات قليلة من دم الجنين الموجب إلى دورتها الدموية أثناء الحمل أو الولادة وفقاً لهيئة الخدمات الصحية البريطانية (NHS). تُعرف هذه العملية علمياً باسم التحسس المناعي (Sensitisation)، حيث يتعامل الجهاز المناعي لزوجتكَ مع خلايا الدم الموجبة على أنها جسم غريب ويبدأ بصنع مضادات لمهاجمتها.",
-          "en": "An Rh-negative mother and Rh-positive father combination can lead to antibody formation in the mother's blood if small drops of Rh-positive fetal blood cross into her bloodstream during pregnancy or birth, according to the NHS. This process is medically called sensitization, where your wife's immune system treats the Rh-positive blood cells as foreign and produces antibodies to attack them."
+          "ar": "عندما تكون فصيلة دم الأم سالب والأب موجب، قد تصل كمية قليلة من دم الجنين إلى دم الأم. فيتعامل جسمها مع الخلايا الموجبة كجسم غريب، ويصنع أجساماً مضادة لها. وهذا لا يسبب أي أعراض عند الأم، ولا يُكتشف إلا بتحليل الدم.",
+          "en": "When the mother is Rh-negative and the father Rh-positive, a little of the baby's blood may reach the mother's blood. Her body treats the positive cells as foreign and makes antibodies against them. She feels no symptoms, so only a blood test can find it."
         },
         {
-          "ar": "مرض انحلال الدم لدى الجنين وحديثي الولادة (HDFN)، والذي يُسمى أيضاً مرض ريسوس، هو اضطراب دموي نادر تعبر فيه الأجسام المضادة من دم الأم عبر المشيمة لتكسير خلايا الدم الحمراء لدى الجنين مما يسبب له فقر الدم واليرقان وفقاً لهيئة الخدمات الصحية البريطانية (NHS). من المهم أن تعرف كأب أن عدم توافق عامل ريسوس لا يسبب أي أعراض جسدية تشعر بها زوجتكَ، ولذلك يُكتشف حصرياً عبر تحاليل الدم الدورية.",
-          "en": "Haemolytic disease of the fetus and newborn (HDFN), also known as rhesus disease, is a rare blood disorder in which maternal antibodies cross the placenta and break down the baby's red blood cells, causing anaemia and jaundice, according to the NHS. As a father, it is important to know that Rh incompatibility causes no physical symptoms in your wife, which is why it is detected strictly through blood tests."
+          "ar": "يختلط الدم غالباً عند الولادة، لذلك يكون الطفل الأول في مأمن في معظم الحالات. لكن الأجسام المضادة تبقى في دم الأم. وفي حمل لاحق قد تعبر المشيمة وتكسّر خلايا دم جنين موجب، فيصاب بفقر الدم واليرقان. ويُسمى ذلك مرض انحلال الدم لدى الجنين والمولود (HDFN)، وهو نادر وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
+          "en": "Blood usually mixes at birth, so the first baby is spared in most cases. But the antibodies stay in the mother's blood. In a later pregnancy they can cross the placenta and break down the blood cells of an Rh-positive baby, causing anemia and jaundice. This is called hemolytic disease of the fetus and newborn (HDFN), and it is rare, according to the NHS."
         },
         {
-          "ar": "توضح كليفلاند كلينك (Cleveland Clinic) أن الدورة الدموية للأم منفصلة عن دورة الجنين في الوضع الطبيعي، وأن اختلاط الدم يحدث غالباً عند المخاض والولادة، مما يجعل الطفل الأول في مأمن في معظم الحالات. غير أن الأجسام المضادة التي تتكوّن بعد الولادة الأولى (إن لم تأخذ الأم الحقنة الوقائية) تبقى كامنة في جسمها، وتنشط في الحمل الثاني أو الذي يليه لمهاجمة خلايا دم أي جنين قادم يحمل فصيلة موجبة.",
-          "en": "Cleveland Clinic explains that the mother's bloodstream normally stays separate from the fetus's blood, and blood mixing mostly happens during labor and delivery, meaning the first baby is usually spared. However, antibodies formed after the first birth (if the mother does not receive the preventive shot) remain in her body and can cross the placenta in a second or later pregnancy to attack the red blood cells of a future Rh-positive fetus."
+          "ar": "وإذا كانت الأجسام المضادة موجودة، فقد يحتاج الجنين إلى نقل دم وهو في الرحم، أو إلى ولادة قيصرية قبل الموعد. وخطر المضاعفات قليل لأن العلاج فعّال في معظم الحالات، وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
+          "en": "If antibodies are already there, the baby may need a blood transfusion in the womb, or a C-section before the due date. The risk of complications is low because treatment usually works well, according to the NHS."
         },
         {
-          "ar": "إلى جانب لحظة الولادة، توجد مواقف طبية محددة قد يحدث فيها اختلاط مبكر بين دم الجنين ودم زوجتكَ خلال الحمل الأول نفسه وفقاً لكليفلاند كلينك (Cleveland Clinic). معرفتكَ بهذه المواقف تساعدكَ على تذكير الطبيب فوراً بأن فصيلة دم زوجتكَ سالبة لتأخذ جرعة وقائية طارئة تحمي الحمل الحالي والحمول القادمة.",
-          "en": "Beyond delivery itself, specific medical events can cause early blood mixing between fetus and mother during the very first pregnancy, according to Cleveland Clinic. Knowing these situations allows you to immediately remind the doctor that your wife is Rh-negative so she can receive an urgent protective dose to safeguard current and future pregnancies."
+          "ar": "وقد يختلط الدم قبل الولادة أيضاً. في الحالات التالية اتصل بالطبيب في اليوم نفسه، وأخبره أن فصيلة زوجتكَ سالبة:",
+          "en": "Blood can also mix before birth. In the cases below, call the doctor the same day and say that your wife is Rh-negative:"
         }
       ],
       "bullets": [
         {
-          "ar": "حدوث أي نزيف مهبلي أثناء الحمل لدى الزوجة صاحبة الفصيلة السالبة وفقاً لكليفلاند كلينك (Cleveland Clinic).",
-          "en": "Any vaginal bleeding during pregnancy in an Rh-negative wife, according to Cleveland Clinic."
+          "ar": "أي نزيف مهبلي أثناء الحمل.",
+          "en": "Any vaginal bleeding during pregnancy."
         },
         {
-          "ar": "التعرّض لإجهاض مبكر أو حمل خارج الرحم، حيث يلزم أخذ الحقنة الوقائية لحماية الحمل المستقبلي وفقاً لكليفلاند كلينك (Cleveland Clinic).",
-          "en": "Experiencing an early miscarriage or ectopic pregnancy, where the protective injection is needed to safeguard future pregnancies, per Cleveland Clinic."
+          "ar": "إجهاض أو حمل خارج الرحم.",
+          "en": "A miscarriage or an ectopic pregnancy."
         },
         {
-          "ar": "إجراء فحوصات تشخيصية دقيقة تتطلب سحب عينة مثل بزل السائل الأمنيوسي أو فحص الزغابات المشيمية وفقاً لكليفلاند كلينك (Cleveland Clinic).",
-          "en": "Undergoing invasive prenatal diagnostic tests such as amniocentesis or chorionic villus sampling (CVS), according to Cleveland Clinic."
+          "ar": "فحص يأخذ عينة من السائل الأمنيوسي أو المشيمة.",
+          "en": "A test that takes a sample of the amniotic fluid or the placenta."
         },
         {
-          "ar": "تعرّض بطن الحامل لإصابة مباشرة أو حادث سقوط أثناء الحمل وفقاً لكليفلاند كلينك (Cleveland Clinic).",
-          "en": "Direct injury or abdominal trauma such as a fall during pregnancy, per Cleveland Clinic."
+          "ar": "سقوط أو ضربة على البطن.",
+          "en": "A fall or a blow to the belly."
         }
       ],
       "cites": [
@@ -250,39 +246,39 @@
     },
     {
       "heading": {
-        "ar": "موعد حقنة Rh للحامل ودور الزوج في تأمين الجرعات",
-        "en": "Timing of the Rh injection in pregnancy and the husband's role in securing doses"
+        "ar": "موعد حقنة Rh للحامل (إبرة الفصيلة)",
+        "en": "When the Rh shot is given in pregnancy"
       },
       "body": [
         {
-          "ar": "يحين موعد حقنة Rh للحامل الوقائية الروتينية في الأسبوع ٢٨ من الحمل، وتُعطى جرعة ثانية خلال أول ٧٢ ساعة من بعد الولادة إذا أظهر فحص دم المولود أن فصيلته موجبة وفقاً لكليفلاند كلينك (Cleveland Clinic). تمنع هذه الحقنة حدوث مضاعفات عدم توافق عامل ريسوس بشكل تام تقريباً عندما تلتزم الأسرة بمواعيدها المحددة في كل حمل.",
-          "en": "The routine preventive Rh injection during pregnancy is scheduled at week 28 of pregnancy, followed by a second dose within the first 72 hours after birth if the newborn's blood test is Rh-positive, according to Cleveland Clinic. This injection almost completely prevents Rh incompatibility complications when taken on schedule in every pregnancy."
+          "ar": "تُؤخذ حقنة Rh للحامل في الأسبوع ٢٨ عادة، ثم خلال ٧٢ ساعة بعد الولادة إذا كانت فصيلة المولود موجبة، وفقاً لكليفلاند كلينك. وتُسمى أيضاً إبرة الفصيلة أو Anti-D. وتتكرر في كل حمل.",
+          "en": "The Rh shot is usually given at week 28, then within 72 hours after birth if the baby is Rh-positive, according to Cleveland Clinic. It is also called Anti-D or Rh immune globulin. It is repeated in every pregnancy."
         },
         {
-          "ar": "حقنة الجلوبيولين المناعي (Anti-D أو RhIG) هي دواء يُعطى بالعضل ويحتوي على أجسام مضادة جاهزة تعمل على تحييد أي خلايا دم موجبة تتسرب من الجنين قبل أن ينتبه إليها الجهاز المناعي للأم وفقاً لكليفلاند كلينك (Cleveland Clinic). وتؤكد كليفلاند كلينك أن هذه الحقنة فعّالة فقط للوقاية قبل أن يصنع جسم الأم أجساماً مضادة ذاتية، أمّا إذا أظهر فحص الدم أن الأجسام المضادة قد تكوّنت بالفعل، فلا تفيد الحقنة حينها وتتحول الخطة إلى المتابعة الدقيقة للجنين بالسونار.",
-          "en": "Rh immune globulin (Anti-D or RhIG) is an intramuscular medication that neutralizes any Rh-positive fetal blood cells before the mother's immune system notices them, according to Cleveland Clinic. Cleveland Clinic confirms that this injection works only as prevention before the mother's body makes its own antibodies; if blood screening shows she already has Rh antibodies, the shot is no longer helpful and care shifts to close fetal ultrasound monitoring."
+          "ar": "تعمل الحقنة قبل أن يصنع جسم الأم أجساماً مضادة. فإذا أظهر التحليل أن الأجسام المضادة موجودة، فلن تفيد الحقنة. وعندها يتابع الأطباء الجنين بفحوص دم وسونار إضافية.",
+          "en": "The shot works before the mother's body makes antibodies. If the test shows that antibodies are already there, the shot will not help. Doctors then follow the baby with extra blood tests and scans."
         },
         {
-          "ar": "يبرز دوركَ كأب في الثلث الثالث ويوم الولادة، لأن الساعات التي تلي الولادة تكون مزدحمة بالإجراءات وقد ينشغل الفريق الطبي أو تنسى الأم المجهدة السؤال عن إبرة الفصيلة. وجودكَ بوعي كامل بهذه النافذة الزمنية (٧٢ ساعة كحد أقصى بعد الولادة) يضمن فحص فصيلة دم المولود فور خروجه وإعطاء زوجتكَ الجرعة الثانية قبل مغادرة المستشفى.",
-          "en": "Your role as a father is crucial in the third trimester and on delivery day, because the hours following birth are busy and an exhausted mother should not have to track injection deadlines alone. Your active awareness of the 72-hour postpartum window ensures the newborn's blood type is tested right after birth and your wife receives her second dose before hospital discharge."
+          "ar": "في بريطانيا تُفحص فصيلة الجنين من عينة دم الأم، وإذا كانت سالبة فلا حاجة إلى الحقنة، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). اسأل الطبيب إن كان هذا الفحص متاحاً في بلدكَ.",
+          "en": "In the UK, the baby's blood type is tested from a sample of the mother's blood, and if it is negative no shot is needed, according to the NHS. Ask the doctor whether this test is available in your country."
         }
       ],
       "bullets": [
         {
-          "ar": "اضبط منبهاً على تقويم هاتفكَ عند بداية الأسبوع ٢٧ لتأكيد توفر حقنة (Anti-D) في العيادة أو المستشفى قبل حلول الأسبوع ٢٨ المعتمد وفقاً لكليفلاند كلينك (Cleveland Clinic).",
-          "en": "Set a calendar reminder on your phone at the start of week 27 to confirm the clinic or hospital has the Anti-D injection ready for week 28, per Cleveland Clinic."
+          "ar": "ضع تذكيراً في بداية الأسبوع ٢٧، واسأل العيادة إن كانت الحقنة متوفرة. يمكنكَ معرفة الأسبوع من [حاسبة موعد الولادة](/tools/due-date).",
+          "en": "Set a reminder for the start of week 27 and ask the clinic whether the shot is in stock. The [due date calculator](/tools/due-date) shows the week."
         },
         {
-          "ar": "أبلغ طبيب التوليد وطاقم التمريض عند دخول مستشفى الولادة بأن فصيلة دم زوجتكَ سالبة لتجهيز تحليل دم الحبل السري أو دم المولود فور الولادة.",
-          "en": "Inform the obstetrician and nursing staff upon hospital admission that your wife is Rh-negative so they prepare to test the newborn's blood right after birth."
+          "ar": "عند دخول المستشفى للولادة، أخبر الطاقم أن فصيلة زوجتكَ سالبة.",
+          "en": "When you arrive at the hospital for the birth, tell the staff that your wife is Rh-negative."
         },
         {
-          "ar": "تحقّق بنفسكَ من نتيجة فصيلة دم طفلكَ بعد الولادة: فإذا كانت موجبة، تأكد من إعطاء زوجتكَ الجرعة الثانية خلال ٧٢ ساعة من الولادة وفقاً لكليفلاند كلينك (Cleveland Clinic).",
-          "en": "Check your baby's blood group result yourself after birth: if the baby is Rh-positive, ensure your wife receives her second dose within 72 hours of delivery, per Cleveland Clinic."
+          "ar": "اسأل عن فصيلة المولود. إذا كانت موجبة، فتأكد من الحقنة الثانية خلال ٧٢ ساعة وقبل الخروج.",
+          "en": "Ask for the baby's blood type. If it is positive, make sure your wife gets the second shot within 72 hours and before you go home."
         },
         {
-          "ar": "اطلب تدوين تاريخ وأرقام تشغيلات حقنة (Anti-D) في بطاقة متابعة الحمل وفي ملف الخروج من المستشفى للرجوع إليها في أي حمل قادم.",
-          "en": "Ask the medical team to record the date and batch details of the Anti-D injection in the maternity card and discharge summary for future pregnancies."
+          "ar": "اطلب كتابة تاريخ الحقنة في ملفها، فقد يُسأل عنه في حمل لاحق.",
+          "en": "Ask for the date of the shot in her file, as doctors may ask for it in a later pregnancy."
         }
       ],
       "cites": [
@@ -292,31 +288,21 @@
     },
     {
       "heading": {
-        "ar": "اختلاف فصائل الدم بين الزوجين والحمل وتأثير فصيلة الدم O",
-        "en": "ABO blood group differences between spouses and the effect of blood type O"
+        "ar": "تأثير فصيلة الدم O على الحمل واختلاف الحروف",
+        "en": "Blood type O in pregnancy and different letters"
       },
       "body": [
         {
-          "ar": "يحدث اختلاف فصائل الدم بين الزوجين والحمل على مستوى الحروف (A وB وAB وO) في حوالي ١٥ من كل ١٠٠ حالة حمل، ولا يسبّب مشكلات صحية فعلية إلا في أقل من ١٪ من حالات الحمل وفقاً لكليفلاند كلينك (Cleveland Clinic). يُسمى هذا النوع عدم توافق الفصائل (ABO incompatibility)، وهو يختلف جذرياً عن عدم توافق عامل ريسوس من حيث الشدة وطريقة التعامل الطبي.",
-          "en": "ABO blood group mismatch during pregnancy involving letter groups (A, B, AB, and O) happens in about 15 out of 100 pregnancies, and causes actual clinical issues in under 1% of pregnancies, according to Cleveland Clinic. This condition is called ABO incompatibility, and it differs fundamentally from Rh incompatibility in both severity and medical management."
+          "ar": "يحدث اختلاف فصائل الدم بين الأم والجنين في الحروف (A وB وO) في نحو ١٥ من كل ١٠٠ حمل، لكنه يسبب مشكلة فعلية في أقل من ١٪ منها، وفقاً لكليفلاند كلينك. ويُسمى عدم توافق ABO، وهو غير عدم توافق ريسوس.",
+          "en": "Mother and baby have mismatched letters (A, B, O) in about 15 out of 100 pregnancies, but it causes a real problem in under 1% of them, according to Cleveland Clinic. This is called ABO incompatibility, and it is different from Rh incompatibility."
         },
         {
-          "ar": "يظهر تأثير فصيلة الدم O على الحمل بشكل أوضح عندما تكون فصيلة دم زوجتكَ هي (O) وفصيلة دمكَ أنتَ (A) أو (B) أو (AB)، فيرث الجنين فصيلة غير (O) منكَ وفقاً لكليفلاند كلينك (Cleveland Clinic). في هذه الحالة يحمل جسم الأم بطبيعته أجساماً مضادة لفصيلتي (A) و(B)، وقد يعبر جزء بسيط منها إلى دم الطفل فيسبب تكسراً خفيفاً في كريات الدم الحمراء بعد الولادة.",
-          "en": "The effect of blood type O on pregnancy is most commonly seen when your wife has type O blood and you have type A, B, or AB blood, leading the baby to inherit a non-O blood type from you, according to Cleveland Clinic. Because a mother with type O blood naturally carries anti-A and anti-B antibodies, a small amount may cross to the baby and cause mild red blood cell breakdown after birth."
+          "ar": "أكثر الحالات شيوعاً أن تكون فصيلة الأم O وفصيلة الجنين A أو B. تحمل الأم طبيعياً أجساماً مضادة لهذين الحرفين، وقد يصل قليل منها إلى الطفل فيسبب له اصفراراً بعد الولادة.",
+          "en": "The most common case is a type O mother with a type A or B baby. The mother naturally carries antibodies to these two letters, and a few may reach the baby and cause jaundice after birth."
         },
         {
-          "ar": "تؤكد كليفلاند كلينك (Cleveland Clinic) أن عدم توافق فصائل الحروف (ABO) لا يستدعي إعطاء الحامل أي حقن وقائية أثناء الحمل، ولا يشكل خطراً كبيراً على الجنين داخل الرحم. كل ما يحتاجه الأمر منكَ كأب هو إبلاغ طبيب الأطفال بعد الولادة بأن فصيلة دم الأم (O) وفصيلة دمكَ مختلفة، ليراقب مستوى الصفراء (البيليروبين) لدى المولود خلال أول ٢٤ ساعة.",
-          "en": "Cleveland Clinic confirms that ABO blood group incompatibility does not require preventive injections during pregnancy and rarely causes problems while the baby is in the womb. All that is needed from you as a father is to inform the pediatrician after birth that your wife is type O and your blood type differs, so the team monitors the newborn's bilirubin levels during the first 24 hours."
-        }
-      ],
-      "bullets": [
-        {
-          "ar": "تذكّر أن اختلاف الحروف (مثل أم O وأب A أو B) شائع في ١٥ من كل ١٠٠ حمل ولا يحتاج إلى حقنة (Anti-D) إذا كانت الأم موجبة العامل وفقاً لكليفلاند كلينك (Cleveland Clinic).",
-          "en": "Remember that letter differences (such as a type O mother and type A or B father) occur in 15 out of 100 pregnancies and do not require an Anti-D shot if the mother is Rh-positive, per Cleveland Clinic."
-        },
-        {
-          "ar": "راقب مع طبيب الأطفال ظهور أي اصفرار في جلد المولود أو بياض عينيه خلال أول ٢٤ ساعة من الولادة إذا كانت فصيلة زوجتكَ هي (O) وفقاً لكليفلاند كلينك (Cleveland Clinic).",
-          "en": "Monitor with the pediatrician for any yellowing of the newborn's skin or eyes within the first 24 hours of birth if your wife has type O blood, per Cleveland Clinic."
+          "ar": "لا توجد حقنة وقائية لهذه الحالة، ولا تحتاج إليها الحامل. أخبر طبيب الأطفال بفصيلة الأم وفصيلتكَ، حتى يراقب مستوى الصفراء (البيليروبين) عند المولود.",
+          "en": "There is no preventive shot for this, and the mother does not need one. Tell the pediatrician both blood types, so the team can watch the baby's bilirubin level."
         }
       ],
       "cites": [
@@ -325,35 +311,31 @@
     },
     {
       "heading": {
-        "ar": "خطوات عملية للزوج عند متابعة فصيلة دم الحامل وزوجها",
-        "en": "Practical steps for the husband when tracking the blood type of the pregnant wife and her husband"
+        "ar": "ما الذي يفعله الزوج في كل مرحلة؟",
+        "en": "What the husband does at each stage"
       },
       "body": [
         {
-          "ar": "تبدأ المتابعة المنظمة لملف فصيلة دم الحامل وزوجها بتوثيق الفصيلتين ونتيجة فحص الأجسام المضادة منذ الثلث الأول للحمل لتفادي أي تأخير في الطوارئ أو غرفة الولادة وفقاً لهيئة الخدمات الصحية البريطانية (NHS). عندما تتولى أنتَ تنظيم هذا الملف الطبي، ترفع عن زوجتكَ عبء تذكّر المواعيد المخبرية وتضمن جاهزية المستشفى لأي إجراء.",
-          "en": "Organized tracking of the blood type of a pregnant wife and her husband begins with documenting both blood types and antibody screening results in the first trimester to prevent delays in emergencies or the delivery room, per the NHS. When you take charge of organizing this medical file, you relieve your wife of tracking lab dates and ensure the hospital is prepared."
-        },
-        {
-          "ar": "بالإضافة إلى الوقاية من عدم توافق ريسوس، تكتسب معرفة فصيلة دم زوجتكَ أهمية مضاعفة للاستعداد لأي طوارئ تتطلب نقل دم أثناء الولادة القيصرية أو الطبيعية. وتوضح كليفلاند كلينك (Cleveland Clinic) أن فصيلة الدم (O) هي المجموعة المانحة لخلايا الدم الحمراء في الطوارئ، بينما تستقبل فصيلة (AB) كريات الدم من جميع الفصائل، بشرط مطابقة عامل ريسوس الموجب أو السالب.",
-          "en": "Beyond preventing Rh incompatibility, knowing your wife's blood type is vital for emergency blood transfusion readiness during vaginal or cesarean birth. Cleveland Clinic notes that blood type O is the universal red blood cell donor in emergencies, while type AB can receive red cells from all groups, provided the Rh factor matches."
+          "ar": "أربع خطوات تكفي لمتابعة فصيلة دم الحامل وزوجها من أول موعد إلى ما بعد الولادة. وتفيد معرفة الفصيلة أيضاً إذا احتاجت زوجتكَ إلى نقل دم أثناء الولادة.",
+          "en": "Four steps are enough to follow both blood types from the first appointment until after the birth. Knowing the blood type also helps if your wife needs a transfusion during the birth."
         }
       ],
       "bullets": [
         {
-          "ar": "في الزيارة الأولى (الأسبوع ٨ إلى ١٢): تأكد من إجراء زوجتكَ لفحص فصيلة الدم وعامل ريسوس وصورة الدم الكاملة وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
-          "en": "At the first visit (weeks 8 to 12): ensure your wife completes her blood group, Rh factor, and CBC tests, per the NHS."
+          "ar": "الأسبوع ٨ إلى ١٢: فحص الفصيلة والأجسام المضادة، وتحليل فصيلتكَ إذا كانت فصيلتها سالبة.",
+          "en": "Weeks 8 to 12: her blood type and antibody test, and your own blood type if she is Rh-negative."
         },
         {
-          "ar": "طوال أشهر الحمل: إذا كانت زوجتكَ سالبة العامل وأنتَ موجب، تواصل مع الطبيب فوراً عند حدوث أي نزيف مهبلي أو سقوط لأخذ جرعة (Anti-D) خلال ٧٢ ساعة وفقاً لكليفلاند كلينك (Cleveland Clinic).",
-          "en": "Throughout pregnancy: if your wife is Rh-negative and you are Rh-positive, contact the doctor immediately after any vaginal bleeding or fall to receive an Anti-D dose within 72 hours, per Cleveland Clinic."
+          "ar": "طوال الحمل: اتصال بالطبيب في اليوم نفسه عند أي نزيف أو سقوط، لأن الحقنة تُعطى خلال ٧٢ ساعة.",
+          "en": "All through pregnancy: a call to the doctor the same day after any bleeding or fall, because the shot is given within 72 hours."
         },
         {
-          "ar": "في الأسبوع ٢٨ من الحمل: رافق زوجتكَ لأخذ الجرعة الروتينية الأولى من حقنة (Anti-D) بعد إجراء فحص الأجسام المضادة وفقاً لكليفلاند كلينك (Cleveland Clinic).",
-          "en": "At week 28 of pregnancy: accompany your wife to receive her first routine Anti-D injection following her antibody screen, per Cleveland Clinic."
+          "ar": "الأسبوع ٢٨: مرافقة زوجتكَ إلى موعد الحقنة. وتجد بقية مهام هذه الفترة في [الشهر السابع للأب](/father/months/7).",
+          "en": "Week 28: go with your wife to the shot appointment. The other tasks of this period are in [month 7 for fathers](/father/months/7)."
         },
         {
-          "ar": "في الشهر التاسع ويوم الولادة: ضع نسخة مطبوعة من فصيلة دم زوجتكَ وفصيلة دمكَ في حقيبة المستشفى، وتأكد من فحص دم المولود وإعطاء جرعة ما بعد الولادة خلال ٧٢ ساعة.",
-          "en": "In month nine and on delivery day: place printed copies of both blood group results in the hospital bag, and ensure newborn blood testing and the postpartum dose within 72 hours."
+          "ar": "قبل الولادة: نسخة مطبوعة من الفصيلتين في [حقيبة المستشفى](/father/hospital-bag).",
+          "en": "Before the birth: a printed copy of both blood types in the [hospital bag](/father/hospital-bag)."
         }
       ],
       "cites": [
@@ -364,39 +346,25 @@
     },
     {
       "heading": {
-        "ar": "أعراض عدم توافق الدم عند حديثي الولادة وطرق العلاج بعد الولادة",
-        "en": "Symptoms of blood incompatibility in newborns and postpartum treatments"
+        "ar": "أعراض عدم توافق الدم عند حديثي الولادة",
+        "en": "Signs of blood incompatibility in a newborn"
       },
       "body": [
         {
-          "ar": "تتركز أعراض عدم توافق الدم عند حديثي الولادة في ظهور اليرقان (اصفرار الجلد والعينين) وفقر الدم نتيجة تكسر كريات الدم الحمراء، وغالباً ما يظهر هذا الاصفرار خلال أول ٢٤ ساعة بعد الولادة وفقاً لكليفلاند كلينك (Cleveland Clinic) وهيئة الخدمات الصحية البريطانية (NHS). عندما تعرف هذه العلامات مسبقاً كأب، يمكنك ملاحظتها مبكراً مع فريق الحضانة والتعامل معها بهدوء.",
-          "en": "Symptoms of blood incompatibility in newborns center on jaundice (yellowing of the skin and eyes) and anaemia from red blood cell breakdown, with jaundice often appearing within the first 24 hours after birth, according to Cleveland Clinic and the NHS. Knowing these signs beforehand as a father helps you spot them early with the nursery team and respond calmly."
+          "ar": "أهم أعراض عدم توافق الدم عند حديثي الولادة هي اليرقان (اصفرار الجلد أو بياض العينين) وفقر الدم. وقد يظهر الاصفرار خلال أول ٢٤ ساعة بعد الولادة، وهذا يحتاج إلى الطوارئ فوراً، وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
+          "en": "The main signs of blood incompatibility in a newborn are jaundice (yellow skin or whites of the eyes) and anemia. The yellow color can appear in the first 24 hours after birth, and that needs emergency care straight away, according to the NHS."
         },
         {
-          "ar": "البيليروبين (Bilirubin) هو مادة صفراء تنتج بشكل طبيعي عند تفكك خلايا الدم الحمراء، وعندما تتكسر هذه الخلايا بسرعة بسبب الأجسام المضادة يتراكم البيليروبين في جسم الرضيع ويمنح الجلد لونه الأصفر وفقاً لكليفلاند كلينك (Cleveland Clinic). وتوضح هيئة الخدمات الصحية البريطانية (NHS) أن ملاحظة الاصفرار في البشرة القمحية أو السمراء تكون أوضح عند النظر إلى بياض العينين أو باطن الكفين أو باطن القدمين.",
-          "en": "Bilirubin is a yellowish substance released when red blood cells break down; when cells break down rapidly from maternal antibodies, bilirubin builds up and turns the baby's skin yellow, according to Cleveland Clinic. The NHS notes that on brown or darker skin tones, yellowing is easiest to see in the whites of the eyes, the palms of the hands, or the soles of the feet."
+          "ar": "الاصفرار أصعب في الملاحظة على البشرة السمراء. انظر في ضوء النهار إلى بياض العينين وباطن الكفين والقدمين. ومن علامات فقر الدم شحوب باطن الجفون أو الأظافر، وتنفس أسرع من المعتاد.",
+          "en": "Yellowing is harder to see on brown or black skin. Look in daylight at the whites of the eyes, the palms and the soles of the feet. Signs of anemia include pale inner eyelids or nails, and breathing faster than usual."
         },
         {
-          "ar": "العلاج الضوئي (Phototherapy) هو إجراء طبي آمن وغير مؤلم يوضع فيه المولود تحت إضاءة خاصة تساعد جسمه على تفكيك مادة البيليروبين والتخلص منها بسرعة وفقاً لهيئة الخدمات الصحية البريطانية (NHS) وكليفلاند كلينك (Cleveland Clinic). في معظم حالات عدم توافق الفصائل، يستجيب الرضيع للعلاج الضوئي والمتابعة الطبية في المستشفى بفاعلية عالية، ولا يُلجأ إلى نقل الدم إلا في الحالات الشديدة.",
-          "en": "Phototherapy is a safe, painless medical treatment in which the newborn is placed under special lights that help the body break down and clear excess bilirubin quickly, according to the NHS and Cleveland Clinic. In most cases of blood group incompatibility, newborns respond very effectively to phototherapy and hospital monitoring, with blood transfusion reserved only for severe cases."
-        }
-      ],
-      "bullets": [
-        {
-          "ar": "اصفرار جلد المولود أو بياض عينيه، ويُفحص بدقة في راحتي اليدين وباطن القدمين، خاصةً إذا ظهر خلال أول ٢٤ ساعة من الولادة وفقاً لهيئة الخدمات الصحية البريطانية (NHS) وكليفلاند كلينك (Cleveland Clinic).",
-          "en": "Yellowing of the newborn's skin or the whites of the eyes, checked carefully on the palms and soles, especially within the first 24 hours of birth, per the NHS and Cleveland Clinic."
+          "ar": "العلاج الأكثر شيوعاً هو العلاج الضوئي: يوضع المولود تحت ضوء خاص يساعد جسمه على التخلص من البيليروبين. ويحتاج إليه معظم الأطفال نحو ٤٨ ساعة. وفي الحالات الشديدة قد يحتاج الطفل إلى نقل دم.",
+          "en": "The most common treatment is phototherapy: the baby lies under a special light that helps the body clear bilirubin. Most babies need about 48 hours of it. In severe cases the baby may need a blood transfusion."
         },
         {
-          "ar": "ميل لون البول إلى الأصفر الداكن أو تغيّر لون براز الرضيع إلى لون باهت فاتح على غير المعتاد وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
-          "en": "Dark yellow urine or pale-colored stool in the newborn, according to the NHS."
-        },
-        {
-          "ar": "خمول واضح وميل شديد للنوم مع صعوبة إيقاظ الرضيع للرضاعة أو ضعف إقباله على الرضاعة مقارنة بالمعتاد وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
-          "en": "Noticeable lethargy and extreme sleepiness, with difficulty waking the baby to feed or poor feeding compared to usual, per the NHS."
-        },
-        {
-          "ar": "شحوب لون الجلد أو الشفتين أو بطانة الجفون والأظافر مع سرعة في التنفس، وهي علامات فقر الدم التي تستدعي تقييم الطبيب العاجل وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
-          "en": "Pale skin, fingernails, or inner eyelids alongside faster breathing than usual, which are signs of anaemia requiring urgent medical evaluation, per the NHS."
+          "ar": "والاصفرار الذي يبدأ في اليوم الثاني أو الثالث شائع، وغالباً لا علاقة له بالفصيلة. ومع ذلك يفحصه الطبيب. وتساعد الرضاعة المنتظمة، ٨ إلى ١٢ مرة في اليوم، على زواله. وإذا كان طفلكَ يبكي كثيراً، فاقرأ [تهدئة الرضيع](/father/soothing-crying-baby).",
+          "en": "Jaundice that starts on day 2 or 3 is common and often has nothing to do with blood type. A doctor should still check it. Regular feeds, 8 to 12 times a day, help it clear. If your baby cries a lot, read [soothing a crying baby](/father/soothing-crying-baby)."
         }
       ],
       "cites": [
@@ -406,15 +374,46 @@
       ]
     }
   ],
-  "redFlags": null,
+  "redFlags": {
+    "intro": {
+      "ar": "اتصل بالطبيب أو توجّه إلى الطوارئ فوراً في هذه الحالات:",
+      "en": "Call the doctor or go to the emergency room straight away in these cases:"
+    },
+    "items": [
+      {
+        "ar": "نزيف مهبلي أو سقوط أو ضربة على البطن أثناء الحمل، خاصة إذا كانت فصيلة زوجتكَ سالبة.",
+        "en": "Vaginal bleeding, a fall or a blow to the belly during pregnancy, especially if your wife is Rh-negative."
+      },
+      {
+        "ar": "اصفرار جلد المولود أو عينيه خلال أول ٢٤ ساعة بعد الولادة.",
+        "en": "Yellowing of the newborn's skin or eyes in the first 24 hours after birth."
+      },
+      {
+        "ar": "مولود مصفرّ ينام أكثر من المعتاد أو يصعب إيقاظه أو لا يرضع جيداً.",
+        "en": "A jaundiced baby who is sleepier than usual, hard to wake or not feeding well."
+      },
+      {
+        "ar": "مولود مصفرّ جسمه رخو أو متيبّس، أو لديه حركات ارتجاف.",
+        "en": "A jaundiced baby who is floppy or stiff, or has jerking movements."
+      },
+      {
+        "ar": "مولود مصفرّ حرارته ٣٨ درجة مئوية أو أكثر، أو ٣٦ أو أقل، أو يتنفس بسرعة أو بصعوبة، أو لا يبلل الحفاض.",
+        "en": "A jaundiced baby with a temperature of 38°C or more, or 36°C or less, with fast or difficult breathing, or with no wet diapers."
+      },
+      {
+        "ar": "بول أصفر داكن أو بني، أو براز فاتح اللون يميل إلى الأبيض: موعد عاجل مع الطبيب في اليوم نفسه.",
+        "en": "Dark yellow or brown urine, or pale, whitish poop: an urgent doctor visit the same day."
+      }
+    ]
+  },
   "cta": {
     "headline": {
       "ar": "تابع حمل زوجتكَ أسبوعاً بأسبوع عبر وضع الشريك في نواة",
       "en": "Follow your wife's pregnancy week by week with partner mode in Nawah"
     },
     "body": {
-      "ar": "سجّل موعد فحص الفصيلة في الزيارة الأولى وموعد الحقنة في الأسبوع ٢٨ ضمن المواعيد المشتركة في تطبيق نواة، فيصلكما التذكير معاً ولا يضيع موعد. بربط حسابكَ بحساب زوجتكَ برمز بسيط ترى أسبوع الحمل نفسه الذي تراه، ويصلكَ إشعار عند كل جلسة ركلات تسجّلها.",
-      "en": "Add the first-visit blood group test and the week-28 injection to the shared appointments in Nawah, so the reminder reaches you both and no date slips. Link your account to your wife's with a simple code to see the same pregnancy week she sees, and get a notification each time she logs a kick session."
+      "ar": "أضف موعد فحص الفصيلة وموعد حقنة الأسبوع ٢٨ إلى المواعيد المشتركة في تطبيق نواة، فيصل التذكير إلى هاتفكَ وهاتف زوجتكَ. اربط حسابكَ بحسابها برمز بسيط لترى أسبوع الحمل نفسه.",
+      "en": "Add the blood type test and the week 28 shot to the shared appointments in Nawah, and the reminder reaches your phone and your wife's. Link your account to hers with a simple code to see the same pregnancy week."
     },
     "button": {
       "ar": "حمّلوا نواة",
@@ -428,8 +427,8 @@
         "en": "When is the Rh injection given after birth?"
       },
       "a": {
-        "ar": "وفقاً لكليفلاند كلينك (Cleveland Clinic)، تحصل الأم سالبة العامل على حقنة الغلوبيولين المناعي عادةً في الأسبوع ٢٨ من الحمل، وقد تحتاج جرعة ثانية خلال ٧٢ ساعة من الولادة إذا كان المولود موجب العامل. تأكد من نتيجة فحص دم المولود قبل الخروج من المستشفى.",
-        "en": "According to Cleveland Clinic, an Rh-negative mother usually gets Rh immune globulin around week 28 of pregnancy, and may need a second dose within 72 hours of delivery if the baby is Rh-positive. Check the baby's blood test result before leaving the hospital."
+        "ar": "تُؤخذ إبرة الفصيلة خلال ٧٢ ساعة بعد الولادة إذا كانت فصيلة الأم سالبة وفصيلة المولود موجبة، وفقاً لكليفلاند كلينك. وتسبقها جرعة في الأسبوع ٢٨ من الحمل. اسأل عن فصيلة المولود قبل الخروج من المستشفى.",
+        "en": "The Rh shot is given within 72 hours after birth if the mother is Rh-negative and the baby Rh-positive, according to Cleveland Clinic. An earlier dose is given at week 28. Ask for the baby's blood type before you leave the hospital."
       }
     },
     {
@@ -438,18 +437,18 @@
         "en": "The mother is Rh-positive and the father Rh-negative: is the baby at risk?"
       },
       "a": {
-        "ar": "لا. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، إذا أظهر فحص الدم أن فصيلة الأم موجبة فلا يوجد خطر للإصابة بمرض انحلال الدم عند الجنين والمولود. الحالة الوحيدة التي تحتاج متابعة هي أن تكون الأم سالبة والجنين موجباً.",
-        "en": "No. According to the NHS, if the blood test shows the mother is D (Rh) positive, there is no risk of haemolytic disease of the fetus and newborn. The only case that needs follow-up is an Rh-negative mother carrying an Rh-positive baby."
+        "ar": "لا. إذا كانت فصيلة الأم موجبة فلا خطر من مرض انحلال الدم الذي يسببه عامل ريسوس، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). الحالة التي تحتاج إلى متابعة هي أم سالبة وجنين موجب.",
+        "en": "No. If the mother is Rh-positive, there is no risk of the hemolytic disease caused by the Rh factor, according to the NHS. The case that needs follow-up is an Rh-negative mother with an Rh-positive baby."
       }
     },
     {
       "q": {
-        "ar": "تشابه فصيلة دم الحامل وزوجها، هل يمنع المشكلة؟",
-        "en": "If the wife and husband have the same blood type, is there still a problem?"
+        "ar": "هل يسبب تشابه فصيلة دم الحامل وزوجها مشكلة؟",
+        "en": "Is it a problem if husband and wife have the same blood type?"
       },
       "a": {
-        "ar": "وفقاً لجدول كليفلاند كلينك (Cleveland Clinic)، إذا كان الزوجان كلاهما سالبي العامل فسيكون الجنين سالباً ولا يوجد خطر عدم توافق ريسوس، وإذا كانا كلاهما موجبين فلا خطر كذلك. المهم هو عامل ريسوس للأم، لا الحرف وحده.",
-        "en": "According to Cleveland Clinic's table, if both parents are Rh-negative the baby will be Rh-negative and there is no Rh incompatibility risk; if both are Rh-positive there is no risk either. What matters is the mother's Rh factor, not the letter alone."
+        "ar": "تشابه الفصيلتين لا يسبب مشكلة. إذا كانت الفصيلتان سالبتين فالجنين سالب، وإذا كانت فصيلة الأم موجبة فلا خطر من ريسوس. المهم هو العلامة (+ أو −) عند الأم، لا الحرف.",
+        "en": "The same blood type is not a problem. If both parents are negative, the baby is negative, and if the mother is positive there is no Rh risk. What matters is the mother's sign (+ or −), not the letter."
       }
     },
     {
@@ -458,8 +457,8 @@
         "en": "When is the blood group test done in pregnancy?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يُعرض فحص الدم في أول موعد متابعة للحمل بين الأسبوع ٨ والأسبوع ١٢، لمعرفة فصيلة الأم والبحث عن أي أجسام مضادة في دمها.",
-        "en": "According to the NHS, the blood test is offered at the first antenatal appointment, at 8 to 12 weeks, to find the mother's blood type and look for any antibodies."
+        "ar": "في أول موعد متابعة، بين الأسبوع ٨ والأسبوع ١٢. ويكشف التحليل فصيلة الأم وأي أجسام مضادة في دمها، وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
+        "en": "At the first antenatal appointment, between week 8 and week 12. The test shows the mother's blood type and any antibodies in her blood, according to the NHS."
       }
     },
     {
@@ -468,8 +467,8 @@
         "en": "Does an Rh-negative pregnant woman need an injection after bleeding or a fall?"
       },
       "a": {
-        "ar": "وفقاً لكليفلاند كلينك (Cleveland Clinic)، قد يختلط قليل من دم الجنين بدم الأم عند أي نزيف مهبلي أثناء الحمل أو إصابة في البطن أو فحوصات مثل بزل السائل الأمنيوسي. اتصل بالطبيب فوراً وأخبره أن زوجتكَ سالبة العامل ليقرر إن كانت تحتاج جرعة.",
-        "en": "According to Cleveland Clinic, a small amount of fetal blood can mix with the mother's blood during any vaginal bleeding in pregnancy, an abdominal injury, or tests such as amniocentesis. Call the doctor straight away and say your wife is Rh-negative so they can decide whether she needs a dose."
+        "ar": "قد تحتاج إليها. يمكن أن يختلط قليل من دم الجنين بدم الأم عند النزيف أو إصابة البطن. اتصل بالطبيب في اليوم نفسه وأخبره أن فصيلتها سالبة، فهو يقرر إن كانت تحتاج إلى جرعة.",
+        "en": "She may. A little of the baby's blood can mix with hers after bleeding or an injury to the belly. Call the doctor the same day and say she is Rh-negative, so the doctor can decide whether she needs a dose."
       }
     },
     {
@@ -478,8 +477,8 @@
         "en": "How does blood type O affect pregnancy?"
       },
       "a": {
-        "ar": "وفقاً لكليفلاند كلينك (Cleveland Clinic)، يحدث عدم توافق فصائل ABO في نحو ١٥ من كل ١٠٠ حمل، وأشيعه أن تكون الأم من فصيلة O والجنين من A أو B أو AB، لكن المشكلات الفعلية نادرة جداً وتحدث في أقل من ١٪ من حالات الحمل.",
-        "en": "According to Cleveland Clinic, ABO incompatibility happens in about 15 out of 100 pregnancies, most often when the mother is type O and the baby is A, B or AB, but actual problems are extremely rare, in under 1% of pregnancies."
+        "ar": "تأثيرها محدود غالباً. إذا كانت فصيلة الأم O والجنين A أو B، فقد يظهر عند المولود اصفرار بعد الولادة. وتحدث مشكلة فعلية في أقل من ١٪ من حالات الحمل، وفقاً لكليفلاند كلينك.",
+        "en": "Usually not much. If the mother is type O and the baby A or B, the newborn may have jaundice after birth. A real problem happens in under 1% of pregnancies, according to Cleveland Clinic."
       }
     },
     {
@@ -488,8 +487,8 @@
         "en": "Does Rh incompatibility happen in the first pregnancy?"
       },
       "a": {
-        "ar": "وفقاً لكليفلاند كلينك (Cleveland Clinic)، لا تحدث مضاعفات عدم توافق ريسوس عادةً في الحمل الأول، لأن اختلاط الدم غير مرجح قبل الولادة، لكن الأجسام المضادة التي تتكوّن بعدها قد تؤثر في الحمل التالي، ولهذا تُعطى الحقنة الوقائية في كل حمل.",
-        "en": "According to Cleveland Clinic, Rh incompatibility complications don't usually happen in a first pregnancy, because blood is unlikely to mix before delivery, but antibodies made afterwards can affect the next pregnancy, which is why the preventive injection is given in every pregnancy."
+        "ar": "نادراً، لأن الدم يختلط غالباً عند الولادة. لكن الأجسام المضادة التي تتكوّن بعدها قد تؤثر في الحمل التالي، ولهذا تُعطى الحقنة في كل حمل.",
+        "en": "Rarely, because blood usually mixes at birth. But antibodies made afterwards can affect the next pregnancy, which is why the shot is given in every pregnancy."
       }
     }
   ],
@@ -512,7 +511,7 @@
         "en": "Haemolytic disease of the fetus and newborn (HDFN)"
       },
       "url": "https://www.nhs.uk/conditions/rhesus-disease-hdfn/",
-      "retrieved": "2026-11-13"
+      "retrieved": "2026-12-30"
     },
     {
       "id": "src3",
@@ -542,11 +541,12 @@
         "en": "Jaundice in babies"
       },
       "url": "https://www.nhs.uk/conditions/jaundice-in-babies/",
-      "retrieved": "2026-11-13"
+      "retrieved": "2026-12-30"
     }
   ],
   "heroAlt": {
     "ar": "دفتر مفتوح بسطور فارغة وقلم بجوار كوب أبيض على طاولة خشبية",
     "en": "An open lined notebook with a pen beside a white mug on a wooden table"
-  }
+  },
+  "updated": "2026-12-30"
 }

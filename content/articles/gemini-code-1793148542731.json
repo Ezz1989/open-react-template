@@ -18,10 +18,10 @@
   ],
   "imageQuery": "airplane wing view from window above clouds",
   "related": [
-    "/ar/guide/1",
-    "/ar/guide/5",
     "/ar/guide/8",
-    "/ar/father/hospital-bag"
+    "/ar/tools/due-date",
+    "/ar/father/labour-signs",
+    "/ar/articles/mother_expansion/swollen-feet-during-pregnancy"
   ],
   "eyebrow": {
     "ar": "دليل الأم · السفر والحركة",
@@ -36,12 +36,12 @@
     "en": "Flying During Pregnancy: Safe Weeks & Rules | Nawah"
   },
   "description": {
-    "ar": "تعرفي على شروط السفر بالطائرة للحامل والأسابيع الآمنة للطيران في كل شهر، ومتى تطلب شركات الطيران تقريراً طبياً، ونصائح الوقاية أثناء الرحلة.",
-    "en": "Learn the medical rules for flying during pregnancy, safe weeks by trimester, when airlines ask for a doctor's letter, and how to stay comfortable in flight."
+    "ar": "السفر بالطائرة للحامل آمن غالباً قبل الأسبوع ٣٧. جدول بشروط السعودية وطيران ناس والإمارات والقطرية: متى تُطلب الشهادة الطبية وكم مدتها، ومتى يُرفض السفر.",
+    "en": "Flying while pregnant is usually safe before week 37. See when Saudia, flynas, Emirates and Qatar Airways ask for a medical certificate or refuse travel."
   },
   "standfirst": {
-    "ar": "دليل طبي واضح يوضح لكِ الأسابيع الآمنة لركوب الطائرة خلال حملكِ، والأوراق التي تطلبها شركات الطيران، وخطوات حماية صحتكِ وصحة جنينكِ في الجو.",
-    "en": "A clear medical guide explaining which weeks are safe to fly during your pregnancy, what paperwork airlines ask for, and how to protect your health in the air."
+    "ar": "السفر بالطائرة للحامل آمن إذا كان الحمل طبيعياً، وأنسب وقت له قبل الأسبوع ٣٧ في الحمل بجنين واحد وقبل الأسبوع ٣٢ في الحمل بتوأم. تطلب أغلب شركات الطيران شهادة طبية من الأسبوع ٢٨ أو ٢٩، ثم ترفض السفر بين الأسبوع ٣٥ والأسبوع ٣٧ حسب الشركة.",
+    "en": "Flying during pregnancy is safe when the pregnancy is uncomplicated, and the safest time is before week 37 with one baby or before week 32 with twins. Most airlines ask for a medical certificate from week 28 or 29, then refuse travel from somewhere between week 35 and week 37, depending on the airline."
   },
   "sections": [
     {
@@ -51,16 +51,16 @@
       },
       "body": [
         {
-          "ar": "يُعد السفر بالطائرة للحامل آمناً لكِ ولجنينكِ في معظم حالات الحمل الطبيعي التي تسير دون مضاعفات طبية. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، لا يسبب الطيران ضرراً للجنين، لكن شركات الطيران تطلب عادةً خطاباً طبياً بعد الأسبوع ٢٨ من الحمل، وتمنع السفر غالباً بعد الأسبوع ٣٧ في الحمل بجنين واحد أو بعد الأسبوع ٣٢ في الحمل بتوأم لارتفاع احتمال بدء المخاض.",
-          "en": "Flying during pregnancy is safe for you and your baby in most uncomplicated pregnancies. According to the UK National Health Service (NHS), air travel does not harm your baby, though airlines usually ask for a doctor's letter after week 28 and restrict flying after week 37 for a single baby or after week 32 for twins because the chance of labour rises."
+          "ar": "يُعد السفر بالطائرة للحامل آمناً في معظم حالات الحمل الطبيعي التي تسير دون مضاعفات طبية. ووفقاً للكلية الملكية لأطباء النساء والتوليد في بريطانيا (RCOG)، أنسب وقت للطيران هو ما قبل الأسبوع ٣٧ في الحمل بجنين واحد، وما قبل الأسبوع ٣٢ في الحمل بتوأم، لارتفاع احتمال بدء المخاض بعد ذلك.",
+          "en": "Flying during pregnancy is safe for mother and baby in most uncomplicated pregnancies. According to the UK Royal College of Obstetricians and Gynaecologists (RCOG), the safest time to fly is before week 37 with a single baby and before week 32 with twins, because the chance of labour rises after that."
         },
         {
-          "ar": "قبل حجز تذكرتكِ، تحتاجين إلى مراجعة طبيبكِ للتأكد من خلو حملكِ من أي مشكلات صحية قد تتأثر بطول الرحلة. يفحص الطبيب ضغط دمكِ، ومستوى الهيموجلوبين، ووضع المشيمة، ثم يحدد لكِ مدى ملاءمة السفر الجوي لحالتكِ الخاصة.",
-          "en": "Before booking your ticket, you should check with your doctor to make sure your pregnancy has no health issues that could be affected by the trip. Your doctor checks your blood pressure, haemoglobin level, and placenta position, then confirms whether air travel suits your condition."
+          "ar": "قبل حجز التذكرة، يجب مراجعة الطبيب للتأكد من خلو الحمل من أي مشكلات صحية قد تتأثر بالرحلة، مثل فقر الدم الشديد أو النزيف الحديث أو خطر الولادة المبكرة. وهو من يحدد مدى ملاءمة السفر الجوي للحامل.",
+          "en": "Before booking a ticket, check with the doctor that the pregnancy has no health issues that could be affected by the trip, such as severe anaemia, recent bleeding or a risk of early labour. The doctor confirms whether air travel suits the mother."
         },
         {
-          "ar": "تختلف متطلبات السفر الجوي باختلاف عمر حملكِ بالأسابيع وليس بالأشهر التقريبية فقط. يوضح الجدول التالي تقسيم مراحل الحمل والسياسات المعتادة في المطارات لتتمكني من التخطيط لرحلتكِ بسهولة.",
-          "en": "Air travel rules change depending on your exact pregnancy week rather than rough months alone. The table below outlines the stages of pregnancy and standard airport policies so you can plan your trip with confidence."
+          "ar": "تختلف متطلبات السفر الجوي باختلاف عمر الحمل بالأسابيع وليس بالأشهر التقريبية. يمكنكم معرفة الأسبوع بدقة من [حاسبة الحمل](/tools/due-date)، ثم الرجوع إلى الجدول التالي.",
+          "en": "Air travel rules change depending on the exact pregnancy week rather than rough months. You can find the exact week with our [pregnancy calculator](/tools/due-date), then check the table below."
         }
       ],
       "table": {
@@ -89,56 +89,260 @@
               "en": "Medically safe without complications, though nausea and tiredness are higher"
             },
             {
-              "ar": "لا يُطلب تقرير طبي في الحالات الطبيعية",
-              "en": "No medical letter needed in routine cases"
+              "ar": "لا يُطلب تقرير طبي في الحمل الطبيعي",
+              "en": "No medical letter needed in an uncomplicated pregnancy"
             }
           ],
           [
             {
-              "ar": "الشهر الرابع إلى السادس (الأسبوع ١٣ إلى ٢٧)",
-              "en": "Months 4 to 6 (weeks 13 to 27)"
+              "ar": "الشهر الرابع إلى السادس (الأسبوع ١٣ إلى ٢٤)",
+              "en": "Months 4 to 6 (weeks 13 to 24)"
             },
             {
-              "ar": "الفترة الأكثر راحة واستقراراً للطيران",
-              "en": "The most comfortable and settled period to fly"
+              "ar": "الفترة الأكثر راحة للطيران",
+              "en": "The most comfortable period to fly"
             },
             {
-              "ar": "يُسمح بالسفر عادةً دون تقرير طبي حتى نهاية الأسبوع ٢٧",
-              "en": "Travel is usually allowed without a medical letter until week 27"
+              "ar": "يُسمح بالسفر عادةً دون تقرير طبي",
+              "en": "Travel is usually allowed without a medical letter"
             }
           ],
           [
             {
-              "ar": "الشهر السابع والثامن (الأسبوع ٢٨ إلى ٣٦)",
-              "en": "Months 7 and 8 (weeks 28 to 36)"
+              "ar": "الشهر السابع والثامن (الأسبوع ٢٥ إلى ٣٢)",
+              "en": "Months 7 and 8 (weeks 25 to 32)"
             },
             {
-              "ar": "آمن مع المتابعة، لكن يزداد ثقل الجسم وتورم القدمين",
-              "en": "Safe with monitoring, though body heaviness and ankle swelling increase"
+              "ar": "آمن في الحمل الطبيعي بعد استشارة الطبيب، وقد يكون متعباً",
+              "en": "Safe in an uncomplicated pregnancy after asking the doctor, though it can be tiring"
             },
             {
-              "ar": "تطلب معظم الشركات خطاباً طبياً يوضح موعد الولادة المتوقع",
-              "en": "Most airlines ask for a medical letter stating your due date"
+              "ar": "تطلب أغلب الشركات شهادة طبية من الأسبوع ٢٨ أو ٢٩، ويتوقف قبول الحمل بتوأم عند نهاية الأسبوع ٣١ أو ٣٢",
+              "en": "Most airlines ask for a medical certificate from week 28 or 29, and twin pregnancies are refused after week 31 or 32"
             }
           ],
           [
             {
-              "ar": "الشهر التاسع (بعد الأسبوع ٣٧ أو ٣٢ للتوأم)",
-              "en": "Month 9 (after week 37, or week 32 for twins)"
+              "ar": "الشهر التاسع (الأسبوع ٣٣ إلى ٤٠)",
+              "en": "Month 9 (weeks 33 to 40)"
             },
             {
-              "ar": "يرتفع احتمال بدء المخاض والولادة في أي وقت",
-              "en": "The chance of going into labour rises significantly"
+              "ar": "يرتفع احتمال بدء المخاض، خصوصاً من الأسبوع ٣٧",
+              "en": "The chance of going into labour rises, especially from week 37"
             },
             {
-              "ar": "تمنع أغلب شركات الطيران صعود الحامل إلى الطائرة",
-              "en": "Most airlines do not allow pregnant passengers to fly"
+              "ar": "السفر بشهادة طبية فقط، ثم يُرفض من الأسبوع ٣٥ أو ٣٦ أو ٣٧ حسب الشركة",
+              "en": "Only with a medical certificate, then refused from week 35, 36 or 37 depending on the airline"
             }
           ]
         ]
       },
       "cites": [
-        "src1"
+        "rcog",
+        "src1",
+        "cc"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "شروط سفر الحامل على الخطوط السعودية وطيران ناس والإمارات والقطرية",
+        "en": "Saudia, flynas, Emirates and Qatar Airways: rules for flying while pregnant"
+      },
+      "body": [
+        {
+          "ar": "أقصر حد بين هذه الشركات هو حد الخطوط السعودية، التي ترفض السفر من الأسبوع ٣٥، ثم طيران ناس من الأسبوع ٣٦. أما الإمارات والاتحاد وفلاي دبي والقطرية والملكية الأردنية فتقبل الحامل بجنين واحد حتى نهاية الأسبوع ٣٦ بشهادة طبية. اسم كل شركة في الجدول رابط لصفحة شروطها.",
+          "en": "Saudia has the earliest limit of these airlines and refuses travel from week 35, followed by flynas from week 36. Emirates, Etihad, flydubai, Qatar Airways and Royal Jordanian accept a mother expecting one baby until the end of week 36 with a medical certificate. Each airline name in the table links to its own rules page."
+        },
+        {
+          "ar": "هذه شروط الحمل الطبيعي. وعند وجود مضاعفات تطلب شركات مثل الإمارات والقطرية والاتحاد نموذجاً طبياً خاصاً (MEDIF) في أي أسبوع، ويُرسل قبل الرحلة بمدة لا تقل عن ٤٨ ساعة في الإمارات والقطرية.",
+          "en": "These rules are for uncomplicated pregnancies. If there are complications, airlines such as Emirates, Qatar Airways and Etihad ask for a special medical form (MEDIF) at any week. Emirates and Qatar Airways want it at least 48 hours before the flight."
+        }
+      ],
+      "table": {
+        "head": [
+          {
+            "ar": "شركة الطيران",
+            "en": "Airline"
+          },
+          {
+            "ar": "الشهادة الطبية مطلوبة (جنين واحد)",
+            "en": "Certificate needed (one baby)"
+          },
+          {
+            "ar": "السفر مرفوض (جنين واحد)",
+            "en": "Travel refused (one baby)"
+          },
+          {
+            "ar": "السفر مرفوض (توأم)",
+            "en": "Travel refused (twins)"
+          },
+          {
+            "ar": "عمر الشهادة عند السفر",
+            "en": "Age of the certificate"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "[الخطوط السعودية](https://www.saudia.com/before-flying/special-assistance/special-care/travel-health-requirements)",
+              "en": "[Saudia](https://www.saudia.com/before-flying/special-assistance/special-care/travel-health-requirements)"
+            },
+            {
+              "ar": "بعد الأسبوع ٣٢ (نموذج MEDIF)، وقبله عند توقع مضاعفات",
+              "en": "After week 32 (MEDIF form), and earlier if complications are expected"
+            },
+            {
+              "ar": "من الأسبوع ٣٥",
+              "en": "From week 35"
+            },
+            {
+              "ar": "لا تحدد الصفحة أسبوعاً للتوأم",
+              "en": "The page gives no week for twins"
+            },
+            {
+              "ar": "١٠ أيام",
+              "en": "10 days"
+            }
+          ],
+          [
+            {
+              "ar": "[طيران ناس](https://www.flynas.com/en/plan-my-trip/special-services)",
+              "en": "[flynas](https://www.flynas.com/en/plan-my-trip/special-services)"
+            },
+            {
+              "ar": "من الأسبوع ٢٨ إلى نهاية الأسبوع ٣٥",
+              "en": "Week 28 to the end of week 35"
+            },
+            {
+              "ar": "من الأسبوع ٣٦",
+              "en": "From week 36"
+            },
+            {
+              "ar": "من الأسبوع ٣٢",
+              "en": "From week 32"
+            },
+            {
+              "ar": "٧ أيام، ولا تُقبل شهادة القابلة",
+              "en": "7 days; midwife certificates are not accepted"
+            }
+          ],
+          [
+            {
+              "ar": "[طيران الإمارات](https://www.emirates.com/english/before-you-fly/health/before-you-leave/)",
+              "en": "[Emirates](https://www.emirates.com/english/before-you-fly/health/before-you-leave/)"
+            },
+            {
+              "ar": "من الأسبوع ٢٩ إلى نهاية الأسبوع ٣٦",
+              "en": "Week 29 to the end of week 36"
+            },
+            {
+              "ar": "من الأسبوع ٣٧",
+              "en": "From week 37"
+            },
+            {
+              "ar": "من الأسبوع ٣٣",
+              "en": "From week 33"
+            },
+            {
+              "ar": "لا تحدد الصفحة مدة",
+              "en": "The page gives no time limit"
+            }
+          ],
+          [
+            {
+              "ar": "[الاتحاد للطيران](https://www.etihad.com/en/help/special-assistance)",
+              "en": "[Etihad Airways](https://www.etihad.com/en/help/special-assistance)"
+            },
+            {
+              "ar": "من الأسبوع ٢٩ إلى نهاية الأسبوع ٣٦",
+              "en": "Week 29 to the end of week 36"
+            },
+            {
+              "ar": "من الأسبوع ٣٧",
+              "en": "From week 37"
+            },
+            {
+              "ar": "من الأسبوع ٣٣",
+              "en": "From week 33"
+            },
+            {
+              "ar": "لا تحدد الصفحة مدة",
+              "en": "The page gives no time limit"
+            }
+          ],
+          [
+            {
+              "ar": "[فلاي دبي](https://www.flydubai.com/en/flying-with-us/accessibility-and-assistance-services/expectant-mothers/)",
+              "en": "[flydubai](https://www.flydubai.com/en/flying-with-us/accessibility-and-assistance-services/expectant-mothers/)"
+            },
+            {
+              "ar": "من الأسبوع ٢٩ إلى نهاية الأسبوع ٣٦",
+              "en": "Week 29 to the end of week 36"
+            },
+            {
+              "ar": "من الأسبوع ٣٧",
+              "en": "From week 37"
+            },
+            {
+              "ar": "من الأسبوع ٣٣",
+              "en": "From week 33"
+            },
+            {
+              "ar": "٣ أسابيع، والأصل فقط",
+              "en": "3 weeks; original only"
+            }
+          ],
+          [
+            {
+              "ar": "[الخطوط القطرية](https://www.qatarairways.com/en/family/expectant-mothers.html)",
+              "en": "[Qatar Airways](https://www.qatarairways.com/en/family/expectant-mothers.html)"
+            },
+            {
+              "ar": "من الأسبوع ٢٩ إلى نهاية الأسبوع ٣٦",
+              "en": "Week 29 to the end of week 36"
+            },
+            {
+              "ar": "من الأسبوع ٣٧",
+              "en": "From week 37"
+            },
+            {
+              "ar": "من الأسبوع ٣٣",
+              "en": "From week 33"
+            },
+            {
+              "ar": "١٠ أيام، وتُكتب بالإنجليزية",
+              "en": "10 days; written in English"
+            }
+          ],
+          [
+            {
+              "ar": "[الملكية الأردنية](https://www.rj.com/en/info-and-tips/special-services/flying-when-pregnant)",
+              "en": "[Royal Jordanian](https://www.rj.com/en/info-and-tips/special-services/flying-when-pregnant)"
+            },
+            {
+              "ar": "بعد الأسبوع ٢٨",
+              "en": "After week 28"
+            },
+            {
+              "ar": "من الأسبوع ٣٧",
+              "en": "From week 37"
+            },
+            {
+              "ar": "من الأسبوع ٣٣",
+              "en": "From week 33"
+            },
+            {
+              "ar": "٧ أيام",
+              "en": "7 days"
+            }
+          ]
+        ]
+      },
+      "afterBullets": [
+        {
+          "ar": "آخر مراجعة لشروط الشركات: ديسمبر ٢٠٢٦. لم نتمكن من فتح صفحة مصر للطيران للتحقق من شروطها، لذلك يجب سؤال الشركة مباشرة قبل الحجز.",
+          "en": "Airline rules last checked: December 2026. We could not open EgyptAir's page to check its rules, so ask the airline directly before booking."
+        }
       ]
     },
     {
@@ -148,38 +352,37 @@
       },
       "body": [
         {
-          "ar": "لا يزيد الطيران في الثلث الأول من الحمل من خطر الإجهاض إذا كان حملكِ سليماً ومستقراً. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تفضل بعض النساء تأجيل السفر خلال أول ١٢ أسبوعاً من الحمل بسبب التعب والغثيان، ولأن احتمال الإجهاض يكون أعلى طبيعياً في الشهور الـ ٣ الأولى سواء سافرتِ أم لم تسافري.",
-          "en": "Flying in the first trimester does not increase the risk of miscarriage when your pregnancy is healthy. According to the NHS, some women prefer not to travel during the first 12 weeks because of tiredness and nausea, and because the risk of miscarriage is naturally higher in the first 3 months whether you travel or not."
+          "ar": "لا يزيد الطيران في الثلث الأول من خطر الإجهاض إذا كان الحمل سليماً، فلا دليل على ذلك وفقاً للكلية الملكية لأطباء النساء والتوليد في بريطانيا (RCOG). وتوضح هيئة الخدمات الصحية البريطانية (NHS) أن بعض النساء يفضلن تأجيل السفر خلال أول ١٢ أسبوعاً من الحمل بسبب التعب والغثيان، ولأن احتمال الإجهاض يكون أعلى طبيعياً في الشهور الثلاثة الأولى سواء سافرت الحامل أم لم تسافر.",
+          "en": "Flying in the first trimester does not increase the risk of miscarriage in a healthy pregnancy: the RCOG says there is no evidence for it. According to the NHS, some women prefer not to travel during the first 12 weeks because of tiredness and nausea, and because the risk of miscarriage is naturally higher in the first 3 months whether they travel or not."
         },
         {
-          "ar": "عند التخطيط من أجل السفر بالطائرة للحامل في الشهر الأول أو السفر بالطائرة للحامل في الشهر الثاني، قد تشعرين بأن روائح المقصورة وحركة الطائرة تزيد من دوار الصباح. يساعدكِ اختيار مقعد قريب من جناح الطائرة على تقليل الشعور بالاهتزاز، كما يمنحكِ المقعد المطل على الممر حرية الوصول السريع إلى دورة المياه.",
-          "en": "When planning air travel in the first month or second month of pregnancy, cabin smells and plane motion may make morning sickness feel stronger. Choosing a seat over the wing reduces turbulence motion, and an aisle seat gives you quick access to the restroom."
+          "ar": "في الشهر الأول أو الثاني قد تزيد حركة الطائرة من غثيان الحمل. ويمنح المقعد المطل على الممر حرية الوصول السريع إلى دورة المياه والمشي أثناء الرحلة.",
+          "en": "In the first or second month of pregnancy, the motion of the plane may make morning sickness feel stronger. An aisle seat gives quick access to the toilet and room to walk."
         },
         {
-          "ar": "أما عند السفر بالطائرة للحامل في الشهر الثالث، فتبدأ حدة الغثيان بالهدوء تدريجياً لدى كثير من الأمهات مع اقتراب الأسبوع ١٢. لتمر رحلتكِ في الشهور الأولى بأقل قدر من الإزعاج، اتبعي الخطوات العملية التالية قبل الصعود إلى الطائرة:",
-          "en": "By the third month of pregnancy, nausea gradually starts to settle for many women as week 12 approaches. To keep your first-trimester flight comfortable, follow these practical steps before boarding:"
+          "ar": "أما في الشهر الثالث فقد يستمر الغثيان، إذ يهدأ عادةً بين الأسبوع ١٦ والأسبوع ٢٠. ويجب استشارة الطبيب قبل السفر عند وجود قيء شديد يمنع الاحتفاظ بالسوائل، أو أي نزيف مهبلي.",
+          "en": "In the third month nausea may still be there: it usually clears up by weeks 16 to 20. Ask the doctor before flying if there is severe vomiting that keeps fluids from staying down, or any vaginal bleeding."
         }
       ],
       "bullets": [
         {
-          "ar": "احتفظي في حقيبة يدكِ بوجبات خفيفة جافة مثل البسكويت المملح أو المكسرات لتهدئة الغثيان فور استيقاظكِ أو أثناء الإقلاع.",
-          "en": "Keep dry snacks like plain crackers or nuts in your carry-on bag to settle nausea when waking up or during take-off."
+          "ar": "وجبات خفيفة جافة في حقيبة اليد مثل البسكويت السادة لتهدئة الغثيان.",
+          "en": "Keep dry snacks like plain crackers in the carry-on bag to settle nausea."
         },
         {
-          "ar": "اشربي الماء على دفعات صغيرة طوال الرحلة لتعويض الجفاف الناتج عن هواء مقصورة الطائرة الجاف.",
-          "en": "Sip water regularly throughout the flight to counter dehydration caused by dry cabin air."
+          "ar": "شرب الماء على دفعات صغيرة طوال الرحلة.",
+          "en": "Sip water regularly throughout the flight."
         },
         {
-          "ar": "استشيري طبيبكِ قبل السفر إذا كنتِ تعانين من قيء شديد يمنعكِ من الاحتفاظ بالسوائل، أو إذا لاحظتِ أي نزيف مهبلي.",
-          "en": "Consult your doctor before flying if you have severe vomiting that keeps you from holding down fluids, or if you notice any vaginal bleeding."
-        },
-        {
-          "ar": "ارتدي ملابس قطنية واسعة ومريحة لا تضغط على منطقة البطن والخصر أثناء الجلوس لساعات طويلة.",
-          "en": "Wear loose, breathable cotton clothing that does not press on your waist or abdomen during long hours of sitting."
+          "ar": "ملابس واسعة ومريحة لا تضغط على منطقة البطن والخصر أثناء الجلوس لساعات طويلة.",
+          "en": "Wear loose clothing that does not press on the waist or abdomen during long hours of sitting."
         }
       ],
       "cites": [
-        "src1"
+        "rcog",
+        "src1",
+        "cc",
+        "nvp"
       ]
     },
     {
@@ -189,24 +392,26 @@
       },
       "body": [
         {
-          "ar": "يمثل الثلث الثاني من الحمل، الممتد من الأسبوع ١٣ حتى نهاية الأسبوع ٢٧، الفترة الذهبية والأكثر راحة للسفر الجوي. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تنحسر نوبات الغثيان الصباحي في هذه المرحلة وتستعيدين نشاطكِ البدني قبل أن يصبح حجم البطن كبيراً في الشهور الأخيرة.",
-          "en": "The second trimester, running from week 13 to the end of week 27, is the most comfortable window for air travel. According to the NHS, morning sickness usually fades by this stage and your energy returns before your bump grows heavier in late pregnancy."
+          "ar": "الثلث الثاني من الحمل هو الفترة الأكثر راحة للسفر الجوي. ووفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يجد كثير من النساء أن أنسب وقت للسفر هو ما بين الشهر الرابع والشهر السادس. ففي هذه المرحلة يكون غثيان الصباح قد خفّ غالباً، ولم يصبح حجم البطن كبيراً بعد.",
+          "en": "The second trimester is the most comfortable window for air travel. According to the NHS, many women find the best time to travel is between 4 and 6 months. Morning sickness has usually faded by this stage, and the bump is not yet heavy."
         },
         {
-          "ar": "لذلك يُعد السفر بالطائرة للحامل في الشهر الرابع أو السفر بالطائرة للحامل في الشهر الخامس خياراً مناسباً إذا كنتِ ترغبين في قضاء إجازة هادئة أو زيارة عائلتكِ. في هذه الأسابيع، يكون خطر الإجهاض قد انخفض مقارنة بالشهور الـ ٣ الأولى، ويكون احتمال الولادة المبكرة لا يزال منخفضاً في حالات الحمل الطبيعي.",
-          "en": "Flying in the fourth or fifth month of pregnancy is therefore a practical choice if you want to take a quiet holiday or visit family. During these weeks, the chance of miscarriage is lower than in the first 3 months, and the risk of early labour remains low in a healthy pregnancy."
+          "ar": "لذلك يُعد السفر بالطائرة للحامل في الشهر الرابع أو الخامس خياراً مناسباً لقضاء إجازة هادئة أو زيارة العائلة. ويذكر كليفلاند كلينك أن خطر المضاعفات يكون في أدنى مستوياته خلال الثلث الثاني.",
+          "en": "Flying in the fourth or fifth month of pregnancy is therefore a practical choice for a quiet holiday or a family visit. Cleveland Clinic notes that the risk of complications is lowest during the second trimester."
         },
         {
-          "ar": "عند السفر بالطائرة للحامل في الشهر السادس، يبدأ حجم بطنكِ بالظهور بوضوح، مما يتطلب ربط حزام الأمان بالطريقة الصحيحة داخل الطائرة. ضعي شريط الحزام أسفل بطنكِ مباشرةً فوق عظم الحوض وأعلى الفخذين، ولا تضعيه أبداً فوق منتصف البطن، حتى تحمي جنينكِ من أي ضغط مفاجئ عند حدوث مطبات هوائية.",
-          "en": "When flying in the sixth month of pregnancy, your bump is more visible, so fastening your seat belt properly on board matters. Place the lap strap low beneath your bump across your pelvis and upper thighs, never across the middle of your belly, to protect your baby during sudden turbulence."
+          "ar": "عند السفر في الشهر السادس، يحتاج حزام الأمان إلى طريقة ربط صحيحة. يوضع شريط الحزام أسفل البطن مباشرةً وفوق أعلى الفخذين، ولا يوضع أبداً فوق منتصف البطن. ويمكن طلب وصلة إضافية للحزام من طاقم الطائرة.",
+          "en": "When flying in the sixth month of pregnancy, fastening the seat belt properly matters. Place the lap strap low beneath the bump and across the upper thighs, never across the middle of the belly. The cabin crew can provide a seat belt extension."
         },
         {
-          "ar": "حتى في هذه الأشهر المريحة، احرصي على أخذ نسخة من ملف متابعة حملكِ وصور التحاليل الأساسية معكِ في حقيبة اليد. وجود هذه الأوراق يسهل على أي طبيب في وجهة سفركِ فهم تاريخكِ الصحي بسرعة إذا احتجتِ إلى استشارة طارئة.",
-          "en": "Even during these comfortable months, keep a copy of your maternity notes and basic lab results in your hand luggage. Having these papers helps any doctor at your destination understand your medical history quickly if you need an unexpected check-up."
+          "ar": "حتى في هذه الأشهر المريحة، من المفيد أخذ نسخة من ملف متابعة الحمل والتحاليل الأساسية في حقيبة اليد. وجود هذه الأوراق يسهل على أي طبيب في وجهة السفر فهم التاريخ الصحي للحامل بسرعة إذا احتاجت إلى استشارة طارئة.",
+          "en": "Even during these comfortable months, keep a copy of the maternity notes and basic lab results in the hand luggage. Having these papers helps any doctor at your destination understand the mother's medical history quickly if she needs an unexpected check-up."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "cc",
+        "rcog"
       ]
     },
     {
@@ -216,24 +421,25 @@
       },
       "body": [
         {
-          "ar": "تبدأ القيود الإدارية والطبية الصارمة على ركوب الطائرة منذ بداية الأسبوع ٢٨ من الحمل، أي مع دخولكِ الشهر السابع. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تطلب شركات الطيران بعد الأسبوع ٢٨ خطاباً موقعاً من طبيبكِ يؤكد موعد ولادتكِ المتوقع ويثبت أنكِ لستِ معرضة لخطر حدوث مضاعفات.",
-          "en": "Strict airline and medical rules begin at week 28 of pregnancy, as you enter your seventh month. According to the NHS, after week 28 airlines may ask for a signed letter from your doctor or midwife confirming your due date and stating that you are not at risk of complications."
+          "ar": "تبدأ قيود شركات الطيران مع نهاية الشهر السابع، أي من الأسبوع ٢٨ أو ٢٩ من الحمل. ووفقاً لهيئة الخدمات الصحية البريطانية (NHS)، قد تطلب شركات الطيران بعد الأسبوع ٢٨ خطاباً من الطبيب أو القابلة يؤكد موعد الولادة المتوقع ويثبت أن الحامل ليست معرضة لخطر حدوث مضاعفات.",
+          "en": "Airline rules begin at the end of the seventh month, from week 28 or 29 of pregnancy. According to the NHS, after week 28 airlines may ask for a letter from the doctor or midwife confirming the due date and stating that the mother is not at risk of complications."
         },
         {
-          "ar": "إذا كنتِ تخططين من أجل السفر بالطائرة للحامل في الشهر السابع أو السفر بالطائرة للحامل في الشهر الثامن، فتأكدي من تاريخ صلاحية التقرير الطبي قبل التوجه إلى المطار. تشترط أغلب الخطوط الجوية أن يكون التقرير صادراً قبل موعد الرحلة بأيام قليلة، ويجب أن يشمل تاريخ رحلة العودة أيضاً إذا كانت بعد الأسبوع ٢٨.",
-          "en": "If you plan on flying in the seventh or eighth month of pregnancy, check the validity date required for your medical letter before heading to the airport. Most airlines ask that the letter be issued within a few days of departure, and it must cover your return flight date as well."
+          "ar": "عند التخطيط للسفر بالطائرة للحامل في الشهر السابع أو الشهر الثامن، يجب التأكد من تاريخ التقرير الطبي قبل التوجه إلى المطار، فبعض الشركات لا تقبل تقريراً مضى عليه أكثر من ٧ أيام. ويُحسب أسبوع الحمل في رحلة العودة أيضاً، وليس في رحلة الذهاب فقط.",
+          "en": "When planning to fly in the seventh or eighth month of pregnancy, check the date on the medical letter before heading to the airport, because some airlines do not accept one older than 7 days. Count the pregnancy week on the return flight too, not only on the way out."
         },
         {
-          "ar": "أما السفر بالطائرة للحامل في الشهر التاسع فترفضه معظم شركات الطيران لحماية سلامتكِ وسلامة المولود. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يرتفع احتمال الدخول في المخاض طبيعياً بعد الأسبوع ٣٧ من الحمل بجنين واحد، وبعد الأسبوع ٣٢ تقريباً إذا كنتِ حاملاً بتوأم، ولذلك تمنع شركات الطيران السفر في الأسابيع الأخيرة.",
-          "en": "Flying in the ninth month of pregnancy is refused by most airlines to protect both you and your baby. According to the NHS, the chance of going into labour is naturally higher after week 37 in a single pregnancy, and around week 32 if you are carrying twins, which is why airlines stop boarding in late pregnancy."
+          "ar": "أما السفر بالطائرة للحامل في الشهر التاسع فممكن في بدايته فقط وبشهادة طبية، ثم ترفضه الشركات من الأسبوع ٣٥ أو ٣٦ أو ٣٧. والسبب أن احتمال الدخول في المخاض يرتفع طبيعياً بعد الأسبوع ٣٧ من الحمل بجنين واحد، وبعد الأسبوع ٣٢ تقريباً في الحمل بتوأم. وإذا بدأ المخاض في الجو، فقد تضطر الطائرة إلى تغيير مسارها للوصول إلى رعاية طبية.",
+          "en": "Flying in the ninth month of pregnancy is only possible at its start and with a medical certificate; airlines then refuse it from week 35, 36 or 37. The reason is that the chance of going into labour is naturally higher after week 37 in a single pregnancy, and around week 32 with twins. If labour starts in the air, the pilot may have to divert the flight to get medical help."
         },
         {
-          "ar": "تذكري أيضاً أن حساب عمر الحمل لدى موظفي المطار يعتمد على التاريخ المدون في التقرير الطبي بالأسابيع والأيام الدقيقة. راجعي سياسة شركة الطيران التي اخترتها قبل شراء التذكرة، لأن بعض الشركات قد تضع سقفاً زمنياً أبكر للرحلات الدولية الطويلة.",
-          "en": "Keep in mind that airport staff calculate your pregnancy stage using the exact weeks and days written on your medical certificate. Check your chosen airline's policy before buying a ticket, as some carriers set earlier cut-off weeks for long international flights."
+          "ar": "تضع بعض الدول أيضاً قيوداً على دخول الحوامل من غير مواطنيها، وتنصح طيران الإمارات بسؤال القنصلية أو السفارة قبل السفر. ومن المهم أن يعرف الأب [علامات المخاض ومتى يجب الذهاب إلى المستشفى](/father/labour-signs) قبل أي رحلة في الشهور الأخيرة.",
+          "en": "Some countries also restrict entry for pregnant women who are not citizens, and Emirates advises asking the consulate or embassy before travelling. Before any trip in the last months, it helps if the father knows [the signs of labour and when to go to hospital](/father/labour-signs)."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "rcog"
       ]
     },
     {
@@ -243,43 +449,107 @@
       },
       "body": [
         {
-          "ar": "يُنصح بتأجيل السفر الجوي تماماً إذا كنتِ تعانين من مضاعفات طبية قد تتفاقم بعيداً عن المستشفى الذي تتابعين فيه حملكِ. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يجب عليكِ مناقشة أي مشكلات صحية أو مضاعفات في الحمل مع طبيبكِ قبل الطيران للتأكد من أمان الرحلة.",
-          "en": "You should postpone air travel if you have pregnancy complications that could worsen away from your regular hospital. According to the NHS, you must discuss any health issues or pregnancy complications with your doctor or midwife before you fly."
+          "ar": "يُنصح بتأجيل السفر الجوي عند وجود مضاعفات قد تتفاقم بعيداً عن المستشفى الذي تتابع فيه الحامل. ووفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يجب مناقشة أي مشكلات صحية أو مضاعفات في الحمل مع الطبيب قبل الطيران.",
+          "en": "Air travel should be postponed if there are pregnancy complications that could worsen away from the mother's regular hospital. According to the NHS, any health issues or pregnancy complications must be discussed with the doctor or midwife before flying."
         },
         {
-          "ar": "يرجع السبب في منع الطيران لبعض الحالات إلى أن الطائرة تفتقر إلى تجهيزات العناية المركزة لحديثي الولادة أو غرف العمليات الطارئة. إذا حدث نزيف مفاجئ أو بدأ المخاض المبكر في الجو، فلن يتوفر لكِ التدخل الطبي المتخصص في الوقت المناسب.",
-          "en": "Certain conditions rule out flying because commercial aircraft do not carry neonatal intensive care equipment or emergency operating rooms. If sudden bleeding or early labour starts in mid-air, specialist medical care is not immediately available."
+          "ar": "والسبب أنه لا يوجد ضمان لوجود شخص مدرب على الولادة أو الطوارئ على متن الطائرة. إذا حدث نزيف مفاجئ أو بدأ المخاض المبكر في الجو، فقد لا يتوفر التدخل الطبي المتخصص في الوقت المناسب.",
+          "en": "The reason is that there is no guarantee anyone on board is trained to help with a birth or an emergency. If sudden bleeding or early labour starts in mid-air, specialist medical care may not be available in time."
         },
         {
-          "ar": "راجعي طبيبكِ قبل اتخاذ قرار السفر إذا كان لديكِ أي من الحالات الصحية التالية:",
-          "en": "Check with your doctor before making travel plans if you have any of the following conditions:"
-        }
-      ],
-      "bullets": [
-        {
-          "ar": "وجود تاريخ سابق للولادة المبكرة، أو ظهور علامات انقباضات رحمية واتساع في عنق الرحم خلال الحمل الحالي.",
-          "en": "A history of premature birth, or signs of uterine contractions and cervical shortening in your current pregnancy."
-        },
-        {
-          "ar": "الإصابة بنزيف مهبلي في أي شهر من شهور الحمل، أو تشخيص المشيمة المنزاحة التي تغطي عنق الرحم.",
-          "en": "Vaginal bleeding at any point in pregnancy, or placenta praevia where the placenta covers the cervix."
-        },
-        {
-          "ar": "فقر الدم الشديد، حيث يقلل انخفاض الهيموجلوبين من كمية الأكسجين التي يحملها دمكِ إلى الجنين في الأجواء المرتفعة.",
-          "en": "Severe anaemia, as low haemoglobin reduces the oxygen your blood carries to your baby at cabin altitude."
-        },
-        {
-          "ar": "ارتفاع ضغط الدم غير المنتظم أو ظهور مؤشرات تسمم الحمل مثل الزلال في البول والتورم المفاجئ.",
-          "en": "Uncontrolled high blood pressure or signs of pre-eclampsia such as protein in the urine and sudden swelling."
-        },
-        {
-          "ar": "وجود جلطة دموية حالية أو سابقة في الساقين أو الرئتين، لما يفرضه الجلوس الطويل في الطائرة من مخاطر إضافية.",
-          "en": "A current or previous blood clot in the legs or lungs, since sitting still on a plane adds extra risk."
+          "ar": "يوضح الجدول التالي الحالات التي قد يُنصح فيها بعدم الطيران، وفقاً للكلية الملكية لأطباء النساء والتوليد وكليفلاند كلينك.",
+          "en": "The table below lists the conditions in which the mother may be advised not to fly, according to the RCOG and Cleveland Clinic."
         }
       ],
       "cites": [
-        "src1"
-      ]
+        "rcog",
+        "src1",
+        "cc"
+      ],
+      "table": {
+        "head": [
+          {
+            "ar": "الحالة",
+            "en": "Condition"
+          },
+          {
+            "ar": "لماذا يلزم رأي الطبيب",
+            "en": "Why the doctor must decide"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "تاريخ سابق للولادة المبكرة أو خطر حدوثها في الحمل الحالي",
+              "en": "A history of premature birth, or a risk of it in this pregnancy"
+            },
+            {
+              "ar": "قد يبدأ المخاض أثناء الرحلة",
+              "en": "Labour may start during the flight"
+            }
+          ],
+          [
+            {
+              "ar": "نزيف مهبلي حديث وكبير، أو المشيمة المنزاحة",
+              "en": "Recent significant vaginal bleeding, or placenta praevia"
+            },
+            {
+              "ar": "قد يتكرر النزيف بعيداً عن المستشفى",
+              "en": "Bleeding may happen again far from a hospital"
+            }
+          ],
+          [
+            {
+              "ar": "فقر الدم الشديد",
+              "en": "Severe anaemia"
+            },
+            {
+              "ar": "يقل الأكسجين الذي يحمله الدم في الجسم",
+              "en": "The blood carries less oxygen around the body"
+            }
+          ],
+          [
+            {
+              "ar": "فقر الدم المنجلي مع نوبة ألم حديثة",
+              "en": "Sickle cell disease with a recent crisis"
+            },
+            {
+              "ar": "يحتاج إلى تقييم الطبيب قبل أي رحلة",
+              "en": "Needs a medical assessment before any flight"
+            }
+          ],
+          [
+            {
+              "ar": "تسمم الحمل",
+              "en": "Pre-eclampsia"
+            },
+            {
+              "ar": "يحتاج إلى متابعة طبية قريبة",
+              "en": "Needs close medical monitoring"
+            }
+          ],
+          [
+            {
+              "ar": "مرض شديد في القلب أو الرئة يصعّب التنفس",
+              "en": "A serious heart or lung condition that makes breathing very difficult"
+            },
+            {
+              "ar": "قد لا تناسبه ظروف الطائرة",
+              "en": "Conditions on board may not suit it"
+            }
+          ],
+          [
+            {
+              "ar": "جلطة سابقة في الساقين أو الرئتين",
+              "en": "A previous blood clot in the legs or lungs"
+            },
+            {
+              "ar": "الجلوس الطويل يزيد الخطر، وقد يصف الطبيب حقناً مانعة للتجلط",
+              "en": "Long sitting raises the risk, and the doctor may prescribe anti-clotting injections"
+            }
+          ]
+        ]
+      }
     },
     {
       "heading": {
@@ -288,38 +558,40 @@
       },
       "body": [
         {
-          "ar": "تحمل الرحلات الجوية الطويلة التي تزيد مدتها على ٤ ساعات خطراً بسيطاً للإصابة بجلطات الدم لدى الحامل. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تزيد الرحلات التي تتجاوز ٤ ساعات من احتمال حدوث تجلط الأوردة العميقة، لذلك ينبغي شرب كميات وفيرة من الماء والتحرك بانتظام كل ٣٠ دقيقة تقريباً.",
-          "en": "Long-distance flights lasting longer than 4 hours carry a small risk of blood clots during pregnancy. According to the NHS, travel over 4 hours increases the chance of deep vein thrombosis (DVT), so you should drink plenty of water and move around every 30 minutes or so."
+          "ar": "تحمل الرحلات الجوية الطويلة التي تزيد مدتها على ٤ ساعات خطراً بسيطاً للإصابة بجلطات الدم (تجلط الأوردة العميقة) لدى الحامل. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، ينبغي شرب كميات وفيرة من الماء والتحرك بانتظام كل ٣٠ دقيقة تقريباً.",
+          "en": "Long-distance flights lasting longer than 4 hours carry a small risk of blood clots (deep vein thrombosis, DVT) during pregnancy. According to the NHS, you should drink plenty of water and move around every 30 minutes or so."
         },
         {
-          "ar": "تجلط الأوردة العميقة هو تكون خثرة دموية داخل أحد الأوردة العميقة في الجسم، وغالباً ما يحدث في الساقين أو الحوض نتيجة بطء حركة الدم أثناء الجلوس الطويل. خلال فترة الحمل، تتغير طبيعة الدم ليصبح أكثر قابلية للتخثر كآلية طبيعية لحمايتكِ من النزيف وقت الولادة، مما يجعل تنشيط الدورة الدموية في الطائرة أمراً ضرورياً.",
-          "en": "Deep vein thrombosis is a blood clot that forms inside a deep vein in the body, usually in the lower leg or thigh after sitting still for a long time. During pregnancy, your blood naturally clots more easily to protect you from bleeding at birth, making good circulation on a flight essential."
+          "ar": "تجلط الأوردة العميقة هو تكون خثرة دموية داخل أحد الأوردة العميقة في الجسم، وغالباً ما يحدث في الساق أو الحوض. ويرتفع خطره أثناء الحمل وحتى ستة أسابيع بعد الولادة، ويزيد مع طول الرحلة ومع زيادة الوزن أو وجود جلطة سابقة.",
+          "en": "Deep vein thrombosis is a blood clot that forms inside a deep vein, usually in the leg or pelvis. The risk is higher during pregnancy and for up to six weeks after birth, and it grows with the length of the flight, excess weight or a previous clot."
         },
         {
-          "ar": "إلى جانب الحركة وشرب السوائل، تشير هيئة الخدمات الصحية البريطانية (NHS) إلى إمكانية شراء جوارب الضغط المتدرج أو الجوارب الداعمة من الصيدلية لأنها تساعد على تقليل تورم الساقين. طبقي هذه الإرشادات البسيطة طوال مدة الطيران للحفاظ على نشاط دورتكِ الدموية:",
-          "en": "Alongside moving around and drinking fluids, the NHS notes that you can buy graduated compression or support stockings from a pharmacy to help reduce leg swelling. Follow these simple steps throughout your flight to keep your blood flowing well:"
+          "ar": "تساعد جوارب الضغط المتدرج أيضاً على تقليل [تورم القدمين](/articles/mother_expansion/swollen-feet-during-pregnancy). وتنصح الكلية الملكية بأن يحدد الطبيب أو القابلة المقاس والنوع المناسبين، لأنها تختلف عن جوارب الطيران العادية.",
+          "en": "Graduated compression stockings also help reduce [swollen feet](/articles/mother_expansion/swollen-feet-during-pregnancy). The RCOG advises that a doctor or midwife should provide the right size and type, because they differ from standard flight socks."
         }
       ],
       "bullets": [
         {
-          "ar": "احجزي مقعداً بجوار الممر لتتمكني من الوقوف والمشي في ممر الطائرة كل ٣٠ دقيقة دون حرج.",
-          "en": "Book an aisle seat so you can stand up and walk down the cabin aisle every 30 minutes easily."
+          "ar": "حجز مقعد بجوار الممر يسهّل الوقوف والمشي في ممر الطائرة بانتظام.",
+          "en": "Book an aisle seat so it is easy to stand up and walk down the cabin aisle regularly."
         },
         {
-          "ar": "حركي قدميكِ وأنتِ جالسة عبر ثني الكاحلين للأعلى والأسفل وتدوير القدمين في دوائر لتنشيط عضلات الساق.",
-          "en": "Flex your ankles up and down and rotate your feet in circles while seated to keep your calf muscles active."
+          "ar": "تحريك القدمين أثناء الجلوس كل ٣٠ دقيقة تقريباً، بثني الكاحلين للأعلى والأسفل وتدوير القدمين في دوائر.",
+          "en": "Every 30 minutes or so while seated, flex the ankles up and down and rotate the feet in circles."
         },
         {
-          "ar": "ارتدي جوارب الضغط الطبية المتدرجة بالمقاس المناسب لساقيكِ قبل إقلاع الطائرة إذا كانت رحلتكِ أطول من ٤ ساعات.",
-          "en": "Put on properly fitted graduated compression stockings before take-off if your flight lasts longer than 4 hours."
+          "ar": "ارتداء جوارب الضغط المتدرج بالمقاس المناسب إذا كانت الرحلة أطول من ٤ ساعات.",
+          "en": "Put on properly fitted graduated compression stockings if the flight lasts longer than 4 hours."
         },
         {
-          "ar": "اشربي الماء باستمرار وتجنبي الإكثار من المشروبات الغنية بالكافيين مثل القهوة والشاي لأنها تزيد من فقدان السوائل.",
-          "en": "Drink water steadily and limit caffeinated drinks like coffee and tea, as they contribute to fluid loss."
+          "ar": "شرب الماء باستمرار وتقليل المشروبات الغنية بالكافيين مثل القهوة والمشروبات الغازية.",
+          "en": "Drink water steadily and cut down on caffeinated drinks like coffee and fizzy drinks."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "rcog",
+        "dvt"
       ]
     },
     {
@@ -329,45 +601,46 @@
       },
       "body": [
         {
-          "ar": "يحميكِ التجهيز المسبق لأوراقكِ الطبية وتأمين السفر من أي مفاجآت إدارية أو مالية أثناء تواجدكِ خارج بلدكِ. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يجب التأكد من أن وثيقة تأمين السفر الخاصة بكِ تغطي الحمل وأي رعاية طبية مرتبطة بالحمل أو حالات الولادة المبكرة.",
-          "en": "Preparing your medical paperwork and travel insurance ahead of time protects you from administrative or financial surprises abroad. According to the NHS, you should make sure your travel insurance covers pregnancy and any pregnancy-related medical care or premature birth."
+          "ar": "أهم ورقتين هما الشهادة الطبية ووثيقة تأمين السفر. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يجب التأكد من أن وثيقة التأمين تغطي الحمل والرعاية الطبية أثناء الولادة والولادة المبكرة وتكلفة تغيير موعد رحلة العودة.",
+          "en": "The two papers that matter most are the medical certificate and the travel insurance policy. According to the NHS, you should make sure your travel insurance covers pregnancy-related medical care during labour, premature birth and the cost of changing the date of the return trip."
         },
         {
-          "ar": "كثير من وثائق التأمين السياحي العادية تستثني تكاليف الولادة المبكرة أو حضانات الأطفال الخدج بعد أسبوع معين من الحمل. اقرئي شروط الوثيقة بدقة أو تواصلي مع شركة التأمين هاتفياً للتأكد من تغطية الطوارئ الطبية للأم والمولود في البلد الذي تقصدينه.",
-          "en": "Many standard travel insurance policies exclude premature birth or neonatal care costs after a certain week of pregnancy. Read the policy wording carefully or call the insurer to confirm emergency coverage for both mother and baby at your destination."
+          "ar": "تختلف وثائق التأمين كثيراً في تغطية الحمل ورعاية المولود، وقد يصعب الحصول على تأمين بعد الأسبوع ٣٧. لذلك يجب إبلاغ شركة التأمين بالحمل قبل السفر، وقراءة الشروط لمعرفة ما تغطيه للأم والمولود في بلد الوصول.",
+          "en": "Insurance policies vary widely in how they cover pregnancy and newborn care, and cover may be harder to get after week 37. Tell the insurer about the pregnancy before travelling, and read the policy to see what it covers for mother and baby at your destination."
         },
         {
-          "ar": "قبل يوم السفر، جهزي حقيبة يدكِ بحيث تحتوي على كل ما تحتاجينه داخل المطار والطائرة دون الحاجة إلى انتظار حقائب الشحن:",
-          "en": "Before departure day, pack your cabin bag with everything you need at the airport and on board without waiting for checked luggage:"
+          "ar": "قبل يوم السفر، يمكن تجهيز حقيبة اليد بحيث تحتوي على كل ما تحتاجه الحامل داخل المطار والطائرة دون انتظار حقائب الشحن:",
+          "en": "Before departure day, pack the cabin bag with everything the mother needs at the airport and on board without waiting for checked luggage:"
         }
       ],
       "bullets": [
         {
-          "ar": "ضعي أصل التقرير الطبي المختوم وصورة عنه في جيب قريب داخل حقيبة اليد لتقديمه عند مكتب تسجيل الصعود، خاصة بعد الأسبوع ٢٨.",
-          "en": "Keep the original stamped medical letter and a copy in an accessible pocket of your carry-on bag for the check-in desk, especially after week 28."
+          "ar": "أصل التقرير الطبي المختوم وصورة عنه في جيب قريب داخل حقيبة اليد، خاصة بعد الأسبوع ٢٨.",
+          "en": "Keep the original stamped medical letter and a copy in an accessible pocket of the carry-on bag, especially after week 28."
         },
         {
-          "ar": "احملي أدويتكِ اليومية والفيتامينات الموصوفة لكِ في عبواتها الأصلية مع الوصفة الطبية لتجنب أي تأخير في التفتيش الأمني.",
-          "en": "Carry your daily prenatal vitamins and prescribed medicines in their original packaging with the prescription to avoid security delays."
+          "ar": "الأدوية اليومية والفيتامينات الموصوفة في عبواتها الأصلية مع الوصفة الطبية.",
+          "en": "Carry daily prenatal vitamins and prescribed medicines in their original packaging with the prescription."
         },
         {
-          "ar": "سجلي عنوان ورقم هاتف أقرب مستشفى يضم قسم طوارئ نساء وتوليد في المدينة التي تسافرين إليها.",
+          "ar": "عنوان ورقم هاتف أقرب مستشفى يضم قسم طوارئ نساء وتوليد في مدينة الوصول.",
           "en": "Save the address and phone number of the nearest hospital with a maternity emergency unit in the city you are visiting."
         },
         {
-          "ar": "اطلبي المساعدة في حمل الحقائب الثقيلة داخل المطار، واستخدمي عربات الأمتعة لتجنب إجهاد عضلات الظهر والحوض.",
-          "en": "Ask for help lifting heavy bags at the airport and use luggage carts to avoid straining your back and pelvis."
+          "ar": "طلب المساعدة في حمل الحقائب الثقيلة داخل المطار، واستخدام عربات الأمتعة.",
+          "en": "Ask for help lifting heavy bags at the airport and use luggage trolleys."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "rcog"
       ]
     }
   ],
   "redFlags": {
     "intro": {
-      "ar": "اطلبي الرعاية الطبية الفورية في وجهة سفركِ أو أبلغي طاقم الطائرة إذا ظهر لديكِ أي من الأعراض التالية أثناء الرحلة أو بعدها:",
-      "en": "Seek urgent medical care at your destination or alert the cabin crew if you develop any of the following symptoms during or after your flight:"
+      "ar": "يجب طلب الرعاية الطبية الفورية في وجهة السفر أو إبلاغ طاقم الطائرة عند ظهور أي من الأعراض التالية أثناء الرحلة أو بعدها:",
+      "en": "Seek urgent medical care at your destination or alert the cabin crew if any of the following symptoms appear during or after the flight:"
     },
     "items": [
       {
@@ -380,48 +653,51 @@
       },
       {
         "ar": "نزيف مهبلي أو نزول سوائل مائية من المهبل تشير إلى تمزق كيس الماء.",
-        "en": "Vaginal bleeding or a gush or trickle of watery fluid from the vagina suggesting your waters have broken."
+        "en": "Vaginal bleeding, or a gush or trickle of watery fluid from the vagina that suggests the waters have broken."
       },
       {
         "ar": "انقباضات رحمية منتظمة ومؤلمة أو ألم مستمر وشديد في البطن أو أسفل الظهر.",
-        "en": "Regular painful contractions or severe continuous pain in your abdomen or lower back."
+        "en": "Regular painful contractions or severe continuous pain in the abdomen or lower back."
       },
       {
         "ar": "صداع شديد لا يزول، أو زغللة في الرؤية، أو تورم مفاجئ في الوجه واليدين.",
-        "en": "A severe headache that does not go away, blurred vision, or sudden swelling of your face and hands."
+        "en": "A severe headache that does not go away, blurred vision, or sudden swelling of the face and hands."
       },
       {
-        "ar": "ملاحظة انخفاض أو توقف في حركة الجنين المعتادة مقارنة بالأيام السابقة.",
-        "en": "Noticing a reduction or pause in your baby's usual movements compared with previous days."
+        "ar": "انخفاض أو توقف في حركة الجنين المعتادة، ولا يُنتظر حتى اليوم التالي.",
+        "en": "A reduction or pause in the baby's usual movements; do not wait until the next day."
       }
     ],
     "cites": [
-      "src1"
+      "dvt",
+      "lab",
+      "pe",
+      "mov"
     ]
   },
   "cta": {
     "headline": {
-      "ar": "اعرفي أسبوع حملكِ الدقيق قبل حجز تذكرة الطيران",
-      "en": "Know your exact pregnancy week before booking your flight"
+      "ar": "أسبوع الحمل بدقة قبل حجز التذكرة",
+      "en": "Know the exact pregnancy week before booking"
     },
     "body": {
-      "ar": "لأن شركات الطيران تحسب شروط السفر والتقارير الطبية بالأسابيع الدقيقة مثل الأسبوع ٢٨ والأسبوع ٣٧، يساعدكِ متتبع الحمل أسبوعاً بأسبوع مع حجم الجنين في تطبيق نواة على معرفة أسبوعكِ الحالي بدقة ومشاركة تطورات الحمل مع زوجكِ.",
-      "en": "Because airlines apply travel rules and medical letter deadlines by exact weeks such as week 28 and week 37, the week-by-week pregnancy tracker with baby size in Nawah helps you see your exact week and share every milestone with your husband."
+      "ar": "تحسب شركات الطيران شروطها بأسبوع الحمل، وقد تختلف الإجابة بين الأسبوع ٣٥ والأسبوع ٣٦. يعرض تطبيق نواة أسبوع الحمل الحالي على هاتف الأم وهاتف الأب، مع حجم الجنين وما يتغير كل أسبوع.",
+      "en": "Airlines apply their rules by pregnancy week, and the answer can change between week 35 and week 36. Nawah shows the current pregnancy week on both the mother's and the father's phone, with the baby's size and what changes each week."
     },
     "button": {
-      "ar": "حمّلي نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
     {
       "q": {
-        "ar": "هل السفر بالطائرة امن للحامل؟",
+        "ar": "هل السفر بالطائرة آمن للحامل؟",
         "en": "Is flying during pregnancy safe?"
       },
       "a": {
-        "ar": "نعم، وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، لا يسبب الطيران ضرراً لكِ أو لجنينكِ إذا كان حملكِ يسير بصورة طبيعية دون مضاعفات. المهم هو مراجعة طبيبكِ قبل السفر، وشرب الماء بانتظام، والتحرك داخل الطائرة كل ٣٠ دقيقة في الرحلات التي تزيد على ٤ ساعات.",
-        "en": "Yes. According to the NHS, flying is not harmful to you or your baby in an uncomplicated pregnancy. Make sure you check with your doctor before travelling, drink plenty of water, and move around every 30 minutes on flights longer than 4 hours."
+        "ar": "نعم، لا يسبب الطيران من حين لآخر ضرراً للأم أو للجنين إذا كان الحمل يسير بصورة طبيعية دون مضاعفات. المهم هو مراجعة الطبيب قبل السفر، وشرب الماء بانتظام، والتحرك كل ٣٠ دقيقة في الرحلات التي تزيد على ٤ ساعات.",
+        "en": "Yes. Occasional flying is not harmful to mother or baby in an uncomplicated pregnancy. Check with the doctor before travelling, drink plenty of water, and move around every 30 minutes on flights longer than 4 hours."
       }
     },
     {
@@ -430,28 +706,28 @@
         "en": "Does flying harm a pregnant woman in the first months?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، لا يؤدي السفر بالطائرة في الشهور الـ ٣ الأولى إلى زيادة خطر الإجهاض. مع ذلك، قد تفضل بعض الأمهات تأجيل السفر خلال أول ١٢ أسبوعاً بسبب زيادة الغثيان والإرهاق في بداية الحمل.",
-        "en": "According to the NHS, flying in the first 3 months does not increase the risk of miscarriage. However, some women prefer to postpone travel during the first 12 weeks because nausea and tiredness are stronger in early pregnancy."
+        "ar": "لا، فلا يوجد دليل على أن الطيران يسبب الإجهاض أو الولادة المبكرة أو نزول الماء في الحمل الطبيعي. مع ذلك، تفضل بعض الأمهات تأجيل السفر خلال أول ١٢ أسبوعاً بسبب الغثيان والإرهاق.",
+        "en": "No. There is no evidence that flying causes miscarriage, early labour or waters breaking in a healthy pregnancy. Some women still prefer to postpone travel during the first 12 weeks because of nausea and tiredness."
       }
     },
     {
       "q": {
-        "ar": "متى يمنع السفر بالطائرة للحامل؟",
+        "ar": "متى يُمنع السفر بالطائرة للحامل؟",
         "en": "When is a pregnant woman not allowed to fly?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تمنع معظم شركات الطيران السفر بعد الأسبوع ٣٧ من الحمل بجنين واحد، وبعد الأسبوع ٣٢ في حالة الحمل بتوأم، بسبب ارتفاع احتمال بدء المخاض. كما يُمنع السفر طبياً في أي شهر إذا وُجدت مضاعفات خطيرة مثل المشيمة المنزاحة أو النزيف أو خطر الولادة المبكرة.",
-        "en": "According to the NHS, most airlines do not let you fly after week 37 in a single pregnancy, or after week 32 if you are carrying twins, because the chance of labour is higher. Doctors also advise against flying in any month if you have complications like placenta praevia, bleeding, or preterm labour risk."
+        "ar": "ترفضه الخطوط السعودية من الأسبوع ٣٥، وطيران ناس من الأسبوع ٣٦، وأغلب شركات الخليج من الأسبوع ٣٧، ويكون الحد أبكر في الحمل بتوأم. وقد ينصح الطبيب بعدم السفر في أي شهر عند وجود نزيف أو تسمم حمل أو خطر ولادة مبكرة.",
+        "en": "Saudia refuses travel from week 35, flynas from week 36 and most Gulf airlines from week 37, with earlier limits for twins. The doctor may advise against flying in any month if there is bleeding, pre-eclampsia or a risk of preterm labour."
       }
     },
     {
       "q": {
-        "ar": "هل يجوز للحامل السفر بالطائرة في الشهر الثاني؟",
-        "en": "Can a pregnant woman fly in the second month?"
+        "ar": "ما شروط سفر الحامل على طيران ناس؟",
+        "en": "What are the flynas rules for pregnant passengers?"
       },
       "a": {
-        "ar": "نعم، يمكنكِ السفر بالطائرة في الشهر الثاني طالما أكد طبيبكِ ثبات الحمل وعدم وجود نزيف أو مضاعفات صحية. احرصي على أخذ وجبات خفيفة مملحة وشرب السوائل لتخفيف الغثيان الصباحي أثناء الطيران.",
-        "en": "Yes, you can fly in the second month as long as your doctor confirms your pregnancy is stable with no bleeding or medical complications. Pack light savoury snacks and sip fluids to help ease morning sickness during the flight."
+        "ar": "حتى نهاية الأسبوع ٢٧ لا يُطلب تقرير. ومن الأسبوع ٢٨ إلى نهاية الأسبوع ٣٥ تلزم شهادة طبية تذكر أسبوع الحمل وأن الحامل لائقة للسفر، ومختومة خلال ٧ أيام قبل الرحلة. وفي الحمل بتوأم تتوقف الموافقة عند نهاية الأسبوع ٣١، كما جاء في [صفحة طيران ناس](https://www.flynas.com/en/plan-my-trip/special-services).",
+        "en": "No certificate is needed until the end of week 27. From week 28 to the end of week 35, flynas requires a medical certificate that states the week of pregnancy and that the mother is fit to fly, stamped within 7 days before the flight. With twins, the limit is the end of week 31, according to [the flynas page](https://www.flynas.com/en/plan-my-trip/special-services)."
       }
     },
     {
@@ -460,18 +736,18 @@
         "en": "Can a pregnant woman fly in the fifth month?"
       },
       "a": {
-        "ar": "يُعد الشهر الخامس من أنسب الأوقات للسفر بالطائرة لأنه يقع ضمن الثلث الثاني من الحمل، حيث يقل الغثيان وتستعيدين طاقتكِ قبل ثقل الشهور الأخيرة. لا تطلب شركات الطيران عادةً تقريراً طبياً في هذا الشهر لأنكِ لم تصلي بعد إلى الأسبوع ٢٨.",
-        "en": "The fifth month is one of the best times to fly because it falls in the second trimester, when nausea settles and your energy returns. Airlines usually do not require a medical letter in this month since you have not yet reached week 28."
+        "ar": "نعم، يُعد الشهر الخامس من أنسب الأوقات للسفر بالطائرة لأنه يقع ضمن الثلث الثاني، حيث يقل الغثيان غالباً ولم يثقل البطن بعد. ولا تطلب شركات الطيران عادةً تقريراً طبياً في هذا الشهر إذا كان الحمل طبيعياً.",
+        "en": "Yes. The fifth month is one of the best times to fly because it falls in the second trimester, when nausea has usually settled and the bump is not yet heavy. Airlines usually do not require a medical letter in this month if the pregnancy is uncomplicated."
       }
     },
     {
       "q": {
-        "ar": "ما شروط السفر بالطائرة للحامل في الشهر السابع والثامن؟",
-        "en": "What are the rules for flying in the seventh and eighth months of pregnancy?"
+        "ar": "كم مدة صلاحية التقرير الطبي لسفر الحامل؟",
+        "en": "How long is a pregnancy fit-to-fly certificate valid?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تطلب شركات الطيران بعد الأسبوع ٢٨ من الحمل خطاباً من الطبيب يؤكد موعد الولادة المتوقع وعدم وجود مضاعفات. احرصي على استخراج هذا الخطاب قبل موعد رحلتكِ بأيام قليلة والاحتفاظ به في حقيبة يدكِ.",
-        "en": "According to the NHS, after week 28 of pregnancy airlines may ask for a letter from your doctor confirming your due date and that you are not at risk of complications. Obtain this letter a few days before your flight and keep it in your hand luggage."
+        "ar": "تختلف المدة حسب الشركة: ٧ أيام في طيران ناس والملكية الأردنية، و١٠ أيام في السعودية والقطرية، و٣ أسابيع في فلاي دبي. لذلك يُستخرج التقرير بعد معرفة شرط الشركة، وليس قبل السفر بشهر.",
+        "en": "It depends on the airline: 7 days for flynas and Royal Jordanian, 10 days for Saudia and Qatar Airways, and 3 weeks for flydubai. Get the certificate after checking the airline rule, not a month before the trip."
       }
     },
     {
@@ -480,8 +756,8 @@
         "en": "Are airport security scanners safe during pregnancy?"
       },
       "a": {
-        "ar": "نعم، بوابات الكشف عن المعادن وأجهزة المسح الأمني للركاب في المطارات آمنة ولا تستخدم الأشعة السينية المؤينة التي تخترق الجسم. تُستخدم الأشعة السينية فقط في أجهزة فحص الحقائب والأمتعة، وهي معزولة ولا تؤثر على المسافرين.",
-        "en": "Yes, walk-through metal detectors and passenger body scanners at airports are safe and do not use penetrating X-rays. X-ray machines are only used inside shielded baggage scanners for luggage and do not affect passengers."
+        "ar": "نعم، تقول الكلية الملكية لأطباء النساء والتوليد في بريطانيا إن المرور بإجراءات التفتيش الأمني المعتادة في المطار لا يُعد خطراً على الحامل أو الجنين.",
+        "en": "Yes. The RCOG says that going through the normal airport security checks is not considered a risk to mother or baby."
       }
     }
   ],
@@ -494,11 +770,82 @@
         "en": "Travelling in pregnancy - NHS"
       },
       "url": "https://www.nhs.uk/pregnancy/keeping-well/travelling/",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "rcog",
+      "org": "RCOG",
+      "title": {
+        "ar": "السفر الجوي والحمل - الكلية الملكية لأطباء النساء والتوليد",
+        "en": "Air travel and pregnancy - RCOG"
+      },
+      "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/air-travel-and-pregnancy/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "cc",
+      "org": "Cleveland Clinic",
+      "title": {
+        "ar": "السفر أثناء الحمل - كليفلاند كلينك",
+        "en": "Traveling while pregnant - Cleveland Clinic"
+      },
+      "url": "https://health.clevelandclinic.org/traveling-while-pregnant",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "nvp",
+      "org": "NHS",
+      "title": {
+        "ar": "القيء وغثيان الصباح - هيئة الخدمات الصحية البريطانية",
+        "en": "Vomiting and morning sickness - NHS"
+      },
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/vomiting-and-morning-sickness/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "dvt",
+      "org": "NHS",
+      "title": {
+        "ar": "تجلط الأوردة العميقة - هيئة الخدمات الصحية البريطانية",
+        "en": "Deep vein thrombosis (DVT) - NHS"
+      },
+      "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "lab",
+      "org": "NHS",
+      "title": {
+        "ar": "علامات بدء المخاض - هيئة الخدمات الصحية البريطانية",
+        "en": "Signs that labour has begun - NHS"
+      },
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "pe",
+      "org": "NHS",
+      "title": {
+        "ar": "تسمم الحمل - هيئة الخدمات الصحية البريطانية",
+        "en": "Pre-eclampsia - NHS"
+      },
+      "url": "https://www.nhs.uk/conditions/pre-eclampsia/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "mov",
+      "org": "NHS",
+      "title": {
+        "ar": "حركة الجنين - هيئة الخدمات الصحية البريطانية",
+        "en": "Your baby's movements - NHS"
+      },
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/",
+      "retrieved": "2026-12-29"
     }
   ],
   "heroAlt": {
     "ar": "جناح طائرة من نافذة فوق السحب",
     "en": "An aeroplane wing seen through a window above the clouds"
-  }
+  },
+  "updated": "2026-12-29"
 }

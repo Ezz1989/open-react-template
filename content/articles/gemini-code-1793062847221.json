@@ -18,73 +18,76 @@
   "related": [
     "/ar/father/safe-sleep-setup",
     "/ar/father/soothing-crying-baby",
-    "/ar/father"
+    "/ar/articles/father_expansion/newborn-umbilical-cord-care",
+    "/ar/articles/father_expansion/burping-baby-after-feeding"
   ],
   "eyebrow": {
     "ar": "دليل الأب",
     "en": "Father's Guide"
   },
   "title": {
-    "ar": "تقميط الرضيع: خطوات اللف الصحيحة لضمان نوم هادئ وآمن لطفلكَ",
-    "en": "Swaddling a newborn: safe step-by-step wrapping for calm baby sleep"
+    "ar": "تقميط الرضيع: خطوات اللف الآمنة ومتى يجب التوقف عنها",
+    "en": "Swaddling a newborn: safe steps and when to stop"
   },
   "metaTitle": {
-    "ar": "تقميط الرضيع: خطوات اللف الصحيحة لنوم هادئ | نواة",
-    "en": "Swaddling a Newborn: Safe Step-by-Step Guide | Nawah"
+    "ar": "تقميط الرضيع: خطوات اللف الآمنة ومتى يجب التوقف | نواة",
+    "en": "Swaddling a Newborn: Safe Steps and When to Stop | Nawah"
   },
   "description": {
-    "ar": "تقميط الرضيع بطريقة صحيحة يهدئ طفلكَ ويحميه من الفزع الليلي. تعرّف في دليل الأب على خطوات اللف الآمن لحماية الوركين ومتى تتوقف تماماً عن التقميط.",
-    "en": "Swaddling a newborn properly calms the startle reflex and supports safe sleep. Learn hip-healthy swaddling steps for fathers and when to stop."
+    "ar": "تقميط الرضيع بأمان: خطوات اللف بقماش خفيف مع ترك الوركين حرّين، وقواعد النوم على الظهر، وحرارة الغرفة المناسبة، ومتى يجب التوقف عنه فوراً.",
+    "en": "Swaddling a newborn safely: how to wrap with a thin cloth and loose hips, back-sleeping rules, room temperature, and the signs that mean stop."
   },
   "standfirst": {
-    "ar": "إتقانكَ لخطوات لفّ طفلكَ ببطانية خفيفة يمنحه شعوراً بالأمان يشبه الرحم، ويمنح زوجتكَ ساعات نوم متواصلة تحتاج إليها للتعافي بعد الولادة.",
-    "en": "Mastering how to wrap your newborn in a light blanket recreates the calm feeling of the womb and gives your wife the uninterrupted sleep she needs to recover after birth."
+    "ar": "تقميط الرضيع هو لفّه بقماش قطني خفيف حتى مستوى الكتفين ليهدأ وينام. وليكون آمناً، يجب أن ينام الطفل على ظهره دائماً، وأن يبقى القماش واسعاً حول الوركين. ويجب التوقف عنه فور ظهور أي محاولة للتقلب، وقد يحدث ذلك من عمر شهرين.",
+    "en": "Swaddling a newborn means wrapping your baby in a thin cotton cloth up to the shoulders to settle and sleep. To keep it safe, always lay your baby on their back and leave the cloth loose around the hips. Stop at the first sign of trying to roll, possibly as early as 2 months."
   },
   "sections": [
     {
       "heading": {
-        "ar": "خطوات تقميط الرضيع الصحيحة لحماية الوركين والتنفس",
+        "ar": "خطوات تقميط الرضيع الصحيحة وطريقة لفّه بالقماط",
         "en": "Safe baby swaddling steps to protect hips and breathing"
       },
       "body": [
         {
-          "ar": "يساعد تقميط الرضيع ببطانية قطنية خفيفة على تهدئة حديث الولادة وتقليل استيقاظه المتكرر، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). عندما تتولى أنتَ مهمة لفّ طفلكَ وتهدئته بعد الرضاعة، فإنكَ تخفف عن زوجتكَ عبء الهدهدات الطويلة في الأسابيع الأولى. تعتمد الطريقة الصحيحة على احتواء الذراعين برفق مع ترك مساحة واسعة لحركة الساقين والوركين.",
-          "en": "Swaddling a newborn snugly in a thin cotton blanket helps soothe the infant and promote sleep, according to the American Academy of Pediatrics (AAP). When you take over wrapping and settling your baby after a feeding, you relieve your wife of long soothing sessions during the first weeks home. The safe technique secures the arms gently while leaving ample room for the hips and knees to move freely."
+          "ar": "يساعد تقميط الرضيع بقماش قطني خفيف على تهدئة حديث الولادة ونومه، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). عندما تتولى أنتَ مهمة لفّ طفلكَ وتهدئته بعد الرضاعة، فإنكَ تخفف عن زوجتكَ عبء جلسات [تهدئة بكاء الرضيع](/father/soothing-crying-baby) الطويلة في الأسابيع الأولى. تعتمد الطريقة الصحيحة على احتواء الذراعين برفق مع ترك مساحة واسعة لحركة الساقين والوركين.",
+          "en": "Swaddling a newborn snugly in a thin cotton cloth helps soothe the infant and promote sleep, according to the American Academy of Pediatrics (AAP). When you take over wrapping and settling your baby after a feeding, you relieve your wife of long sessions of [soothing a crying baby](/father/soothing-crying-baby) during the first weeks home. The safe technique secures the arms gently while leaving ample room for the hips and knees to move freely."
         },
         {
-          "ar": "منعكس مورو أو منعكس الفزع هو رد فعل عصبي فطري يجعل الرضيع يفرد ذراعيه فجأة عند شعوره بتغير وضعيته، ويبدأ في التلاشي تدريجياً بعد عمر شهرين وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). هذا المنعكس هو السبب الذي يجعل طفلكَ يستيقظ باكياً فور أن تضعه في سريره بعد أن كان نائماً على كتفكَ. يعمل القماط الخفيف على تثبيت الذراعين بلطف فلا يوقظ الطفل نفسه بحركاته اللاإرادية.",
-          "en": "The Moro reflex, or startle reflex, is a normal neurological response that causes an infant to fling their arms out suddenly when feeling a change in position, and it usually begins to fade after 2 months of age according to the American Academy of Pediatrics (AAP). This reflex explains why your baby often wakes up crying the moment you lay them down in the crib after falling asleep on your shoulder. A light swaddle holds the arms gently in place so involuntary movements do not startle the baby awake."
+          "ar": "منعكس مورو أو منعكس الفزع هو رد فعل طبيعي يجعل الرضيع يفرد ذراعيه وساقيه فجأة ثم يضمّ ذراعيه بسرعة، وقد يبكي بصوت عالٍ، إذا تغيّرت وضعية رأسه أو أفزعه صوت. يبلغ ذروته عادةً في الشهر الأول ويبدأ في التلاشي بعد عمر شهرين تقريباً وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). ويذكر موقع الحمل والولادة الأسترالي (Pregnancy, Birth and Baby) أن بعض الدراسات وجدت أن الأطفال المقمطين يستيقظون مرات أقل وينامون مدة أطول.",
+          "en": "The Moro reflex, or startle reflex, is a normal response that causes an infant to fling out their arms and legs suddenly, then quickly pull the arms in and perhaps cry loudly, when their head shifts position or a noise startles them. It usually peaks in the first month and begins to fade after about 2 months of age according to the American Academy of Pediatrics (AAP). The Australian service Pregnancy, Birth and Baby says some studies found that swaddled babies wake less often and sleep longer."
         },
         {
-          "ar": "خلل التنسج التطوري للورك هو تكوّن غير طبيعي لمفصل الورك لا يستقر فيه رأس عظم الفخذ بثبات داخل تجويف الحوض، وقد ينتج عن شدّ ساقي الرضيع بشكل مستقيم ومضغوط وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). لذلك يوصي المعهد الدولي لخلل التنسج الوركي (IHDI) بأن تبقى ساقا طفلكَ داخل القماط مثنيتين للأعلى وللخارج في وضعية تشبه ساقي الضفدع. اتبع هذه الخطوات الخمس المعتمدة من الأكاديمية الأمريكية لطب الأطفال (AAP) لتقميط طفلكَ بأمان:",
-          "en": "Developmental dysplasia of the hip is an abnormal formation of the hip joint in which the top of the thigh bone is not held firmly inside the hip socket, and it can be triggered by straightening and tightly wrapping a baby's legs, according to the American Academy of Pediatrics (AAP). The International Hip Dysplasia Institute (IHDI) recommends keeping the infant's legs able to bend up and out in a frog-like position inside the wrap. Follow these 5 steps from the American Academy of Pediatrics (AAP) to swaddle your baby safely:"
+          "ar": "خلل التنسج التطوري للورك هو تكوّن غير طبيعي لمفصل الورك لا يستقر فيه رأس عظم الفخذ بثبات داخل تجويف الحوض، وقد يؤدي إليه شدّ ساقي الرضيع بشكل مستقيم ومضغوط وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). لذلك يوصي المعهد الدولي لخلل التنسج الوركي (IHDI) بأن تبقى ساقا طفلكَ داخل القماط مثنيتين للأعلى وللخارج. اتبع هذه الخطوات الخمس كما تشرحها الأكاديمية الأمريكية لطب الأطفال (AAP) لتقميط طفلكَ بأمان:",
+          "en": "Developmental dysplasia of the hip is an abnormal formation of the hip joint in which the top of the thigh bone is not held firmly inside the hip socket, and it can be triggered by straightening and tightly wrapping a baby's legs, according to the American Academy of Pediatrics (AAP). The International Hip Dysplasia Institute (IHDI) recommends keeping the infant's legs able to bend up and out inside the wrap. Follow these 5 steps from the American Academy of Pediatrics (AAP) to swaddle your baby safely:"
         }
       ],
       "bullets": [
         {
-          "ar": "١. افرد بطانية قطنية رفيعة على سطح مستوٍ على شكل معين هندسي، واثنِ الزاوية العلوية للأسفل بمقدار بسيط نحو المنتصف.",
-          "en": "1. Spread a thin cotton blanket flat in the shape of a diamond and fold the top corner down slightly toward the center."
+          "ar": "١. افرد قماشاً قطنياً رفيعاً أو قطعة موسلين على سطح مستوٍ على شكل معيّن، واثنِ الزاوية العلوية للأسفل بمقدار بسيط نحو المنتصف.",
+          "en": "1. Spread a thin cotton or muslin cloth flat in the shape of a diamond and fold the top corner down slightly toward the center."
         },
         {
-          "ar": "٢. ضع طفلكَ مستلقياً على ظهره فوق البطانية بحيث تكون رقبته ورأسه فوق الحافة المثنية، وكتفاه أسفل الحافة مباشرةً.",
-          "en": "2. Lay your baby face-up on the blanket so their head and neck rest above the folded edge and their shoulders sit just below it."
+          "ar": "٢. ضع طفلكَ مستلقياً على ظهره فوق القماش بحيث تكون رقبته ورأسه فوق الحافة المثنية، وكتفاه أسفل الحافة مباشرةً.",
+          "en": "2. Lay your baby face-up on the cloth so their head and neck rest above the folded edge and their shoulders sit just below it."
         },
         {
-          "ar": "٣. ضع ذراع طفلكَ اليسرى بمحاذاة جسمه، واسحب الزاوية اليسرى للبطانية عبر صدره ودسّها برفق تحت جانبه الأيمن.",
-          "en": "3. Straighten your baby's left arm alongside their body, pull the left corner of the blanket across their chest, and tuck it snugly under their right side."
+          "ar": "٣. ضع ذراع طفلكَ اليسرى بمحاذاة جسمه، واسحب الزاوية اليسرى للقماش عبر صدره ودسّها برفق تحت جانبه الأيمن.",
+          "en": "3. Straighten your baby's left arm alongside their body, pull the left corner of the cloth across their chest, and tuck it snugly under their right side."
         },
         {
-          "ar": "٤. ضع ذراعه اليمنى للأسفل، واسحب الزاوية اليمنى للبطانية عبر صدره ودسّها تحت الجانب الأيسر من ظهره ليثبت القماش بوزن جسمه.",
-          "en": "4. Bring the right arm down, pull the right corner of the blanket across the chest, and tuck it under the left side of your baby's body."
+          "ar": "٤. ضع ذراعه اليمنى للأسفل، واسحب الزاوية اليمنى للقماش عبر صدره ودسّها تحت الجانب الأيسر من ظهره ليثبت القماش بوزن جسمه.",
+          "en": "4. Bring the right arm down, pull the right corner of the cloth across the chest, and tuck it under the left side of your baby's body."
         },
         {
-          "ar": "٥. اثنِ الزاوية السفلية للبطانية أو لفّها بشكل فضفاض ودسّها تحت أحد جانبي الطفل، وتأكد من قدرتكَ على إدخال إصبعين أو ٣ أصابع بسهولة بين صدر طفلكَ والقماط، ومن قدرة ساقيه على الانثناء بحرية.",
-          "en": "5. Fold or twist the bottom corner of the blanket loosely and tuck it under one side of the baby, making sure you can fit at least 2 or 3 fingers between your baby's chest and the swaddle and that their hips move freely."
+          "ar": "٥. اثنِ الزاوية السفلية للقماش أو لفّها بشكل فضفاض ودسّها تحت أحد جانبي الطفل، وتأكد من قدرتكَ على إدخال إصبعين أو ٣ أصابع بسهولة بين صدر طفلكَ والقماط، ومن قدرة ساقيه على الانثناء بحرية.",
+          "en": "5. Fold or twist the bottom corner of the cloth loosely and tuck it under one side of the baby, making sure you can fit at least 2 or 3 fingers between your baby's chest and the swaddle and that their hips move freely."
         }
       ],
       "cites": [
         "src1",
-        "src4"
+        "src4",
+        "src5",
+        "src7"
       ]
     },
     {
@@ -94,16 +97,16 @@
       },
       "body": [
         {
-          "ar": "يتطلب تقميط الرضيع في الليل وضع الطفل على ظهره دائماً فوق مرتبة ثابتة ومسطحة في كل نومة، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). ترتفع مخاطر الاختناق العرضي ومتلازمة الموت المفاجئ للرضع بشكل ملحوظ إذا وُضع الرضيع المقمط على بطنه أو جانبه. عندما تستلم نوبة الرعاية الليلية لتنام زوجتكَ بعمق، يصبح التحقق من وضعية ظهر الطفل خطوتكَ الأولى قبل إطفاء الضوء.",
-          "en": "Swaddling a baby at night requires placing the infant on their back on a firm, flat mattress for every sleep, according to the American Academy of Pediatrics (AAP). The risk of unintentional suffocation and sudden infant death syndrome increases significantly if a swaddled infant is placed on their stomach or side. When you take the nighttime care shift so your wife can sleep deeply, checking that your baby is flat on their back is your first priority."
+          "ar": "يتطلب تقميط الرضيع في الليل وضع الطفل على ظهره دائماً فوق مرتبة ثابتة ومسطحة في كل نومة، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). ترتفع مخاطر الاختناق العرضي ومتلازمة الموت المفاجئ للرضع إذا وُضع الرضيع المقمط على بطنه أو انقلب إليه، والنوم على الجانب خطر أيضاً. وتنبّه الأكاديمية إلى أن التقميط لا يقلل خطر هذه المتلازمة، بل قد يجعل استيقاظ الطفل أصعب، وقد يكون ذلك من أسبابها. لذلك تحقق من وضعية طفلكَ على ظهره، وراقبه حتى لا ينقلب وهو مقمط.",
+          "en": "Swaddling a baby at night requires placing the infant on their back on a firm, flat mattress for every sleep, according to the American Academy of Pediatrics (AAP). The risk of unintentional suffocation and sudden infant death syndrome (SIDS) increases if a swaddled infant is placed on their stomach or rolls onto it, and side sleeping is dangerous too. The academy points out that swaddling does not reduce the risk of SIDS, and that it can make a baby harder to wake, which may be one of the reasons babies die of it. So check that your baby is flat on their back, and watch that they do not roll while swaddled."
         },
         {
-          "ar": "توصي هيئة الخدمات الصحية البريطانية (NHS) بأن ينام الرضيع في سرير مستقل داخل غرفة الوالدين خلال أول ٦ أشهر من العمر، مع عدم مشاركة سرير الكبار نهائياً إذا كان الطفل مقمطاً. تؤكد مؤسسة لولابي ترست البريطانية (The Lullaby Trust) أن وجود الطفل المقمط في سرير الوالدين يعرّضه لخطر ارتفاع الحرارة أو التفاف الأغطية حول وجهه دون قدرة على تحريك ذراعيه. اجعل سرير طفلكَ ملاصقاً لسريركما لتسهيل الوصول إليه ليلاً مع إبقائه في مساحته الآمنة.",
-          "en": "The UK National Health Service (NHS) recommends that a baby sleep in a separate cot in the parents' room for the first 6 months of life, and never share an adult bed while swaddled. The Lullaby Trust confirms that bed-sharing with a swaddled baby creates serious overheating and suffocation hazards because the infant cannot use their arms to move adult bedding away. Keep the bassinet right next to your side of the bed for easy nighttime reach while maintaining a separate sleep surface."
+          "ar": "توصي هيئة الخدمات الصحية البريطانية (NHS) بأن ينام الرضيع في سرير مستقل داخل غرفة الوالدين خلال أول ٦ أشهر على الأقل. ولا يجوز تقميطه إذا نام في سرير الكبار، كما تؤكد الهيئة ومؤسسة لولابي ترست البريطانية (The Lullaby Trust). ضع سرير طفلكَ قرب سريركَ ليسهل الوصول إليه ليلاً، واقرأ كيف تجهّز [مكان نوم آمن للطفل](/father/safe-sleep-setup).",
+          "en": "The UK National Health Service (NHS) recommends that a baby sleep in a separate cot in the parents' room for at least the first 6 months. A baby who sleeps in an adult bed must not be swaddled, as both the NHS and The Lullaby Trust say. Keep the bassinet close to your side of the bed for easy nighttime reach, and see how to prepare [a safe place for your baby to sleep](/father/safe-sleep-setup)."
         },
         {
-          "ar": "تحذر الأكاديمية الأمريكية لطب الأطفال (AAP) من استخدام الأقمطة المثقلة بالأوزان أو البطانيات الموزونة، لأنها تضغط على صدر الرضيع ورئتيه وتعيق تنفسه الطبيعي. كما يجب إخلاء سرير الطفل تماماً من الوسائد والبطانيات السائبة والألعاب القطنية والحواجز الجانبية. إذا فُكّ القماط أثناء الليل، يتحول القماش السائب إلى خطر قد يغطي أنف الطفل وفمه، لذا تأكد من ثبات الطيات قبل أن تعود إلى فراشكَ.",
-          "en": "The American Academy of Pediatrics (AAP) warns against using weighted swaddles or weighted blankets because they place unsafe pressure on an infant's chest and lungs. You must also keep the crib completely clear of pillows, loose blankets, stuffed toys, and bumper pads. If a blanket unravels during the night, loose fabric can cover your baby's nose and mouth, so verify that the folds are secure before going back to sleep."
+          "ar": "تحذر الأكاديمية الأمريكية لطب الأطفال (AAP) من استخدام الأقمطة المثقلة بالأوزان أو البطانيات الموزونة، لأنها قد تضغط بشدة على صدر الرضيع ورئتيه. كما يجب إخلاء سرير الطفل تماماً من الوسائد والبطانيات السائبة والألعاب القطنية والحواجز الجانبية. إذا فُكّ القماط أثناء الليل، يتحول القماش السائب إلى خطر قد يغطي أنف الطفل وفمه، لذا تأكد من ثبات الطيات قبل أن تعود إلى فراشكَ.",
+          "en": "The American Academy of Pediatrics (AAP) warns against using weighted swaddles or weighted blankets because they can place too much pressure on an infant's chest and lungs. You must also keep the crib completely clear of pillows, loose blankets, stuffed toys, and bumper pads. If a blanket unravels during the night, loose fabric can cover your baby's nose and mouth, so verify that the folds are secure before going back to sleep."
         }
       ],
       "bullets": [
@@ -116,7 +119,7 @@
           "en": "Ensure the top edge of the swaddle stays strictly below shoulder level so fabric cannot ride up over the face, according to The Lullaby Trust."
         },
         {
-          "ar": "تجنب تماماً النوم مع طفلكَ المقمط على أريكة أو كرسي مبطن أو في سرير الزوجين.",
+          "ar": "تجنب تماماً النوم مع طفلكَ المقمط على أريكة أو كرسي مبطن أو في سرير الكبار.",
           "en": "Never fall asleep holding your swaddled baby on a sofa, armchair, or inside the adult bed."
         },
         {
@@ -127,7 +130,8 @@
       "cites": [
         "src1",
         "src2",
-        "src3"
+        "src3",
+        "src6"
       ]
     },
     {
@@ -137,16 +141,16 @@
       },
       "body": [
         {
-          "ar": "يستلزم تقميط الرضيع في الصيف استخدام قماش قطني خفيف جداً أو شاش موسلين رفيع يسمح بمرور الهواء لمنع احتباس الحرارة، وفقاً لمؤسسة لولابي ترست البريطانية (The Lullaby Trust). في الأجواء الحارة في مصر والخليج، يمثل ارتفاع حرارة جسم الرضيع خطراً حقيقياً يرتبط بمتلازمة الموت المفاجئ للرضع. يُحسب القماط كطبقة ملابس إضافية، لذا يكفي أن يرتدي طفلكَ تحته قطعة داخلية قطنية خفيفة أو الحفاض فقط في الليالي شديدة الدفء.",
-          "en": "Swaddling a baby in summer requires using a very thin cotton sheet or breathable muslin wrap to prevent heat buildup, according to The Lullaby Trust. In warm climates across Egypt and the Gulf, infant overheating poses a serious safety risk linked to sudden infant death syndrome. Because the swaddle itself counts as a layer of clothing, your baby only needs a light cotton bodysuit or just a diaper underneath on warm nights."
+          "ar": "يستلزم تقميط الرضيع في الصيف استخدام قماش خفيف مثل الموسلين الرفيع أو ملاءة سرير أطفال رقيقة، وفقاً لمؤسسة لولابي ترست البريطانية (The Lullaby Trust). في الأجواء الحارة في مصر والخليج، انتبه أكثر لحرارة طفلكَ، لأن ارتفاعها قد يزيد خطر متلازمة الموت المفاجئ للرضع كما توضح هيئة الخدمات الصحية البريطانية (NHS). وفي الطقس الدافئ، قد يكفي أن يرتدي طفلكَ تحت القماط قطعة داخلية خفيفة وحفاضاً، وفقاً لموقع الحمل والولادة الأسترالي (Pregnancy, Birth and Baby).",
+          "en": "Swaddling a baby in summer requires using a light material such as thin muslin or a thin cot sheet, according to The Lullaby Trust. In warm climates across Egypt and the Gulf, watch your baby's temperature more closely, because overheating can increase the risk of sudden infant death syndrome, as the NHS explains. In warm weather, your baby may only need a light undershirt and a diaper under the swaddle, according to Pregnancy, Birth and Baby."
         },
         {
-          "ar": "تحدد مؤسسة لولابي ترست البريطانية (The Lullaby Trust) درجة حرارة الغرفة المريحة والآمنة لنوم الرضيع بين ١٦ و٢٠ درجة مئوية. لا تعتمد على لمس يدي طفلكَ أو قدميه للحكم على حرارته لأنهما تكونان أبرد من بقية الجسم بشكل طبيعي. افحص حرارة طفلكَ بوضع ظهر يدكَ على صدره أو مؤخرة عنقه، فإذا وجدتَ الجلد ساخناً أو متعرقاً، خفف الملابس فوراً ولا تضع أي غطاء فوق القماط.",
-          "en": "The Lullaby Trust states that a comfortable and safe room temperature for a sleeping baby is between 16 and 20 degrees Celsius. Do not judge your baby's warmth by touching their hands or feet, which are naturally cooler than the rest of the body. Check your baby's temperature by feeling their chest or the back of their neck, and remove a layer immediately if the skin feels hot or sweaty."
+          "ar": "تحدد هيئة الخدمات الصحية البريطانية (NHS) ومؤسسة لولابي ترست (The Lullaby Trust) درجة حرارة الغرفة المناسبة لنوم الرضيع بين ١٦ و٢٠ درجة مئوية. لا تعتمد على لمس يدي طفلكَ أو قدميه للحكم على حرارته لأن برودتهما أمر طبيعي. افحص حرارة طفلكَ بلمس صدره أو مؤخرة عنقه، فإذا وجدتَ الجلد ساخناً أو متعرقاً، خفف الملابس فوراً ولا تضع أي غطاء فوق القماط.",
+          "en": "The NHS and The Lullaby Trust put the right room temperature for a sleeping baby between 16 and 20 degrees Celsius. Do not judge your baby's warmth by touching their hands or feet, because it is normal for them to feel cool. Check your baby's temperature by feeling their chest or the back of their neck, and remove a layer immediately if the skin feels hot or sweaty."
         },
         {
-          "ar": "توضح الأكاديمية الأمريكية لطب الأطفال (AAP) أن علامات ارتفاع حرارة الرضيع تشمل التعرق، ورطوبة الشعر، واحمرار الخدين، والطفح الحراري، وتسارع التنفس. كما تشدد مؤسسة لولابي ترست (The Lullaby Trust) على عدم تغطية رأس الرضيع بقبعة داخل المنزل، وعدم تقميط الطفل نهائياً إذا كان يعاني من حمى أو عدوى مرضية لأن جسمه يحتاج إلى تصريف الحرارة بحرية.",
-          "en": "The American Academy of Pediatrics (AAP) notes that signs of an overheated baby include sweating, damp hair, flushed cheeks, heat rash, and rapid breathing. The Lullaby Trust also stresses keeping the baby's head uncovered indoors without hats, and never swaddling a baby who has a fever or infection because their body needs to release heat freely."
+          "ar": "توضح الأكاديمية الأمريكية لطب الأطفال (AAP) أن علامات ارتفاع حرارة الرضيع تشمل التعرق، ورطوبة الشعر، واحمرار الخدين، والطفح الحراري، وتسارع التنفس. كما تشدد مؤسسة لولابي ترست (The Lullaby Trust) على عدم تغطية رأس الرضيع بقبعة داخل المنزل، وعدم تقميط الطفل نهائياً إذا كان يعاني من حمى أو عدوى.",
+          "en": "The American Academy of Pediatrics (AAP) notes that signs of an overheated baby include sweating, damp hair, flushed cheeks, heat rash, and rapid breathing. The Lullaby Trust also stresses keeping the baby's head uncovered indoors without hats, and never swaddling a baby who has a fever or infection."
         }
       ],
       "table": {
@@ -171,12 +175,12 @@
               "en": "Fabric type"
             },
             {
-              "ar": "شاش موسلين أو قطن رفيع بمسام مفتوحة",
-              "en": "Thin breathable muslin or lightweight cotton"
+              "ar": "موسلين أو قطن رفيع",
+              "en": "Thin muslin or lightweight cotton"
             },
             {
-              "ar": "بطانيات ثقيلة أو صوفية أو أقمطة مثقلة بالأوزان",
-              "en": "Heavy fleece blankets or weighted swaddles"
+              "ar": "بطانيات أو أقمشة سميكة أو أقمطة مثقلة بالأوزان",
+              "en": "Blankets, thick fabrics or weighted swaddles"
             }
           ],
           [
@@ -213,7 +217,7 @@
               "en": "Room temperature and clothing"
             },
             {
-              "ar": "غرفة بين ١٦ و٢٠ درجة مئوية مع طبقة قطنية واحدة",
+              "ar": "غرفة بين ١٦ و٢٠ درجة مئوية مع ملابس قطنية خفيفة",
               "en": "Room at 16 to 20°C with minimal light clothing"
             },
             {
@@ -225,7 +229,9 @@
       },
       "cites": [
         "src1",
-        "src2"
+        "src2",
+        "src3",
+        "src7"
       ]
     },
     {
@@ -235,26 +241,22 @@
       },
       "body": [
         {
-          "ar": "تقتصر مدة تقميط الرضيع في اليوم على أوقات النوم الليلي والقيلولة النهارية ولحظات تهدئة البكاء، ولا يُترك الطفل مقمطاً طوال ساعات يقظته، وفقاً لإرشادات الأكاديمية الأمريكية لطب الأطفال (AAP). يحتاج طفلكَ خلال فترات الصحو إلى تحريك ذراعيه وساقيه بحرية تامة لاكتشاف جسمه وتقوية عضلاته. عندما تفك القماط فور استيقاظه، تمنحه فرصة التمدد الطبيعي والتفاعل البصري والحركي معكَ ومع أمه.",
-          "en": "How long to swaddle a baby per day is limited to nighttime sleep, daytime naps, and soothing crying episodes, rather than leaving the infant wrapped during awake hours, according to the American Academy of Pediatrics (AAP). During wakeful windows, your baby needs unrestricted arm and leg movement to build muscle strength and body awareness. Unwrapping your newborn as soon as they wake up allows natural stretching and active interaction with you and your wife."
+          "ar": "لا تحدد المراجع الطبية التي اعتمدنا عليها عدد ساعات لمدة تقميط الرضيع في اليوم. اجعل التقميط للنوم الليلي والقيلولة ولحظات تهدئة البكاء، ولا تترك طفلكَ مقمطاً طوال ساعات يقظته. عندما تفك القماط بعد استيقاظه، يستطيع أن يحرّك ذراعيه وساقيه ويتفاعل معكَ ومع أمه.",
+          "en": "The medical sources we used do not set a number of hours for how long to swaddle a baby per day. Keep the swaddle for nighttime sleep, daytime naps, and soothing crying episodes, rather than leaving your baby wrapped during awake hours. Unwrapping your newborn after they wake up lets them move their arms and legs and interact with you and your wife."
         },
         {
-          "ar": "يفضل فك القماط أثناء جلسات الرضاعة حتى يظل طفلكَ يقظاً ويكمل وجبته بدلاً من الاستغراق في النوم المبكر بسبب الدفء الزائد. كما توصي الأكاديمية الأمريكية لطب الأطفال (AAP) بتخصيص وقت يومي لوضع الرضيع على بطنه وهو مستيقظ وتحت إشراف مباشر، لأن هذا التمرين يقوي عضلات الرقبة والكتفين ويمنع تسطح مؤخرة الرأس. يمكنككَ تولي هذه الدقائق اليومية على صدركَ أو على بساط مخصص بينما تستريح زوجتكَ بعد الرضاعة.",
-          "en": "Unwrapping your baby during feedings keeps them alert enough to take a full feeding instead of falling asleep too early from warmth. The American Academy of Pediatrics (AAP) also recommends giving your baby daily supervised tummy time while awake to strengthen neck and shoulder muscles and prevent flat spots on the head. You can lead these daily awake tummy-time minutes on your chest or a firm play mat while your wife rests."
+          "ar": "توصي الأكاديمية الأمريكية لطب الأطفال (AAP) بوضع الرضيع على بطنه يومياً وهو مستيقظ وتحت إشراف شخص بالغ، لأن ذلك يساعد نموه الحركي ويمنع تسطح الرأس. ابدأ بمدة قصيرة بعد العودة من المستشفى، ثم زدها تدريجياً حتى تصل إلى ١٥ إلى ٣٠ دقيقة على الأقل في اليوم عند عمر ٧ أسابيع. يمكنكَ تولي هذه الدقائق اليومية بينما تستريح زوجتكَ بعد الرضاعة.",
+          "en": "The American Academy of Pediatrics (AAP) recommends giving your baby daily tummy time while awake and supervised by an adult, because it helps motor development and prevents flat spots on the head. Start with a short time soon after you get home from the hospital, then build up to at least 15 to 30 minutes a day by 7 weeks of age. You can lead these daily minutes while your wife rests after a feeding."
         }
       ],
       "bullets": [
         {
-          "ar": "فك القماط عند بدء الرضاعة ليتمكن طفلكَ من استخدام يديه والبقاء نشطاً حتى يشبع.",
-          "en": "Unwrap the swaddle at the start of feedings so your baby can use their hands and stay awake for a complete feed."
+          "ar": "بعد الرضاعة، ساعد طفلكَ على [التجشؤ](/articles/father_expansion/burping-baby-after-feeding) قبل أن تلفّه من جديد.",
+          "en": "After a feeding, help your baby [burp](/articles/father_expansion/burping-baby-after-feeding) before you wrap them again."
         },
         {
           "ar": "اترك ساقي طفلكَ وذراعيه حرتين أثناء تغيير الحفاض وفترات اللعب والتواصل البصري.",
           "en": "Keep your baby's arms and legs completely free during diaper changes, bonding, and awake play sessions."
-        },
-        {
-          "ar": "طبّق تمرين وضع الطفل على بطنه وهو مستيقظ وتحت مراقبتكَ المباشرة يومياً لتقوية عضلات رقبته وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP).",
-          "en": "Practice daily supervised tummy time while your baby is awake to build neck strength, according to the American Academy of Pediatrics (AAP)."
         },
         {
           "ar": "أعد لفّ طفلكَ بالقماط الخفيف فقط عندما تلاحظ علامات النعاس استعداداً للقيلولة أو نوم الليل.",
@@ -262,27 +264,29 @@
         }
       ],
       "cites": [
-        "src1"
+        "src6"
       ]
     },
     {
       "heading": {
-        "ar": "تقميط الرضيع في الشهر الرابع وعلامات التوقف الفوري",
-        "en": "Swaddling a baby in the fourth month and signs to stop immediately"
+        "ar": "تقميط الرضيع لأي عمر؟ الشهر الرابع وعلامات التوقف الفوري",
+        "en": "Until what age can you swaddle a baby? The fourth month and signs to stop"
       },
       "body": [
         {
-          "ar": "يتوقف تقميط الرضيع في الشهر الرابع أو قبل ذلك فور ظهور أي محاولة من الطفل للتقلب على جانبه أو بطنه، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). تشير الأكاديمية إلى أن بعض الرضع يبدأون محاولات الانقلاب مبكراً منذ عمر شهرين، بينما يصل معظم الأطفال في الشهر الرابع إلى قدرة حركية تجعل تقييد الذراعين خطراً مباشراً. لذلك يعتمد قرار التوقف على تطور حركة طفلكَ الفعلي وليس على رقم الشهر وحده.",
-          "en": "Swaddling a baby in the fourth month or earlier must stop immediately as soon as the infant shows any signs of trying to roll over, according to the American Academy of Pediatrics (AAP). The academy notes that some babies begin working on rolling as early as 2 months of age, and by the fourth month most infants have enough mobility to make arm restriction unsafe. Your decision to stop depends on your baby's physical rolling cues rather than calendar age alone."
+          "ar": "يمكن تقميط الرضيع منذ الولادة. ويجب التوقف فور ظهور أي محاولة للتقلب، سواء في الشهر الرابع أو قبله، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). تشير الأكاديمية إلى أن بعض الرضع يبدأون محاولات الانقلاب منذ عمر شهرين، وأن التقلب يحدث عادةً بين عمر ٣ و٤ أشهر، بينما يذكر موقع الحمل والولادة الأسترالي (Pregnancy, Birth and Baby) أن علاماته تظهر عادةً بين ٤ و٦ أشهر وأحياناً قبل ذلك. لذلك يعتمد قرار التوقف على حركة طفلكَ الفعلية وليس على رقم الشهر وحده.",
+          "en": "A baby can be swaddled from birth. Swaddling must stop immediately as soon as the infant shows any signs of trying to roll over, in the fourth month or earlier, according to the American Academy of Pediatrics (AAP). The academy notes that some babies begin working on rolling as early as 2 months of age and that rolling usually happens around 3 to 4 months, while Pregnancy, Birth and Baby says the signs usually appear at 4 to 6 months and sometimes earlier. Your decision to stop depends on your baby's physical rolling cues rather than calendar age alone."
         },
         {
-          "ar": "توضح مؤسسة لولابي ترست البريطانية (The Lullaby Trust) أن خطورة انقلاب الرضيع المقمط تكمن في عجزه عن استخدام ذراعيه لرفع رأسه أو العودة إلى ظهره، مما يعرّضه للاختناق. في هذه المرحلة العمرية أيضاً يكون منعكس الفزع قد تلاشى إلى حد كبير، فلم يعد طفلكَ بحاجة إلى ربط ذراعيه لينام بهدوء. راقب طفلكَ أثناء وقت اللعب النهاري، فإذا رأيته يدفع بكتفه أو يرفع وركه لينقلب على جانبه، فقد حان وقت إنهاء التقميط في تلك الليلة نفسها.",
-          "en": "The Lullaby Trust explains that if a swaddled baby rolls onto their tummy, their bound arms prevent them from pushing up or rolling back onto their back, creating a high suffocation risk. By this stage, the newborn startle reflex has largely faded, so your baby no longer needs their arms wrapped to stay asleep. Watch your baby during daytime floor play, and if you see them pushing with a shoulder or lifting a hip to roll onto their side, retire the swaddle that very night."
+          "ar": "توضح مؤسسة لولابي ترست البريطانية (The Lullaby Trust) أن الرضيع المقمط قد ينقلب على بطنه ثم يعجز عن العودة إلى ظهره لأنه لا يستطيع استخدام ذراعيه، وتقول الأكاديمية الأمريكية لطب الأطفال (AAP) إن خطر الاختناق يزداد عندها. راقب طفلكَ أثناء وقت اللعب النهاري، فإذا رأيته يحاول التقلب على جانبه أو بطنه، فقد حان وقت إنهاء التقميط في تلك الليلة نفسها.",
+          "en": "The Lullaby Trust explains that a swaddled baby could roll onto their tummy and not be able to roll back, because they cannot use their arms, and the American Academy of Pediatrics (AAP) says the risk of suffocation is higher then. Watch your baby during daytime floor play, and if you see them trying to roll onto their side or tummy, retire the swaddle that very night."
         }
       ],
       "cites": [
         "src1",
-        "src2"
+        "src2",
+        "src6",
+        "src7"
       ]
     },
     {
@@ -292,47 +296,82 @@
       },
       "body": [
         {
-          "ar": "يُمنع تقميط الرضيع في الشهر الخامس نظراً لقدرة الطفل في هذا العمر على التقلب والحركة النشطة أثناء النوم، ويُستبدل القماط بكيس نوم ملبوس يترك الذراعين حرتين، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). تؤكد الأكاديمية أن أكياس النوم الضاغطة التي تقيد الذراعين والصدر يجب أن تتوقف أيضاً فور بدء محاولات التقلب. أما كيس النوم الواسع الذي يترك الذراعين خارجاً ويمنح الساقين حرية الحركة، فيمكنكَ استخدامه بأمان طوال الأشهر التالية.",
-          "en": "Swaddling a baby in the fifth month is unsafe because infants at this age can actively roll during sleep, so the swaddle must be replaced with a wearable sleep sack that leaves the arms free, according to the American Academy of Pediatrics (AAP). The academy emphasizes that sleep sacks or wearable blankets that compress the arms and chest must also stop once rolling signs appear. Non-compressing sleep sacks that keep both arms free and allow full hip movement can be used safely afterward."
+          "ar": "لا يناسب تقميط الرضيع في الشهر الخامس معظم الأطفال، لأن محاولات التقلب تبدأ عادةً بين عمر ٣ و٦ أشهر، ويُستبدل القماط بكيس نوم يترك الذراعين حرتين. تؤكد الأكاديمية الأمريكية لطب الأطفال (AAP) أن أكياس النوم الضاغطة التي تقيد الذراعين والصدر يجب أن تتوقف أيضاً فور بدء محاولات التقلب. أما كيس النوم الذي لا يضغط على الجسم ويترك الطفل يتحرك بحرية، فيمكنكَ استخدامه طوال المدة التي تريدها.",
+          "en": "Swaddling a baby in the fifth month does not suit most infants, because attempts to roll usually start between 3 and 6 months, so the swaddle is replaced with a wearable sleep sack that leaves the arms free. The American Academy of Pediatrics (AAP) emphasizes that sleep sacks or wearable blankets that compress the arms and chest must also stop once rolling signs appear. Sleep sacks that do not compress the body and let the baby move freely can be used as long as you want."
         },
         {
-          "ar": "تذكر الأكاديمية الأمريكية لطب الأطفال (AAP) أنه لا يوجد دليل علمي يربط بين إخراج الذراعين من القماط وبين زيادة خطر متلازمة الموت المفاجئ للرضع، مما يجعل التدرج بإخراج ذراع واحدة خطوة انتقالية مريحة. احرص عند شراء كيس النوم على اختيار المقاس المناسب لوزن طفلكَ وطوله حتى لا ينزلق القماش فوق رأسه، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). أعدّ فريق نواة هذا الدليل بالاعتماد على المراجع الطبية الموثقة أدناه، ولم يكتبه أو يراجعه طبيب، لذا استشر طبيب الأطفال دائماً عند ملاحظة أي علامة غير مألوفة على طفلكَ.",
-          "en": "The American Academy of Pediatrics (AAP) states that there is no evidence linking SIDS risk to whether the arms are swaddled in or out, making one-arm-out wrapping a smooth transition step. When choosing a baby sleeping bag, select the exact size for your baby's weight and shoulders so their head cannot slip inside the neck opening, according to the UK National Health Service (NHS). The Nawah team prepared this guide using the verified medical sources below, and no clinician wrote or reviewed this page, so always consult your pediatrician with any medical questions."
+          "ar": "احرص عند شراء كيس النوم على اختيار المقاس المناسب لطفلكَ، ولا تقمّطه وهو داخل الكيس، وفقاً لموقع الحمل والولادة الأسترالي (Pregnancy, Birth and Baby). وللانتقال بالتدريج:",
+          "en": "When choosing a baby sleep sack, pick one that fits your baby's size, and do not swaddle your baby inside it, according to Pregnancy, Birth and Baby. To move over gradually:"
         }
       ],
       "bullets": [
         {
-          "ar": "ابدأ قبل مرحلة التقلب بإخراج ذراع واحدة من القماط لبضع ليالٍ مع إبقاء الذراع الأخرى ملفوفة ليعتاد طفلكَ على حرية الحركة.",
-          "en": "Start before active rolling by leaving one arm out of the swaddle for a few nights while keeping the other arm tucked so your baby adjusts gradually."
+          "ar": "من عمر ٣ أشهر تقريباً، عندما يختفي منعكس الفزع، اترك ذراعي طفلكَ خارج القماط، كما ينصح الموقع الأسترالي نفسه.",
+          "en": "From around 3 months, when the startle reflex is gone, leave your baby's arms out of the swaddle, as the same Australian service advises."
         },
         {
-          "ar": "أخرج الذراعين معاً في الليالي التالية مع لفّ البطانية الخفيفة تحت الإبطين وحول الجذع فقط وترك الوركين حرين.",
-          "en": "Leave both arms out over the next several nights, wrapping the thin blanket securely beneath the armpits around the torso with the hips loose."
+          "ar": "عند أول محاولة للتقلب، أوقف التقميط تماماً حتى لو كانت الذراعان خارجه، وانتقل إلى كيس النوم.",
+          "en": "At the first attempt to roll, stop swaddling completely, even with the arms out, and move to the sleep sack."
         },
         {
-          "ar": "انتقل بالكامل إلى كيس النوم الملبوس ذي الذراعين الحرتين والمقاس المضبوط على الكتفين، وتخلص من أي بطانيات سائبة داخل السرير.",
-          "en": "Transition fully to a properly fitted armless wearable sleep sack and keep all loose blankets out of the crib."
+          "ar": "أبعد أي بطانيات سائبة عن السرير.",
+          "en": "Keep all loose blankets out of the crib."
         }
       ],
       "cites": [
         "src1",
-        "src3"
+        "src6",
+        "src7"
       ]
     }
   ],
-  "redFlags": null,
+  "redFlags": {
+    "heading": {
+      "ar": "متى تطلب الإسعاف فوراً",
+      "en": "When to call an ambulance immediately"
+    },
+    "intro": {
+      "ar": "اتصل بالإسعاف فوراً إذا ظهرت على طفلكَ أي من هذه العلامات، وفقاً لهيئة الخدمات الصحية البريطانية (NHS):",
+      "en": "Call an ambulance immediately if your baby has any of these signs, according to the NHS:"
+    },
+    "items": [
+      {
+        "ar": "توقف التنفس أو صعوبة في التنفس.",
+        "en": "Your baby stops breathing or is struggling for breath."
+      },
+      {
+        "ar": "عدم الاستيقاظ عند محاولة إيقاظه.",
+        "en": "Your baby will not wake up."
+      },
+      {
+        "ar": "شحوب مفاجئ أو لون أزرق أو رمادي في الشفتين أو اللسان أو الوجه أو الجلد.",
+        "en": "The lips, tongue, face or skin suddenly turn pale, blue or gray."
+      },
+      {
+        "ar": "ارتخاء الجسم أو عدم الاستجابة كالمعتاد.",
+        "en": "Your baby is limp, floppy or not responding as usual."
+      },
+      {
+        "ar": "تيبّس الجسم أو ارتعاشه أو تشنجه.",
+        "en": "Your baby is stiff, shaking or jerking."
+      }
+    ],
+    "cites": [
+      "src3"
+    ]
+  },
   "cta": {
     "headline": {
-      "ar": "استعد لدوركَ معها من شهور الحمل عبر وضع الشريك في نواة",
-      "en": "Prepare for Your Role Together with Partner Mode in Nawah"
+      "ar": "جهّز القماط مع حقيبة المولود",
+      "en": "Pack the swaddles with the baby's bag"
     },
     "body": {
-      "ar": "إتقانكَ لمهارات العناية بالمولود مثل التقميط يبدأ من مشاركتكَ لرحلة الحمل خطوة بخطوة. في تطبيق نواة، يتيح لكَ وضع الشريك ربط هاتفكَ بحساب زوجتكَ عبر كود الدعوة، لتتابع على شاشتكَ الخاصة نفس أسبوع الحمل وحجم الجنين الذي تراه هي، ويصلكَ إشعار فوري في كل مرة تسجّل فيها جلسة عدّ حركات الجنين، إلى جانب أدواتكَ المخصصة لتجهيز حقيبة الولادة وميزانية المولود.",
-      "en": "Mastering newborn care skills like safe swaddling starts with sharing the pregnancy journey step by step. In the Nawah app, Partner Mode lets you link your phone to your wife's pregnancy with an invite code so you see the same pregnancy week and baby size she sees, get an instant push notification each time she logs a kick session, and use your dedicated hospital bag and baby budget tools."
+      "ar": "في حساب الأب على تطبيق نواة قائمة لحقيبة المستشفى، فيها تبويب خاص بالمولود يذكّركَ بقطعتين أو ٣ قطع للتقميط. ضع علامة على كل غرض بعد تجهيزه لتعرف ما تبقّى.",
+      "en": "The father's account in the Nawah app has a hospital bag checklist with a tab for the baby that reminds you to pack 2 or 3 swaddles. Tick each item as you pack it to see what is left."
     },
     "button": {
-      "ar": "حمّل نواة",
-      "en": "Get Nawah"
+      "ar": "حمّل تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
@@ -342,11 +381,12 @@
         "en": "Is swaddling a newborn beneficial?"
       },
       "a": {
-        "ar": "نعم، يعد تقميط الرضيع مفيداً عند تطبيقه بالطريقة الآمنة، لأنه يمنح حديث الولادة شعوراً بالاحتواء يشبه بيئة الرحم وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). يساعد اللف الخفيف على تهدئة البكاء وتقليل استيقاظ الطفل بسبب منعكس الفزع اللاإرادي في الشهرين الأولين. يشترط لتحقيق هذه الفائدة وضع الطفل على ظهره دائماً وترك مساحة مرنة لحركة الوركين.",
-        "en": "Yes, swaddling a newborn is beneficial when done safely because it recreates the snug, soothing environment of the womb, according to the American Academy of Pediatrics (AAP). Wrapping in a thin blanket helps calm crying and prevents the startle reflex from waking the infant during the first two months. To keep it beneficial, always place your baby on their back and leave room for the hips to move."
+        "ar": "نعم، يعد تقميط الرضيع مفيداً عند تطبيقه بالطريقة الآمنة، لأنه يمنح حديث الولادة شعوراً بالاحتواء يشبه بيئة الرحم وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). وقد يقلل عدد مرات استيقاظه وفقاً لموقع الحمل والولادة الأسترالي (Pregnancy, Birth and Baby). يشترط لتحقيق هذه الفائدة وضع الطفل على ظهره دائماً وترك مساحة مرنة لحركة الوركين.",
+        "en": "Yes, swaddling a newborn is beneficial when done safely because it recreates the snug, soothing environment of the womb, according to the American Academy of Pediatrics (AAP). It may also mean fewer wake-ups, according to Pregnancy, Birth and Baby. To keep it beneficial, always place your baby on their back and leave room for the hips to move."
       },
       "cites": [
-        "src1"
+        "src1",
+        "src7"
       ]
     },
     {
@@ -355,11 +395,12 @@
         "en": "Is swaddling a baby necessary?"
       },
       "a": {
-        "ar": "لا، ليس تقميط الرضيع ضرورياً لكل الأطفال، إذ ينام بعض المواليد بهدوء دون الحاجة إلى لفّهم بالقماط وفقاً لمؤسسة لولابي ترست البريطانية (The Lullaby Trust). التقميط هو خيار مساعد لتهدئة الرضيع وليس شرطاً طبياً إلزامياً لنومه. إذا لاحظتَ أن طفلكَ ينزعج من تقييد ذراعيه أو ينام بشكل مريح في كيس نوم آمن مناسب لمقاسه، فلا داعي لتقميطه.",
-        "en": "No, swaddling is not necessary for every baby, as many newborns sleep comfortably without being wrapped, according to The Lullaby Trust. Swaddling is an optional soothing technique rather than a medical requirement. If your baby resists having their arms contained or sleeps well in a properly sized baby sleeping bag, you do not need to swaddle them."
+        "ar": "لا، التقميط خيار لتهدئة الرضيع وليس ضرورياً لكل الأطفال. تقول الأكاديمية الأمريكية لطب الأطفال (AAP) إنه متروك لرغبة الوالدين. وإذا لاحظتَ أن طفلكَ لا يحب اللف، فيمكنكَ استخدام كيس نوم آمن مناسب لمقاسه، وفقاً لموقع الحمل والولادة الأسترالي (Pregnancy, Birth and Baby).",
+        "en": "No, swaddling is an option for soothing a baby and is not necessary for every baby. The American Academy of Pediatrics (AAP) leaves it up to the parents. If your baby does not like being wrapped, you can use a safe sleep sack in the right size, according to Pregnancy, Birth and Baby."
       },
       "cites": [
-        "src2"
+        "src6",
+        "src7"
       ]
     },
     {
@@ -368,8 +409,8 @@
         "en": "Is swaddling healthy for a newborn?"
       },
       "a": {
-        "ar": "يكون تقميط الرضيع صحياً وآمنًا عندما يراعي النمو الطبيعي لمفصل الورك وحرية التنفس، وفقاً للمعهد الدولي لخلل التنسج الوركي (IHDI). يتحقق ذلك بترك الجزء السفلي من البطانية فضفاضاً بحيث تنثني الركبتان للأعلى وللخارج بحرية، مع ترك مسافة تتسع لإصبعين أو ٣ أصابع عند الصدر وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). كما يجب استخدام قماش قطني رفيع يحمي الطفل من ارتفاع الحرارة.",
-        "en": "Swaddling is healthy when it respects natural hip development and easy breathing, according to the International Hip Dysplasia Institute (IHDI). You achieve this by keeping the bottom of the blanket loose so the knees bend up and out freely, while leaving space for 2 or 3 fingers at the chest according to the American Academy of Pediatrics (AAP). Using a thin breathable cotton fabric also protects your baby from overheating."
+        "ar": "نعم، إذا كان اللف يراعي النمو الطبيعي لمفصل الورك، وفقاً للمعهد الدولي لخلل التنسج الوركي (IHDI). يتحقق ذلك بترك الجزء السفلي من القماش فضفاضاً بحيث تنثني الركبتان للأعلى وللخارج بحرية، مع ترك مسافة تتسع لإصبعين أو ٣ أصابع عند الصدر وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP).",
+        "en": "Yes, when the wrap respects natural hip development, according to the International Hip Dysplasia Institute (IHDI). You achieve this by keeping the bottom of the cloth loose so the knees bend up and out freely, while leaving space for 2 or 3 fingers at the chest according to the American Academy of Pediatrics (AAP)."
       },
       "cites": [
         "src1",
@@ -382,8 +423,8 @@
         "en": "Can swaddling be harmful to a baby?"
       },
       "a": {
-        "ar": "يصبح تقميط الرضيع مضراً إذا لُفّت الساقان بشكل مستقيم ومشدود، لأن ذلك يرفع خطر الإصابة بخلل التنسج التطوري للورك أو خلع المفصل وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). كما يكون مضراً وخطيراً إذا وُضع الطفل المقمط على بطنه أو جانبه، أو استمر التقميط بعد بدء محاولات التقلب، أو استُخدمت بطانيات ثقيلة تسبب فرط الحرارة. الالتزام بالنوم على الظهر والقماش الخفيف والتوقف عند عمر التقلب يمنع هذه الأضرار.",
-        "en": "Swaddling becomes harmful if the legs are pulled straight and wrapped tightly together, which increases the risk of hip dysplasia or dislocation according to the American Academy of Pediatrics (AAP). It is also dangerous if a swaddled infant is placed on their stomach or side, if swaddling continues after rolling attempts begin, or if heavy blankets cause overheating. Following back-sleeping rules, using thin fabric, and stopping at the first sign of rolling prevents these risks."
+        "ar": "يصبح تقميط الرضيع مضراً إذا لُفّت الساقان بشكل مستقيم ومشدود، لأن ذلك يرفع خطر الإصابة بخلل التنسج التطوري للورك أو خلع المفصل وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). كما يكون مضراً وخطيراً إذا وُضع الطفل المقمط على بطنه أو جانبه، أو استمر التقميط بعد بدء محاولات التقلب، أو استُخدمت بطانيات ثقيلة تسبب فرط الحرارة. الالتزام بالنوم على الظهر والقماش الخفيف والتوقف عند أول محاولة للتقلب يقلل هذه المخاطر.",
+        "en": "Swaddling becomes harmful if the legs are pulled straight and wrapped tightly together, which increases the risk of hip dysplasia or dislocation according to the American Academy of Pediatrics (AAP). It is also dangerous if a swaddled infant is placed on their stomach or side, if swaddling continues after rolling attempts begin, or if heavy blankets cause overheating. Following back-sleeping rules, using thin fabric, and stopping at the first sign of rolling lowers these risks."
       },
       "cites": [
         "src1"
@@ -391,16 +432,17 @@
     },
     {
       "q": {
-        "ar": "هل يمكن تقميط الرضيع في الليل؟",
-        "en": "Can you swaddle a baby at night?"
+        "ar": "ما أفضل قماش أو بطانية لتقميط الرضيع؟",
+        "en": "What is the best cloth or blanket for swaddling a baby?"
       },
       "a": {
-        "ar": "نعم، يمكن تقميط الرضيع في الليل وفي القيلولة النهارية طالما لم يبدأ الطفل محاولات التقلب على جانبه أو بطنه، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). لضمان سلامته ليلاً، ضعه دائماً على ظهره في سريره المستقل الخالي من الوسائد والأغطية السائبة داخل غرفتكما، واضبط حرارة الغرفة بين ١٦ و٢٠ درجة مئوية وفقاً لمؤسسة لولابي ترست (The Lullaby Trust). تجنب تماماً وضع الطفل المقمط في سرير الوالدين أثناء النوم.",
-        "en": "Yes, you can swaddle a baby at night and during naps as long as the infant has not started trying to roll over, according to the American Academy of Pediatrics (AAP). For nighttime safety, always place your baby on their back in a separate, bare crib in your room and keep the room temperature between 16 and 20 degrees Celsius according to The Lullaby Trust. Never bring a swaddled baby into an adult bed to sleep."
+        "ar": "الموسلين أو القطن الخفيف هو الاختيار الأكثر أماناً. تذكر الأكاديمية الأمريكية لطب الأطفال (AAP) بطانية رفيعة فقط، أما مؤسسة لولابي ترست (The Lullaby Trust) وموقع الحمل والولادة الأسترالي (Pregnancy, Birth and Baby) فينصحان بعدم التقميط بالبطانيات لأنها قد ترفع حرارة الطفل.",
+        "en": "Muslin or light cotton is the safest choice. The American Academy of Pediatrics (AAP) says to use only a thin blanket, while The Lullaby Trust and Pregnancy, Birth and Baby advise against swaddling with blankets because the baby could overheat."
       },
       "cites": [
         "src1",
-        "src2"
+        "src2",
+        "src7"
       ]
     },
     {
@@ -409,11 +451,12 @@
         "en": "Should a baby's arms be swaddled inside or left out?"
       },
       "a": {
-        "ar": "توضح الأكاديمية الأمريكية لطب الأطفال (AAP) أنه لا يوجد فرق مثبت في مخاطر متلازمة الموت المفاجئ للرضع بين تقميط الطفل بذراعين داخل القماط أو خارجه. يفضّل معظم الآباء إدخال الذراعين في الأسابيع الأولى لتهدئة منعكس الفزع، بينما يرتاح بعض الرضع أكثر عندما تكون أيديهم حرة بالقرب من وجوههم. إذا كان طفلكَ يقاوم تثبيت ذراعيه، يمكنككَ لفّ البطانية تحت الإبطين فقط طالما بقي القماش ثابتاً وبعيداً عن وجهه.",
-        "en": "The American Academy of Pediatrics (AAP) states that there is no evidence of a difference in SIDS risk whether a baby's arms are swaddled in or left out. Many parents wrap the arms inside during the first weeks to calm the startle reflex, while some newborns settle better with their hands free near their face. If your baby dislikes having their arms pinned down, you can wrap the blanket snugly under the armpits as long as the fabric stays secure."
+        "ar": "الطريقتان ممكنتان، فالأكاديمية الأمريكية لطب الأطفال (AAP) توضح أنه لا يوجد دليل على فرق في خطر متلازمة الموت المفاجئ للرضع بين إدخال الذراعين وإخراجهما. يُلف حديث الولادة عادةً وذراعاه مطويتان على صدره، ثم تُترك الذراعان حرتين من عمر ٣ أشهر تقريباً، وفقاً لموقع الحمل والولادة الأسترالي (Pregnancy, Birth and Baby). وفي الحالتين، يتوقف التقميط عند أول محاولة للتقلب.",
+        "en": "Both ways are possible: the American Academy of Pediatrics (AAP) states that there is no evidence of a difference in SIDS risk whether a baby's arms are swaddled in or left out. Newborns are usually wrapped with their arms folded across the chest, and the arms are left free from around 3 months, according to Pregnancy, Birth and Baby. Either way, swaddling stops at the first attempt to roll."
       },
       "cites": [
-        "src1"
+        "src1",
+        "src7"
       ]
     }
   ],
@@ -457,8 +500,39 @@
       },
       "url": "https://hipdysplasia.org/infant-child/hip-healthy-swaddling/",
       "retrieved": "2026-10-27"
+    },
+    {
+      "id": "src5",
+      "org": "AAP",
+      "title": {
+        "ar": "منعكسات حديثي الولادة",
+        "en": "Newborn Reflexes"
+      },
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Newborn-Reflexes.aspx",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src6",
+      "org": "AAP",
+      "title": {
+        "ar": "دليل النوم الآمن للرضيع",
+        "en": "How to Keep Your Sleeping Baby Safe: AAP Policy Explained"
+      },
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/A-Parents-Guide-to-Safe-Sleep.aspx",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src7",
+      "org": "Pregnancy, Birth and Baby (Australia)",
+      "title": {
+        "ar": "تقميط طفلك",
+        "en": "Swaddling your baby"
+      },
+      "url": "https://www.pregnancybirthbaby.org.au/babies/daily-care/swaddling-your-baby",
+      "retrieved": "2026-12-29"
     }
   ],
+  "updated": "2026-12-29",
   "heroAlt": {
     "ar": "رجل يحمل مولودًا ملفوفًا ببطانية تقميط كريمية منقطة",
     "en": "A man holding a newborn wrapped in a cream dotted swaddle blanket"

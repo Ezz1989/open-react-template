@@ -7,13 +7,17 @@
     "تنظيف سرة الرضيع بعد سقوطها",
     "هل يجب تنظيف سرة الرضيع",
     "كيف يتم تنظيف سرة الرضيع",
-    "هل يمكن تنظيف سرة الرضيع"
+    "هل يمكن تنظيف سرة الرضيع",
+    "مدة سقوط سرة الرضيع",
+    "مراحل سقوط سرة الرضيع",
+    "تأخر سقوط سرة الرضيع",
+    "ماذا تفعل عند سقوط سرة الرضيع"
   ],
   "imageQuery": "newborn baby feet wrapped in white cotton blanket close up",
   "related": [
+    "/ar/articles/father_expansion/how-to-swaddle-a-newborn",
+    "/ar/articles/father_expansion/infant-vaccination-schedule-father-guide",
     "/ar/father/safe-sleep-setup",
-    "/ar/father/soothing-crying-baby",
-    "/ar/father/hospital-bag",
     "/ar/articles/postpartum/postpartum-recovery"
   ],
   "eyebrow": {
@@ -21,20 +25,20 @@
     "en": "Father's Guide"
   },
   "title": {
-    "ar": "تنظيف سرة الرضيع: دليلكَ العملي خطوة بخطوة حتى سقوطها",
-    "en": "Cleaning Your Newborn's Umbilical Cord: A Father's Practical Step-by-Step Guide Until It Falls Off"
+    "ar": "تنظيف سرة الرضيع قبل سقوطها وبعده: الخطوات وعلامات الالتهاب",
+    "en": "Umbilical cord care for newborns: cleaning the stump before and after it falls off"
   },
   "metaTitle": {
-    "ar": "تنظيف سرة الرضيع: دليلكَ العملي حتى سقوطها | نواة",
-    "en": "Newborn Umbilical Cord Care: A Dad's Practical Guide | Nawah"
+    "ar": "تنظيف سرة الرضيع قبل سقوطها وبعده خطوة بخطوة | نواة",
+    "en": "Umbilical Cord Care: How to Clean the Stump | Nawah"
   },
   "description": {
-    "ar": "تعرّف على خطوات تنظيف سرة الرضيع قبل سقوطها وبعده بطريقة آمنة وجافة، وكيف تتولّى هذه المهمة اليومية عن زوجتكَ مع علامات التئام السرة السليمة.",
-    "en": "Learn the steps for cleaning your newborn's umbilical cord before and after it falls off using safe dry care, and how to handle this daily task with confidence."
+    "ar": "تنظيف سرة الرضيع يكون بالماء فقط عند اتساخها، ثم تجفيفها وثني الحفاض أسفلها. خطوات العناية قبل سقوطها وبعده، وموعد السقوط، وعلامات الالتهاب.",
+    "en": "Clean a newborn's cord stump with plain water only when it is dirty, then dry it. See the steps, when it falls off and the signs of infection."
   },
   "standfirst": {
-    "ar": "تولّيكَ مهمة تغيير الحفاض والعناية بسرة طفلكَ في الأيام الأولى يمنح زوجتكَ وقتاً حقيقياً للراحة والتعافي بعد الولادة، وهذه الخطوات البسيطة تضمن لكَ القيام بذلكَ بأمان تام.",
-    "en": "Taking over diaper changes and umbilical cord care in the first days gives your wife real time to rest and recover after birth, and these simple steps let you do it safely."
+    "ar": "يكفي في تنظيف سرة الرضيع مسحها بالماء عند اتساخها، ثم تجفيفها جيداً وثني الحفاض أسفلها، دون كحول أو بودرة. تسقط السرة وحدها عادةً خلال أسبوع إلى ثلاثة أسابيع. ويجب الاتصال بالطبيب فوراً عند انتشار الاحمرار حولها، أو خروج صديد، أو ارتفاع حرارة الطفل.",
+    "en": "Wipe a newborn's umbilical cord with water only when it is dirty, dry it well and fold the diaper below it, with no alcohol or powder. The stump usually falls off on its own within one to three weeks. Call the doctor right away if redness spreads, pus appears or the baby has a fever."
   },
   "sections": [
     {
@@ -44,41 +48,42 @@
       },
       "body": [
         {
-          "ar": "يعتمد تنظيف سرة الرضيع في الطب الحديث على إبقاء بقايا الحبل السري نظيفة وجافة تماماً ومعرّضة للهواء دون استخدام الكحول الطبي أو المستحضرات الموضعية. وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، تجف بقايا الحبل السري وتسقط من تلقاء نفسها خلال الأسبوع ١ إلى الأسبوع ٣ من عمر الطفل. كل ما عليكَ فعله عند تغيير الحفاض هو ثني الحافة العلوية للحفاض إلى الأسفل، ومسح أي اتساخ طارئ بقطنة مبللة بالماء النظيف فقط ثم تجفيف المنطقة برفق.",
-          "en": "Cleaning a newborn's umbilical cord in modern medicine relies on keeping the cord stump clean, completely dry, and exposed to air without using rubbing alcohol or topical products. According to the American Academy of Pediatrics (AAP), the umbilical cord stump dries out and falls off on its own between week 1 and week 3 of a baby's life. All you need to do during diaper changes is fold the top edge of the diaper down, and wipe away any accidental soiling with a cotton ball dampened with plain water before gently patting the area dry."
+          "ar": "يعتمد تنظيف سرة الرضيع على إبقاء بقايا الحبل السري نظيفة وجافة ومعرّضة للهواء، دون كحول طبي أو كريمات. وهذا ما توصي به منظمة الصحة العالمية (WHO) والأكاديمية الأمريكية لطب الأطفال (AAP). عند تغيير الحفاض، يُثنى طرفه العلوي إلى أسفل السرة، ويُمسح أي اتساخ بقطنة مبللة بالماء النظيف ثم تُجفف المنطقة برفق.",
+          "en": "Cleaning a newborn's umbilical cord relies on keeping the cord stump clean, dry, and exposed to air, without rubbing alcohol or creams. This is what the World Health Organization (WHO) and the American Academy of Pediatrics (AAP) recommend. During diaper changes, fold the top edge of the diaper down below the cord, wipe away any soiling with a cotton ball dampened with plain water, then gently pat the area dry."
         },
         {
-          "ar": "بقايا الحبل السري هي الجزء الصغير المتبقي بعد قطع الحبل السري وتثبيته بمشبك بلاستيكي عند الولادة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، لا يحتوي الحبل السري على أي أعصاب، لذلكَ لن يشعر طفلكَ بأي ألم عندما تلمس المشبك أو المنطقة المحيطة به أثناء تغيير ملابسه.",
-          "en": "The umbilical stump is the small piece remaining after the umbilical cord is cut and secured with a plastic clip at birth. According to the UK National Health Service (NHS), the umbilical cord does not contain any nerves, so your baby will not feel any pain when you touch the clip or the surrounding area while changing their clothes."
+          "ar": "بقايا الحبل السري هي الجزء الصغير المتبقي بعد قطع الحبل السري وتثبيته بمشبك عند الولادة. ولا يحتوي الحبل السري على أعصاب وفقاً لكليفلاند كلينك (Cleveland Clinic)، لذلك لا يتألم طفلكَ من جفافه أو سقوطه. أما إذا بكى كلما لمستَ السرة أو الجلد حولها، فقد يكون ذلك علامة التهاب.",
+          "en": "The umbilical stump is the small piece remaining after the umbilical cord is cut and secured with a clip at birth. The cord has no nerves, according to Cleveland Clinic, so your baby feels no pain as it dries and falls off. But if he cries every time you touch the stump or the skin around it, that can be a sign of infection."
         },
         {
-          "ar": "معرفة هذه الحقيقة تزيل عنكَ الكثير من التوتر في المرات الأولى التي تحمل فيها طفلكَ لتغيير حفاضه. يمكنك التدرّب على إمساك الحفاض وتثبيته بهدوء، فهدوء يديكَ ينتقل مباشرة إلى رضيعكَ ويمنح زوجتكَ ثقة بأنّ الطفل في أيدٍ أمينة بينما تأخذ قسطاً من النوم.",
-          "en": "Knowing this fact removes much of the hesitation during the first times you pick up your baby for a diaper change. You can practice holding and fastening the diaper calmly, as your steady hands directly soothe your newborn and give your wife peace of mind while she sleeps."
+          "ar": "معرفة هذه الحقيقة تزيل عنكَ الكثير من التوتر في المرات الأولى التي تغيّر فيها حفاض طفلكَ. جهّز ركن التغيير بكرات قطنية نظيفة ومنشفة قطنية ناعمة، وأبعد عنه زجاجات الكحول والبودرة.",
+          "en": "Knowing this removes much of the hesitation during your first diaper changes. Set up the changing station with clean cotton balls and a soft cotton towel, and keep alcohol bottles and powders away from it."
         }
       ],
       "cites": [
         "src1",
         "src2",
-        "src3"
+        "src4",
+        "src5"
       ]
     },
     {
       "heading": {
-        "ar": "هل يجب تنظيف سرة الرضيع بالكحول أم بالماء فقط",
-        "en": "Should the newborn's umbilical cord be cleaned with alcohol or plain water"
+        "ar": "تنظيف سرة الرضيع بالكحول أم بالماء فقط",
+        "en": "Alcohol or plain water for the umbilical cord"
       },
       "body": [
         {
-          "ar": "وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، لا يُنصح باستخدام الكحول الطبي أو أي مطهّرات قاتلة للجراثيم في العناية الروتينية بالسرة لأنّ السرة الجافة تسقط في وقت أسرع. ترك السرة تجفّ بشكل طبيعي في الهواء هو الإجراء القياسي المعتمد حالياً ما لم يوجّهكَ طبيب الأطفال إلى غير ذلكَ في حالات خاصة.",
-          "en": "According to the American Academy of Pediatrics (AAP), rubbing alcohol or other germ-killing antiseptics are not advised for routine cord care because dry cords fall off sooner. Leaving the cord to dry naturally in the air is the current standard practice unless your pediatrician specifically instructs otherwise."
+          "ar": "الماء وحده يكفي. وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، لا يُنصح باستخدام الكحول الطبي أو أي مطهّرات قاتلة للجراثيم في العناية الروتينية بالسرة لأنّ السرة الجافة تسقط في وقت أسرع. ويُستثنى من ذلك ما يوجّهكَ إليه طبيب الأطفال في حالة طفلكَ.",
+          "en": "Plain water is enough. According to the American Academy of Pediatrics (AAP), rubbing alcohol or other germ-killing antiseptics are not advised for routine cord care because dry cords fall off sooner. The exception is when your pediatrician tells you otherwise for your baby."
         },
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، لا توجد حاجة لاستخدام المناديل المبللة أو وضع البودرة أو الكريمات على السرة، بل يُكتفى بالتنظيف حولها بماء الصنبور فقط وتجفيفها. عندما تتولّى أنتَ تجهيز ركن تغيير الحفاض في المنزل، ارفع زجاجات الكحول والبودرة من السلة، وضع مكانها كرات قطنية نظيفة ومنشفة قطنية ناعمة.",
-          "en": "According to the UK National Health Service (NHS), there is no need to use wet wipes or put powders or creams on the cord; cleaning around the stump with tap water only and drying it is sufficient. When you set up the diaper-changing station at home, remove alcohol bottles and powders from the basket, and replace them with clean cotton balls and a soft cotton towel."
+          "ar": "توصي منظمة الصحة العالمية (WHO) بالعناية النظيفة الجافة للوقاية من العدوى، ولا توصي بمطهّر الكلورهيكسيدين إلا في المناطق التي يشيع فيها وضع مواد تقليدية ضارة على السرة. ومن هذه العادات في منطقتنا وضع الكحل، وهو خطر حقيقي: تحذّر إدارة الغذاء والدواء الأمريكية (FDA) من أن الكحل يحتوي غالباً على نسب عالية من الرصاص السام.",
+          "en": "The World Health Organization (WHO) recommends clean, dry care to prevent infection, and recommends the antiseptic chlorhexidine only in settings where harmful traditional substances are commonly put on the cord. One such habit in our region is applying kohl, and it is a real danger: the US Food and Drug Administration (FDA) warns that kohl often contains high levels of toxic lead."
         },
         {
-          "ar": "تتحوّل بقايا الحبل السري تدريجياً مع الجفاف من اللون الأصفر اللامع إلى اللون البني أو الرمادي قبل أن تنفصل. يوضح الجدول التالي الفرق بين الممارسات الصحيحة والممارسات القديمة التي يجب عليكَ تجنّبها عند العناية بطفلكَ:",
-          "en": "As the umbilical stump dries, it gradually changes color from shiny yellow to brown or gray before separating. The table below outlines the difference between safe practices and outdated habits you should avoid when caring for your baby:"
+          "ar": "يوضح الجدول التالي الفرق بين الممارسات الصحيحة والممارسات القديمة التي يجب عليكَ تجنّبها عند العناية بطفلكَ:",
+          "en": "The table below outlines the difference between safe practices and outdated habits you should avoid when caring for your baby:"
         }
       ],
       "table": {
@@ -107,8 +112,8 @@
               "en": "Leave the cord dry and exposed to air without products"
             },
             {
-              "ar": "رشّ الكحول الطبي أو وضع البودرة والكريمات",
-              "en": "Applying rubbing alcohol, powder, or creams"
+              "ar": "وضع الكحول الطبي أو البودرة أو الكريمات أو الكحل",
+              "en": "Applying rubbing alcohol, powder, creams, or kohl"
             }
           ],
           [
@@ -121,8 +126,8 @@
               "en": "Fold the front edge of the diaper down below the cord"
             },
             {
-              "ar": "تغطية المشبك بالحفاض والضغط عليه",
-              "en": "Covering the plastic clip with the diaper and pressing on it"
+              "ar": "تغطية بقايا السرة بالحفاض أو بلاصق أو ضماد",
+              "en": "Covering the stump with the diaper, a plaster or a bandage"
             }
           ],
           [
@@ -135,8 +140,8 @@
               "en": "Sponge bath with a damp cloth and warm water without submerging the cord"
             },
             {
-              "ar": "وضع الرضيع كاملًا داخل حوض الاستحمام المليء بالماء",
-              "en": "Submerging the newborn in a tub of water"
+              "ar": "وضع الرضيع داخل حوض الاستحمام قبل سقوط السرة",
+              "en": "Putting the newborn in a tub of water before the stump falls off"
             }
           ],
           [
@@ -145,8 +150,8 @@
               "en": "Separation of the cord stump"
             },
             {
-              "ar": "الانتظار حتى تسقط وحدها تلقائياً داخل الحفاض",
-              "en": "Wait for it to fall off entirely on its own"
+              "ar": "الانتظار حتى تسقط وحدها مع المشبك",
+              "en": "Wait for it to fall off on its own, together with the clip"
             },
             {
               "ar": "شدّ السرة باليد حتى لو كانت معلّقة بخيط رفيع",
@@ -158,7 +163,9 @@
       "cites": [
         "src1",
         "src2",
-        "src3"
+        "src4",
+        "src6",
+        "src7"
       ]
     },
     {
@@ -168,16 +175,12 @@
       },
       "body": [
         {
-          "ar": "يتم تنظيف سرة الرضيع عند اتساخها فقط باستخدام قطنة مبللة بالماء النظيف ومسح القاعدة برفق ثم تجفيفها بالكامل. وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، تكفي معاينة الجلد المحيط بقاعدة السرة مرة ١ يومياً للتأكد من نظافته وجفافه.",
-          "en": "A newborn's umbilical cord is cleaned only when soiled, using a cotton swab dampened with clean water to gently wipe the base before drying it completely. According to the American Academy of Pediatrics (AAP), checking the skin around the base of the cord 1 time a day is enough to ensure it remains clean and dry."
+          "ar": "يتم تنظيف سرة الرضيع عند اتساخها فقط باستخدام قطنة مبللة بالماء النظيف ومسح القاعدة برفق ثم تجفيفها بالكامل. وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، تكفي معاينة الجلد المحيط بقاعدة السرة مرة واحدة يومياً للتأكد من نظافته وجفافه.",
+          "en": "A newborn's umbilical cord is cleaned only when soiled, using a cotton swab dampened with clean water to gently wipe the base before drying it completely. According to the American Academy of Pediatrics (AAP), checking the skin around the base of the cord once a day is enough to ensure it remains clean and dry."
         },
         {
-          "ar": "في الأيام الأولى بعد العودة من المستشفى، تكون الحركة والانحناء مؤلمين لزوجتكَ سواء كانت الولادة طبيعية أو قيصرية. قيامكَ بتغيير الحفاض وفحص السرة في كل مرة يستيقظ فيها الطفل ليلاً أو نهاراً يختصر عليها مجهوداً بدنياً كبيراً.",
-          "en": "In the first days after returning from the hospital, moving and bending over are painful for your wife whether she had a vaginal or cesarean birth. Stepping in to change the diaper and check the cord each time the baby wakes up day or night spares her significant physical strain."
-        },
-        {
-          "ar": "اتّبع هذه الخطوات المرتّبة في كل مرة تغيّر فيها حفاض طفلكَ وتلاحظ وجود إفرازات جافة أو اتساخ حول السرة:",
-          "en": "Follow these ordered steps whenever you change your baby's diaper and notice dried secretions or soiling around the cord:"
+          "ar": "في الأيام الأولى بعد العودة من المستشفى، تكون الحركة والانحناء مؤلمين لزوجتكَ سواء كانت الولادة طبيعية أو قيصرية. قيامكَ بتغيير الحفاض وفحص السرة يخفف عنها مجهوداً كبيراً في [فترة النفاس](/articles/postpartum/postpartum-recovery). اتّبع هذه الخطوات المرتّبة عندما تلاحظ وجود إفرازات جافة أو اتساخ حول السرة:",
+          "en": "In the first days after returning from the hospital, moving and bending over are painful for your wife whether she had a vaginal or cesarean birth. Changing the diaper and checking the cord yourself spares her a lot of strain during the [postpartum recovery weeks](/articles/postpartum/postpartum-recovery). Follow these ordered steps when you notice dried secretions or soiling around the cord:"
         }
       ],
       "bullets": [
@@ -186,12 +189,12 @@
           "en": "Wash your hands thoroughly with soap and water before touching your baby or unfastening the soiled diaper."
         },
         {
-          "ar": "افتح الحفاض بهدوء، وإذا وصل البراز إلى منطقة السرة، بلّل قطنة نظيفة بالماء الدافئ وقليل من صابون الأطفال اللطيف.",
-          "en": "Unfasten the diaper calmly, and if stool has reached the cord area, dampen a clean cotton ball with warm water and a little mild baby soap."
+          "ar": "افتح الحفاض بهدوء، وبلّل قطنة نظيفة بالماء الدافئ. إذا وصل البراز إلى السرة، يمكنكَ إضافة قليل من صابون الأطفال اللطيف.",
+          "en": "Unfasten the diaper calmly and dampen a clean cotton ball with warm water. If stool has reached the cord, you can add a little mild baby soap."
         },
         {
-          "ar": "اضغط برفق شديد على الجلد المحيط بقاعدة السرة نحو الأسفل لتتمكّن من رؤية القاعدة ومسح أي إفرازات عالقة تحت المشبك.",
-          "en": "Gently press down on the skin surrounding the base of the cord so you can see the base and wipe away any secretions trapped underneath the clip."
+          "ar": "اضغط برفق شديد على الجلد المحيط بقاعدة السرة نحو الأسفل لتتمكّن من رؤية القاعدة ومسح أي إفرازات عالقة.",
+          "en": "Gently press down on the skin surrounding the base of the cord so you can see the base and wipe away any trapped secretions."
         },
         {
           "ar": "ربّت على المنطقة بقطعة قماش قطنية نظيفة وجافة حتى تزول الرطوبة تماماً، ولا تفرك الجلد أبداً.",
@@ -204,7 +207,8 @@
       ],
       "cites": [
         "src1",
-        "src2"
+        "src2",
+        "src8"
       ]
     },
     {
@@ -214,16 +218,16 @@
       },
       "body": [
         {
-          "ar": "يتطلّب تنظيف سرة الرضيع قبل سقوطها الاكتفاء بالمسح الإسفنجي للجسم وتجنّب غمر الطفل في حوض الماء حتى تنفصل السرة تماماً. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تجف السرة وتسقط في المتوسط بين اليوم ٥ واليوم ١٢ بعد الولادة، وخلال هذه الفترة يمنع بقاء الماء بعيداً عن السرة تأخّر جفافها.",
-          "en": "Cleaning a newborn's umbilical cord before it falls off requires sticking to sponge baths and avoiding submerging the baby in a bath tub until the stump separates completely. According to the UK National Health Service (NHS), the cord dries and falls off on average between day 5 and day 12 after birth, and keeping bath water away during this period prevents delayed drying."
+          "ar": "يتطلّب تنظيف سرة الرضيع قبل سقوطها الاكتفاء بالمسح الإسفنجي للجسم وتجنّب وضع الطفل في حوض الماء حتى تنفصل السرة تماماً، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، لأن بقاءها جافة يساعدها على السقوط.",
+          "en": "Cleaning a newborn's umbilical cord before it falls off means sticking to sponge baths and keeping the baby out of a tub of water until the stump separates completely, according to the American Academy of Pediatrics (AAP), because staying dry helps it fall off."
         },
         {
-          "ar": "يمكنكَ تولّي مهمة المسح الدافئ لطفلكَ في غرفة دافئة بعيداً عن تيارات الهواء. جهّز وعاءً صغيراً فيه ماء دافئ، ومنشفة ناعمة، وقطناً طبياً، وحفاضاً نظيفاً قبل أن تخلع ملابس الطفل، ثم امسح وجهه ورقبته ويديه ومنطقة الحفاض كلّاً بقطنة منفصلة مع إبقاء البطن مغطى بمنشفة دافئة.",
-          "en": "You can take charge of giving your baby a warm sponge bath in a warm, draft-free room. Prepare a small bowl of warm water, a soft towel, cotton wool, and a fresh diaper before undressing your baby, then wipe their face, neck, hands, and diaper area with separate cotton pads while keeping their tummy covered with a warm towel."
+          "ar": "يمكنكَ تولّي مهمة المسح لطفلكَ في غرفة دافئة. تنصح هيئة الخدمات الصحية البريطانية (NHS) بتجهيز كل شيء أولاً: وعاء فيه ماء دافئ، ومنشفة، وقطن، وحفاض نظيف. لفّ الطفل بمنشفة، ثم امسح وجهه ورقبته ويديه ومنطقة الحفاض بقطنة جديدة لكل منطقة وجففه برفق.",
+          "en": "You can take charge of giving your baby a sponge bath in a warm room. The NHS advises getting everything ready first: a bowl of warm water, a towel, cotton wool, and a fresh diaper. Wrap your baby in a towel, then wipe the face, neck, hands, and diaper area with fresh cotton for each area and dry him gently."
         },
         {
-          "ar": "عند اختيار ملابس طفلكَ اليومية، البسه ملابس قطنية فضفاضة لا تضغط على بطنه. تجنّب السراويل ذات الأربطة المطاطية الضيقة التي تستقر فوق المشبك البلاستيكي مباشرة، لأنّ ضغط الملابس أو الحفاض قد يدفع المشبك نحو جلد البطن ويسبّب انزعاجاً للرضيع.",
-          "en": "When choosing your baby's daily clothes, dress them in loose cotton outfits that do not press against their tummy. Avoid pants with tight elastic waistbands that sit directly over the plastic clip, as pressure from clothing or diapers can push the clip into the abdomen and make the baby uncomfortable."
+          "ar": "عند اختيار ملابس طفلكَ اليومية، ألبسه ملابس قطنية فضفاضة لا تضغط على بطنه، وتجنّب السراويل ذات المطاط الضيق فوق السرة. وإذا كنتَ تلفّه بالقماط، فاتبع [خطوات تقميط الرضيع الآمنة](/articles/father_expansion/how-to-swaddle-a-newborn).",
+          "en": "When choosing your baby's daily clothes, dress him in loose cotton outfits that do not press against his tummy, and avoid pants with a tight waistband over the cord. If you wrap him, follow the [safe swaddling steps](/articles/father_expansion/how-to-swaddle-a-newborn)."
         }
       ],
       "cites": [
@@ -233,50 +237,115 @@
     },
     {
       "heading": {
-        "ar": "هل يمكن تنظيف سرة الرضيع عند تلوثها بالبول أو البراز",
-        "en": "Can the newborn's umbilical cord be cleaned if soiled with urine or stool"
+        "ar": "مدة سقوط سرة الرضيع ومراحلها وتأخرها",
+        "en": "When the umbilical cord falls off, its stages and delays"
       },
       "body": [
         {
-          "ar": "نعم، يمكن تنظيف سرة الرضيع فوراً بالماء والصابون اللطيف إذا وصل إليها البول أو البراز عند تسرّب الحفاض. وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، لا يُعدّ وصول بعض البراز إلى السرة أمراً خطيراً، وغسل المنطقة برفق بالماء والصابون يمنع حدوث أي عدوى.",
-          "en": "Yes, a newborn's umbilical cord can and should be cleaned right away with water and mild soap if urine or stool reaches it during a diaper leak. According to the American Academy of Pediatrics (AAP), getting some poop on the cord is not dangerous, and gently washing the area with soap and water prevents infection."
-        },
-        {
-          "ar": "يحدث تسرّب الحفاض كثيراً في الأسابيع الأولى، خاصة أثناء الليل، ولا يدعو ذلكَ إلى القلق أو الارتباك. بدلاً من إيقاظ زوجتكَ، أحضر كرات القطن المبللة بالماء الدافئ، وامسح السرة من القاعدة نحو الخارج بحركات لطيفة حتى تزول أي بقايا تماماً.",
-          "en": "Diaper leaks happen frequently in the first weeks, especially at night, and are no reason to panic. Instead of waking your wife, grab cotton balls dampened with warm water and wipe the cord gently from the base outward until all residue is removed."
-        },
-        {
-          "ar": "بعد الغسل، خذ وقتكَ في تجفيف السرة والجلد المحيط بها عبر التربيت بمنشفة قطنية جافة، واترك الطفل دقيقتين في الغرفة الدافئة قبل إغلاق الحفاض الجديد. هذا التجفيف السريع يعيد السرة إلى حالتها الجافة ويكمل عملية الالتئام الطبيعي دون أي مشكلة.",
-          "en": "After washing, take your time drying the cord and surrounding skin by patting with a dry cotton towel, and let the area air out for a couple of minutes in the warm room before fastening the new diaper. This quick drying restores dry cord care and lets natural healing continue smoothly."
+          "ar": "تسقط سرة الرضيع عادةً خلال أسبوع إلى ثلاثة أسابيع، وتختلف المدة قليلاً من مصدر إلى آخر. قبل سقوطها، تجف وتنكمش ويتغيّر لونها من الأصفر اللامع إلى البني أو الرمادي، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP).",
+          "en": "A newborn's cord stump usually falls off within one to three weeks, and the exact range differs a little between sources. Before it drops, it dries, shrinks and turns from shiny yellow to brown or gray, according to the American Academy of Pediatrics (AAP)."
         }
       ],
-      "cites": [
-        "src2"
-      ]
-    },
-    {
-      "heading": {
-        "ar": "تنظيف سرة الرضيع بعد سقوطها والتعامل مع قطرات الدم",
-        "en": "Cleaning the newborn's umbilical cord after it falls off and handling drops of blood"
+      "table": {
+        "head": [
+          {
+            "ar": "الجهة",
+            "en": "Health body"
+          },
+          {
+            "ar": "متى تسقط السرة",
+            "en": "When the stump falls off"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "الأكاديمية الأمريكية لطب الأطفال (AAP)",
+              "en": "American Academy of Pediatrics (AAP)"
+            },
+            {
+              "ar": "في المتوسط بين اليوم ١٠ واليوم ١٤، والمدى الطبيعي من ٧ أيام إلى ٢١ يوماً",
+              "en": "On average between day 10 and day 14, with a normal range of 7 to 21 days"
+            }
+          ],
+          [
+            {
+              "ar": "هيئة الخدمات الصحية البريطانية (NHS)",
+              "en": "UK National Health Service (NHS)"
+            },
+            {
+              "ar": "بعد نحو أسبوع",
+              "en": "After about a week"
+            }
+          ],
+          [
+            {
+              "ar": "موقع الحمل والولادة الأسترالي (Pregnancy, Birth and Baby)",
+              "en": "Pregnancy, Birth and Baby (Australia)"
+            },
+            {
+              "ar": "بين ٥ أيام و١٤ يوماً تقريباً",
+              "en": "After about 5 to 14 days"
+            }
+          ]
+        ]
       },
-      "body": [
+      "afterBullets": [
         {
-          "ar": "يستمر تنظيف سرة الرضيع بعد سقوطها بنفس طريقة العناية الجافة عبر مسح أي إفرازات بقطنة مبللة بالماء وتجفيفها مرتين يومياً حتى تلتئم تماماً. وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، من الطبيعي جداً أن تلاحظ بضع قطرات من الدم على الحفاض أو القليل من السائل العكر في مكان السرة عند انفصالها.",
-          "en": "Cleaning the newborn's umbilical area after the stump falls off continues with the same dry care approach by wiping away any secretions with a water-dampened cotton swab and drying it 2 times a day until fully healed. According to the American Academy of Pediatrics (AAP), it is completely normal to notice a few drops of blood on the diaper or a small amount of cloudy fluid where the stump separated."
-        },
-        {
-          "ar": "قد يبدو وسط السرة أحمر اللون قليلاً عند نقطة الانفصال، وقد تتكوّن قشرة صغيرة تشبه قشرة الجروح العادية. اترك هذه القشرة تسقط وحدها، ولا تستخدم الكحول الطبي عليها لأنّه قد يهيّج الجلد الحديث ويبطئ التئام الأنسجة.",
-          "en": "The center of the navel may look slightly red right at the point of separation, and a small scab may form just like a normal skin scrape. Leave this scab to fall off on its own, and do not apply rubbing alcohol as it can irritate the fresh skin and slow tissue healing."
-        },
-        {
-          "ar": "وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، يُفضّل الاستمرار في المسح الإسفنجي لبضعة أيام إضافية بعد سقوط السرة حتى يجفّ مكانها بالكامل قبل البدء في تحميم الطفل داخل حوض الماء. إذا لاحظتَ بقاء كتلة صغيرة وردية أو حمراء رطبة تفرز سائلاً أصفر خفيفاً بعد سقوط السرة، فقد تكون ما يُعرف بالورم الحبيبي السري، وهو نسيج ندبي بسيط يزول غالباً خلال أسبوع ١ أو يعالجه طبيب الأطفال في العيادة بسهولة.",
-          "en": "According to the American Academy of Pediatrics (AAP), it is best to continue sponge baths for a few more days after the cord falls off until the belly button dries completely before starting tub baths. If you notice a small moist pink or reddish lump draining light-yellowish fluid after the cord falls off, it may be an umbilical granuloma, a minor scar tissue overgrowth that usually resolves in about 1 week or is easily treated by the pediatrician."
+          "ar": "إذا تأخر سقوط السرة، فتوقف عن استخدام الكحول إن كنتَ تستخدمه، واترك الحفاض مثنياً تحتها لتصل إليها التهوية. وإذا بقيت بعد عمر ٣ أسابيع، فخذ طفلكَ إلى الطبيب، كما تنصح الأكاديمية الأمريكية لطب الأطفال (AAP). فقد يكون التأخر مرتبطاً بمشكلة تحتاج إلى فحص.",
+          "en": "If the stump is late, stop using alcohol if you have been, and keep the diaper folded below it so air can reach it. If it is still there after 3 weeks of age, take your baby to the doctor, as the American Academy of Pediatrics (AAP) advises, because the delay may be linked to a problem that needs checking."
         }
       ],
       "cites": [
         "src1",
         "src2",
-        "src3"
+        "src8",
+        "src9",
+        "src10"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "تنظيف سرة الرضيع عند تلوثها بالبول أو البراز",
+        "en": "Cleaning the umbilical cord after urine or stool gets on it"
+      },
+      "body": [
+        {
+          "ar": "يجب تنظيف سرة الرضيع فوراً بالماء والصابون اللطيف إذا وصل إليها البول أو البراز عند تسرّب الحفاض. وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، لا يُعدّ وصول بعض البراز إلى السرة أمراً خطيراً، وغسل المنطقة بالماء والصابون يساعد على منع العدوى.",
+          "en": "Clean the cord right away with water and mild soap if urine or stool reaches it during a diaper leak. According to the American Academy of Pediatrics (AAP), getting some poop on the cord is not serious, and washing the area with soap and water helps prevent infection."
+        },
+        {
+          "ar": "يحدث تسرّب الحفاض كثيراً في الأسابيع الأولى، خاصة أثناء الليل، ولا يدعو ذلك إلى القلق أو الارتباك. بعد المسح، جفف السرة والجلد المحيط بها بالتربيت بمنشفة قطنية، واتركها قليلاً في الهواء قبل إغلاق الحفاض الجديد. وإذا بكى طفلكَ بعد ذلك، فجرّب [طرق تهدئة بكاء الرضيع](/father/soothing-crying-baby).",
+          "en": "Diaper leaks happen frequently in the first weeks, especially at night, and are no reason to panic. After wiping, pat the cord and the skin around it dry with a cotton towel, and let the area air out for a moment before fastening the new diaper. If your baby cries afterward, try these ways of [soothing a crying baby](/father/soothing-crying-baby)."
+        }
+      ],
+      "cites": [
+        "src2",
+        "src8"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "تنظيف سرة الرضيع بعد سقوطها والتعامل مع قطرات الدم",
+        "en": "Cleaning the belly button after the stump falls off and handling drops of blood"
+      },
+      "body": [
+        {
+          "ar": "يستمر تنظيف سرة الرضيع بعد سقوطها بنفس طريقة العناية الجافة: امسح أي إفرازات بقطنة مبللة بالماء، ثم جفف المكان برفق. وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، من الطبيعي أن تلاحظ بضع قطرات من الدم على الحفاض، أو قليلاً من الإفرازات الشفافة أو المختلطة بالدم. أما السائل العكر أو الصديد، فقد يكون بداية التهاب ويستدعي الاتصال بالطبيب.",
+          "en": "After the stump falls off, continue with the same dry care: wipe away any secretions with a water-dampened cotton swab, then dry the area gently. According to the American Academy of Pediatrics (AAP), it is normal to notice a few drops of blood on the diaper, or a little clear or blood-tinged mucus. Cloudy fluid or pus may be the start of an infection and means calling the doctor."
+        },
+        {
+          "ar": "قد يبدو وسط السرة أحمر اللون قليلاً عند نقطة الانفصال، وقد تتكوّن قشرة صغيرة. اترك هذه القشرة تسقط وحدها، ولا تستخدم الكحول الطبي لأنّه قد يعيق الالتئام. ومن غير الطبيعي أن ينتشر الاحمرار إلى جلد البطن. وتلتئم السرة عادةً خلال ٧ أيام من سقوطها.",
+          "en": "The center of the navel may look slightly red right at the point of separation, and a small scab may form. Leave this scab to fall off on its own, and do not apply rubbing alcohol as it can interfere with healing. It is not normal for the redness to spread onto the belly. The navel is usually healed within 7 days."
+        },
+        {
+          "ar": "إذا لاحظتَ بقاء كتلة صغيرة وردية أو حمراء رطبة تفرز سائلاً أصفر خفيفاً بعد سقوط السرة، فقد تكون ما يُعرف بالورم الحبيبي السري، وهو نسيج ندبي بسيط. اعرضها على طبيب الأطفال، فقد تزول خلال أسبوع تقريباً أو يعالجها الطبيب في العيادة بسهولة.",
+          "en": "If you notice a small moist pink or reddish lump draining light-yellowish fluid after the cord falls off, it may be an umbilical granuloma, a minor scar tissue overgrowth. Show it to the pediatrician: it may go away in about a week, or it is easily treated in the office."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src2"
       ]
     }
   ],
@@ -286,49 +355,58 @@
       "en": "When you should contact the pediatrician immediately"
     },
     "intro": {
-      "ar": "تلتئم معظم السرّات دون أي مضاعفات، لكن وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP) وهيئة الخدمات الصحية البريطانية (NHS)، يجب عليكَ مراجعة الطبيب فوراً إذا لاحظتَ أياً من العلامات التالية أثناء تغيير الحفاض:",
-      "en": "Most umbilical stumps heal without complications, but according to the American Academy of Pediatrics (AAP) and the UK National Health Service (NHS), you must seek medical care immediately if you notice any of the following signs during a diaper change:"
+      "ar": "التهاب السرة غير شائع، لكنه حالة طارئة لأن العدوى قد تنتشر بسرعة. اتصل بالطبيب فوراً أو توجّه إلى الطوارئ إذا لاحظتَ أياً من العلامات التالية، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP) وموقع MedlinePlus الأمريكي:",
+      "en": "Infection of the stump is uncommon, but it is an emergency because it can spread quickly. Call the doctor immediately or go to the emergency room if you notice any of these signs, according to the American Academy of Pediatrics (AAP) and MedlinePlus:"
     },
     "items": [
+      {
+        "ar": "احمرار الجلد حول قاعدة السرة أو انتشاره إلى البطن، أو خط أحمر يمتدّ منها، أو تورّم أو سخونة حولها.",
+        "en": "Red skin around the base of the cord or redness spreading onto the belly, a red streak running from it, or swelling or warmth around it."
+      },
       {
         "ar": "خروج إفرازات صفراء صديدية كريهة الرائحة من السرة أو قاعدتها.",
         "en": "Foul-smelling yellowish pus or discharge coming from the cord or its base."
       },
       {
-        "ar": "احمرار أو تورّم في الجلد يمتدّ من قاعدة السرة وينتشر على بطن الرضيع.",
-        "en": "Redness, warmth, or swelling of the skin spreading outward from the base of the cord onto the baby's abdomen."
+        "ar": "ارتفاع حرارة طفل عمره أقل من ٣ أشهر إلى ٣٨ درجة مئوية أو أكثر: توجّه إلى الطوارئ، ولا تعطه أي خافض حرارة قبل أن يفحصه الطبيب.",
+        "en": "A temperature of 38°C (100.4°F) or higher in a baby under 3 months: go to the emergency room, and do not give any fever medicine before he is seen."
       },
       {
-        "ar": "نزيف مستمر ونشط لا يتوقف بعد الضغط المباشر بقطعة قماش نظيفة لمدة ١٠ دقائق، أو بقعة دم يتجاوز قطرها ٥ سنتيمترات.",
-        "en": "Active bleeding that does not stop after 10 minutes of direct pressure with a clean cloth, or a blood spot larger than 5 cm across."
+        "ar": "خمول أو ارتخاء في الجسم، أو رفض الرضاعة.",
+        "en": "Lethargy, floppiness, or poor feeding."
       },
       {
-        "ar": "بكاء الرضيع بشدة بمجرّد لمس السرة أو الجلد المجاور لها، أو ارتفاع درجة حرارته وخموله.",
-        "en": "The baby crying in pain whenever you touch the cord or the skin next to it, accompanied by fever or lethargy."
+        "ar": "نزيف لا يتوقف بعد الضغط المباشر بقطعة قماش نظيفة لمدة ١٠ دقائق، أو بقعة دم يتجاوز قطرها ٥ سنتيمترات.",
+        "en": "Bleeding that does not stop after 10 minutes of direct pressure with a clean cloth, or a blood spot larger than 5 cm across."
       },
       {
-        "ar": "عدم سقوط بقايا الحبل السري بعد مرور ٣ أسابيع كاملة على ولادة الطفل.",
-        "en": "The umbilical cord stump remaining attached past 3 full weeks of age."
+        "ar": "بكاء الرضيع كلما لُمست السرة أو الجلد المجاور لها.",
+        "en": "The baby crying whenever you touch the cord or the skin next to it."
+      },
+      {
+        "ar": "بقاء السرة دون سقوط بعد عمر ٣ أسابيع: احجز موعداً مع الطبيب.",
+        "en": "The stump still attached after 3 weeks of age: book a doctor's visit."
       }
     ],
     "cites": [
       "src1",
       "src2",
-      "src3"
+      "src8",
+      "src10"
     ]
   },
   "cta": {
     "headline": {
-      "ar": "كن شريكاً حاضراً في كل خطوة مع تطبيق نواة",
-      "en": "Be a present partner in every step with the Nawah app"
+      "ar": "احسب تكاليف المولود قبل وصوله",
+      "en": "Plan the baby's costs before he arrives"
     },
     "body": {
-      "ar": "تبدأ شراكتكَ الحقيقية منذ أسابيع الحمل قبل أن تحمل طفلكَ لتغيير حفاضه الأول. في تطبيق نواة، يمنحكَ وضع الشريك شاشة خاصة بكَ ترتبط بحساب زوجتكَ عبر كود الدعوة، لتتابع معها نفس أسبوع الحمل وحجم الجنين أولاً بأول، ويصلكَ إشعار فوري على هاتفكَ في كل مرة تنهي فيها جلسة عدّ حركات الجنين.",
-      "en": "Real partnership starts during the weeks of pregnancy before you ever change your baby's first diaper. In the Nawah app, partner mode gives you your own screen linked to your wife's pregnancy with an invite code, so you see the exact same pregnancy week and baby size she sees, and get a push notification each time she logs a kick-counting session."
+      "ar": "تضم ميزانية الطفل في حساب الأب على تطبيق نواة قالباً جاهزاً، فيه أول زيارة لطبيب الأطفال والحفاضات ولوازم الاستحمام. اكتب التكلفة المتوقعة ثم الفعلية، لتعرف ما أنفقته وما تبقّى.",
+      "en": "The baby budget in the father's account on the Nawah app has a ready template that includes the first pediatrician visit, diapers and bath items. Enter the estimated cost and then the actual one to see what you have spent and what is left."
     },
     "button": {
-      "ar": "حمّل نواة",
-      "en": "Get Nawah"
+      "ar": "حمّل تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
@@ -338,8 +416,8 @@
         "en": "Does a newborn's umbilical cord need to be cleaned daily?"
       },
       "a": {
-        "ar": "لا يحتاج الحبل السري إلى تنظيف يومي طالما كان نظيفاً وجافاً. وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، يكفي فحص الجلد حول قاعدة السرة مرة ١ يومياً، ومسحه بقطنة مبللة بالماء فقط في حال وجود إفرازات أو اتساخ ثم تجفيفه جيداً.",
-        "en": "The umbilical cord does not need daily cleaning as long as it stays clean and dry. According to the American Academy of Pediatrics (AAP), checking the skin around the base of the cord 1 time a day is sufficient, wiping it with a water-dampened cotton swab only if secretions or soiling appear, then drying it thoroughly."
+        "ar": "لا يحتاج الحبل السري إلى تنظيف يومي طالما كان نظيفاً وجافاً. يكفي فحص الجلد حول قاعدة السرة مرة واحدة يومياً، ومسحه بقطنة مبللة بالماء عند وجود إفرازات أو اتساخ ثم تجفيفه جيداً، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP).",
+        "en": "No, the cord does not need daily cleaning as long as it stays clean and dry. Checking the skin around the base once a day is enough, wiping it with a water-dampened cotton swab only if there are secretions or soiling, then drying it well, according to the American Academy of Pediatrics (AAP)."
       },
       "cites": [
         "src2"
@@ -347,70 +425,70 @@
     },
     {
       "q": {
-        "ar": "كيف يتم تنظيف سرة الرضيع قبل سقوطها؟",
-        "en": "How is a newborn's umbilical cord cleaned before it falls off?"
+        "ar": "هل يمكن وضع الكحل على سرة الرضيع؟",
+        "en": "Can you put kohl on a baby's belly button?"
       },
       "a": {
-        "ar": "يتم تنظيف سرة الرضيع قبل سقوطها بقطنة مبللة بماء الصنبور النظيف فقط عند اتساخها، يليها التجفيف بالتربيت بقطعة قماش قطنية. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يجب إبقاء السرة خارج منطقة الحفاض وتجنّب وضع أي كريمات أو بودرة أو مناديل مبللة عليها.",
-        "en": "A newborn's umbilical cord is cleaned before it falls off using cotton wool dampened with clean tap water only when soiled, followed by patting dry with a clean cloth. According to the UK National Health Service (NHS), you should keep the stump outside the diaper area and avoid applying creams, powders, or wet wipes."
+        "ar": "لا، لا تضع الكحل على سرة الرضيع. تحذّر إدارة الغذاء والدواء الأمريكية (FDA) من أن الكحل يحتوي غالباً على نسب عالية من الرصاص، وتذكر دهن سرة المولود به بين طرق تعرّض الأطفال له. وقد يسبب الرصاص فقر الدم وتلف الكلى والأعصاب. إذا وُضع الكحل من قبل، فأخبر الطبيب واسأله عن فحص الرصاص.",
+        "en": "No, do not put kohl on a baby's belly button. The US Food and Drug Administration (FDA) warns that kohl often contains high levels of lead, and lists painting a newborn's stump with it among the ways children are exposed. Lead can cause anemia, kidney damage and nerve damage. If kohl has already been used, tell the doctor and ask about a lead test."
       },
       "cites": [
+        "src7"
+      ]
+    },
+    {
+      "q": {
+        "ar": "ماذا أفعل عند سقوط سرة الرضيع؟",
+        "en": "What should I do when the umbilical cord falls off?"
+      },
+      "a": {
+        "ar": "امسح أي دم خفيف برفق بقطعة نظيفة مبللة، وجفف المكان، واستمر في ثني الحفاض أسفل السرة. يمكنكَ التخلص من الجزء الذي سقط، وفقاً لكليفلاند كلينك (Cleveland Clinic). وإذا عاد الدم في كل مرة تمسحه فيها، فاتصل بالطبيب.",
+        "en": "Gently wipe away any light bleeding with a clean damp cloth, dry the area, and keep folding the diaper below the navel. You can throw away the piece that fell off, according to Cleveland Clinic. If more blood appears each time you wipe, call the doctor."
+      },
+      "cites": [
+        "src2",
+        "src5"
+      ]
+    },
+    {
+      "q": {
+        "ar": "متى يمكن تحميم الرضيع بعد سقوط السرة؟",
+        "en": "When can you bathe a baby after the cord falls off?"
+      },
+      "a": {
+        "ar": "بعد بضعة أيام من سقوطها. تنصح الأكاديمية الأمريكية لطب الأطفال (AAP) بالاستمرار في المسح الإسفنجي أياماً قليلة حتى يجف مكان السرة، ثم يصبح حوض الاستحمام مناسباً. ولا تترك طفلكَ وحده في الماء ولو لثانية واحدة.",
+        "en": "A few days after it falls off. The American Academy of Pediatrics (AAP) advises continuing sponge baths for a few more days until the navel dries, and then tub baths are fine. Never leave your baby alone in the water, even for a second."
+      },
+      "cites": [
+        "src2",
         "src3"
       ]
     },
     {
       "q": {
-        "ar": "متى تسقط سرة الرضيع وكيف أعرف أنها على وشك السقوط؟",
-        "en": "When does a newborn's umbilical cord fall off and how do I know it is ready?"
+        "ar": "هل سقوط سرة الرضيع مبكراً خطير؟",
+        "en": "Is it a problem if the cord falls off early?"
       },
       "a": {
-        "ar": "وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، تسقط سرة الرضيع في المتوسط بين اليوم ١٠ واليوم ١٤ بعد الولادة، ويمتد النطاق الطبيعي من ٧ أيام إلى ٢١ يوماً. قبل سقوطها، تنكمش بقايا الحبل السري ويتغيّر لونها من الأصفر اللامع إلى البني أو الرمادي الداكن حتى تنفصل تلقائياً.",
-        "en": "According to the American Academy of Pediatrics (AAP), the umbilical cord falls off on average between day 10 and day 14 after birth, with a normal range of 7 to 21 days. Before dropping off, the stump shrivels and turns from shiny yellow to brown or dark gray until it detaches on its own."
+        "ar": "لا، فالسرة لا تسقط «أبكر من اللازم» كما توضح الأكاديمية الأمريكية لطب الأطفال (AAP)، وتبقى طريقة العناية نفسها حتى لو سقطت قبل اليوم السابع. المهم ألا تُشدّ باليد، لأن الشد قد يسبب نزيفاً.",
+        "en": "No. The cord cannot fall off too early, as the American Academy of Pediatrics (AAP) explains, and the care stays the same even if it falls off before day 7. What matters is not to pull it, because pulling can cause bleeding."
       },
       "cites": [
-        "src1",
-        "src2"
+        "src2",
+        "src5"
       ]
     },
     {
       "q": {
-        "ar": "كيف أتعامل مع تنظيف سرة الرضيع بعد سقوطها؟",
-        "en": "How do I handle cleaning the newborn's belly button after the cord falls off?"
-      },
-      "a": {
-        "ar": "يستمر تنظيف سرة الرضيع بعد سقوطها بمسح أي إفرازات جافة بقطنة مبللة بالماء مرتين يومياً وتجفيفها بلطف مع استمرار ثني الحفاض تحت السرة. وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، يُنصح بالاستمرار في المسح الإسفنجي لبضعة أيام بعد سقوطها حتى تجف السرة تماماً قبل البدء في حمام الحوض.",
-        "en": "After the cord falls off, continue wiping away any dried secretions with a wet cotton swab 2 times a day and drying gently while keeping the diaper folded down. According to the American Academy of Pediatrics (AAP), you should continue sponge baths for a few more days until the navel finishes drying before giving tub baths."
-      },
-      "cites": [
-        "src2"
-      ]
-    },
-    {
-      "q": {
-        "ar": "هل يمكن تنظيف سرة الرضيع بالكحول الطبي لتسريع سقوطها؟",
-        "en": "Can a newborn's umbilical cord be cleaned with rubbing alcohol to make it fall off faster?"
-      },
-      "a": {
-        "ar": "لا، الكحول الطبي لا يسرّع سقوط السرة بل يؤخّره. وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP)، يُنصح بتجنّب وضع الكحول على السرة لأنّ تركها تجفّ طبيعياً في الهواء يساعدها على السقوط في وقت أسرع ويمنع تهيّج جلد الرضيع.",
-        "en": "No, rubbing alcohol does not speed up separation and can actually delay it. According to the American Academy of Pediatrics (AAP), parents should avoid putting alcohol on the cord because natural air drying helps the stump fall off sooner and prevents skin irritation."
-      },
-      "cites": [
-        "src1",
-        "src2"
-      ]
-    },
-    {
-      "q": {
-        "ar": "ماذا أفعل إذا لاحظتُ بروز السرة عند بكاء الرضيع بعد سقوطها؟",
+        "ar": "ماذا أفعل إذا برزت السرة عند بكاء الرضيع بعد سقوطها؟",
         "en": "What should I do if I notice the belly button bulging when the baby cries after the cord falls off?"
       },
       "a": {
-        "ar": "بروز السرة عند البكاء يُعرف بالفتق السري، وينتج عن فتحة صغيرة في عضلات جدار البطن. وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP) وهيئة الخدمات الصحية البريطانية (NHS)، يلتئم الفتق السري غالباً من تلقاء نفسه، ويجب عدم وضع شريط لاصق أو عملة معدنية فوق السرة لأنّ ذلكَ لا يفيد وقد يسبّب طفحاً جلدياً.",
-        "en": "A bulge at the belly button during crying is known as an umbilical hernia, caused by a small opening in the abdominal wall muscles. According to the American Academy of Pediatrics (AAP) and the UK National Health Service (NHS), most umbilical hernias heal on their own, and you must never tape a coin or bandage over the navel as it does not help and can cause a skin rash."
+        "ar": "اعرضها على الطبيب، فبروز السرة عند البكاء قد يكون فتقاً سرياً ينتج عن فتحة صغيرة في عضلات جدار البطن. يلتئم الفتق غالباً من تلقاء نفسه خلال أول ١٢ إلى ١٨ شهراً، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). ولا تضع شريطاً لاصقاً أو عملة معدنية فوق السرة، لأنّ ذلك لا يفيد وقد يسبّب طفحاً جلدياً.",
+        "en": "Show it to the doctor: a bulge at the belly button during crying may be an umbilical hernia, caused by a small opening in the abdominal wall muscles. It usually heals by itself in the first 12 to 18 months, according to the American Academy of Pediatrics (AAP). Never put tape or a coin over the navel, as it does not help and may cause a skin rash."
       },
       "cites": [
-        "src1",
-        "src3"
+        "src1"
       ]
     }
   ],
@@ -444,8 +522,79 @@
       },
       "url": "https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/",
       "retrieved": "2026-10-31"
+    },
+    {
+      "id": "src4",
+      "org": "WHO (BIGG-REC)",
+      "title": {
+        "ar": "توصية ٢٠٢٢: العناية النظيفة الجافة بالحبل السري",
+        "en": "2022 recommendation: clean, dry umbilical cord care"
+      },
+      "url": "https://bigg-rec.bvsalud.org/en/recommendations/650dedcdad49cb5c6764a26081081fd813d8178c",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src5",
+      "org": "Cleveland Clinic",
+      "title": {
+        "ar": "الحبل السري: وظيفته والعناية ببقاياه",
+        "en": "Umbilical Cord"
+      },
+      "url": "https://my.clevelandclinic.org/health/body/umbilical-cord",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src6",
+      "org": "WHO (BIGG-REC)",
+      "title": {
+        "ar": "توصية ٢٠٢٢: استخدام الكلورهيكسيدين على السرة",
+        "en": "2022 recommendation: chlorhexidine on the cord stump"
+      },
+      "url": "https://bigg-rec.bvsalud.org/en/recommendations/db5366a802d4eedca878138fe9731bd5419c15b9",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src7",
+      "org": "FDA",
+      "title": {
+        "ar": "الكحل والتسمم بالرصاص",
+        "en": "Kohl, Kajal, Al-Kahal, Surma: Beware of Lead Poisoning"
+      },
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/kohl-kajal-al-kahal-surma-tiro-tozali-or-kwalli-any-name-beware-lead-poisoning",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src8",
+      "org": "Pregnancy, Birth and Baby (Australia)",
+      "title": {
+        "ar": "العناية بالحبل السري",
+        "en": "Umbilical cord care"
+      },
+      "url": "https://www.pregnancybirthbaby.org.au/babies/daily-care/umbilical-care",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src9",
+      "org": "NHS",
+      "title": {
+        "ar": "التعرف على مولودك الجديد",
+        "en": "Getting to know your newborn"
+      },
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/getting-to-know-your-newborn/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src10",
+      "org": "MedlinePlus",
+      "title": {
+        "ar": "العناية بالحبل السري عند حديثي الولادة",
+        "en": "Umbilical cord care in newborns"
+      },
+      "url": "https://medlineplus.gov/ency/article/001926.htm",
+      "retrieved": "2026-12-29"
     }
   ],
+  "updated": "2026-12-29",
   "heroAlt": {
     "ar": "قدما مولود صغير تظهران من بطانية بيضاء",
     "en": "A newborn's tiny feet peeking out of a white blanket"

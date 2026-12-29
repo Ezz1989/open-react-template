@@ -6,40 +6,43 @@
     "تجشؤ الرضيع",
     "تجشؤ الرضيع بعد الرضاعة الطبيعية",
     "تجشؤ الرضيع وهو نائم",
-    "تجشؤ الرضيع بصوت عالي",
+    "تجشؤ الرضيع بصوت عالٍ",
     "تجشؤ الرضيع في الثدي",
     "أضرار تجشؤ الرضيع في الثدي",
     "هل تجشؤ الرضيع ضروري",
     "هل تجشؤ الرضيع يدل على الشبع",
     "هل تجشؤ الرضيع نجس",
-    "ماذا يحدث اذا تجشؤ الرضيع في ثدي الام"
+    "ماذا يحدث اذا تجشؤ الرضيع في ثدي الام",
+    "تكريع الرضيع",
+    "تكريع الرضيع لعمر كم",
+    "تكريع الرضيع وهو نائم"
   ],
   "imageQuery": "father hands holding newborn baby burp cloth soft light",
   "related": [
     "/ar/father/soothing-crying-baby",
     "/ar/father/safe-sleep-setup",
-    "/ar/father/fathers-mental-health",
-    "/ar/articles/postpartum/postpartum-recovery"
+    "/ar/articles/father_expansion/how-to-swaddle-a-newborn",
+    "/ar/articles/father_expansion/newborn-umbilical-cord-care"
   ],
   "eyebrow": {
     "ar": "دليل الأب",
     "en": "Father's guide"
   },
   "title": {
-    "ar": "تجشؤ الرضيع بعد الرضاعة: خطوات عملية للأب لتهدئة طفلكَ",
-    "en": "Burping a baby after feeding: practical steps for fathers to soothe your newborn"
+    "ar": "تجشؤ الرضيع بعد الرضاعة: ثلاث وضعيات صحيحة ومتى تتوقف المحاولة",
+    "en": "How to burp a baby after feeding: three positions and when to stop trying"
   },
   "metaTitle": {
-    "ar": "تجشؤ الرضيع بعد الرضاعة: دليل الأب خطوة بخطوة | نواة",
-    "en": "Burping a baby after feeding: father's guide | Nawah"
+    "ar": "تجشؤ الرضيع بعد الرضاعة: الوضعيات والمدة الكافية | نواة",
+    "en": "How to Burp a Baby After Feeding: 3 Positions | Nawah"
   },
   "description": {
-    "ar": "تعلّم طريقة تجشؤ الرضيع بعد الرضاعة بثلاث وضعيات آمنة على كتفكَ أو حجرِكَ، ومتى تكتفي بالمحاولة وتضع طفلكَ للنوم دون قلق أو إزعاج لزوجتكَ.",
-    "en": "Learn how to burp your baby after feeding using three safe positions on your shoulder or lap, and when to place your newborn down to sleep calmly."
+    "ar": "طريقة تجشؤ الرضيع بعد الرضاعة بثلاث وضعيات آمنة، ولماذا تكفي دقيقتان، وما العمل إذا نام الطفل أو لم يتجشأ، ومتى يستدعي القيء الاتصال بالطبيب.",
+    "en": "How to burp a baby after feeding in three safe positions, why two minutes is enough, what to do if he falls asleep, and when vomiting needs a doctor."
   },
   "standfirst": {
-    "ar": "إخراج فقاعة هواء صغيرة بعد الرضعة هو المهمة التي تمنح طفلكَ نوماً متواصلاً وتمنح زوجتكَ دقائق راحة تحتاج إليها بشدة، وهنا خطواتها العملية بين يديكَ من فريق نواة.",
-    "en": "Releasing a small trapped air bubble after a feed gives your baby uninterrupted sleep and gives your wife the rest she needs, with practical steps prepared for you by the Nawah team."
+    "ar": "يحتاج تجشؤ الرضيع بعد الرضاعة عادةً إلى دقيقتين فقط: يُحمل الطفل مستقيماً مع إسناد رأسه ورقبته، ويُربَّت بلطف على وسط ظهره أو أسفله. وإذا لم يتجشأ وبدا مرتاحاً، فلا داعي لإطالة المحاولة، ويمكن وضعه لينام على ظهره.",
+    "en": "Burping a baby after feeding usually takes about two minutes: hold him upright, support his head and neck, and gently pat the middle or lower part of his back. If he does not burp and looks comfortable, there is no need to keep trying; lay him down to sleep on his back."
   },
   "sections": [
     {
@@ -49,66 +52,68 @@
       },
       "body": [
         {
-          "ar": "يعتمد تجشؤ الرضيع بعد الرضاعة على إسناد رأس طفلكَ ورقبته جيداً مع التربيت اللطيف على ظهره لإخراج فقاعات الهواء المحتبسة في معدته. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكنكَ حمل طفلكَ مستقيماً على كتفكَ، أو إجلاسه في حجرِكَ، أو وضعه على بطنه فوق ساقيكَ بعد انتهاء الرضعة. تمنح هذه الخطوة البسيطة طفلكَ نوماً أهدأ، وتتيح لزوجتكَ الاستلقاء للراحة فوراً بعد إرضاعه.",
-          "en": "Burping a baby after feeding relies on supporting your baby's head and neck well while gently patting his back to release air bubbles trapped in his stomach. According to the UK National Health Service (NHS), you can hold your baby upright over your shoulder, sit him on your lap, or lay him face down across your knees after a feed. This simple step gives your baby calmer sleep and allows your wife to lie down and rest right after nursing."
+          "ar": "يعتمد تجشؤ الرضيع بعد الرضاعة، أو «تكريع الرضيع» كما يسميه كثيرون، على إسناد رأس الطفل ورقبته جيداً مع التربيت اللطيف على ظهره لإخراج فقاعات الهواء المحتبسة في معدته. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكن حمل الطفل مستقيماً على الكتف، أو إجلاسه في الحجر، أو وضعه على بطنه فوق الساقين.",
+          "en": "Burping a baby after feeding relies on supporting his head and neck well while gently patting his back to release air bubbles trapped in his stomach. According to the UK National Health Service (NHS), you can hold your baby upright over your shoulder, sit him on your lap, or lay him face down across your lap."
         },
         {
-          "ar": "يبتلع المولود الجديد كميات صغيرة من الهواء أثناء مص الحليب، خاصةً إذا كان يبكي من الجوع قبل بداية الرضعة. تتجمع هذه الفقاعات الهوائية داخل المعدة الصغيرة وتضغط على جدرانها، مما يجعل طفلكَ يتلوى أو يبكي بعد دقائق من وضعه في سريره. عندما تتسلم طفلكَ من زوجتكَ لمساعدته على تجشؤ الرضيع بهدوء، فإنكَ ترفع هذا الضغط عن معدته قبل أن يتحول إلى مغص يوقظه.",
-          "en": "A newborn swallows small amounts of air while sucking milk, especially if he was crying from hunger before the feed began. These air bubbles gather inside his tiny stomach and press against its walls, making your baby squirm or cry minutes after you lay him in his crib. When you take your baby from your wife to help him burp calmly, you relieve this pressure on his stomach before it turns into gas pain that wakes him up."
+          "ar": "يبتلع المولود الجديد كميات صغيرة من الهواء أثناء مص الحليب، خاصةً إذا كان يبكي من الجوع قبل بداية الرضعة. تتجمع هذه الفقاعات الهوائية داخل المعدة الصغيرة، مما يجعل طفلكَ يتلوى أو يبكي بعد دقائق من وضعه في سريره. وعندما تتسلم طفلكَ من زوجتكَ لمساعدته على التجشؤ، فإنكَ تريحه وتمنحها دقائق للراحة.",
+          "en": "A newborn swallows small amounts of air while sucking milk, especially if he was crying from hunger before the feed began. These air bubbles gather inside his tiny stomach, making your baby squirm or cry minutes after you lay him in his crib. When you take your baby from your wife to help him burp, you ease his discomfort and give her a few minutes to rest."
         },
         {
-          "ar": "قبل أن تبدأ، ضع فوطة قطنية نظيفة على كتفكَ أو فوق ساقيكَ لحماية ملابسكَ، لأن خروج قطرات قليلة من الحليب مع الهواء أمر طبيعي تماماً. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يكفي فرك ظهر طفلكَ أو التربيت عليه بلطف شديد دون أي حاجة للضرب القوي. اجعل كف يدكَ مقوسة قليلاً كأنكَ تحمل فيها ماءً، لأن هذا الشكل يوزع الحركة بنعومة على ظهر الرضيع.",
-          "en": "Before you start, place a clean cotton cloth over your shoulder or across your legs to protect your clothes, as bringing up a few drops of milk with the air is completely normal. According to the NHS, rubbing or patting your baby's back very gently is enough without any need for hard tapping. Cup your hand slightly as if holding water, because this shape distributes the motion softly across your newborn's back."
+          "ar": "قبل أن تبدأ، ضع فوطة قطنية نظيفة على كتفكَ أو فوق ساقيكَ لحماية ملابسكَ، لأن خروج قليل من الحليب مع الهواء أمر شائع. يكفي فرك ظهر طفلكَ أو التربيت عليه بلطف دون أي حاجة للضرب القوي. وتوضح كليفلاند كلينك (Cleveland Clinic) أن المكان الصحيح للتربيت هو وسط الظهر وأسفله، عند مستوى البطن، وليس بين لوحي الكتف.",
+          "en": "Before you start, place a clean cotton cloth over your shoulder or across your legs to protect your clothes, as bringing up a little milk with the air is common. Rubbing or patting your baby's back gently is enough without any need for hard tapping. Cleveland Clinic says the right place to pat is the middle to lower back, level with his belly, not between the shoulder blades."
         },
         {
-          "ar": "يقدم لكَ فريق نواة هذه الخطوات العملية استناداً إلى الإرشادات الطبية الموثوقة، مع التأكيد على أن هذا المقال لم يكتبه أو يراجعه طبيب ولا يغني عن استشارة طبيب الأطفال. جرب الوضعيات الثلاث التالية تباعاً لتكتشف الوضعية التي يرتاح فيها طفلكَ وتخرج معها الغازات بسهولة:",
-          "en": "The Nawah team provides these practical steps based on trusted medical guidance, noting plainly that no clinician wrote or reviewed this page and it does not replace consulting your pediatrician. Try the following three positions in turn to find the one where your baby relaxes and releases trapped wind most easily:"
+          "ar": "جرب الوضعيات الثلاث التالية تباعاً لتكتشف الوضعية التي يرتاح فيها طفلكَ:",
+          "en": "Try the following three positions in turn to find the one where your baby relaxes most:"
         }
       ],
       "bullets": [
         {
-          "ar": "وضعية الكتف: احمل طفلكَ في وضع مستقيم بحيث يستند ذقنه برفق على كتفكَ، وأسند وزنه وظهره بيدكَ الأولى بينما تربت أو تمسح بيدكَ الثانية على منتصف ظهره من الأسفل إلى الأعلى.",
-          "en": "Over your shoulder: hold your baby upright so his chin rests gently on your shoulder, supporting his weight and back with one hand while patting or rubbing his mid-back upward with your other hand."
+          "ar": "وضعية الكتف: احمل طفلكَ في وضع مستقيم بحيث يستند ذقنه برفق على كتفكَ، وأسند رأسه وكتفيه بيدكَ الأولى بينما تربت أو تمسح بيدكَ الثانية على وسط ظهره.",
+          "en": "Over your shoulder: hold your baby upright so his chin rests gently on your shoulder, supporting his head and shoulders with one hand while patting or rubbing the middle of his back with your other hand."
         },
         {
-          "ar": "وضعية الجلوس في الحجر: أجلس طفلكَ فوق فخذيكَ ووجهه مائل للأمام قليلاً، وضع كف يدكَ على صدره مع إسناد ذقنه وفكه بأصابعكَ دون لمس حلقه، ثم امسح ظهره بيدكَ الأخرى بحركات دائرية هادئة.",
-          "en": "Sitting on your lap: sit your baby on your thighs facing slightly forward, place your palm against his chest while supporting his chin and jaw with your fingers without pressing on his throat, then rub his back in calm circles with your other hand."
+          "ar": "وضعية الجلوس في الحجر: أجلس طفلكَ فوق فخذيكَ وظهره إليكَ ومائلاً للأمام قليلاً، وضع كف يدكَ على صدره مع إسناد ذقنه وفكه بأصابعكَ دون الضغط على حلقه، ثم امسح ظهره بيدكَ الأخرى بهدوء.",
+          "en": "Sitting on your lap: sit your baby on your thighs facing away from you and leaning slightly forward, place your palm against his chest while supporting his chin and jaw with your fingers without pressing on his throat, then gently rub his back with your other hand."
         },
         {
           "ar": "وضعية الاستلقاء على البطن فوق الساقين: ضع طفلكَ مستلقياً على بطنه بالعرض فوق ركبتيكَ، وتأكد من أن رأسه مسنود بيدكَ وفي مستوى أعلى قليلاً من مستوى صدره، ثم دلّك ظهره بلطف.",
           "en": "Face down across your lap: lay your baby on his tummy across your knees, making sure his head is supported by your hand and kept slightly higher than his chest, then gently rub his back."
         },
         {
-          "ar": "تبديل الوضعية عند الحاجة: إذا لم يخرج الهواء في الوضعية الأولى بعد دقيقة أو دقيقتين، انقل طفلكَ بهدوء إلى الوضعية الثانية لأن تغيير زاوية الجسم يساعد فقاعة الهواء على التحرك نحو المريء.",
-          "en": "Switching positions when needed: if no air comes out in the first position after a minute or two, move your baby calmly to the second position, as changing his body angle helps the air bubble move toward the esophagus."
+          "ar": "تبديل الوضعية عند الحاجة: إذا لم يخرج الهواء في الوضعية الأولى بعد دقيقة، انقل طفلكَ بهدوء إلى وضعية أخرى، فلكل طفل وضعية تناسبه أكثر من غيرها.",
+          "en": "Switching positions when needed: if no air comes out in the first position after a minute, move your baby calmly to another one, as each baby has a position that suits him best."
         }
       ],
       "table": null,
       "cites": [
-        "src1"
+        "src3",
+        "src4",
+        "src5"
       ]
     },
     {
       "heading": {
-        "ar": "تجشؤ الرضيع بعد الرضاعة الطبيعية ومقارنته بالرضاعة الصناعية",
-        "en": "Burping a baby after breastfeeding compared with formula feeding"
+        "ar": "تجشؤ الرضيع بعد الرضاعة الطبيعية والرضاعة بالزجاجة",
+        "en": "Burping after breastfeeding compared with bottle feeding"
       },
       "body": [
         {
-          "ar": "يحتاج تجشؤ الرضيع بعد الرضاعة الطبيعية عادةً إلى وقت أقل مقارنةً بالرضاعة من الزجاجة، لأن إطباق فم الطفل المباشر على ثدي الأم يقلل من تسرب الهواء إلى معدته. في المقابل، يتدفق الحليب من حلمة الزجاجة بسرعة أكبر، مما يجعل الرضيع يبتلع هواءً إضافياً مع كل رشفة ويحتاج إلى وقفات أقصر وأكثر تكراراً لإخراج الغازات.",
-          "en": "Burping a baby after breastfeeding usually takes less time than after bottle feeding, because a baby's direct latch onto the mother's breast reduces the amount of air leaking into his stomach. By contrast, milk flows faster from a bottle nipple, causing the baby to swallow extra air with each gulp and requiring shorter, more frequent pauses to release wind."
+          "ar": "يبتلع الرضيع الهواء في الحالتين، لكن ذلك يحدث أكثر مع الزجاجة، وفقاً للأكاديمية الأمريكية لطب الأطفال (AAP). وقد لا يحتاج بعض الأطفال إلى التجشؤ بعد الرضاعة الطبيعية أصلاً، لأنهم لا يبتلعون هواءً كثيراً.",
+          "en": "Babies swallow air either way, but it happens more often with the bottle, according to the American Academy of Pediatrics (AAP). Some breastfed babies may not need to burp at all, because they do not swallow very much air."
         },
         {
-          "ar": "عندما ترضع زوجتكَ الطفل طبيعياً، يبدأ دوركَ في تجشؤ الرضيع بعد الرضاعة عند انتقالها من الثدي الأول إلى الثدي الثاني، ثم مرة أخيرة بعد أن ينهي وجبته بالكامل. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يساعد إبقاء الرضيع في وضع مستقيم لبعض الوقت بعد انتهاء الرضعة على استقرار الحليب في قاع المعدة وتقليل فرص الارتجاع.",
-          "en": "When your wife breastfeeds, your role in burping the baby after feeding starts when she switches him from the first breast to the second, and happens once more after he finishes the meal completely. According to the NHS, holding your baby upright for some time after a feed helps the milk settle at the bottom of the stomach and reduces reflux."
+          "ar": "عندما ترضع زوجتكَ الطفل طبيعياً، يبدأ دوركَ عند انتقالها من الثدي الأول إلى الثدي الثاني، ثم مرة أخيرة بعد أن ينهي وجبته بالكامل. وتنصح الأكاديمية الأمريكية لطب الأطفال (AAP) بإبقاء الرضيع في وضع مستقيم من ١٠ إلى ١٥ دقيقة بعد الرضعة حتى لا يقشط الحليب.",
+          "en": "When your wife breastfeeds, your role starts when she switches him from the first breast to the second, and happens once more after he finishes the meal completely. The AAP advises keeping your baby upright for 10 to 15 minutes after the feed so he does not spit up."
         },
         {
-          "ar": "إذا كنتَ تشارك في إرضاع طفلكَ بالزجاجة سواء بالحليب الصناعي أو بحليب الأم المشفوط، يمكنكَ تقليل الهواء قبل أن يبدأ الطفل بالشرب. حرّك الزجاجة دائرياً بهدوء لمزج الحليب بدلاً من رجّها بقوة، ثم اتركها دقيقة واحدة حتى تختفي الفقاعات من السطح، واحرص أثناء الإرضاع على إمالة الزجاجة ليمتلئ طرف الحلمة بالحليب كاملاً دون فراغ هوائي.",
-          "en": "If you take turns feeding your baby with a bottle using either formula or expressed breast milk, you can cut down on trapped air before your baby even starts drinking. Swirl the bottle gently to mix the milk instead of shaking it hard, let it sit for a minute until surface bubbles clear, and tilt the bottle while feeding so the nipple stays completely filled with milk with no air gap."
+          "ar": "إذا كنتَ تشارك في إرضاع طفلكَ بالزجاجة سواء بالحليب الصناعي أو بحليب الأم المشفوط، يمكنكَ تقليل الهواء قبل أن يبدأ الطفل بالشرب. وفقاً لكليفلاند كلينك (Cleveland Clinic)، حرّك الزجاجة دائرياً بهدوء لمزج الحليب الصناعي بدلاً من رجّها، ثم اتركها دقيقتين حتى تصعد الفقاعات إلى السطح، وأمِل الزجاجة أثناء الإرضاع حتى لا يدخل الهواء إلى الحلمة.",
+          "en": "If you take turns feeding your baby with a bottle using either formula or expressed breast milk, you can cut down on trapped air before your baby even starts drinking. According to Cleveland Clinic, swirl the bottle gently to mix formula instead of shaking it, let it sit for a couple of minutes until the bubbles rise to the top, and tilt the bottle while feeding so air does not get into the nipple."
         },
         {
-          "ar": "يوضح الجدول التالي الفروق العملية التي تلاحظها بين الطريقتين وكيف تضبط توقيت تدخلكَ في كل حالة:",
-          "en": "The following table outlines the practical differences you will notice between the two feeding methods and how to time your step-in for each case:"
+          "ar": "يوضح الجدول التالي الفروق العملية بين الطريقتين وتوقيت التجشؤ في كل حالة:",
+          "en": "The following table shows the practical differences between the two feeding methods and when to burp in each case:"
         }
       ],
       "bullets": null,
@@ -134,12 +139,12 @@
               "en": "Amount of swallowed air"
             },
             {
-              "ar": "قليلة غالباً عند إطباق فم الرضيع جيداً على الثدي",
-              "en": "Usually low when the baby latches well onto the breast"
+              "ar": "أقل غالباً، وبعض الأطفال لا يبتلعون هواءً كثيراً",
+              "en": "Usually less; some babies do not swallow very much air"
             },
             {
-              "ar": "أعلى بسبب سرعة التدفق وفقاعات المزج داخل الزجاجة",
-              "en": "Higher due to faster flow and mixing bubbles inside the bottle"
+              "ar": "أكثر، ويزيد مع رجّ الزجاجة وفقاعات المزج",
+              "en": "More, and shaking the bottle adds mixing bubbles"
             }
           ],
           [
@@ -152,8 +157,8 @@
               "en": "When switching between the first and second breast"
             },
             {
-              "ar": "على فترات متقاربة خلال الرضعة إذا بدا الطفل متململاً",
-              "en": "At frequent intervals during the feed if the baby seems restless"
+              "ar": "بعد كل ٦٠ إلى ٩٠ مل من الحليب (AAP)، أو كلما بدا الطفل متململاً",
+              "en": "After every 2 to 3 ounces (60–90 ml) of milk (AAP), or whenever the baby seems restless"
             }
           ],
           [
@@ -172,22 +177,23 @@
           ],
           [
             {
-              "ar": "الحاجة إلى التجشؤ",
-              "en": "Need to burp"
+              "ar": "بعد انتهاء الرضعة",
+              "en": "After the feed"
             },
             {
-              "ar": "قد يكتفي الطفل بالوضعية المستقيمة دون صوت تجشؤ واضح",
-              "en": "Holding upright may suffice even without an audible burp"
+              "ar": "محاولة أخيرة، ثم حمل الطفل مستقيماً من ١٠ إلى ١٥ دقيقة",
+              "en": "One last try, then hold him upright for 10 to 15 minutes"
             },
             {
-              "ar": "يحتاج غالباً إلى إخراج فقاعة هواء واضحة ليرتاح قبل النوم",
-              "en": "Usually needs to release a clear air bubble to settle before sleep"
+              "ar": "محاولة أخيرة، ثم حمل الطفل مستقيماً من ١٠ إلى ١٥ دقيقة",
+              "en": "One last try, then hold him upright for 10 to 15 minutes"
             }
           ]
         ]
       },
       "cites": [
-        "src1"
+        "src4",
+        "src6"
       ]
     },
     {
@@ -197,70 +203,64 @@
       },
       "body": [
         {
-          "ar": "يتحقق تجشؤ الرضيع وهو نائم عن طريق رفعه ببطء شديد إلى صدركَ في وضع عمودي مع الاكتفاء بمسح ظهره بدلاً من التربيت السريع. لا يحتاج الطفل الغارق في النوم بعد رضعة الليل إلى إضاءة الغرفة أو تحريكه بقوة كي تخرج الغازات من معدته. يساعد ثبات جسمكَ وهدوء حركتكَ على صعود فقاعة الهواء تلقائياً بينما يواصل طفلكَ نومه.",
-          "en": "Burping a sleeping baby is done by lifting him very slowly against your chest into an upright position and rubbing his back smoothly instead of patting quickly. A baby who falls fast asleep after a night feed does not need bright room lights or brisk movement to release stomach gas. Keeping your body steady and your motion slow allows the air bubble to rise naturally while your baby stays asleep."
+          "ar": "يمكن تجشؤ الرضيع وهو نائم برفعه ببطء شديد إلى صدركَ في وضع عمودي مع الاكتفاء بمسح ظهره بدلاً من التربيت السريع. لا يحتاج الطفل الغارق في النوم بعد رضعة الليل إلى إضاءة الغرفة أو تحريكه بقوة. وإذا لم يتجشأ خلال دقيقتين وبقي هادئاً، فضعه في سريره على ظهره.",
+          "en": "You can burp a sleeping baby by lifting him very slowly against your chest into an upright position and rubbing his back smoothly instead of patting quickly. A baby who falls fast asleep after a night feed does not need bright room lights or brisk movement. If he does not burp within two minutes and stays calm, lay him in his crib on his back."
         },
         {
-          "ar": "تتكرر هذه اللحظة في معظم الليالي خلال الأشهر الأولى: ينام طفلكَ في نهاية الرضعة، وتخشى أن يوقظه التجشؤ أو أن يوقظه المغص إذا وضعته في سريره مباشرةً. عندما تتولى أنتَ هذه الدقائق الليلية، تستطيع زوجتكَ العودة إلى النوم فوراً دون أن تضطر للجلوس مستيقظة وهي مرهقة.",
-          "en": "This moment happens on most nights during the first months: your baby falls asleep at the end of a feed, and you worry that burping will wake him or that gas pain will wake him if you lay him straight down. When you take over these night-time minutes, your wife can go right back to sleep without having to sit up exhausted."
+          "ar": "تتكرر هذه اللحظة في معظم الليالي خلال الأشهر الأولى: ينام طفلكَ في نهاية الرضعة، وتخشى أن يوقظه التجشؤ أو أن يوقظه الهواء المحتبس إذا وضعته في سريره مباشرةً. عندما تتولى أنتَ هذه الدقائق الليلية، تستطيع زوجتكَ العودة إلى النوم فوراً.",
+          "en": "This moment happens on most nights during the first months: your baby falls asleep at the end of a feed, and you worry that burping will wake him or that trapped air will wake him if you lay him straight down. When you take over these night-time minutes, your wife can go right back to sleep."
         },
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يسهم إبقاء الرضيع في وضع مستقيم بعد الرضاعة في تهدئة معدته وتخفيف ارتجاع الحليب. في الليل، يمكنككَ الجلوس في كرسي مريح وإسناد طفلكَ على كتفكَ أو صدركَ مع إبقاء الغرفة مظلمة تماماً، مما يحافظ على إيقاع نومه الليلي.",
-          "en": "According to the NHS, keeping your baby upright after a feed helps settle his stomach and ease milk reflux. At night, you can sit in a comfortable chair and rest your baby against your shoulder or chest while keeping the room completely dark, preserving his night sleep rhythm."
+          "ar": "انتبه إلى نفسكَ أيضاً: تحذّر هيئة الخدمات الصحية البريطانية (NHS) من النوم مع الرضيع على الأريكة أو الكرسي، لأن ذلك يزيد خطر متلازمة الموت المفاجئ للرضع. إذا شعرتَ بالنعاس وطفلكَ على صدركَ، فأعده إلى سريره فوراً. وتجد شروط السرير الآمن في [مكان نوم آمن لطفلكَ](/father/safe-sleep-setup).",
+          "en": "Watch yourself too: the NHS warns against sleeping with a baby on a sofa or in an armchair, because it raises the risk of sudden infant death syndrome. If you feel sleepy with your baby on your chest, put him back in his crib right away. See how to prepare [a safe place for your baby to sleep](/father/safe-sleep-setup)."
         },
         {
-          "ar": "اتبع هذه الخطوات المتدرجة للتعامل مع تجشؤ الرضيع وهو نائم دون قطع نومه:",
-          "en": "Follow these step-by-step techniques to handle burping a sleeping baby without interrupting his sleep:"
+          "ar": "اتبع هذه الخطوات المتدرجة مع الطفل النائم:",
+          "en": "Follow these steps with a sleeping baby:"
         }
       ],
       "bullets": [
         {
-          "ar": "الرفع التدريجي: ارفع طفلكَ من حضن الأم ببطء مع ضمه قريباً من صدركَ حتى لا يشعر بفقدان الدفء أو بتغير مفاجئ في الجاذبية.",
-          "en": "Gradual lifting: lift your baby slowly from his mother's arms while keeping him pressed close to your chest so he does not feel a sudden loss of warmth or shift in gravity."
+          "ar": "الرفع التدريجي: ارفع طفلكَ من حضن الأم ببطء مع ضمه قريباً من صدركَ.",
+          "en": "Gradual lifting: lift your baby slowly from his mother's arms while keeping him close to your chest."
         },
         {
-          "ar": "الاعتماد على الوضعية العمودية: اسند رأسه على كتفكَ وأنتَ جالس بزاوية مائلة قليلاً للخلف، فهذه الزاوية وحدها تسمح للهواء بالصعود إلى أعلى المعدة.",
-          "en": "Relying on the upright angle: rest his head on your shoulder while sitting reclined slightly back, as this angle alone lets trapped air float to the top of the stomach."
+          "ar": "الوضعية العمودية: أسند رأسه على كتفكَ وأنتَ جالس ومستيقظ تماماً، واترك أنفه وفمه مكشوفين.",
+          "en": "Upright position: rest his head on your shoulder while you sit fully awake, and keep his nose and mouth uncovered."
         },
         {
-          "ar": "المسح بدلاً من التربيت: مرر كف يدكَ ببطء من أسفل ظهره نحو الكتفين بحركة مسح مستمرة وهادئة بدلاً من الطرق المتقطع.",
-          "en": "Rubbing instead of patting: glide your palm slowly from his lower back up toward his shoulders in a steady, quiet stroking motion rather than tapping."
+          "ar": "المسح بدلاً من التربيت: مرر كف يدكَ ببطء على وسط ظهره وأسفله بحركة مسح مستمرة وهادئة بدلاً من الطرق المتقطع.",
+          "en": "Rubbing instead of patting: glide your palm slowly over his middle and lower back in a steady, quiet stroking motion rather than tapping."
         },
         {
-          "ar": "وضعية الضفدع على الصدر: اجمع ساقي طفلكَ برفق نحو بطنه وهو مستند على صدركَ، لأن ثني الركبتين يسهل خروج الغازات العلوية والسفلية معاً بهدوء.",
-          "en": "Frog position on your chest: tuck your baby's legs gently toward his belly while he rests against your chest, as bending the knees helps release both upper and lower gas quietly."
-        },
-        {
-          "ar": "الوضع الآمن على الظهر: إذا مرت بضع دقائق وبقي طفلكَ مسترخياً ونائماً بعمق دون تجشؤ، ضعه في سريره على ظهره بهدوء ولا تحاول إيقاظه.",
-          "en": "Safe placement on his back: if a few minutes pass and your baby stays relaxed and soundly asleep without burping, lay him gently in his crib on his back and do not try to wake him."
+          "ar": "الوضع الآمن على الظهر: إذا مرت دقيقتان وبقي طفلكَ نائماً دون تجشؤ، ضعه في سريره على ظهره بهدوء ولا تحاول إيقاظه، ولا ترفع رأس السرير.",
+          "en": "Safe placement on his back: if two minutes pass and your baby stays asleep without burping, lay him gently in his crib on his back, do not try to wake him, and do not raise the head of the crib."
         }
       ],
       "table": null,
       "cites": [
-        "src1"
+        "src1",
+        "src5",
+        "src8"
       ]
     },
     {
       "heading": {
-        "ar": "تجشؤ الرضيع بصوت عالي والفرق بين القشط والقيء",
+        "ar": "تجشؤ الرضيع بصوت عالٍ والفرق بين القشط والقيء",
         "en": "Loud baby burps and the difference between spit-up and vomiting"
       },
       "body": [
         {
-          "ar": "يعد تجشؤ الرضيع بصوت عالي أمراً طبيعياً تماماً ولا يدل على مشكلة صحية، بل يعني أن فقاعة هواء كبيرة خرجت دفعة واحدة عبر المريء. يتفاجأ كثير من الآباء الجدد بأن صوت تجشؤ مولود صغير يشبه أحياناً صوت تجشؤ شخص بالغ، ويحدث ذلك غالباً عندما يرضع الطفل بشهية سريعة أو يبتلع هواءً أثناء البكاء الذي يسبق الرضعة.",
-          "en": "A baby burping loudly is completely normal and does not point to a health problem; it simply means a large air bubble escaped all at once through the esophagus. Many new fathers are surprised when a tiny newborn lets out a burp that sounds like an adult's, which usually happens when the baby feeds eagerly or swallows air while crying before the feed."
+          "ar": "تجشؤ الرضيع بصوت عالٍ لا يدل وحده على مشكلة صحية، فهو هواء خرج دفعة واحدة من المعدة. يتفاجأ كثير من الآباء الجدد بأن صوت تجشؤ مولود صغير يشبه أحياناً صوت تجشؤ شخص بالغ، ويحدث ذلك غالباً عندما يرضع الطفل بسرعة أو يبتلع هواءً أثناء البكاء الذي يسبق الرضعة.",
+          "en": "A loud burp on its own does not point to a health problem; it is air that left the stomach all at once. Many new fathers are surprised when a tiny newborn lets out a burp that sounds like an adult's, which usually happens when the baby feeds quickly or swallows air while crying before the feed."
         },
         {
-          "ar": "يصاحب التجشؤ في كثير من الأحيان خروج كمية بسيطة من الحليب من فم الطفل، وهي الحالة التي تسمى القشط أو الارتجاع البسيط. ويُعرّف الارتجاع المعدي المريئي طبياً بأنه عودة جزء من الحليب ومحتويات المعدة إلى المريء أو الفم بشكل لا إرادي بعد الرضاعة نتيجة عدم اكتمال نضج العضلة العاصرة في أعلى المعدة.",
-          "en": "Burping is often accompanied by a small amount of milk coming out of the baby's mouth, known as spit-up or simple reflux. Gastroesophageal reflux is medically defined as the involuntary return of milk and stomach contents into the esophagus or mouth after feeding due to an immature muscular ring at the top of the stomach."
+          "ar": "يصاحب التجشؤ في كثير من الأحيان خروج كمية بسيطة من الحليب من فم الطفل، وهو ما يسمى القشط أو الارتجاع. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يحدث الارتجاع لأن حلقة العضلات في مريء الطفل ما زالت ضعيفة، ويبدأ عادةً قبل عمر ٨ أسابيع ويتحسن بحلول عمر سنة. طالما أن طفلكَ مرتاح ويكتسب وزنه بصورة طبيعية، فلا يدعو القشط البسيط إلى القلق.",
+          "en": "Burping is often accompanied by a small amount of milk coming out of the baby's mouth, known as spit-up or reflux. According to the NHS, reflux happens because the ring of muscle in the baby's food pipe is still weak; it usually starts before 8 weeks of age and gets better by the time he is 1. As long as your baby is comfortable and gains weight normally, mild spit-up is no cause for worry."
         },
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يبدأ الارتجاع البسيط عادةً قبل أن يبلغ طفلكَ عمر ٨ أسابيع، ويتحسن تدريجياً مع نمو جهازه الهضمي حتى يختفي لدى معظم الأطفال بحلول عمر سنة واحدة. طالما أن طفلكَ يبدو مرتاحاً بعد إخراج الهواء ويكتسب وزنه بصورة طبيعية، فلا يدعو الصوت العالي أو القشط البسيط إلى القلق.",
-          "en": "According to the NHS, simple reflux usually starts before your baby is 8 weeks old and gradually improves as his digestive system matures, clearing up in most babies by 1 year of age. As long as your baby looks comfortable after releasing wind and gains weight normally, a loud burp or mild spit-up is no cause for worry."
-        },
-        {
-          "ar": "مع ذلك، من المهم لكَ كأب أن تفرّق بين القشط المعتاد الذي يخرج بهدوء مع التجشؤ، وبين القيء المرضي الذي نصحت هيئة الخدمات الصحية البريطانية (NHS) باستشارة الطبيب عند ملاحظته:",
-          "en": "Still, it is important for you as a father to tell the difference between normal spit-up that dribbles out calmly with a burp and medical vomiting for which the NHS advises consulting a doctor:"
+          "ar": "مع ذلك، من المهم أن تفرّق بين القشط المعتاد الذي يخرج بهدوء مع التجشؤ، وبين القيء الذي تنصح هيئة الخدمات الصحية البريطانية (NHS) وكليفلاند كلينك (Cleveland Clinic) بمراجعة الطبيب عند ملاحظته:",
+          "en": "Still, it is important to tell the difference between normal spit-up that dribbles out calmly with a burp and vomiting for which the NHS and Cleveland Clinic advise seeing a doctor:"
         }
       ],
       "bullets": null,
@@ -290,8 +290,8 @@
               "en": "Flows gently from the corner of the mouth with a burp without effort"
             },
             {
-              "ar": "يندفع بقوة لمسافة بعيدة خارج الفم مع تقلص في البطن",
-              "en": "Shoots forcefully out of the mouth with abdominal contractions"
+              "ar": "يندفع بقوة أكبر من المعتاد إلى خارج الفم",
+              "en": "Shoots out of the mouth with more force than usual"
             }
           ],
           [
@@ -300,12 +300,12 @@
               "en": "Color of the fluid"
             },
             {
-              "ar": "أبيض بلون الحليب أو رائب قليلاً بفعل عصارة المعدة",
-              "en": "Milky white or slightly curdled from stomach juices"
+              "ar": "أبيض بلون الحليب",
+              "en": "Milky white"
             },
             {
-              "ar": "أخضر أو أصفر مخضر أو يحتوي على خيوط دم أو نقط بنية",
-              "en": "Green, yellow-green, or containing blood streaks or brown specks"
+              "ar": "أخضر أو أصفر أو أسود أو فيه دم",
+              "en": "Green, yellow, black or with blood in it"
             }
           ],
           [
@@ -318,8 +318,8 @@
               "en": "The baby calms down, relaxes his body, or goes back to sleep easily"
             },
             {
-              "ar": "يبكي بشدة ويقوس ظهره ويرفض إكمال الرضاعة بشكل متكرر",
-              "en": "Cries intensely, arches his back, and repeatedly refuses feeds"
+              "ar": "لا يتوقف عن البكاء ويبدو متألماً، أو يرفض الرضاعة",
+              "en": "Will not stop crying and is very distressed, or refuses to feed"
             }
           ],
           [
@@ -328,105 +328,91 @@
               "en": "Effect on growth"
             },
             {
-              "ar": "يزداد وزن الرضيع بشكل طبيعي ويبلل حفاضاته بانتظام",
-              "en": "The baby gains weight normally and wets diapers regularly"
+              "ar": "يزداد وزن الرضيع بشكل طبيعي",
+              "en": "The baby gains weight normally"
             },
             {
-              "ar": "يتوقف اكتساب الوزن أو يفقد الطفل جزءاً من وزنه",
-              "en": "Weight gain stalls or the baby loses weight"
+              "ar": "لا يزداد وزن الرضيع أو ينقص",
+              "en": "The baby is not gaining weight or is losing weight"
             }
           ]
         ]
       },
       "cites": [
-        "src1"
+        "src1",
+        "src5"
       ]
     },
     {
       "heading": {
-        "ar": "تجشؤ الرضيع في الثدي وأضرار تجشؤ الرضيع في الثدي بين الخرافة والطب",
+        "ar": "أضرار تجشؤ الرضيع في الثدي بين الخرافة والطب",
         "en": "A baby burping on the breast and its rumored harms: myth versus medicine"
       },
       "body": [
         {
-          "ar": "لا يسبب تجشؤ الرضيع في الثدي أي ضرر طبي للأم، والاعتقاد الشائع بأن هواء التجشؤ يصيب الثدي بالورم أو الالتهاب هو خرافة شعبية لا أساس لها في الطب. تنتشر في كثير من البيوت العربية مخاوف حول أضرار تجشؤ الرضيع في الثدي، وتقلق الأم إذا أخرج الطفل هواءً دافئاً من فمه وهو لا يزال ملامساً لحلمة الثدي.",
-          "en": "A baby burping against the breast causes no medical harm to the mother, and the common belief that burp air makes the breast swell or become inflamed is a folk myth with no basis in medicine. Across many Arab households, fears circulate about the harms of a baby burping on the breast, leaving mothers anxious if the baby lets out warm air while still touching the nipple."
+          "ar": "لا يوجد في المراجع الطبية التي عدنا إليها ما يدل على أن تجشؤ الرضيع في الثدي يضر الأم. الاعتقاد الشائع بأن هواء التجشؤ يصيب الثدي بالورم أو الالتهاب منتشر في كثير من البيوت العربية، وتقلق الأم إذا أخرج الطفل هواءً دافئاً من فمه وهو لا يزال ملامساً للحلمة.",
+          "en": "Nothing in the medical references we checked suggests that a baby burping against the breast harms the mother. The common belief that burp air makes the breast swell or become inflamed is widespread across many Arab households, leaving mothers anxious if the baby lets out warm air while still touching the nipple."
         },
         {
-          "ar": "لتطمئن زوجتكَ بدقة، من المفيد معرفة السبب الحقيقي لالتهاب الثدي. ويُعرّف التهاب الثدي طبياً بأنه تورم وألم واحمرار في أنسجة الثدي ينتج عن احتقان الحليب داخل القنوات اللبنية أو دخول بكتيريا عبر تشققات الحلمة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، ينشأ التهاب الثدي في الغالب بسبب تراكم الحليب غير المفرغ في الثدي أو انتقال العدوى البكتيرية من الجلد أو الفم عبر جروح الحلمة، ولا علاقة له بهواء معدة الرضيع.",
-          "en": "To reassure your wife accurately, it helps to know the real cause of mastitis. Mastitis is medically defined as swelling, pain, and redness in breast tissue caused by milk build-up inside the ducts or bacteria entering through nipple cracks. According to the NHS, mastitis is mainly triggered by accumulated unemptied milk in the breast or bacterial infection entering through damaged skin on the nipple, and has nothing to do with air from a baby's stomach."
+          "ar": "لتطمئن زوجتكَ بدقة، من المفيد معرفة السبب الحقيقي لالتهاب الثدي. توضح هيئة الخدمات الصحية البريطانية (NHS) أنه قد ينتج عن تراكم الحليب في الثدي، وتذكر كليفلاند كلينك (Cleveland Clinic) أن السبب الأكثر شيوعاً هو زيادة إنتاج الحليب، وقد يتطور الالتهاب بعد ذلك إلى عدوى بكتيرية. ولا تذكر أي من الجهتين هواء التجشؤ بين الأسباب.",
+          "en": "To reassure your wife accurately, it helps to know the real cause of mastitis. The NHS says it can be caused by a build-up of milk, and Cleveland Clinic says the most common cause is an oversupply of milk, after which the inflammation can turn into a bacterial infection. Neither lists burp air among the causes."
         },
         {
-          "ar": "لماذا ربطت الجدات إذاً بين تجشؤ الرضيع في ثدي الأم وبين تحجر الثدي؟ التفسير بسيط: عندما تمتلئ معدة الرضيع بالغازات في منتصف الرضعة، يشعر بامتلاء كاذب فيتجشأ عند الثدي ويتوقف عن المص قبل أن يفرغ ثدي أمه من الحليب. هذا الحليب المتبقي داخل القنوات هو الذي يسبب الاحتقان لاحقاً، وليس الهواء الذي خرج من فم الطفل.",
-          "en": "Why then did grandmothers link a baby burping on the mother's breast with breast engorgement? The explanation is simple: when a baby's stomach fills with gas mid-feed, he feels falsely full, burps at the breast, and stops sucking before emptying his mother's breast. That leftover milk sitting inside the ducts is what later causes engorgement, not the air that came out of the baby's mouth."
-        },
-        {
-          "ar": "هنا يظهر دوركَ العملي في حماية زوجتكَ من القلق ومن احتقان الثدي الحقيقي عبر خطوات بسيطة:",
-          "en": "Here is where your practical role comes in to protect your wife both from worry and from actual breast engorgement through simple steps:"
+          "ar": "إليكَ ما يفيد زوجتكَ فعلاً، وتجد المزيد عن أسابيعها الأولى في [دليل فترة النفاس](/articles/postpartum/postpartum-recovery):",
+          "en": "Here is what really helps your wife, and you can read more about her first weeks in the [postpartum recovery guide](/articles/postpartum/postpartum-recovery):"
         }
       ],
       "bullets": [
         {
-          "ar": "طمأنة الزوجة بالمعلومة الطبية: إذا تجشأ الطفل على ثديها، ذكّرها بهدوء بأن هواء التجشؤ نظيف ولا يسبب انسداد القنوات اللبنية كما يردد البعض.",
-          "en": "Reassuring your wife with medical facts: if the baby burps against her breast, gently remind her that burp air is harmless and does not block milk ducts as rumours suggest."
+          "ar": "طمأنة الزوجة بالمعلومة الطبية: إذا تجشأ الطفل على ثديها، ذكّرها بهدوء بأن هواء التجشؤ ليس من أسباب التهاب الثدي.",
+          "en": "Reassuring your wife with medical facts: if the baby burps against her breast, gently remind her that burp air is not a cause of mastitis."
         },
         {
-          "ar": "التجشؤ في منتصف الرضعة: تسلم طفلكَ لمساعدته على إخراج الغازات قبل أن يمتلئ بطنه بالهواء، حتى يعود إلى ثدي أمه ويكمل الرضعة ويفرغ الحليب جيداً.",
-          "en": "Burping mid-feed: take your baby to help him release gas before his tummy fills with air, so he can return to his mother's breast, finish the feed, and drain the milk thoroughly."
+          "ar": "التجشؤ في منتصف الرضعة: تسلم طفلكَ لمساعدته على إخراج الهواء، ثم أعده إلى أمه ليكمل رضعته.",
+          "en": "Burping mid-feed: take your baby to help him release air, then give him back to his mother to finish the feed."
         },
         {
-          "ar": "تجفيف الحلمة برفق: إذا خرج مع التجشؤ قليل من الحليب أو اللعاب على جلد الأم، يكفي مسحه بقطنة مبللة بماء دافئ وتجفيف المكان بلطف، خاصةً عند وجود تشققات.",
-          "en": "Drying the nipple gently: if a little milk or saliva comes out with the burp onto the mother's skin, simply wipe it with warm water and pat it dry gently, especially if she has sore nipples."
+          "ar": "كمادة باردة عند الألم: إذا كان الثدي متورماً ومؤلماً، جهّز لها قطعة قماش مبللة بماء بارد لمدة ١٠ دقائق كل ساعة كما تنصح هيئة الخدمات الصحية البريطانية (NHS)، وتجنب الحرارة والضغط القوي.",
+          "en": "A cold compress for pain: if the breast is swollen and painful, prepare a cloth soaked in cold water for 10 minutes every hour, as the NHS advises, and avoid heat and firm pressure."
         },
         {
-          "ar": "توفير كمادات دافئة: إذا شعرت زوجتكَ بامتلاء في الثدي بعد توقف الطفل عن الرضاعة، ساعدها بتحضير فوطة دافئة لتسهيل تصريف الحليب ومنع تكتله.",
-          "en": "Preparing a warm compress: if your wife feels fullness in her breast after the baby stops nursing, help her by preparing a warm cloth to ease milk flow and prevent lumps."
+          "ar": "استشارة الطبيب: إذا لم تتحسن الأعراض خلال ١٢ إلى ٢٤ ساعة من العناية المنزلية، فيجب مراجعة الطبيب. وإذا شعرت زوجتكَ بتعب شديد أو ساءت الأعراض بسرعة، فاطلب موعداً عاجلاً.",
+          "en": "Seeing a doctor: if the symptoms do not start to improve within 12 to 24 hours of home care, she should see a doctor. If your wife feels very unwell or gets worse quickly, ask for an urgent appointment."
         }
       ],
       "table": null,
       "cites": [
-        "src2"
+        "src2",
+        "src7"
       ]
     },
     {
       "heading": {
-        "ar": "توقيت تجشؤ الرضيع بعد الرضاعة وتقسيم المهمة مع الأم",
-        "en": "Timing baby burping after feeding and sharing the task with the mother"
+        "ar": "توقيت تجشؤ الرضيع بعد الرضاعة ودور الأب",
+        "en": "When to burp a baby after feeding, and the father's part"
       },
       "body": [
         {
-          "ar": "يبدأ أفضل توقيت لعملية تجشؤ الرضيع بعد الرضاعة منذ منتصف الوجبة عند ملاحظة تململ الطفل، ويتكرر فور انتهاء الرضعة بالكامل قبل وضع الطفل في فراشه. لا ينتظر الأب الخبير حتى يبكي الرضيع من الغازات، بل يقرأ إشارات جسمه المبكرة التي تخبركَ بأن فقاعة هواء تعترض طريق الحليب.",
-          "en": "The best timing for burping a baby after feeding starts midway through the meal when you notice the baby squirming, and repeats right after the feed ends before laying him in his crib. An attentive father does not wait until the newborn cries from gas, but reads his early body signals telling you an air bubble is blocking the milk."
+          "ar": "أفضل توقيت لتجشؤ الرضيع بعد الرضاعة هو منتصف الوجبة ثم نهايتها، وفقاً لكليفلاند كلينك (Cleveland Clinic). ولا توجد قاعدة ثابتة لكل الأطفال كما توضح هيئة الخدمات الصحية البريطانية (NHS): إذا بدا طفلكَ منزعجاً أثناء الرضعة، فتوقف قليلاً لمساعدته، وإذا كان مرتاحاً، فانتظر حتى ينتهي.",
+          "en": "The best times to burp a baby are midway through the feed and again at the end, according to Cleveland Clinic. There is no fixed rule for every baby, as the NHS explains: if your baby seems uncomfortable while feeding, take a little break to burp him, and if he seems fine, wait until he has finished."
         },
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، لا توجد قاعدة تلزم كل طفل بإخراج صوت تجشؤ مسموع بعد كل رضعة، فبعض الرضع يبتلعون هواءً أقل من غيرهم. إذا حملتَ طفلكَ في وضع مستقيم وربتَّ على ظهره بلطف لبضع دقائق ولم يتجشأ، ولكنه بدا هادئاً ومسترخياً، فيمكنكَ وضعه للنوم على ظهره دون قلق.",
-          "en": "According to the NHS, there is no rule requiring every baby to make an audible burp after every single feed, as some babies swallow less air than others. If you hold your baby upright and pat his back gently for a few minutes without a burp, yet he looks calm and relaxed, you can lay him down to sleep on his back without worry."
+          "ar": "يمثل تقسيم مهمة الرضاعة عوناً حقيقياً لزوجتكَ في الأسابيع الأولى: هي تتولى الإرضاع، وأنتَ تتولى التجشؤ وتغيير الحفاض وإعادة الطفل إلى سريره. يمنحكَ هذا الروتين اليومي تواصلاً جسدياً مباشراً مع مولودكَ، فيعتاد طفلكَ على صوتكَ ودفء صدركَ. وإذا استمر البكاء بعد التجشؤ، فجرّب خطوات [تهدئة بكاء الرضيع](/father/soothing-crying-baby).",
+          "en": "Splitting the feeding routine is a real help to your wife in the first weeks: she handles nursing, and you handle burping, diaper changing, and settling the baby back in his crib. This daily routine gives you direct physical bonding with your newborn, so he grows familiar with your voice and warm chest. If the crying goes on after the burp, try these steps for [soothing a crying baby](/father/soothing-crying-baby)."
         },
         {
-          "ar": "يمثل تقسيم مهمة الرضاعة بينكما شريان حياة لزوجتكَ في الأسابيع الأولى: هي تتولى الإرضاع، وأنتَ تتولى التجشؤ وتغيير الحفاض وإعادة الطفل إلى سريره. يمنحكَ هذا الروتين اليومي تواصلاً جسدياً مباشراً مع مولودكَ، فيعتاد طفلكَ على نبرة صوتكَ العميقة ودفء صدركَ بوصفهما إشارة للأمان والهدوء.",
-          "en": "Splitting the feeding routine between the two of you is a lifeline for your wife in the first weeks: she handles nursing, and you handle burping, diaper changing, and settling the baby back in his crib. This daily routine gives you direct physical bonding with your newborn, so he grows familiar with your deeper voice and warm chest as signals of safety and calm."
-        },
-        {
-          "ar": "انتبه إلى هذه العلامات الخمس التي تدلكَ على أن طفلكَ يحتاج إلى وقفة للتجشؤ الآن:",
-          "en": "Watch for these five signs showing that your baby needs a burp break right now:"
+          "ar": "انتبه إلى هذه العلامات التي تدلكَ على أن طفلكَ يحتاج إلى وقفة للتجشؤ الآن:",
+          "en": "Watch for these signs showing that your baby needs a burp break right now:"
         }
       ],
       "bullets": [
         {
-          "ar": "ترك الحلمة فجأة: عندما يفلت طفلكَ ثدي الأم أو حلمة الزجاجة ويدير رأسه رغم أنه لم يكمل وجبته المعتادة بعد.",
-          "en": "Pulling away from the nipple suddenly: when your baby releases the breast or bottle teat and turns his head even though he has not finished his usual meal."
+          "ar": "تقويس الظهر وشد الساقين: إذا بدأ الرضيع بدفع ظهره للخلف أو سحب ركبتيه نحو بطنه أثناء الرضاعة.",
+          "en": "Arching his back and pulling up his legs: if your baby starts pushing his back backward or drawing his knees toward his tummy during a feed."
         },
         {
-          "ar": "تقويس الظهر وشد الساقين: إذا بدأ الرضيع بدفع ظهره للخلف أو سحب ركبتيه نحو بطنه أثناء الرضاعة نتيجة ضغط الهواء.",
-          "en": "Arching his back and pulling up his legs: if your baby starts pushing his back backward or drawing his knees toward his tummy during a feed due to air pressure."
-        },
-        {
-          "ar": "تقطيب الوجه والتململ: ظهور تعبيرات انزعاج على وجه الطفل مع حركة مستمرة في ذراعيه بعد دقائق قليلة من بدء الشرب.",
-          "en": "Grimacing and squirming: expressions of discomfort on your baby's face along with restless arm movements a few minutes after starting to drink."
-        },
-        {
-          "ar": "تباطؤ المص أو النوم السريع في بداية الرضعة: توقف الطفل عن البلع مبكراً لأن فقاعة الهواء منحته شعوراً مؤقتاً بامتلاء المعدة.",
-          "en": "Slowing sucks or dozing off early in the feed: stopping swallowing early because an air bubble gave him a temporary feeling of a full stomach."
+          "ar": "تقطيب الوجه والتململ: ظهور تعبيرات انزعاج على وجه الطفل مع حركة مستمرة أو قبضتين مشدودتين.",
+          "en": "Grimacing and squirming: expressions of discomfort on your baby's face along with restless movements or clenched fists."
         },
         {
           "ar": "البكاء بعد وضعه مستلقياً: إذا هدأ الطفل على صدركَ ثم بكى فور وضعه أفقياً في السرير، فارفعه مجدداً لدقيقة إضافية لإخراج الهواء المتبقي.",
@@ -435,23 +421,60 @@
       ],
       "table": null,
       "cites": [
-        "src1"
+        "src3",
+        "src5",
+        "src6"
       ]
     }
   ],
-  "redFlags": null,
+  "redFlags": {
+    "intro": {
+      "ar": "اتصل بالطبيب على وجه السرعة إذا ظهرت على طفلكَ أي من هذه العلامات، وفقاً لهيئة الخدمات الصحية البريطانية (NHS) وكليفلاند كلينك (Cleveland Clinic):",
+      "en": "Contact a doctor urgently if your baby has any of these signs, according to the NHS and Cleveland Clinic:"
+    },
+    "items": [
+      {
+        "ar": "قيء أخضر أو أصفر أو أسود، أو فيه دم.",
+        "en": "Vomit that is green, yellow or black, or has blood in it."
+      },
+      {
+        "ar": "قيء يندفع بقوة أكبر من المعتاد.",
+        "en": "Projectile vomiting, with more force than usual."
+      },
+      {
+        "ar": "دم في البراز، أو بطن منتفخ أو مؤلم عند اللمس.",
+        "en": "Blood in his poop, or a swollen or tender tummy."
+      },
+      {
+        "ar": "حرارة ٣٨ درجة مئوية أو أكثر، أو جسم ساخن أو بارد أو مرتجف.",
+        "en": "A temperature of 38°C (100.4°F) or higher, or he feels hot, cold or shivery."
+      },
+      {
+        "ar": "قيء متكرر يمنعه من الاحتفاظ بالسوائل، أو علامات جفاف.",
+        "en": "Vomiting again and again so he cannot keep fluid down, or signs of dehydration."
+      },
+      {
+        "ar": "رفض الرضاعة، أو بكاء شديد لا يتوقف.",
+        "en": "Refusing to feed, or intense crying that will not stop."
+      }
+    ],
+    "cites": [
+      "src1",
+      "src6"
+    ]
+  },
   "cta": {
     "headline": {
-      "ar": "استعد لدوركَ مع طفلكَ أسبوعاً بأسبوع في تطبيق نواة",
-      "en": "Prepare for your role with your baby week by week in Nawah"
+      "ar": "جهّز أغراض الرضاعة قبل يوم الولادة",
+      "en": "Pack the feeding things before the birth"
     },
     "body": {
-      "ar": "اربط هاتفكَ بحساب زوجتكَ عبر كود الدعوة في وضع الشريك لتتابع معها نفس أسبوع الحمل وحجم الجنين، ويصلكَ إشعار فوري في كل مرة تسجل فيها جلسة عدّ حركات الطفل، مع محتوى أسبوعي مخصص لدوركَ العملي كأب.",
-      "en": "Link your phone to your wife's account with an invite code in partner mode to see the same pregnancy week and baby size she sees, receive an instant notification each time she logs a kick-counting session, and read weekly guidance built for your practical role as a father."
+      "ar": "في حساب الأب على تطبيق نواة قائمة لحقيبة المستشفى فيها تبويب للمولود وقسم للرضاعة والعناية. ضع علامة على كل غرض تجهّزه، ولا تنسَ فوطة قطنية للتجشؤ.",
+      "en": "The father's account in the Nawah app has a hospital bag checklist with a tab for the baby and a section for feeding and care. Tick each item as you pack it, and do not forget a burp cloth."
     },
     "button": {
-      "ar": "حمّل نواة",
-      "en": "Get Nawah"
+      "ar": "حمّل تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
@@ -461,8 +484,8 @@
         "en": "Is burping a baby necessary after every feed?"
       },
       "a": {
-        "ar": "تحتاج معظم الرضعات إلى محاولة لطيفة لإخراج الهواء، لكن لا يشترط أن تسمع صوت تجشؤ في كل مرة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، إذا حملتَ طفلكَ في وضع مستقيم ومسحتَ على ظهره لبضع دقائق وبدا مرتاحاً وهادئاً دون أن يتجشأ، فهذا يعني أنه لم يبتلع هواءً زائداً ويمكنكَ وضعه للنوم.",
-        "en": "Most feeds benefit from a gentle attempt to release air, but you do not have to hear a burp every single time. According to the NHS, if you hold your baby upright and rub his back for a few minutes and he seems comfortable and calm without burping, it means he did not swallow extra air and you can lay him down to sleep."
+        "ar": "لا، فبعض الأطفال لا يتجشؤون بعد كل رضعة، وهذا طبيعي. تنصح الأكاديمية الأمريكية لطب الأطفال (AAP) بالمحاولة أثناء الرضعة وبعدها حتى لو لم يبدُ على الطفل انزعاج، لكنها تؤكد أنه لا يوجد طفل يتجشأ في كل مرة.",
+        "en": "No. Some babies do not burp after every feed, and that is normal. The American Academy of Pediatrics (AAP) suggests trying during and after the feed even if the baby shows no discomfort, but it also says that no baby burps every time."
       }
     },
     {
@@ -471,58 +494,62 @@
         "en": "Does a baby burping mean he is full or just that he had trapped air?"
       },
       "a": {
-        "ar": "تتساءل كثير من الأسر هل تجشؤ الرضيع يعني الشبع، والإجابة هي أن التجشؤ يدل فقط على خروج فقاعة هواء من المعدة ولا يعني بالضرورة أن الطفل قد شبع. في كثير من الأحيان يتوقف الرضيع عن المص لأنه يشعر بالضغط من الهواء المحتبس، وبمجرد أن تساعده على التجشؤ تفرغ المساحة في معدته ويطلب إكمال رضعته.",
-        "en": "Many families wonder whether a baby burping means he is full, and the answer is that burping only indicates an air bubble has left the stomach and does not necessarily mean the baby has had enough milk. Often a newborn stops sucking because trapped air creates pressure, and once you help him burp, space opens up in his stomach and he wants to finish his feed."
+        "ar": "يدل التجشؤ على خروج فقاعة هواء من المعدة، ولا يعني بالضرورة أن الطفل قد شبع. قد يتوقف الرضيع عن المص لأن الهواء المحتبس يزعجه، ثم يعود إلى رضعته بعد أن تساعده على التجشؤ.",
+        "en": "A burp means an air bubble has left the stomach; it does not necessarily mean the baby has had enough milk. A newborn may stop sucking because trapped air bothers him, then go back to his feed once you help him burp."
       }
     },
     {
       "q": {
-        "ar": "ماذا يحدث اذا تجشؤ الرضيع في ثدي الام أثناء الرضاعة؟",
-        "en": "What happens if a baby burps on the mother's breast while breastfeeding?"
+        "ar": "ماذا أفعل إذا لم يتجشأ الرضيع بعد الرضاعة؟",
+        "en": "What if my baby does not burp after feeding?"
       },
       "a": {
-        "ar": "لا يحدث أي ضرر طبي لثدي الأم إذا تجشأ الرضيع وهو ملامس له، ولا صحة لما يُشاع عن أن هواء التجشؤ يسبب التهاب الثدي أو تورمه. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يحدث التهاب الثدي بسبب احتباس الحليب داخل القنوات أو دخول البكتيريا عبر تشققات الحلمة، لذا يكفي مسح الثدي بلطف ومساعدة الطفل على إكمال رضعته لإفراغ الحليب.",
-        "en": "Nothing harmful happens to the mother's breast if the baby burps against it, and rumors that burp air causes breast inflammation or swelling are untrue. According to the NHS, mastitis is caused by milk stasis inside the ducts or bacteria entering through cracked nipples, so simply wiping the skin gently and helping the baby finish nursing to empty the milk is all that is needed."
+        "ar": "إذا كان مرتاحاً فلا تفعل شيئاً. أما إذا ظهر عليه الانزعاج، فضعه على ظهره ودلّك بطنه بلطف، وحرّك ساقيه إلى الأمام والخلف كأنه يركب دراجة، كما تنصح هيئة الخدمات الصحية البريطانية (NHS). وإذا لم ينفع ذلك، فاسأل طبيب الأطفال.",
+        "en": "If he is comfortable, do nothing. If he seems uncomfortable, lay him on his back, gently massage his tummy, and move his legs back and forth as if he were riding a bicycle, as the NHS advises. If that does not help, ask your pediatrician."
       }
     },
     {
       "q": {
-        "ar": "هل تجشؤ الرضيع نجس إذا خرج معه قليل من الحليب على ملابسكَ؟",
+        "ar": "كم دقيقة تكفي لتجشؤ الرضيع بعد الرضاعة؟",
+        "en": "How many minutes should you burp a baby after feeding?"
+      },
+      "a": {
+        "ar": "تكفي دقيقتان تقريباً. هذا ما تذكره هيئة الخدمات الصحية البريطانية (NHS)، وتوصي به كليفلاند كلينك (Cleveland Clinic) التي توضح أن الطفل الذي لم يتجشأ خلال دقيقتين لن يتجشأ غالباً. أما حمله مستقيماً بعد الرضعة فيمكن أن يستمر من ١٠ إلى ١٥ دقيقة.",
+        "en": "About two minutes. That is what the NHS says and what Cleveland Clinic recommends, adding that a baby who has not burped after about two minutes is probably not going to. Holding him upright after the feed can go on for 10 to 15 minutes."
+      }
+    },
+    {
+      "q": {
+        "ar": "تكريع الرضيع لعمر كم؟",
+        "en": "Until what age do you need to burp a baby?"
+      },
+      "a": {
+        "ar": "حتى عمر ٩ أشهر تقريباً. تذكر كليفلاند كلينك (Cleveland Clinic) أن معظم الأطفال يستفيدون من المساعدة على التجشؤ منذ أيامهم الأولى حتى الشهر التاسع تقريباً، وقد يحتاج بعضهم إليها أحياناً حتى عمر سنة، وهذا طبيعي.",
+        "en": "Until about 9 months. Cleveland Clinic says most babies benefit from being burped from their first days through about the 9-month mark, and needing an occasional burp up to the first birthday is still quite normal."
+      }
+    },
+    {
+      "q": {
+        "ar": "هل تجشؤ الرضيع نجس إذا خرج معه قليل من الحليب على الملابس؟",
         "en": "Is baby burp spit-up impure on your clothes if a little milk comes out?"
       },
       "a": {
-        "ar": "الهواء الخارج مع التجشؤ طاهر تماماً، أما قطرات الحليب البسيطة التي تخرج مع القشط المعتاد للرضيع فيفرّق الفقهاء في دور الإفتاء بينها وبين القيء الكثير الذي استقر في المعدة وتغيرت صفته. للتيسير العملي عليككَ كأب، ضع دائماً فوطة تجشؤ قطنية على كتفكَ قبل حمل طفلكَ حتى تبقى ملابسكَ نظيفة وجاهزة للصلاة في أي وقت.",
-        "en": "The air released during a burp is completely pure, while regarding the small drops of milk that come up with normal infant spit-up, Islamic scholars at official fatwa bodies distinguish mild spit-up from heavy vomit that has settled and changed in the stomach. As a practical step for you as a father, always place a cotton burp cloth over your shoulder before lifting your baby so your clothes stay clean and ready for prayer at any time."
-      }
+        "ar": "الهواء وحده لا ينجّس شيئاً. أما القيء فيعدّه جمهور الفقهاء نجساً، ويرى الشيخ ابن باز أن اليسير منه يُعفى عنه، وأن الكثير يُغسل، وأن الأحوط غسل ما أصاب الثوب في الحالتين. ضع فوطة قطنية على كتفكَ لتبقى ملابسكَ جاهزة للصلاة، واسأل دار الإفتاء في بلدكَ عند الشك.",
+        "en": "Air alone does not make anything impure. Most Islamic jurists consider vomit impure; Sheikh Ibn Baz said a small amount is excused, a large amount should be washed, and washing it off is the more cautious choice either way. Put a cotton cloth on your shoulder so your clothes stay ready for prayer, and ask the fatwa authority in your country if you are unsure."
+      },
+      "cites": [
+        "src9",
+        "src10"
+      ]
     },
     {
       "q": {
-        "ar": "كم دقيقة أحاول فيها تجشؤ الرضيع بعد الرضاعة قبل التوقف؟",
-        "en": "How many minutes should I try burping a baby after feeding before stopping?"
+        "ar": "ما معنى تجشؤ الرضيع بالإنجليزي وبالفرنسية؟",
+        "en": "What is burping a baby called in English and French?"
       },
       "a": {
-        "ar": "يكفي حمل طفلكَ في وضع مستقيم والتربيت اللطيف على ظهره لبضع دقائق مع تجربة تبديل الوضعية من الكتف إلى الحجر مرة واحدة. إذا لم يتجشأ الطفل خلال هذه الدقائق القصيرة وكان وجهه وجسمه في حالة استرخاء تام دون بكاء أو تململ، فلا داعي لإطالة المحاولة ويمكنكَ وضعه في سريره على ظهره.",
-        "en": "Holding your baby upright and gently patting his back for a few minutes while switching once from your shoulder to your lap is enough. If your baby does not burp during those few minutes and his face and body are completely relaxed without crying or squirming, there is no need to keep trying and you can place him in his crib on his back."
-      }
-    },
-    {
-      "q": {
-        "ar": "متى يتوقف الرضيع عن الحاجة إلى التجشؤ بعد الرضاعة؟",
-        "en": "When does a baby stop needing to be burped after feeding?"
-      },
-      "a": {
-        "ar": "يصبح الجهاز الهضمي للرضيع أكثر نضجاً مع تعلمه الجلوس والتحكم في رأسه، فيقل ابتلاعه للهواء تدريجياً ويخرج الغازات من تلقاء نفسه. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يبدأ الارتجاع المصاحب للرضاعة عادةً قبل عمر ٨ أسابيع ويتحسن تدريجياً مع نمو العضلة العاصرة للمريء حتى يختفي لدى أغلب الأطفال قبل عمر سنة واحدة.",
-        "en": "A baby's digestive system grows more mature as he learns to sit up and control his head, so he gradually swallows less air and releases gas on his own. According to the NHS, feeding reflux usually begins before 8 weeks of age and steadily improves as the esophageal muscle strengthens, resolving in most children before 1 year of age."
-      }
-    },
-    {
-      "q": {
-        "ar": "ما معنى تجشؤ الرضيع بالانجليزي وبالفرنسية عند قراءة التعليمات الطبية؟",
-        "en": "What is the term for burping a baby in English and French when reading medical instructions?"
-      },
-      "a": {
-        "ar": "يُعرف تجشؤ الرضيع بالانجليزي بمصطلح (Burping the baby) أو (Winding the baby) كما تسميه هيئة الخدمات الصحية البريطانية، بينما يُطلق على القشط البسيط (Spit-up) أو (Posseting). أما تجشؤ الرضيع بالفرنسية فيُكتب في الإرشادات الطبية بصيغة (Faire faire son rot à bébé)، وهي عبارات تفيدكَ عند قراءة نشرات حليب الأطفال أو مراجعة الطبيب.",
-        "en": "In English, burping a baby is called 'burping the baby' or 'winding the baby' as used by the NHS, while mild milk regurgitation is called 'spit-up' or 'posseting'. In French medical guidance, burping a baby is written as 'faire faire son rot à bébé', terms that help you when reading infant formula labels or speaking with a pediatrician."
+        "ar": "بالإنجليزية: (Burping the baby) أو (Winding the baby) كما تستخدمها هيئة الخدمات الصحية البريطانية، ويسمى القشط (Spit-up). وبالفرنسية: (Faire faire son rot à bébé). تفيدكَ هذه العبارات عند قراءة نشرات حليب الأطفال أو مراجعة الطبيب.",
+        "en": "In English it is 'burping the baby' or, in the UK, 'winding the baby', and a little milk coming back up is 'spit-up'. In French it is 'faire faire son rot à bébé'. These terms help when you read formula labels or talk to a pediatrician."
       }
     }
   ],
@@ -531,7 +558,7 @@
       "id": "src1",
       "org": "NHS",
       "title": {
-        "ar": "الارتجاع عند الرضع وإرشادات إرضاع الطفل وتهدئته",
+        "ar": "الارتجاع عند الرضع",
         "en": "Reflux in babies"
       },
       "url": "https://www.nhs.uk/conditions/reflux-in-babies/",
@@ -541,13 +568,94 @@
       "id": "src2",
       "org": "NHS",
       "title": {
-        "ar": "التهاب الثدي وأسبابه وطرق الوقاية منه أثناء الرضاعة",
+        "ar": "التهاب الثدي",
         "en": "Mastitis"
       },
       "url": "https://www.nhs.uk/conditions/mastitis/",
       "retrieved": "2026-10-26"
+    },
+    {
+      "id": "src3",
+      "org": "NHS",
+      "title": {
+        "ar": "كيف تساعد طفلك على التجشؤ",
+        "en": "How to burp your baby"
+      },
+      "url": "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/bottle-feeding/bottle-feeding-your-baby/how-to-burp-your-baby/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src4",
+      "org": "American Academy of Pediatrics (HealthyChildren.org)",
+      "title": {
+        "ar": "تجشؤ الرضيع والفواق والقشط",
+        "en": "Baby Burping, Hiccups & Spit-Up"
+      },
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/baby-burping-hiccups-and-spit-up.aspx",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src5",
+      "org": "Cleveland Clinic",
+      "title": {
+        "ar": "تجشؤ الرضيع: الطرق والنصائح والتوقيت",
+        "en": "Burping Your Baby: Techniques, Tips and Timing"
+      },
+      "url": "https://health.clevelandclinic.org/how-to-burp-a-baby",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src6",
+      "org": "Cleveland Clinic",
+      "title": {
+        "ar": "نصائح لتخفيف غازات الرضيع",
+        "en": "9 Tips for Gas Relief for Babies"
+      },
+      "url": "https://health.clevelandclinic.org/how-to-relieve-baby-gas",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src7",
+      "org": "Cleveland Clinic",
+      "title": {
+        "ar": "التهاب الثدي: الأسباب والأعراض والعلاج",
+        "en": "Mastitis: Causes, Symptoms, Treatment & Prevention"
+      },
+      "url": "https://my.clevelandclinic.org/health/diseases/15613-mastitis",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src8",
+      "org": "NHS",
+      "title": {
+        "ar": "متلازمة الموت المفاجئ للرضع",
+        "en": "Sudden infant death syndrome (SIDS)"
+      },
+      "url": "https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src9",
+      "org": "Ibn Baz (binbaz.org.sa)",
+      "title": {
+        "ar": "حكم قيء الطفل",
+        "en": "Ruling on a child's vomit (Arabic)"
+      },
+      "url": "https://binbaz.org.sa/fatwas/14375/%D8%AD%D9%83%D9%85-%D9%82%D9%8A%D8%A1-%D8%A7%D9%84%D8%B7%D9%81%D9%84",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src10",
+      "org": "IslamQA (islamqa.info)",
+      "title": {
+        "ar": "هل القيء نجس؟ وهل يختلف الحكم بالنسبة للرضيع؟",
+        "en": "Is vomit impure, and is the ruling different for a baby? (Arabic)"
+      },
+      "url": "https://islamqa.info/ar/answers/221751",
+      "retrieved": "2026-12-29"
     }
   ],
+  "updated": "2026-12-30",
   "heroAlt": {
     "ar": "رجل يحمل بين ذراعيه مولودًا نائمًا يرتدي ملابس بيضاء",
     "en": "A man holding a sleeping newborn in white clothes in his arms"

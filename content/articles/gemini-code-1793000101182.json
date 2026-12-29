@@ -12,116 +12,187 @@
     "الم ظهر الحامل في الشهر السادس",
     "الم ظهر الحامل في الشهر الثامن",
     "الم ظهر الحامل في الشهر التاسع",
-    "الم في ظهر الحامل"
+    "الم في ظهر الحامل",
+    "تدليك ظهر الحامل",
+    "تدليك ظهر الحامل بزيت الزيتون"
   ],
-  "imageQuery": "hands gently massaging pregnant woman lower back on couch no face",
+  "imageQuery": "pillows and blanket on beige sofa",
   "related": [
-    "/ar/father",
+    "/ar/articles/mother_expansion/pregnancy-sleeping-positions",
+    "/ar/articles/mother_expansion/swollen-feet-during-pregnancy",
     "/ar/father/labour-signs",
-    "/ar/father/her-mood",
-    "/ar/father/hospital-bag"
+    "/ar/father/her-mood"
   ],
   "eyebrow": {
-    "ar": "دليل الأب — العناية الجسدية",
-    "en": "Father's Guide — Physical Care"
+    "ar": "دليل الأب: العناية الجسدية",
+    "en": "Father's guide: physical care"
   },
   "title": {
-    "ar": "الم ظهر الحامل: تقنيات المساج الآمنة التي يمكنك تطبيقها في المنزل",
-    "en": "Pregnancy back pain: Safe massage techniques you can apply at home"
+    "ar": "ألم ظهر الحامل: تقنيات المساج الآمنة التي يمكنكَ تطبيقها في المنزل",
+    "en": "Pregnancy back pain: safe massage techniques you can use at home"
   },
   "metaTitle": {
-    "ar": "الم ظهر الحامل: تقنيات المساج الآمنة للأب | نواة",
-    "en": "Pregnancy Back Pain: Safe Massage Guide for Dads | Nawah"
+    "ar": "ألم ظهر الحامل: أسبابه والمساج الآمن في المنزل | نواة",
+    "en": "Pregnancy Back Pain: Safe Massage at Home | Nawah"
   },
   "description": {
-    "ar": "تعرف على أسباب الم ظهر الحامل وكيف تطبق تقنيات المساج الآمنة في المنزل لتخفيف ألم زوجتك خطوة بخطوة، مع أهم الوضعيات المريحة وعلامات الخطر الطبية.",
-    "en": "Learn the causes of pregnancy back pain and how to apply safe home massage techniques step by step to relieve your wife's pain, plus key medical red flags."
+    "ar": "ألم ظهر الحامل شائع ويمكن تخفيفه بمساج لطيف وكمادة دافئة. خطوات التدليك الآمن في المنزل، والمناطق التي تتجنبها، ومتى يستدعي الألم الاتصال بالطبيب.",
+    "en": "Back pain in pregnancy can be eased with a gentle massage and a warm compress. See the safe steps, the areas to avoid and when to call the doctor."
   },
   "standfirst": {
-    "ar": "دليل عملي يشرح لكَ خطوة بخطوة كيف تخفف ألم أسفل الظهر لدى زوجتكَ بيديكَ بأمان تام في المنزل، وما المناطق التي يجب عليكَ تجنب الضغط عليها.",
-    "en": "A practical step-by-step guide showing you how to safely relieve your wife's lower back pain with your own hands at home, and which areas to avoid pressing."
+    "ar": "ألم ظهر الحامل شائع جداً، ويمكنكَ تخفيفه بمساج خفيف على جانبي العمود الفقري وزوجتكَ مستلقية على جانبها، مع كمادة دافئة لنحو ١٥ دقيقة. اسأل طبيبها قبل أول جلسة، ولا تدلّك البطن، وتجنّب الضغط العميق. وإذا رافق الألمَ نزيف أو حمى، فاتصل بالطبيب فوراً.",
+    "en": "Back pain is very common in pregnancy. A light massage on both sides of the spine while your wife lies on her side, plus a warm compress for about 15 minutes, can ease it. Ask her doctor first, leave the belly alone and avoid deep pressure. If there is bleeding or fever, call the doctor."
   },
   "sections": [
     {
       "heading": {
-        "ar": "الم ظهر الحامل وماسببه وكيف يتغير عبر أشهر الحمل",
-        "en": "Pregnancy back pain, its causes, and how it changes across pregnancy months"
+        "ar": "أسباب ألم ظهر الحامل وكيف يتغير عبر شهور الحمل",
+        "en": "Causes of pregnancy back pain and how it changes month by month"
       },
       "body": [
         {
-          "ar": "يحدث الم ظهر الحامل نتيجة ارتخاء الأربطة الطبيعية وتغير مركز ثقل الجسم مع نمو الجنين، ويمكنكَ تخفيفه بأمان عبر المساج اللطيف على جانبي العمود الفقري والكمادات الدافئة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تصبح أربطة الجسم أكثر ليونة وتتمدد طبيعياً استعداداً للولادة، مما يضع ضغطاً إضافياً على مفاصل أسفل الظهر والحوض. عندما تفهم هذا التغير الجسدي، يمكنك التدخل بيديك لتخفيف العبء العضلي عن زوجتك في نهاية كل يوم.",
-          "en": "Pregnancy back pain occurs due to the natural softening of ligaments and a shifting center of gravity as the fetus grows, and you can safely relieve it through gentle massage along the sides of the spine and warm compresses. According to the UK National Health Service (NHS), body ligaments naturally become softer and stretch to prepare for labour, putting extra strain on the joints of the lower back and pelvis. When you understand this physical change, you can step in with your hands to ease your wife's muscular burden at the end of each day."
+          "ar": "يحدث ألم ظهر الحامل نتيجة ارتخاء الأربطة وتغير مركز ثقل الجسم مع نمو الجنين. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تصبح أربطة الجسم أكثر ليونة وتتمدد طبيعياً استعداداً للولادة، مما يضع ضغطاً إضافياً على مفاصل أسفل الظهر والحوض. عندما تفهم هذا التغير الجسدي، يسهل عليكَ أن تساعد زوجتكَ في نهاية كل يوم.",
+          "en": "Pregnancy back pain comes from softer ligaments and a center of gravity that shifts as the baby grows. According to the UK National Health Service (NHS), ligaments naturally become softer and stretch to prepare the body for labor, which strains the joints of the lower back and pelvis. Once you understand this change, it is easier to help your wife at the end of each day."
         },
         {
-          "ar": "إذا كنتَ تتساءل ماسبب الم ظهر الحامل من الناحية الطبية، فإن الأمر يرتبط بثلاثة تحولات جسدية متزامنة تمر بها زوجتكَ. وفقاً لكليفلاند كلينك (Cleveland Clinic)، يؤدي إفراز الهرمونات إلى إرخاء المفاصل، بينما يسحب الوزن الإضافي في مقدمة البطن العضلات إلى الأمام، وتضعف عضلات البطن المتمددة فلا تعود قادرة على إسناد الظهر كما في السابق. هرمون الريلاكسين (Relaxin) هو هرمون يفرزه الجسم أثناء الحمل لإرخاء الأربطة والمفاصل وتهيئة الحوض لخروج الطفل.",
-          "en": "If you are wondering what causes pregnancy back pain medically, it comes down to three simultaneous physical shifts your wife experiences. According to Cleveland Clinic, hormone release loosens joints, while extra weight at the front of the body pulls muscles forward, and stretched abdominal muscles weaken so they can no longer support the back as before. Relaxin is a hormone secreted by the body during pregnancy to loosen ligaments and joints and prepare the pelvis for childbirth."
+          "ar": "ترتبط أسباب ألم الظهر بثلاثة تحولات جسدية متزامنة. وفقاً لكليفلاند كلينك (Cleveland Clinic)، تُليّن الهرمونات أربطة الجسم، ويسحب الوزن الإضافي في مقدمة البطن الجسم إلى الأمام، وتتمدد عضلات البطن وتضعف فلا تعود قادرة على إسناد الظهر كما في السابق. ويزيد الوقوف الطويل والانحناء من الألم.",
+          "en": "Three physical changes happen at the same time. According to Cleveland Clinic, hormones make the ligaments softer, the extra weight at the front pulls the body forward, and stretched abdominal muscles weaken so they no longer support the back as before. Standing for a long time and bending over make the pain worse."
         },
         {
-          "ar": "يظهر الم ظهر الحامل في الشهور الاولى غالباً بسبب التغيرات الهرمونية المبكرة والإجهاد، ويستمر الم ظهر الحامل في الشهر الثالث مع بداية تغير شكل الحوض. مع تقدم الحمل، يزداد الم ظهر الحامل في الشهر الخامس وكذلك الم ظهر الحامل في الشهر السادس نتيجة كبر حجم البطن وانحناء الظهر للخلف لحفظ التوازن. في المرحلة الأخيرة، يبلغ الم ظهر الحامل في الشهر الثامن ذروته ويتواصل الم ظهر الحامل في الشهر التاسع، حيث توضح كليفلاند كلينك (Cleveland Clinic) أن استقرار رأس الجنين مقابل عظم العصعص أو أسفل الظهر يزيد من حدة هذا الألم.",
-          "en": "Pregnancy back pain in the early months often appears due to early hormonal changes and fatigue, and pregnancy back pain in the third month continues as the pelvis begins to shift. As pregnancy progresses, pregnancy back pain in the fifth month and pregnancy back pain in the sixth month increase as the belly grows and the back arches backward to maintain balance. In the final stage, pregnancy back pain in the eighth month peaks and pregnancy back pain in the ninth month continues, as Cleveland Clinic notes that the fetus's head resting against the tailbone or lower back intensifies this pain."
+          "ar": "قد يظهر الألم في أي شهر. تقول هيئة الخدمات الصحية البريطانية (NHS) إنه شائع جداً، خصوصاً في المراحل المبكرة من الحمل، بينما تذكر كليفلاند كلينك (Cleveland Clinic) أنه أكثر شيوعاً في الثلثين الثاني والثالث، وأنه يصيب نحو ٤٠٪ من الحوامل. يوضح الجدول التالي ما يتغير مع تقدم الحمل وما يمكنكَ فعله:",
+          "en": "The pain can start in any month. The NHS says it is very common, especially in the early stages, while Cleveland Clinic says it is more common in the second and third trimesters and affects about 40% of pregnant women. The table shows what changes as pregnancy moves on and what you can do:"
         }
       ],
+      "table": {
+        "head": [
+          {
+            "ar": "المرحلة",
+            "en": "Stage"
+          },
+          {
+            "ar": "السبب الغالب",
+            "en": "Usual reason"
+          },
+          {
+            "ar": "ما يمكنكَ فعله",
+            "en": "What you can do"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "ألم ظهر الحامل في الشهور الأولى (من الأول إلى الثالث)",
+              "en": "Months 1 to 3"
+            },
+            {
+              "ar": "ليونة الأربطة بفعل الهرمونات",
+              "en": "Ligaments softened by hormones"
+            },
+            {
+              "ar": "الراحة والكمادة الدافئة، وتأجيل المساج إلى بداية الثلث الثاني",
+              "en": "Rest and a warm compress; leave massage until the second trimester"
+            }
+          ],
+          [
+            {
+              "ar": "من الشهر الرابع إلى السادس",
+              "en": "Months 4 to 6"
+            },
+            {
+              "ar": "كبر البطن وانتقال ثقل الجسم إلى الأمام",
+              "en": "A growing belly that moves her weight forward"
+            },
+            {
+              "ar": "مساج لطيف بعد موافقة الطبيب، ووسادة خلف أسفل الظهر، وحذاء مريح منخفض الكعب",
+              "en": "Gentle massage once the doctor agrees, a cushion behind the lower back, comfortable low shoes"
+            }
+          ],
+          [
+            {
+              "ar": "من الشهر السابع إلى التاسع",
+              "en": "Months 7 to 9"
+            },
+            {
+              "ar": "وزن أكبر، وقد يستقر رأس الجنين مقابل عظم العصعص أو أسفل الظهر",
+              "en": "More weight, and the baby's head may rest against the tailbone or lower back"
+            },
+            {
+              "ar": "حمل الأغراض بدلاً منها، والنوم على الجانب، والانتباه إلى علامات المخاض",
+              "en": "Do the lifting, help her sleep on her side, watch for signs of labor"
+            }
+          ]
+        ]
+      },
       "cites": [
         "src1",
-        "src2"
+        "src2",
+        "src5"
       ]
     },
     {
       "heading": {
-        "ar": "علاج الم ظهر الحامل بالمساج المنزلي الآمن خطوة بخطوة",
-        "en": "Treating pregnancy back pain with safe home massage step by step"
+        "ar": "تدليك ظهر الحامل في المنزل خطوة بخطوة",
+        "en": "How to massage a pregnant woman's back at home, step by step"
       },
       "body": [
         {
-          "ar": "يعتمد علاج الم ظهر الحامل عبر المساج المنزلي على التمسيد الخفيف واللطيف للعضلات المحيطة بالعمود الفقري مع تجنب الضغط العميق تماماً. وفقاً لكليفلاند كلينك (Cleveland Clinic)، يشبه مساج الحمل المساج السويدي الذي يعتمد على حركات المسح الخفيفة والعجن اللطيف لتهدئة العضلات المشدودة وتقليل التوتر وتحسين النوم. لا تحتاج إلى خبرة طبية لتطبيق هذه الحركات، بل إلى لمسة هادئة ومنتظمة تستجيب لما تشعر به زوجتكَ.",
-          "en": "Treating pregnancy back pain through home massage relies on light, gentle stroking of the muscles surrounding the spine while completely avoiding deep pressure. According to Cleveland Clinic, prenatal massage resembles Swedish massage, using light stroking techniques and gentle kneading to soothe tight muscles, reduce stress, and improve sleep. You do not need medical expertise to apply these movements, just a calm, steady touch that responds to what your wife feels."
+          "ar": "يعتمد تدليك ظهر الحامل على التمسيد الخفيف واللطيف للعضلات المحيطة بالعمود الفقري مع تجنب الضغط العميق تماماً. وفقاً لكليفلاند كلينك (Cleveland Clinic)، يشبه مساج الحمل المساج السويدي الذي يعتمد على حركات المسح الخفيفة والعجن اللطيف، وقد يخفف الألم والتوتر والأرق. ويذكر موقع الحمل والولادة الأسترالي (Pregnancy, Birth and Baby) أن بإمكان الزوج أن يقدم مساجاً لطيفاً، بشرط أن يعرف طريقته الآمنة أثناء الحمل.",
+          "en": "Massaging a pregnant woman's back relies on light, gentle strokes over the muscles around the spine, with no deep pressure at all. According to Cleveland Clinic, prenatal massage resembles Swedish massage, with light stroking and gentle kneading, and may ease pain, stress and insomnia. The Australian service Pregnancy, Birth and Baby says a partner can give a gentle massage, as long as he knows how to do it safely during pregnancy."
         },
         {
-          "ar": "قبل أن تبدأ جلسة المساج، تأكد من تهيئة مكان مريح ودافئ، واطلب من زوجتكَ أن تخبركَ فوراً إذا شعرت بأي انزعاج من درجة الضغط. استخدم زيتاً طبيعياً غير معطر لتسهيل انزلاق يديكَ على الجلد دون شد، واتبع الخطوات العملية التالية لتنفيذ مساج آمن وفعال:",
-          "en": "Before starting the massage session, make sure to prepare a warm, comfortable space, and ask your wife to tell you immediately if any pressure feels uncomfortable. Use an unscented natural oil so your hands glide smoothly over the skin without pulling, and follow these practical steps for a safe and effective massage:"
+          "ar": "اسأل طبيب زوجتكَ قبل أول جلسة، حتى لو كان الحمل طبيعياً، فهذا ما ينصح به المصدران معاً. وتضيف كليفلاند كلينك (Cleveland Clinic) أن معظم مقدمي رعاية الحمل يوصون بالانتظار حتى بداية الثلث الثاني (الأسبوع ١٢ وما بعده).",
+          "en": "Ask your wife's doctor before the first session, even in a normal pregnancy: both sources say so. Cleveland Clinic adds that most pregnancy providers recommend waiting until the start of the second trimester (12 weeks and beyond)."
+        },
+        {
+          "ar": "قبل أن تبدأ جلسة المساج، تأكد من تهيئة مكان مريح ودافئ، واطلب من زوجتكَ أن تخبركَ فوراً إذا شعرت بأي انزعاج من درجة الضغط. استخدم زيتاً آمناً في الحمل لتسهيل انزلاق يديكَ على الجلد، واتبع الخطوات العملية التالية:",
+          "en": "Before starting the massage session, prepare a warm, comfortable space, and ask your wife to tell you immediately if any pressure feels uncomfortable. Use an oil that is safe in pregnancy so your hands glide over the skin, and follow these practical steps:"
         }
       ],
       "bullets": [
         {
-          "ar": "اضبط وضعية زوجتكَ أولاً بحيث تستلقي على جانبها مع وضع وسادة بين ركبتيها المثنيتين ووسادة تحت بطنها، أو اجعلها تجلس على كرسي وتميل للأمام مستندةً بذراعيها ورأسها على وسادة فوق طاولة.",
-          "en": "Set your wife's position first so she lies on her side with a pillow between her bent knees and a pillow under her belly, or have her sit on a chair leaning forward with her arms and head resting on a pillow on a table."
+          "ar": "اضبط وضعية زوجتكَ أولاً بحيث تستلقي على جانبها مع وضع وسادة بين ركبتيها المثنيتين ووسادة تحت بطنها.",
+          "en": "Set your wife's position first so she lies on her side with a pillow between her bent knees and a pillow under her belly."
         },
         {
-          "ar": "دفئ يديكَ جيداً بفركهما معاً مع بضع قطرات من الزيت، ثم ابدأ بحركات مسح طولية بطيئة بباطن كفيكَ من أسفل الظهر صعوداً نحو الكتفين على جانبي العمود الفقري.",
+          "ar": "دفّئ يديكَ جيداً بفركهما معاً مع بضع قطرات من الزيت، ثم ابدأ بحركات مسح طولية بطيئة بباطن كفيكَ من أسفل الظهر صعوداً نحو الكتفين على جانبي العمود الفقري.",
           "en": "Warm your hands well by rubbing them together with a few drops of oil, then start with slow, long gliding strokes using your open palms from the lower back up toward the shoulders along both sides of the spine."
         },
         {
-          "ar": "ركز على العضلات الممتدة على يمين ويسار العمود الفقري باستخدام حركات دائرية واسعة بباطن الكف، ولا تضغط أبداً على عظام العمود الفقري نفسها.",
-          "en": "Focus on the muscles running to the right and left of the spine using wide circular motions with the heel of your palm, and never press directly on the spine bones themselves."
+          "ar": "ركز على العضلات الممتدة على يمين ويسار العمود الفقري باستخدام حركات دائرية واسعة بباطن الكف، وخفف الضغط أكثر عند أسفل الظهر.",
+          "en": "Focus on the muscles running to the right and left of the spine using wide circular motions with your palm, and go even lighter on the lower back."
         },
         {
-          "ar": "انتقل إلى أعلى الكتفين وأسفل الرقبة واعجن العضلات بلطف بين أصابعكَ وكفكَ لتفكيك التشنجات الناتجة عن تغير وضعية الوقوف.",
-          "en": "Move to the upper shoulders and base of the neck and gently knead the muscles between your fingers and palm to release tension caused by postural shifts."
+          "ar": "انتقل إلى أعلى الكتفين وأسفل الرقبة واعجن العضلات بلطف بين أصابعكَ وكفكَ.",
+          "en": "Move to the upper shoulders and base of the neck and gently knead the muscles between your fingers and palm."
         },
         {
-          "ar": "استمر في الحركات الهادئة لمدة ١٠ إلى ١٥ دقيقة مع الحفاظ على إيقاع بطيء وثابت يساعد جسمها على الاسترخاء.",
-          "en": "Continue the calm movements for 10 to 15 minutes while maintaining a slow, steady rhythm that helps her body relax."
+          "ar": "استمر في الحركات الهادئة نحو ١٥ دقيقة، وهي أقصر مدة تذكرها كليفلاند كلينك (Cleveland Clinic) لجلسة مساج الحمل، وتوقف متى طلبت زوجتكَ ذلك.",
+          "en": "Continue the calm movements for about 15 minutes, the shortest prenatal session Cleveland Clinic mentions, and stop whenever your wife asks."
         }
       ],
       "cites": [
-        "src2",
         "src3",
-        "src4"
+        "src5",
+        "src6"
       ]
     },
     {
       "heading": {
-        "ar": "الوضعيات الآمنة والمناطق الممنوعة عند التعامل مع الم ظهر الحامل",
-        "en": "Safe positions and prohibited areas when handling pregnancy back pain"
+        "ar": "الوضعيات الآمنة والمناطق الممنوعة عند تدليك ظهر الحامل",
+        "en": "Safe positions and areas to avoid when massaging a pregnant woman's back"
       },
       "body": [
         {
-          "ar": "تتطلب حماية زوجتكَ أثناء جلسة تخفيف الم ظهر الحامل تجنب استلقائها المسطح على بطنها أو ظهرها، والامتناع التام عن الضغط العميق على مناطق محددة في الجسم. وفقاً لمايو كلينك (Mayo Clinic)، يساعد النوم والاستلقاء على الجانب مع ثني ركبة واحدة أو كلتا الركبتين واستخدام وسائد الدعم بين الركبتين وتحت البطن وخلف الظهر في تقليل إجهاد الظهر. استلقاء الحامل على ظهرها لفترات طويلة في الشهور المتقدمة يضغط على الأوعية الدموية الرئيسية ويقلل التروية، لذا فإن وضعية الجانب هي الخيار الأسلم دائماً.",
-          "en": "Protecting your wife during a pregnancy back pain relief session requires avoiding flat lying on her stomach or back, and completely refraining from deep pressure on specific body areas. According to Mayo Clinic, lying on the side with one or both knees bent and using support pillows between the knees, under the stomach, and behind the back helps ease back strain. Lying flat on the back for prolonged periods in later pregnancy presses on major blood vessels, making the side-lying position the safest choice."
+          "ar": "الاستلقاء على الجانب هو الوضعية الأسلم للمساج، ويجب تجنب استلقاء زوجتكَ المسطح على بطنها أو ظهرها. وفقاً لكليفلاند كلينك (Cleveland Clinic)، يزيد الاستلقاء على البطن أو الظهر من خطر انخفاض ضغط الدم. ويوضح الموقع الأسترالي (Pregnancy, Birth and Baby) أن الاستلقاء المسطح على الظهر في النصف الثاني من الحمل قد يضغط على الوريد الذي يعيد الدم من الساقين إلى القلب، فيسبب الدوار أو ضيق التنفس وقد يقلل وصول الأكسجين إلى الجنين. والقاعدة نفسها مهمة ليلاً، وتجد طريقتها في [أفضل وضعيات نوم الحامل](/articles/mother_expansion/pregnancy-sleeping-positions).",
+          "en": "Lying on the side is the safest position for massage, and your wife should not lie flat on her stomach or back. According to Cleveland Clinic, lying on the stomach or back raises the risk of low blood pressure. Pregnancy, Birth and Baby explains that lying flat on the back in the second half of pregnancy can press on the vein that carries blood from the legs to the heart, which can cause dizziness or shortness of breath and can reduce the oxygen that reaches the baby. The same rule matters at night: see the [best sleeping positions in pregnancy](/articles/mother_expansion/pregnancy-sleeping-positions)."
         },
         {
-          "ar": "إلى جانب ضبط الوضعية، هناك مناطق في جسم الحامل يجب عليكَ الحذر منها وعدم تعريضها للضغط القوي. وفقاً لكليفلاند كلينك (Cleveland Clinic)، يجب تجنب الضغط العميق على البطن وأسفل الظهر والساقين، كما يجب الابتعاد عن نقاط الضغط حول الكاحلين وبعض أصابع القدم لأنها قد تحفز انقباضات الولادة، ويجب استشارة الطبيب أولاً في حالات الحمل عالي الخطورة مثل تسمم الحمل أو ارتفاع ضغط الدم أو اضطرابات تخثر الدم. يوضح الجدول التالي الفرق بين الممارسات الآمنة والممنوعة أثناء تدليك زوجتكَ:",
-          "en": "Beyond adjusting her position, there are areas on a pregnant woman's body where you must exercise caution and avoid strong pressure. According to Cleveland Clinic, you must avoid deep pressure on the abdomen, lower back, and legs, avoid pressure points around the ankles and toes as they may induce labor contractions, and consult an OBGYN first in high-risk pregnancies such as preeclampsia, high blood pressure, or blood clotting disorders. The table below outlines safe versus prohibited practices when massaging your wife:"
+          "ar": "هناك أيضاً مناطق لا يجوز تعريضها للضغط القوي. وفقاً لكليفلاند كلينك (Cleveland Clinic)، يجب تجنب الضغط العميق على البطن وأسفل الظهر والساقين، كما يجب الابتعاد عن المناطق المحيطة بالكاحلين وبعض أصابع القدم لأن فيها نقاط ضغط قد تحفز المخاض. ويضيف الموقع الأسترالي أن البطن لا يُدلَّك، وأن لمس الساقين يجب أن يكون لطيفاً جداً لأن احتمال الجلطات الدموية أعلى أثناء الحمل. وإذا كانت الساقان متورمتين، فاقرأ أولاً عن [أسباب تورم القدمين للحامل](/articles/mother_expansion/swollen-feet-during-pregnancy).",
+          "en": "Some areas should not get strong pressure either. According to Cleveland Clinic, avoid deep pressure on the abdomen, lower back and legs, and stay away from the areas around the ankles and a few of the toes, because they contain pressure points that may induce labor. Pregnancy, Birth and Baby adds that the belly should not be massaged and that touch on the legs should be very gentle, because blood clots are more likely in pregnancy. If her legs are swollen, first read about the [causes of swollen feet in pregnancy](/articles/mother_expansion/swollen-feet-during-pregnancy)."
+        },
+        {
+          "ar": "تصبح استشارة الطبيب أهم في حالات الحمل عالي الخطورة. تذكر كليفلاند كلينك (Cleveland Clinic) منها: الجلطات الدموية، واضطرابات النزف، وارتفاع ضغط الدم، والسكري، وتسمم الحمل، وأمراض القلب، وألم البطن، والتورم الذي يترك أثراً عند الضغط عليه، والولادة المبكرة أو الإجهاض في حمل سابق. يوضح الجدول التالي الفرق بين الممارسات الآمنة والممنوعة أثناء تدليك زوجتكَ:",
+          "en": "Asking the doctor matters even more in a high-risk pregnancy. Cleveland Clinic lists blood clots, bleeding disorders, high blood pressure, diabetes, preeclampsia, heart disease, abdominal pain, swelling that keeps a dent when pressed, and a previous preterm labor or miscarriage. The table below sets out what is safe and what to avoid when massaging your wife:"
         }
       ],
       "table": {
@@ -146,8 +217,8 @@
               "en": "Body Position"
             },
             {
-              "ar": "الاستلقاء على الجانب مع وسادة بين الركبتين، أو الجلوس والميل للأمام على وسادة",
-              "en": "Lying on the side with a pillow between the knees, or sitting leaning forward on a pillow"
+              "ar": "الاستلقاء على الجانب مع وسادة بين الركبتين وأخرى تحت البطن",
+              "en": "Lying on the side with a pillow between the knees and another under the belly"
             },
             {
               "ar": "الاستلقاء المسطح على البطن أو الاستلقاء المسطح على الظهر",
@@ -161,11 +232,11 @@
             },
             {
               "ar": "مسح سطحي لطيف بباطن الكف وعجن خفيف للعضلات الجانبية والكتفين",
-              "en": "Gentle surface gliding with the palm and light kneading of side muscles and shoulders"
+              "en": "Gentle surface gliding with the palm and light kneading of the side muscles and shoulders"
             },
             {
-              "ar": "الضغط العميق على أسفل الظهر أو الضغط المباشر فوق فقرات العمود الفقري",
-              "en": "Deep tissue pressure on the lower back or direct pressure over spinal vertebrae"
+              "ar": "الضغط العميق، خصوصاً على أسفل الظهر",
+              "en": "Deep pressure, especially on the lower back"
             }
           ],
           [
@@ -178,82 +249,83 @@
               "en": "Muscles alongside the spine, upper back, and shoulders"
             },
             {
-              "ar": "البطن، الساقين بضغط عميق، والمناطق المحيطة بالكاحلين وأصابع القدم",
-              "en": "Abdomen, deep pressure on legs, and areas around the ankles and toes"
+              "ar": "البطن، والضغط العميق على الساقين، والمناطق المحيطة بالكاحلين وأصابع القدم",
+              "en": "The abdomen, deep pressure on the legs, and the areas around the ankles and toes"
             }
           ],
           [
             {
               "ar": "الحالات الطبية الخاصة",
-              "en": "Special Medical Conditions"
+              "en": "Medical conditions"
             },
             {
-              "ar": "استشارة الطبيب المتابع قبل البدء بأي مساج إذا كان الحمل عالي الخطورة",
-              "en": "Consulting the OBGYN before starting any massage in a high-risk pregnancy"
+              "ar": "استشارة الطبيب المتابع قبل أول مساج في كل حمل",
+              "en": "Asking her doctor before the first massage in every pregnancy"
             },
             {
-              "ar": "تطبيق المساج عند وجود جلطات دموية أو تسمم حمل أو نزيف دون إذن طبي",
-              "en": "Applying massage in the presence of blood clots, preeclampsia, or bleeding without medical clearance"
+              "ar": "المساج دون إذن طبي عند وجود جلطات دموية أو تسمم حمل أو أي حمل عالي الخطورة",
+              "en": "Massage without medical clearance when there are blood clots, preeclampsia or any high-risk pregnancy"
             }
           ]
         ]
       },
       "cites": [
         "src3",
-        "src4"
+        "src5",
+        "src6"
       ]
     },
     {
       "heading": {
-        "ar": "خطوات يومية عملية تساعدكَ في تخفيف الم في ظهر الحامل",
-        "en": "Practical daily steps to help you relieve pain in a pregnant woman's back"
+        "ar": "خطوات يومية لتخفيف ألم ظهر الحامل في المنزل",
+        "en": "Daily steps to relieve pregnancy back pain at home"
       },
       "body": [
         {
-          "ar": "لا يقتصر دوركَ في تخفيف الم في ظهر الحامل على جلسة المساج المسائية، بل يمتد إلى تعديل بيئة المنزل وحمل الأعباء البدنية اليومية عنها. وفقاً لمايو كلينك (Mayo Clinic)، يمكن أن يساعد وضع كمادة دافئة أو كيس ماء دافئ أو كمادة باردة على الظهر في إراحة العضلات المؤلمة، بشرط ضبط الكمادة الكهربائية على أقل درجة حرارة ولفها بمنشفة لتجنب الحروق. تحضير هذه الكمادة لها أثناء جلوسها للراحة يمنح عضلاتها استرخاءً فورياً قبل النوم.",
-          "en": "Your role in relieving pain in a pregnant woman's back is not limited to an evening massage session; it extends to adjusting the home environment and taking over daily physical burdens. According to Mayo Clinic, placing a heating pad, warm water bottle, or ice pack on the back can relieve sore muscles, provided you set any heating pad to the lowest temperature and wrap it in a towel to prevent burns. Preparing this compress for her while she rests gives her muscles immediate relaxation before sleep."
+          "ar": "لا يقتصر دوركَ على جلسة المساج المسائية، بل يمتد إلى تعديل بيئة المنزل وحمل الأعباء البدنية اليومية عن زوجتكَ. وفقاً لكليفلاند كلينك (Cleveland Clinic)، يمكن وضع كمادة دافئة أو قربة ماء دافئ على أسفل الظهر لإرخاء العضلات المؤلمة، بشرط ضبط الكمادة الكهربائية على درجة منخفضة واستخدامها نحو ١٥ دقيقة فقط، حتى لا ترتفع حرارة الجسم أكثر من اللازم. وتقترح هيئة الخدمات الصحية البريطانية (NHS) أيضاً حماماً دافئاً.",
+          "en": "Your role is not limited to an evening massage; it extends to adjusting the home and taking over daily physical work. According to Cleveland Clinic, a heating pad or hot water bottle on the lower back can loosen sore muscles, as long as the pad stays on a low setting and is used for about 15 minutes only, so her body temperature does not rise too much. The NHS also suggests a warm bath."
         },
         {
-          "ar": "بالإضافة إلى العلاج الحراري، توصي هيئة الخدمات الصحية البريطانية (NHS) ومؤسسة مايو كلينك (Mayo Clinic) بمجموعة من التعديلات اليومية التي تحمي العمود الفقري والحوض من الإجهاد المتكرر. يمكنك تطبيق هذه الإجراءات في المنزل لحماية ظهر زوجتكَ طوال اليوم:",
-          "en": "In addition to heat therapy, the UK National Health Service (NHS) and Mayo Clinic recommend a set of daily adjustments that protect the spine and pelvis from repeated strain. You can apply these measures at home to protect your wife's back throughout the day:"
+          "ar": "إلى جانب الدفء، توصي هيئة الخدمات الصحية البريطانية (NHS) وكليفلاند كلينك (Cleveland Clinic) بتعديلات يومية بسيطة تخفف العبء عن أسفل الظهر:",
+          "en": "Along with warmth, the NHS and Cleveland Clinic recommend simple daily changes that take the load off the lower back:"
         }
       ],
       "bullets": [
         {
-          "ar": "تولَّ عنها رفع الأشياء من الأرض أو حمل أكياس التسوق الثقيلة، وإذا اضطرت هي لرفع شيء خفيف، ذكّرها بثني ركبتيها وإبقاء ظهرها مستقيماً بدلاً من الانحناء من الخصر، وفقاً لتوصيات هيئة الخدمات الصحية البريطانية (NHS).",
-          "en": "Take over lifting objects from the floor or carrying heavy shopping bags, and if she must lift something light, remind her to bend her knees and keep her back straight rather than bending at the waist, per NHS recommendations."
+          "ar": "تولَّ عنها رفع الأشياء من الأرض وحمل الأغراض الثقيلة، وإذا رفعت هي شيئاً خفيفاً، فذكّرها بثني ركبتيها وإبقاء ظهرها مستقيماً بدلاً من الانحناء من الخصر.",
+          "en": "Take over lifting objects from the floor and carrying heavy things, and if she lifts something light, remind her to bend her knees and keep her back straight rather than bending at the waist."
         },
         {
-          "ar": "جهّز كرسي الجلوس الخاص بها بوضع وسادة صغيرة أو مسند قطني خلف أسفل ظهرها، وضع مسنداً منخفضاً تحت قدميها لرفعها قليلاً أثناء الجلوس الطويل، وفقاً لإرشادات مايو كلينك (Mayo Clinic).",
-          "en": "Prepare her sitting chair by placing a small pillow or lumbar support cushion behind her lower back, and place a low footstool under her feet to elevate them slightly during prolonged sitting, per Mayo Clinic guidelines."
+          "ar": "جهّز كرسي الجلوس الخاص بها بوضع وسادة صغيرة خلف أسفل ظهرها، وساعدها على رفع قدميها أثناء الراحة.",
+          "en": "Prepare her chair with a small pillow behind her lower back, and help her put her feet up while she rests."
         },
         {
-          "ar": "تأكد من أن مرتبة السرير توفر دعماً كافياً لظهرها؛ وتوضح هيئة الخدمات الصحية البريطانية (NHS) أنه يمكنكَ وضع لوح صلب تحت المرتبة اللينة لجعلها أكثر تماسكاً إذا لزم الأمر.",
-          "en": "Ensure the bed mattress supports her back properly; the NHS notes that you can place a piece of hardboard under a soft mattress to make it firmer if necessary."
+          "ar": "تأكد من أن مرتبة السرير توفر دعماً كافياً لظهرها، ويمكنكَ وضع لوح صلب تحت المرتبة اللينة لجعلها أكثر تماسكاً إذا لزم الأمر.",
+          "en": "Ensure the bed mattress supports her back properly; you can place a piece of hardboard under a soft mattress to make it firmer if necessary."
         },
         {
-          "ar": "شجعها على ارتداء أحذية منخفضة الكعب توفر دعماً جيداً لقوس القدم، مثل أحذية المشي أو الأحذية الرياضية، والابتعاد عن الكعب العالي الذي يخل بالتوازن، وفقاً لمايو كلينك (Mayo Clinic).",
-          "en": "Encourage her to wear low-heeled shoes that provide good arch support, such as walking or athletic shoes, and avoid high heels that shift balance forward, according to Mayo Clinic."
+          "ar": "شجعها على ارتداء أحذية مريحة مسطحة أو منخفضة الكعب، مثل الأحذية الرياضية.",
+          "en": "Encourage her to wear comfortable flat or low-heeled shoes, such as sneakers."
+        },
+        {
+          "ar": "اخرج معها في مشي خفيف، وذكّرها بتغيير وضعيتها وعدم الوقوف لفترات طويلة.",
+          "en": "Go for easy walks together, and remind her to change position and avoid standing for long periods."
         }
       ],
       "cites": [
         "src1",
-        "src4"
+        "src2"
       ]
     },
     {
       "heading": {
-        "ar": "تمارين الإطالة اللطيفة لتهدئة الم ظهر الحامل في الشهر الثامن والتاسع",
-        "en": "Gentle stretching exercises to soothe pregnancy back pain in the eighth and ninth months"
+        "ar": "تمرين لطيف لتخفيف ألم أسفل الظهر للحامل",
+        "en": "A gentle exercise for lower back pain in pregnancy"
       },
       "body": [
         {
-          "ar": "يساعد تمرين إمالة الحوض على اليدين والركبتين في تقوية عضلات البطن وتخفيف الم ظهر الحامل بفعالية، خاصة مع زيادة ثقل البطن في الثلث الأخير. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تقوي التمارين الخفيفة مثل هذا التمرين عضلات المعدة مما يخفف ألم الظهر أثناء الحمل. يمكنك أن تجلس بجانب زوجتكَ على سجادة التمرين لمساعدتها على النزول والنهوض بأمان وضبط خطوات التمرين معها.",
-          "en": "The pelvic tilt exercise on hands and knees helps strengthen stomach muscles and effectively ease pregnancy back pain, especially as the belly grows heavier in the third trimester. According to the UK National Health Service (NHS), gentle exercises like this strengthen stomach muscles and ease backache during pregnancy. You can sit beside your wife on an exercise mat to help her get down and up safely and guide her through the steps."
-        },
-        {
-          "ar": "لكي تؤدي زوجتكَ هذا التمرين بالطريقة الصحيحة التي توصي بها هيئة الخدمات الصحية البريطانية (NHS) ومؤسسة مايو كلينك (Mayo Clinic)، ساعدها على اتباع هذه الخطوات المتسلسلة بهدوء:",
-          "en": "For your wife to perform this exercise correctly as recommended by the NHS and Mayo Clinic, help her calmly follow these sequential steps:"
+          "ar": "يساعد تمرين إمالة الحوض على اليدين والركبتين في تقوية عضلات البطن، وهذا قد يخفف ألم الظهر أثناء الحمل، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). يمكنكَ أن تجلس بجانب زوجتكَ على سجادة التمرين لمساعدتها على النزول والنهوض بأمان وضبط الخطوات التالية معها:",
+          "en": "The pelvic tilt on hands and knees helps strengthen the stomach muscles, which can ease back pain in pregnancy, according to the NHS. You can sit beside your wife on an exercise mat to help her get down and up safely and guide her through these steps:"
         }
       ],
       "bullets": [
@@ -262,30 +334,50 @@
           "en": "Have her rest on her hands and knees (box position) with her hands under her shoulders and knees under her hips, keeping her back straight and her head in line with her back."
         },
         {
-          "ar": "تشد عضلات بطنها إلى الداخل وترفع ظهرها للأعلى نحو السقف برفق بحيث يتقوس الظهر قليلاً وتنحني الرأس والردفان للداخل.",
-          "en": "She pulls her stomach muscles in and gently raises her back up toward the ceiling so her back rounds slightly and her head and bum tuck under."
+          "ar": "تشد عضلات بطنها إلى الداخل وترفع ظهرها للأعلى نحو السقف برفق بالقدر المريح لها فقط، مع ترك الرأس والردفين يسترخيان إلى الأسفل ودون قفل المرفقين.",
+          "en": "She pulls her stomach muscles in and gently raises her back up toward the ceiling, only as far as is comfortable, letting her head and bottom relax downward and keeping her elbows unlocked."
         },
         {
           "ar": "تثبت على هذه الوضعية لبضع ثوانٍ مع التنفس الطبيعي، ثم تعود ببطء إلى الوضعية المستقيمة المحايدة مع الحرص على عدم تقويس الظهر للأسفل.",
           "en": "She holds this position for a few seconds while breathing normally, then slowly returns to the straight, neutral position, taking care not to hollow her back downward."
         },
         {
-          "ar": "تكرر هذه الحركة ببطء وإيقاع منتظم ١٠ مرات، مع التوقف فوراً إذا شعرت بأي ألم حاد، وفقاً لتعليمات هيئة الخدمات الصحية البريطانية (NHS).",
-          "en": "She repeats this movement slowly and rhythmically 10 times, stopping immediately if she feels any sharp pain, according to NHS instructions."
+          "ar": "تكرر هذه الحركة ببطء وإيقاع منتظم ١٠ مرات، وتتوقف إذا شعرت بأي ألم.",
+          "en": "She repeats this movement slowly and rhythmically 10 times, and stops if she feels any pain."
         }
       ],
       "cites": [
-        "src1",
-        "src4"
+        "src1"
       ]
     }
   ],
   "redFlags": {
     "intro": {
-      "ar": "توقف عن المساج واطلب الرعاية الطبية العاجلة أو توجه إلى الطوارئ فوراً إذا ترافق ألم ظهر زوجتكَ مع أي من الأعراض التالية التي تحذر منها هيئة الخدمات الصحية البريطانية (NHS) وكليفلاند كلينك (Cleveland Clinic): فقدان الإحساس أو الخدر في إحدى الساقين أو كلتيهما أو في منطقة المقعدة أو الأعضاء التناسلية، أو حدوث ألم ظهر مصحوب بحمى أو نزيف مهبلي أو ألم وحرقة عند التبول، أو ألم في أحد الجانبين تحت الأضلاع، أو إذا كان الألم في الثلث الثاني أو الثالث من الحمل ويأتي على شكل تقلصات منتظمة في البطن أو الوركين لأنه قد يكون علامة على الولادة المبكرة.",
-      "en": "Stop the massage and seek urgent medical care or go to the emergency room immediately if your wife's back pain is accompanied by any of the following symptoms warned against by the NHS and Cleveland Clinic: loss of feeling or numbness in one or both legs, the buttocks, or genitals; back pain accompanied by fever, vaginal bleeding, or pain when urinating; pain in one or both sides under the ribs; or pain in the second or third trimester that feels like regular cramping in the abdomen or hips, as this could be a sign of early labour."
+      "ar": "إذا ظهرت أي من العلامات التالية مع ألم الظهر، فلا تبدأ المساج. فقدان الإحساس حالة طوارئ: اطلب الإسعاف أو توجه معها إلى الطوارئ فوراً. ومع بقية العلامات اتصل بطبيبها أو بالقابلة على وجه السرعة، وفقاً لهيئة الخدمات الصحية البريطانية (NHS) وكليفلاند كلينك (Cleveland Clinic):",
+      "en": "Do not start a massage if any of these signs comes with the back pain. Loss of feeling is an emergency: call an ambulance or go to the emergency room immediately. For the other signs, call her doctor or midwife urgently, according to the NHS and Cleveland Clinic:"
     },
-    "items": [],
+    "items": [
+      {
+        "ar": "فقدان الإحساس في إحدى الساقين أو كلتيهما أو في المؤخرة أو الأعضاء التناسلية (طوارئ).",
+        "en": "Loss of feeling in one or both legs, the buttocks or the genitals (emergency)."
+      },
+      {
+        "ar": "ألم الظهر في الثلث الثاني أو الثالث من الحمل، لأنه قد يكون علامة على ولادة مبكرة. لا تبدأ المساج قبل أن يعرف الطبيب بالألم ويوافق.",
+        "en": "Back pain in the second or third trimester, as it could be a sign of early labor. Do not start massage until the doctor knows about the pain and agrees."
+      },
+      {
+        "ar": "ألم شديد أو مفاجئ وحاد، أو ألم يشبه التقلصات في البطن أو الوركين، فقد يكون بداية المخاض.",
+        "en": "Pain that is severe, or sudden and sharp, or that feels like cramping in the abdomen or hips, as it could be a sign of labor."
+      },
+      {
+        "ar": "حمى أو نزيف مهبلي أو ألم عند التبول.",
+        "en": "Fever, vaginal bleeding or pain when urinating."
+      },
+      {
+        "ar": "ألم في أحد الجانبين أو كليهما تحت الأضلاع.",
+        "en": "Pain in one or both sides under the ribs."
+      }
+    ],
     "cites": [
       "src1",
       "src2"
@@ -293,87 +385,87 @@
   },
   "cta": {
     "headline": {
-      "ar": "تابع حمل زوجتكَ أسبوعاً بأسبوع عبر وضع الشريك في نواة",
-      "en": "Follow your wife's pregnancy week by week with Nawah Partner Mode"
+      "ar": "اعرف متى تحتاج زوجتكَ إلى تدليك الظهر",
+      "en": "Know when she needs a back rub"
     },
     "body": {
-      "ar": "يرتبط ألم الظهر بتطور حجم الجنين وتغير وزن الحمل من شهر لآخر. من خلال ميزة وضع الشريك (Partner Mode) في تطبيق نواة، يمكنكَ ربط حسابكَ بحساب زوجتكَ عبر رمز خاص لترى نفس الأسبوع وحجم الطفل الذي تراه هي، ويصلكَ إشعار فوري في كل مرة تسجل فيها جلسة ركلات للطفل لتكون حاضراً معها في كل تفصيل.",
-      "en": "Back pain is closely tied to fetal growth and shifting weight from month to month. With Partner Mode in the Nawah app, you can link your account to your wife's using a private code to see the exact same pregnancy week and baby size she sees, and get an instant push notification every time she logs a kick session."
+      "ar": "في تطبيق نواة ترسل لكَ زوجتكَ بطاقة تطلب فيها تدليك الظهر بلمسة واحدة، دون أن تضطر إلى الشرح وهي متعبة. اربط حسابكَ بحسابها برمز الدعوة، ثم ردّ عليها من هاتفكَ بأنكَ في الطريق.",
+      "en": "In the Nawah app, your wife can send you a back rub card with one tap, with no need to explain when she is tired. Link your account to hers with an invite code, then reply from your phone that you are on your way."
     },
     "button": {
-      "ar": "حمّل نواة",
-      "en": "Get Nawah"
+      "ar": "حمّل تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
     {
       "q": {
-        "ar": "متى يبدأ الم ظهر الحامل؟",
-        "en": "When does pregnancy back pain start?"
+        "ar": "متى يبدأ ألم ظهر الحامل؟",
+        "en": "When does back pain start in pregnancy?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، من الشائع جداً أن يبدأ ألم الظهر في المراحل المبكرة من الحمل نتيجة ارتخاء الأربطة بفعل الهرمونات. كما توضح كليفلاند كلينك (Cleveland Clinic) أن الألم يزداد وضوحاً في الثلثين الثاني والثالث مع زيادة وزن الجنين وتغير مركز ثقل الجسم.",
-        "en": "According to the NHS, it is very common for back pain to start in the early stages of pregnancy as ligaments soften due to hormones. Cleveland Clinic also notes that pain becomes more pronounced in the second and third trimesters as the baby's weight increases and the body's center of gravity shifts."
+        "ar": "قد يبدأ ألم ظهر الحامل في أي مرحلة، حتى في الأسابيع الأولى. تقول هيئة الخدمات الصحية البريطانية (NHS) إنه شائع جداً خصوصاً في المراحل المبكرة، وتوضح كليفلاند كلينك (Cleveland Clinic) أنه أكثر شيوعاً في الثلثين الثاني والثالث، وأنه يختفي عادةً بعد الولادة.",
+        "en": "It can start at any stage, even in the first weeks. The NHS says it is very common especially in the early stages, while Cleveland Clinic says it is more common in the second and third trimesters and usually goes away after birth."
       }
     },
     {
       "q": {
-        "ar": "ماسبب الم ظهر الحامل؟",
-        "en": "What is the cause of pregnancy back pain?"
+        "ar": "هل ألم ظهر الحامل في الشهر الأول والشهر الثاني طبيعي؟",
+        "en": "Is back pain normal in the first and second month of pregnancy?"
       },
       "a": {
-        "ar": "وفقاً لكليفلاند كلينك (Cleveland Clinic)، يحدث ألم الظهر أثناء الحمل بسبب ثلاثة عوامل رئيسية: التغيرات الهرمونية التي تليّن أربطة الحوض وأسفل الظهر، وزيادة الوزن التي تسحب الجسم للأمام وتغير مركز الثقل، وتمدد عضلات البطن وضعفها مما يضع عبئاً إضافياً على عضلات الظهر.",
-        "en": "According to Cleveland Clinic, back pain during pregnancy happens due to three main factors: hormonal changes that soften pelvic and lower back ligaments, weight gain that pulls the body forward and shifts the center of gravity, and the stretching and weakening of abdominal muscles which puts extra strain on back muscles."
+        "ar": "نعم، تؤكد هيئة الخدمات الصحية البريطانية (NHS) أن ألم الظهر شائع جداً في المراحل الأولى من الحمل لأن الأربطة تلين وتتمدد. أما إذا رافقه نزيف مهبلي أو حمى أو ألم عند التبول أو ألم تحت الأضلاع، فاتصل بالطبيب على وجه السرعة.",
+        "en": "Yes, the NHS confirms that back pain is very common in the early stages of pregnancy because the ligaments soften and stretch. If it comes with vaginal bleeding, fever, pain when urinating or pain under the ribs, call the doctor urgently."
       }
     },
     {
       "q": {
-        "ar": "ما هو أفضل علاج الم ظهر الحامل في المنزل؟",
-        "en": "What is the best treatment for pregnancy back pain at home?"
+        "ar": "هل مساج الظهر آمن للحامل في الشهور الأولى؟",
+        "en": "Is a back massage safe in the first months of pregnancy?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS) ومايو كلينك (Mayo Clinic)، يشمل العلاج المنزلي الآمن الحصول على مساج لطيف للظهر، واستخدام كمادات دافئة على أقل حرارة ملفوفة بمنشفة، والنوم على الجانب مع وضع وسادة بين الركبتين، وممارسة تمارين إطالة الظهر الخفيفة والمشي، والجلوس بوضعية مدعومة بوسادة خلف أسفل الظهر.",
-        "en": "According to the NHS and Mayo Clinic, safe home treatment includes getting a gentle back massage, using a heating pad on the lowest setting wrapped in a towel, sleeping on the side with a pillow between the knees, practicing gentle back stretches and walking, and sitting with a support pillow behind the lower back."
+        "ar": "الأسلم هو الانتظار حتى بداية الثلث الثاني. تذكر كليفلاند كلينك (Cleveland Clinic) أن الحد من المساج أو تجنبه في بداية الحمل، حين تكون معدلات الإجهاض في أعلاها، يعدّ الخيار الأكثر أماناً. يمكنكَ في هذه الفترة تجهيز كمادة دافئة ومساعدتها على الراحة.",
+        "en": "The safest choice is to wait until the second trimester. Cleveland Clinic says that limiting or avoiding massage in early pregnancy, when miscarriage rates are highest, is considered the safest route. In these weeks you can prepare a warm compress and help her rest."
       }
     },
     {
       "q": {
-        "ar": "هل الم ظهر الحامل في الشهر الاول والم ظهر الحامل في الشهر الثاني طبيعي؟",
-        "en": "Is pregnancy back pain in the first month and second month normal?"
+        "ar": "هل يمكن تدليك ظهر الحامل بزيت الزيتون؟",
+        "en": "Can you massage a pregnant woman's back with olive oil?"
       },
       "a": {
-        "ar": "نعم، تؤكد هيئة الخدمات الصحية البريطانية (NHS) أن ألم الظهر شائع جداً في المراحل الأولى من الحمل لأن الجسم يبدأ مبكراً بإفراز الهرمونات التي تلين الأربطة وتمددها. طالما أن الألم خفيف وغير مصحوب بنزيف مهبلي أو حمى أو ألم شديد في البطن، فإنه يعد عرضاً طبيعياً يمكنك تخفيفه بالراحة والكمادات الدافئة.",
-        "en": "Yes, the NHS confirms that back pain is very common in the early stages of pregnancy because the body starts releasing hormones early on that soften and stretch ligaments. As long as the pain is mild and not accompanied by vaginal bleeding, fever, or severe abdominal pain, it is a normal symptom you can ease with rest and warm compresses."
+        "ar": "دور الزيت هو تسهيل حركة اليدين على الجلد، أما الراحة فتأتي من التدليك اللطيف نفسه. ينصح الموقع الأسترالي (Pregnancy, Birth and Baby) بالاكتفاء بالزيوت والكريمات الآمنة في الحمل، لذلك اسأل الطبيب أو الصيدلي عن الزيت الذي تستخدمه، وخصوصاً الزيوت العطرية.",
+        "en": "The oil only helps your hands glide over the skin; the relief comes from the gentle massage itself. Pregnancy, Birth and Baby advises using only oils and creams that are safe in pregnancy, so ask the doctor or pharmacist about yours, especially essential oils."
       }
     },
     {
       "q": {
-        "ar": "كيف أخفف الم ظهر الحامل في الشهر الرابع؟",
-        "en": "How do I relieve pregnancy back pain in the fourth month?"
+        "ar": "هل تدليك بطن الحامل آمن؟",
+        "en": "Is it safe to massage a pregnant belly?"
       },
       "a": {
-        "ar": "مع بداية الثلث الثاني في الشهر الرابع يبدأ البطن بالبروز تدريجياً، وتنصح مايو كلينك (Mayo Clinic) في هذه المرحلة بتجنب الوقوف لفترات طويلة، ووضع قدم واحدة على مسند منخفض عند الاضطرار للوقوف، وارتداء حذاء مريح منخفض الكعب يدعم قوس القدم، مع بدء النوم على الجانب واستخدام وسائد الحمل.",
-        "en": "With the start of the second trimester in the fourth month, the belly gradually begins to show, and Mayo Clinic advises avoiding standing for long periods, resting one foot on a low step stool if standing is necessary, wearing comfortable low-heeled shoes with arch support, and sleeping on the side with pregnancy pillows."
+        "ar": "لا تدلّك البطن أثناء جلسة المساج. ينصح الموقع الأسترالي (Pregnancy, Birth and Baby) بتجنب تدليك بطن الحامل، وتنصح كليفلاند كلينك (Cleveland Clinic) بتجنب الضغط العميق عليه. ركّز على جانبي الظهر والكتفين.",
+        "en": "Leave the belly out of the massage. Pregnancy, Birth and Baby advises against massaging the abdomen in pregnancy, and Cleveland Clinic advises against deep pressure on it. Work on both sides of the back and on the shoulders."
       }
     },
     {
       "q": {
-        "ar": "متى يكون الم ظهر الحامل في الشهر الثامن أو التاسع علامة ولادة؟",
-        "en": "When is pregnancy back pain in the eighth or ninth month a sign of labour?"
+        "ar": "متى يكون ألم ظهر الحامل في الشهر الثامن أو التاسع علامة ولادة؟",
+        "en": "When is back pain in the eighth or ninth month a sign of labor?"
       },
       "a": {
-        "ar": "وفقاً لكليفلاند كلينك (Cleveland Clinic) وهيئة الخدمات الصحية البريطانية (NHS)، قد يكون ألم الظهر في الثلث الثاني أو الثالث علامة على الولادة إذا بدأ بشكل مفاجئ وحاد، أو إذا كان يشبه التقلصات والمغص ويمتد إلى الوركين أو البطن، ولا يزول بتغيير الوضعية أو المساج اللطيف؛ وعندها يجب التواصل مع الطبيب فوراً.",
-        "en": "According to Cleveland Clinic and the NHS, back pain in the second or third trimester may be a sign of labour if it starts suddenly and sharply, or if it feels like cramping that radiates to the hips or abdomen and does not go away with changing positions or gentle massage; in this case, you should contact the healthcare provider immediately."
+        "ar": "قد يكون علامة ولادة إذا بدأ بشكل مفاجئ وحاد، أو كان شديداً، أو كان يشبه التقلصات ويظهر في الوركين أو البطن، وفقاً لكليفلاند كلينك (Cleveland Clinic). وتطلب هيئة الخدمات الصحية البريطانية (NHS) الاتصال بالطبيب أو القابلة على وجه السرعة عند أي ألم ظهر في الثلث الثاني أو الثالث. وتجد بقية الإشارات في [علامات المخاض](/father/labour-signs).",
+        "en": "It may be a sign of labor if it starts suddenly and sharply, is severe, or feels like cramping in the hips or abdomen, according to Cleveland Clinic. The NHS asks you to contact the doctor or midwife urgently about any back pain in the second or third trimester. See the other [signs of labor](/father/labour-signs)."
       }
     },
     {
       "q": {
-        "ar": "هل يمكن استخدام المسكنات مع المساج لتخفيف الم ظهر الحامل؟",
-        "en": "Can painkillers be used alongside massage to relieve pregnancy back pain?"
+        "ar": "هل يمكن استخدام المسكنات لتخفيف ألم ظهر الحامل؟",
+        "en": "Can painkillers be used for back pain in pregnancy?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكن للحامل تناول الباراسيتامول لتخفيف ألم الظهر أثناء الحمل ما لم يوصِ الطبيب أو القابلة بغير ذلك، مع ضرورة اتباع التعليمات المدونة على العبوة دائماً واستشارة الطبيب قبل تناول أي دواء آخر.",
-        "en": "According to the NHS, a pregnant woman can take paracetamol to ease back pain during pregnancy unless her doctor or midwife advises otherwise, while always following the instructions on the packet and consulting a doctor before taking any other medication."
+        "ar": "نعم، يمكن للحامل تناول الباراسيتامول لتخفيف ألم الظهر ما لم يوصِ الطبيب أو القابلة بغير ذلك، مع اتباع التعليمات المدونة على العبوة دائماً، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). ويجب استشارة الطبيب قبل تناول أي دواء آخر.",
+        "en": "Yes, a pregnant woman can take paracetamol to ease back pain unless her doctor or midwife advises otherwise, always following the instructions on the packet, according to the NHS. She should ask the doctor before taking any other medication."
       }
     }
   ],
@@ -409,18 +501,29 @@
       "retrieved": "2026-10-26"
     },
     {
-      "id": "src4",
-      "org": "Mayo Clinic",
+      "id": "src5",
+      "org": "Cleveland Clinic",
       "title": {
-        "ar": "ألم الظهر أثناء الحمل: ٧ نصائح لتخفيف الألم - مايو كلينك",
-        "en": "Back pain during pregnancy: 7 tips for relief - Mayo Clinic"
+        "ar": "مساج الحمل: الفوائد والأنواع وما يمكن توقعه",
+        "en": "Prenatal Massage: Benefits, Types and What To Expect"
       },
-      "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/pregnancy/art-20046080",
-      "retrieved": "2026-10-26"
+      "url": "https://health.clevelandclinic.org/prenatal-massage",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src6",
+      "org": "Pregnancy, Birth and Baby (Australia)",
+      "title": {
+        "ar": "المساج أثناء الحمل",
+        "en": "Pregnancy massage"
+      },
+      "url": "https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/pregnancy-massage",
+      "retrieved": "2026-12-29"
     }
   ],
+  "updated": "2026-12-30",
   "heroAlt": {
-    "ar": "امرأة مستلقية على سرير تدليك وأيدٍ تدلّك ظهرها",
-    "en": "A woman lying on a massage table while hands massage her back"
+    "ar": "وسائد وبطانية ناعمة على أريكة بلون فاتح",
+    "en": "Cushions and a soft blanket on a light sofa"
   }
 }
