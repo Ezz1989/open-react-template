@@ -287,8 +287,8 @@
       },
       "body": [
         {
-          "ar": "يتطلب تفعيل التأمين الصحي للمولود الجديد في السعودية تقديم شهادة الميلاد فوراً لجهة عمل الأب أو الأم لاعتماد التغطية المالية. تُعد الرعاية الصحية أولوية قصوى لصغيركم في أيامه الأولى التي تتطلب فحوصات طبية دقيقة وتطعيمات مجدولة. وفقاً لمجلس الضمان الصحي (CHI) في سبتمبر ٢٠٢٦، يحصل طفلكم على تغطية ضمن وثيقة تأمين الأم منذ تاريخ الولادة، بشرط إتمام إضافته خلال ٣٠ يوماً كحد أقصى. وتخضع هذه التغطية للحد الأقصى المعتمد في الوثيقة الأساسية.",
-          "en": "Activating medical insurance for a newborn in Saudi Arabia requires immediately submitting the birth certificate to the father's or mother's workplace to approve financial coverage. Healthcare is a top priority for your little one in their early days, which require precise medical checkups and scheduled vaccinations. According to the Council of Health Insurance (CHI) in September 2026, your child receives coverage under the mother's insurance policy from the date of birth, provided they are added within a maximum of 30 days. This coverage follows the maximum limit of the main policy."
+          "ar": "يتطلب تفعيل التأمين الصحي للمولود الجديد في السعودية تقديم تبليغ الولادة أو شهادة الميلاد فوراً لجهة عمل الأب أو الأم، فلا تنتظروا صدور الشهادة. تُعد الرعاية الصحية أولوية قصوى لصغيركم في أيامه الأولى التي تتطلب فحوصات طبية دقيقة وتطعيمات مجدولة. وفقاً لمجلس الضمان الصحي (CHI) في سبتمبر ٢٠٢٦، يحصل طفلكم على تغطية ضمن وثيقة تأمين الأم منذ تاريخ الولادة، بشرط إتمام إضافته خلال ٣٠ يوماً كحد أقصى. وتخضع هذه التغطية للحد الأقصى المعتمد في الوثيقة الأساسية.",
+          "en": "Activating medical insurance for a newborn in Saudi Arabia means giving the birth notification or the birth certificate to the father's or mother's workplace immediately, so do not wait for the certificate. Healthcare is a top priority for your little one in their early days, which require precise medical checkups and scheduled vaccinations. According to the Council of Health Insurance (CHI) in September 2026, your child receives coverage under the mother's insurance policy from the date of birth, provided they are added within a maximum of 30 days. This coverage follows the maximum limit of the main policy."
         },
         {
           "ar": "بعد انقضاء هذا الشهر الأول، يسقط الأثر الرجعي لهذه التغطية. يجب على الأب تسليم نسخة من الوثائق الجديدة لقسم الموارد البشرية في شركته بأسرع وقت ممكن لضمان استمرار سريان التأمين دون انقطاع. أي تأخير من جانبكم قد يعني دفع تكاليف العيادات الخاصة وزيارات طب الأطفال من مالكم الخاص.",
@@ -305,8 +305,8 @@
           "en": "Benefit from the coverage attached to the mother's insurance policy by adding the newborn during the first 30 days."
         },
         {
-          "ar": "رفع شهادة الميلاد لجهة العمل فور استلامها لتحديث البيانات.",
-          "en": "Submit the birth certificate to the workplace immediately upon receipt to update the data."
+          "ar": "رفع تبليغ الولادة لجهة العمل فور صدوره، ثم شهادة الميلاد عند استلامها.",
+          "en": "Submit the birth notification to the workplace as soon as it is issued, then the birth certificate when it arrives."
         },
         {
           "ar": "متابعة شركة التأمين للتأكد من تفعيل الوثيقة وربطها بالمستشفيات.",
@@ -653,5 +653,5 @@
     "ar": "يدا الأب والأم تحتضنان قدمي رضيع صغيرتين",
     "en": "A father's and mother's hands cradling a baby's tiny feet"
   },
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

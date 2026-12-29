@@ -1,211 +1,622 @@
 {
   "cluster": "fasting",
   "slug": "fasting-during-pregnancy",
-  "primaryKeyword": "صيام الحامل",
+  "primaryKeyword": "صيام الحامل في رمضان",
+  "keywords": [
+    "صيام الحامل",
+    "صيام الحامل في الاشهر الاولى",
+    "هل صيام الحامل يؤثر على الجنين",
+    "هل صيام الحامل خطر",
+    "هل صيام الحامل في الشهر الثامن مضر",
+    "صيام الحامل في الشهر الثاني",
+    "صيام الحامل في الشهر الرابع",
+    "صيام الحامل في الشهر السابع",
+    "صيام الحامل في الشهر التاسع",
+    "هل واجب صيام الحامل"
+  ],
   "related": [
+    "/ar/father/baby-movements",
     "/ar/articles/food_safety/dates-during-pregnancy",
     "/ar/articles/mother_expansion/folic-acid-during-pregnancy",
-    "/ar/articles/mother_expansion/constipation-during-pregnancy-treatment",
-    "/ar/tools/kick-counter"
+    "/ar/articles/father_expansion/healthy-pregnancy-meals-father-guide"
   ],
   "heroAlt": {
     "ar": "إبريق ماء صافٍ بجانب طبق من اللوز، على خلفية داكنة هادئة",
     "en": "A clear glass pitcher of water beside a bowl of almonds on a calm dark background"
   },
   "eyebrow": {
-    "ar": "صحة الحامل",
-    "en": "Pregnancy health"
+    "ar": "صيام الحامل",
+    "en": "Fasting during pregnancy"
   },
   "title": {
-    "ar": "صيام الحامل: الدليل الطبي الشامل لسلامتكِ",
-    "en": "Fasting While Pregnant: A Complete Medical Guide to Your Safety"
+    "ar": "صيام الحامل في رمضان: الرأي الطبي ومتى يجب الإفطار",
+    "en": "Fasting during pregnancy in Ramadan: medical advice and when to break the fast"
   },
   "metaTitle": {
-    "ar": "صيام الحامل: الدليل الطبي الشامل لسلامتكِ",
-    "en": "Fasting While Pregnant: Is It Safe? | Nawah"
+    "ar": "صيام الحامل في رمضان: الرأي الطبي ومتى يجب الإفطار | نواة",
+    "en": "Fasting during pregnancy: medical advice & risks | Nawah"
   },
   "description": {
-    "ar": "دليل طبي حول صيام الحامل: تأثيره على الترطيب وسكر الدم، والحالات التي توصي الأبحاث فيها بتجنبه، والعلامات التي تستدعي كسر الصيام فورًا.",
-    "en": "Fasting while pregnant: what it does to hydration and blood sugar, who should avoid it, and the warning signs that mean breaking the fast right away."
+    "ar": "صيام الحامل في رمضان قرار يُتخذ مع الطبيب بعد فحص السكر والضغط. من تُنصح بعدم الصيام، وماذا تقول الدراسات، ومتى يجب الإفطار فوراً.",
+    "en": "Fasting during pregnancy in Ramadan: who is advised not to fast, what studies say about the baby, and the warning signs that mean breaking the fast."
   },
   "standfirst": {
-    "ar": "تعرفي على تأثير الصيام على سكر الدم والترطيب، واكتشفي العلامات التي تستدعي كسر الصيام فورًا للحفاظ على سلامتكِ وسلامة طفلكِ.",
-    "en": "Learn how fasting affects blood sugar and hydration during pregnancy, and the warning signs that mean you should break your fast right away to protect yourself and your baby."
+    "ar": "صيام الحامل في رمضان قرار يُتخذ مع الطبيب بعد فحص السكر وضغط الدم. كثير من الأطباء لا ينصحون به في الثلثين الثاني والثالث، ويُنصح بتجنبه مع السكري أو ارتفاع الضغط أو فقر الدم. ويجب الإفطار فوراً عند الدوار أو الإغماء، والاتصال بالطبيب فوراً إذا تغيّرت حركة الجنين.",
+    "en": "Fasting during pregnancy is a decision to make with the doctor, after a check of blood sugar and blood pressure. Many doctors do not recommend it in the second or third trimester, and women with diabetes, high blood pressure or anaemia are advised to avoid it. Break the fast at once for dizziness or fainting, and call the doctor immediately if the baby's movements change."
   },
   "sections": [
     {
-      "heading": {
-        "ar": "الموقف الطبي من صيام الحامل",
-        "en": "The medical picture on fasting during pregnancy"
-      },
       "body": [
         {
-          "ar": "نطرح هنا الصورة الطبية حول صيام الحامل. أما مسألة الوجوب الديني أو الإعفاء من الصيام فهي سؤال يوجه لمرجعيتكِ الدينية الخاصة، وليس لهذا المقال. لا يقدم هذا المقال أي فتاوى دينية.",
-          "en": "This article covers the medical picture only. Whether you are religiously required or exempted from fasting is a question for your own religious authority, not for this article. Nothing here is a religious ruling."
+          "ar": "يحتاج صيام الحامل في رمضان إلى فحص السكر وضغط الدم قبل البدء، وفقاً لمؤسسة حمد الطبية في قطر. وتذكر خدمة الحمل والولادة والطفل الأسترالية أن كثيراً من الأطباء لا ينصحون بالصيام في الثلثين الثاني والثالث. وتنصح وزارة الصحة السعودية من لا تشعر بأنها قادرة على الصيام، أو تقلق على صحتها أو صحة الجنين، بمراجعة الطبيب وإجراء فحص عام قبل القرار.",
+          "en": "Fasting during pregnancy in Ramadan needs a check of blood sugar and blood pressure first, according to Hamad Medical Corporation in Qatar. Australia's Pregnancy, Birth and Baby service notes that many doctors do not recommend fasting in the second or third trimester. The Saudi Ministry of Health advises a woman who does not feel well enough to fast, or who is worried about her health or her baby, to see her doctor for a general check before deciding."
         },
         {
-          "ar": "من الناحية الطبية، تختلف التوصيات باختلاف حالتكِ الصحية الفردية ووجود أي أمراض مزمنة مثل السكري. راقبي حركة طفلكِ وتغييرات جسمكِ يوميًا، واستشيري طبيبكِ لتقييم وضعكِ الخاص قبل اتخاذ القرار.",
-          "en": "Medically, the guidance depends on your individual health and whether you have a chronic condition such as diabetes. Track your baby's movement and your own body's changes daily, and ask your doctor to assess your specific case before you decide."
-        }
-      ]
-    },
-    {
-      "heading": {
-        "ar": "تأثير صيام الحامل على الترطيب وسكر الدم",
-        "en": "How fasting affects hydration and blood sugar during pregnancy"
-      },
-      "body": [
-        {
-          "ar": "يؤثر الانقطاع عن الطعام والشراب لساعات طويلة على جسمكِ. الجفاف يسبب أعراضًا مثل الدوار والشعور بالتعب، وفي حالاته الشديدة قد يصل إلى تسارع في ضربات القلب أو التنفس. لذلك يجب عليكِ شرب كميات وفيرة من الماء بين الإفطار والسحور.",
-          "en": "Going without food or water for long hours affects your body. Dehydration causes symptoms like dizziness and fatigue, and in severe cases can progress to a rapid heartbeat or rapid breathing. Drink plenty of water between iftar and suhoor."
+          "ar": "تقدّم هذه الصفحة الصورة الطبية فقط. أما السؤال عن وجوب الصيام أو الرخصة في الإفطار فيُوجَّه إلى مرجعكم الديني.",
+          "en": "This page gives the medical picture only. Whether fasting is required or excused is a question for your own religious authority."
         },
         {
-          "ar": "أما خطر انخفاض سكر الدم أثناء الصيام فهو موثق بشكل خاص لدى الحوامل المصابات بسكري الحمل أو السكري من النوع الأول، حيث رصدت الأبحاث زيادة في نوبات هبوط السكر خلال الساعات الأخيرة من الصيام لدى هذه الفئة تحديدًا.",
-          "en": "The risk of low blood sugar during a fast is specifically documented in pregnant women with gestational diabetes or type 1 diabetes — research found an increase in hypoglycemia episodes in the last hours of fasting in this group specifically."
+          "ar": "من المتوقع أن يبدأ رمضان ٢٠٢٧ يوم الإثنين ٨ فبراير، تبعاً لرؤية الهلال، بحسب صحيفة غلف نيوز. لذلك يفيد حجز زيارة الطبيب في يناير، ليبقى وقت للفحوص ولمناقشة نتائجها قبل أول يوم صيام.",
+          "en": "Ramadan 2027 is expected to start on Monday 8 February, subject to the sighting of the crescent moon, according to Gulf News. Booking the doctor in January leaves time for the checks and for talking through the results before the first day of fasting."
         }
       ],
       "cites": [
-        "medlineplus-dehydration",
-        "pmc-ramadan-diabetes-pregnancy"
-      ]
-    },
-    {
-      "heading": {
-        "ar": "احتياج الحامل من السعرات في الثلث الأخير",
-        "en": "A pregnant woman's calorie needs in the third trimester"
-      },
-      "body": [
-        {
-          "ar": "يحتاج جسمكِ في الثلث الأخير من الحمل طاقة أكبر لدعم نمو طفلكِ السريع. تشير مصادر طبية موثوقة إلى أن الحامل تحتاج في هذه المرحلة إلى نحو ٢٤٠٠ سعرة حرارية يوميًا للحفاظ على نمو صحي، وهو ما يجعل الصيام لساعات طويلة أكثر إرهاقًا وتحديًا لكِ في هذا الثلث تحديدًا.",
-          "en": "Your body needs more energy in the third trimester to support your baby's rapid growth. Reliable medical sources put a pregnant woman's needs at around 2,400 calories a day at this stage, which is what makes long fasting hours more exhausting specifically in this trimester."
-        }
+        "src1",
+        "src2",
+        "src4",
+        "src5"
       ],
-      "cites": [
-        "medlineplus-nutrition-third-trimester"
-      ]
+      "heading": {
+        "ar": "صيام الحامل في رمضان: الرأي الطبي وحدود الفتوى",
+        "en": "Fasting during pregnancy in Ramadan: medical guidance and religious authority"
+      }
     },
     {
-      "heading": {
-        "ar": "الحالات الطبية التي تستدعي الحذر من صيام الحامل",
-        "en": "Medical conditions that call for caution around fasting in pregnancy"
-      },
       "body": [
         {
-          "ar": "التوصية الطبية الموثقة الأوضح تخص الحوامل المصابات بسكري الحمل أو السكري من النوع الأول: الأبحاث الطبية تنصح هذه الفئة تحديدًا بعدم الصيام، لارتفاع خطر هبوط السكر الحاد أثناء ساعات الصيام الأخيرة.",
-          "en": "The clearest documented medical recommendation concerns women with gestational or type 1 diabetes: research specifically advises this group against fasting, because of the elevated risk of severe hypoglycemia in the last hours of the fast."
+          "ar": "تنصح مؤسسة حمد الطبية في قطر الحوامل المصابات بمضاعفات مثل السكري أو ارتفاع ضغط الدم أو فقر الدم بتجنب الصيام عموماً، وكذلك من لديهن مشكلات صحية سابقة. وتقول جمعية السكري الكندية إن الحامل المصابة بالسكري أو بسكري الحمل المعالَج بالإنسولين يجب ألا تصوم.",
+          "en": "Hamad Medical Corporation in Qatar generally advises pregnant women with complications such as diabetes, high blood pressure or anaemia to avoid fasting, and the same goes for underlying health conditions. Diabetes Canada states that pregnant women with diabetes or gestational diabetes treated with insulin must not fast."
         },
         {
-          "ar": "بالنسبة لأي حالة صحية أخرى، سواء فقر دم أو قيء مستمر أو أي مرض مزمن يستدعي دواءً منتظمًا نهارًا، فالقرار يعود لطبيبكِ المتابع لحالتكِ.",
-          "en": "For any other condition — anemia, persistent vomiting, or any chronic illness that needs regular daytime medication — the decision belongs to the doctor following your specific case."
+          "ar": "سكري الحمل هو ارتفاع سكر الدم الذي يظهر خلال الحمل. وفقر الدم هو نقص خلايا الدم الحمراء أو الهيموغلوبين الذي ينقل الأكسجين. وقد لا تلاحظ الحامل أياً منهما بنفسها، لذلك يأتي الفحص قبل قرار الصيام.",
+          "en": "Gestational diabetes is high blood sugar that appears during pregnancy. Anaemia is a shortage of red blood cells or of the haemoglobin that carries oxygen. A pregnant woman may not notice either one herself, which is why the check comes before the decision to fast."
+        },
+        {
+          "ar": "يجمع الجدول التالي ما تقوله الجهات الصحية عن كل حالة. وإذا انطبق أي بند منه، يُناقش مع الطبيب قبل بداية رمضان.",
+          "en": "The table below brings together what the health bodies say about each condition. If any line applies, discuss it with the doctor before Ramadan starts."
         }
       ],
       "cites": [
-        "pmc-ramadan-diabetes-pregnancy"
-      ]
+        "src2",
+        "src3",
+        "src4",
+        "src5",
+        "src12"
+      ],
+      "heading": {
+        "ar": "حالات طبية تمنع صيام الحامل أو تستدعي رأي الطبيب",
+        "en": "Medical conditions where fasting during pregnancy is advised against"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "الحالة الطبية",
+            "en": "Condition"
+          },
+          {
+            "ar": "التوجيه الصحي",
+            "en": "Health guidance"
+          },
+          {
+            "ar": "الجهة الصحية",
+            "en": "Health body"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "السكري أثناء الحمل أو سكري الحمل المعالَج بالإنسولين",
+              "en": "Pregnancy with diabetes or gestational diabetes treated with insulin"
+            },
+            {
+              "ar": "يجب عدم الصيام نهائياً",
+              "en": "Must not fast"
+            },
+            {
+              "ar": "جمعية السكري الكندية",
+              "en": "Diabetes Canada"
+            }
+          ],
+          [
+            {
+              "ar": "السكري من النوع الثاني أو سكري الحمل المضبوط بالغذاء فقط",
+              "en": "Pregnancy with type 2 diabetes or gestational diabetes controlled by diet only"
+            },
+            {
+              "ar": "يُنصح بعدم الصيام",
+              "en": "Should not fast"
+            },
+            {
+              "ar": "جمعية السكري الكندية",
+              "en": "Diabetes Canada"
+            }
+          ],
+          [
+            {
+              "ar": "مضاعفات الحمل مثل السكري وارتفاع ضغط الدم وفقر الدم",
+              "en": "Pregnancy complications such as diabetes, high blood pressure, or anaemia"
+            },
+            {
+              "ar": "تجنب الصيام عموماً",
+              "en": "Generally advised to avoid fasting"
+            },
+            {
+              "ar": "مؤسسة حمد الطبية (قطر)",
+              "en": "Hamad Medical Corporation (Qatar)"
+            }
+          ],
+          [
+            {
+              "ar": "الأمراض أو المشكلات الصحية الكامنة لدى الحامل",
+              "en": "Underlying health conditions during pregnancy"
+            },
+            {
+              "ar": "تجنب الصيام",
+              "en": "Should avoid fasting"
+            },
+            {
+              "ar": "مؤسسة حمد الطبية (قطر)",
+              "en": "Hamad Medical Corporation (Qatar)"
+            }
+          ],
+          [
+            {
+              "ar": "القيء المستمر وفقدان السوائل في الأشهر الأولى",
+              "en": "Constant vomiting and fluid loss in the early months of pregnancy"
+            },
+            {
+              "ar": "يُنصح بعدم الصيام لتفادي الجفاف الشديد",
+              "en": "Advised not to fast due to severe dehydration risk"
+            },
+            {
+              "ar": "مؤسسة حمد الطبية (قطر)",
+              "en": "Hamad Medical Corporation (Qatar)"
+            }
+          ],
+          [
+            {
+              "ar": "الحمل في الثلث الثاني أو الثلث الثالث",
+              "en": "Second or third trimester of pregnancy"
+            },
+            {
+              "ar": "كثير من الأطباء لا ينصحون بالصيام",
+              "en": "Many doctors do not recommend fasting"
+            },
+            {
+              "ar": "خدمة الحمل والولادة والطفل الأسترالية",
+              "en": "Pregnancy, Birth and Baby (Australia)"
+            }
+          ],
+          [
+            {
+              "ar": "عدم الشعور بالقدرة على الصيام أو القلق على الجنين",
+              "en": "Not feeling well enough to fast or worried about health or baby"
+            },
+            {
+              "ar": "مراجعة الطبيب لإجراء فحص صحي عام قبل القرار",
+              "en": "See a doctor for a general health check before deciding"
+            },
+            {
+              "ar": "وزارة الصحة السعودية",
+              "en": "Saudi Ministry of Health"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "في الأشهر الأولى، تُنصح الحامل التي تعاني من قيء مستمر وفقدان للسوائل بعدم الصيام، لأن ذلك قد يسبب جفافاً شديداً، وفقاً لمؤسسة حمد الطبية في قطر. ويصعب مع الغثيان المتكرر في الشهر الأول والثاني والثالث تعويض الماء بين الإفطار والسحور.",
+          "en": "In the early months, a pregnant woman with constant vomiting and fluid loss is advised not to fast, because it may cause severe dehydration, according to Hamad Medical Corporation in Qatar. Frequent nausea in the first, second and third months also makes it hard to replace water between iftar and suhoor."
+        },
+        {
+          "ar": "ولا يتوقف [حمض الفوليك](/articles/mother_expansion/folic-acid-during-pregnancy) ولا فيتامين د خلال رمضان، كما توصي مؤسسة التغذية البريطانية. ويمكن تناولهما بعد الإفطار أو مع السحور.",
+          "en": "[Folic acid](/articles/mother_expansion/folic-acid-during-pregnancy) and vitamin D do not stop during Ramadan, as the British Nutrition Foundation advises. They can be taken after iftar or with suhoor."
+        },
+        {
+          "ar": "أما في الثلث الثاني (الشهر الرابع والخامس والسادس) والثلث الثالث (الشهر السابع والثامن والتاسع)، فكثير من الأطباء لا ينصحون بالصيام، وفقاً لخدمة الحمل والولادة والطفل الأسترالية.",
+          "en": "In the second trimester (months four to six) and the third (months seven to nine), many doctors do not recommend fasting, according to Australia's Pregnancy, Birth and Baby service."
+        },
+        {
+          "ar": "وتبدأ [حركات الجنين](/father/baby-movements) عادةً بين الأسبوع ١٦ والأسبوع ٢٤، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). ومنذ ذلك الوقت تصبح متابعة نمط الحركة جزءاً من كل يوم صيام، وأي تغيّر فيه يستدعي الاتصال بوحدة الولادة فوراً، ليلاً أو نهاراً.",
+          "en": "The [baby's movements](/father/baby-movements) usually start between 16 and 24 weeks, according to the NHS. From then on, knowing the usual pattern is part of every fasting day, and any change in it means calling the maternity unit immediately, day or night."
+        }
+      ],
+      "cites": [
+        "src4",
+        "src6",
+        "src5",
+        "src8"
+      ],
+      "heading": {
+        "ar": "صيام الحامل في الأشهر الأولى والمراحل المتقدمة من الحمل",
+        "en": "Fasting during pregnancy in the first trimester and later stages"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "لم يُغيّر صيام رمضان وزن المواليد في مراجعة لجامعة مانشستر عام ٢٠١٨ شملت ٢٢ دراسة و٣١٬٣٧٤ حملاً. ولم يظهر فيها تأثير على الولادة المبكرة، لكن هذه النتيجة تعتمد على ٥٬٦٠٠ حمل فقط. ويقول الباحثون إن الأدلة على النتائج الصحية الأخرى غير كافية.",
+          "en": "Ramadan fasting did not change birth weight in a 2018 University of Manchester review of 22 studies and 31,374 pregnancies. The review saw no effect on preterm birth either, but that result rests on only 5,600 pregnancies. Its authors say the evidence on other outcomes is insufficient."
+        },
+        {
+          "ar": "وفي مراجعة أحدث نُشرت في مجلة Nutrients في نوفمبر ٢٠٢٥ وشملت ١٩ دراسة رصدية، كان وزن مواليد الصائمات أقل بنحو ٩٤ غراماً في المتوسط. ووصف الباحثون هذا الفارق بأنه صغير ولا يُذكر سريرياً، ولم يرتفع احتمال الولادة بوزن أقل من ٢٬٥٠٠ غرام.",
+          "en": "In a newer review of 19 observational studies, published in the journal Nutrients in November 2025, babies of fasting mothers weighed about 94 g less on average. The authors call that difference small and clinically negligible, and found no higher risk of a birth weight under 2,500 g."
+        },
+        {
+          "ar": "في المقابل، تذكر خدمة الحمل والولادة والطفل الأسترالية أن دراسات أخرى تشير إلى أن الصيام قد يخفض السائل الأمنيوسي، وهو السائل المحيط بالجنين داخل الرحم.",
+          "en": "On the other side, Australia's Pregnancy, Birth and Baby service notes that other studies suggest fasting may lower the amniotic fluid, the liquid around the baby inside the womb."
+        },
+        {
+          "ar": "هذه أرقام متوسطات لمجموعات كبيرة، ولا تقول شيئاً مؤكداً عن حمل بعينه، ولا تلغي النصيحة بعدم الصيام مع السكري أو فقر الدم أو القيء المستمر.",
+          "en": "These are averages for large groups. They say nothing certain about one pregnancy, and they do not cancel the advice not to fast with diabetes, anaemia or constant vomiting."
+        }
+      ],
+      "cites": [
+        "src5",
+        "src10",
+        "src11"
+      ],
+      "heading": {
+        "ar": "تأثير صيام الحامل على الجنين: ماذا تقول الدراسات",
+        "en": "Effects of fasting during pregnancy on the baby: what the studies say"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "تُفطر الحامل فوراً إذا شعرت بدوار أو إغماء أو ضعف أو تشوش أو تعب شديد أثناء الصيام، بحسب مؤسسة حمد الطبية في قطر. تشرب ماءً مع ملح وسكر أو محلول الإماهة الفموي، ثم تتصل بالطبيب فوراً. ولا تنتظر أذان المغرب.",
+          "en": "A pregnant woman breaks her fast immediately if she feels dizzy, faint, weak, confused or very tired while fasting, according to Hamad Medical Corporation in Qatar. She drinks water with salt and sugar or an oral rehydration solution, then contacts her doctor immediately. She does not wait for sunset."
+        },
+        {
+          "ar": "وعند نقص حركة الجنين أو توقفها أو تغيّر نمطها المعتاد، يجب الاتصال بالقابلة أو وحدة الولادة فوراً، حتى في منتصف الليل، ودون انتظار اليوم التالي، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). ولا يوجد عدد طبيعي محدد للحركات. كما تستدعي الآلام التي تشبه الانقباضات اتصالاً فورياً بالطبيب، لأنها قد تعني ولادة مبكرة.",
+          "en": "If the baby moves less than usual, stops moving, or the usual pattern changes, call the midwife or maternity unit immediately, even in the middle of the night, and never wait until the next day, according to the NHS. There is no set normal number of movements. Contraction-like pains also need an immediate call to the doctor, because they can mean early labour."
+        },
+        {
+          "ar": "العطش والبول الداكن من العلامات المبكرة للجفاف، ومن علاماته أيضاً الدوار والصداع والتعب وجفاف الفم، والتبول بكميات قليلة أقل من ٣ أو ٤ مرات يومياً، بحسب مؤسسة التغذية البريطانية. والجفاف الشديد حالة طارئة، وعلاماته في المربع الأحمر أدناه.",
+          "en": "Thirst and dark urine are early signs of dehydration. Others are dizziness, headache, tiredness, a dry mouth, and passing small amounts of urine fewer than three or four times a day, according to the British Nutrition Foundation. Severe dehydration is an emergency, and its signs are in the red box below."
+        }
+      ],
+      "cites": [
+        "src3",
+        "src8",
+        "src6",
+        "src7"
+      ],
+      "heading": {
+        "ar": "متى يجب إفطار الحامل فوراً في رمضان",
+        "en": "When a pregnant woman should break the fast at once"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "توصي وزارة الصحة السعودية الحامل بشرب نحو ١٠ أكواب من السوائل، معظمها ماء، موزعة بين الإفطار والسحور، وبعدم إهمال وجبة السحور. وتساعد الأطعمة الغنية بالماء في الوجبتين، مثل الفواكه والخضروات والشوربات واليخنات والعصيدة، بحسب مؤسسة التغذية البريطانية.",
+          "en": "The Saudi Ministry of Health recommends about 10 cups of fluid, mainly water, spread between iftar and suhoor, and not skipping suhoor. Foods with a lot of water help at both meals: fruit, vegetables, soups, stews and porridge, according to the British Nutrition Foundation."
+        },
+        {
+          "ar": "وللسحور، تقترح المؤسسة نفسها أطعمة تطلق الطاقة ببطء، مثل خبز القمح الكامل ومعكرونته، والشوفان والنخالة، والفول وسائر البقوليات، والمكسرات غير المملحة، مع تقليل الأطعمة المالحة. وفي صفحة [وجبات الحامل الصحية](/articles/father_expansion/healthy-pregnancy-meals-father-guide) أفكار لأطباق كاملة، وفي صفحة [التمر للحامل](/articles/food_safety/dates-during-pregnancy) الكمية المناسبة منه عند الإفطار.",
+          "en": "For suhoor, the same foundation suggests foods that release energy slowly: wholemeal bread, wholewheat pasta, oat and bran cereals, beans and unsalted nuts, with less salty food. The page on [healthy pregnancy meals](/articles/father_expansion/healthy-pregnancy-meals-father-guide) has ideas for full dishes, and the one on [dates during pregnancy](/articles/food_safety/dates-during-pregnancy) covers how many to eat at iftar."
+        },
+        {
+          "ar": "ولا يزيد الكافيين على ٢٠٠ ملليغرام يومياً خلال الحمل، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). في كوب القهوة سريعة التحضير ١٠٠ ملليغرام، وفي كوب الشاي ٧٥، وفي علبة الكولا ٤٠. وتنصح وزارة الصحة السعودية بتقليل القهوة والشاي تدريجياً قبل رمضان لتجنب الصداع أثناء الصيام، وبتجنب المشي الطويل نهاراً.",
+          "en": "Caffeine stays at no more than 200 mg a day in pregnancy, according to the NHS. A mug of instant coffee has 100 mg, a cup of tea 75 mg and a can of cola 40 mg. The Saudi Ministry of Health advises cutting coffee and tea down gradually before Ramadan to avoid headaches while fasting, and avoiding long walks during the day."
+        }
+      ],
+      "cites": [
+        "src2",
+        "src6",
+        "src9"
+      ],
+      "heading": {
+        "ar": "الماء والطعام للحامل بين الإفطار والسحور",
+        "en": "Water and food for a pregnant woman between iftar and suhoor"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "اكتبوا الأسئلة قبل الزيارة، لأن وقت العيادة قصير وتفاصيل كل حمل تختلف. ومن أهم ما يُسأل عنه:",
+          "en": "Write the questions down before the visit: clinic time is short, and every pregnancy is different. The main ones to ask:"
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "هل تظهر فحوص السكر وضغط الدم وفقر الدم سبباً طبياً لعدم الصيام هذا العام؟",
+          "en": "Do the blood sugar, blood pressure and anaemia checks show a medical reason not to fast this year?"
+        },
+        {
+          "ar": "ما نصيحتكم للشهر الذي سأكون فيه خلال رمضان؟",
+          "en": "What do you advise for the month of pregnancy I will be in during Ramadan?"
+        },
+        {
+          "ar": "كيف أوزع حمض الفوليك وفيتامين د وأدويتي بين الإفطار والسحور؟",
+          "en": "How do I spread folic acid, vitamin D and my medicines between iftar and suhoor?"
+        },
+        {
+          "ar": "ما الرقم الذي نتصل به ليلاً أو نهاراً إذا تغيّرت حركة الجنين أو ظهر دوار أو آلام تشبه الانقباضات؟",
+          "en": "Which number do we call, day or night, if the baby's movements change or dizziness or contraction-like pains start?"
+        }
+      ],
+      "cites": [
+        "src4",
+        "src2",
+        "src6"
+      ],
+      "heading": {
+        "ar": "أسئلة للطبيب قبل صيام الحامل في رمضان",
+        "en": "Questions for the doctor before fasting during pregnancy in Ramadan"
+      }
     }
   ],
   "redFlags": {
+    "cites": [
+      "src3",
+      "src4",
+      "src6",
+      "src7",
+      "src8"
+    ],
     "intro": {
-      "ar": "اتصلي بطبيبكِ فورًا إذا شعرتِ بأي مما يلي أثناء الصيام:",
-      "en": "Contact your doctor immediately during a fast if you notice any of the following:"
+      "ar": "أفطروا واطلبوا الرعاية الطبية عند ظهور أي من العلامات التالية أثناء الصيام. لا تنتظروا موعد الإفطار ولا اليوم التالي:",
+      "en": "Break the fast and get medical care if any of these signs appear while fasting. Do not wait for iftar or for the next day:"
     },
     "items": [
       {
-        "ar": "الشعور بالعطش الشديد، أو ملاحظة تحول لون البول للداكن جدًا.",
-        "en": "Severe thirst, or urine that has turned very dark."
+        "ar": "نقص حركة الجنين أو توقفها أو تغيّر نمطها المعتاد، ليلاً أو نهاراً: اتصلوا بالقابلة أو وحدة الولادة فوراً.",
+        "en": "The baby moves less, stops moving, or the usual pattern changes, day or night: call the midwife or maternity unit immediately."
       },
       {
-        "ar": "الشعور بالدوار المستمر، أو الضعف، أو نوبات الصداع الشديدة.",
-        "en": "Persistent dizziness, weakness, or severe headache episodes."
+        "ar": "آلام تشبه الانقباضات: اتصلوا بالطبيب فوراً، لأنها قد تعني ولادة مبكرة.",
+        "en": "Contraction-like pains: call the doctor immediately, because they can mean early labour."
       },
       {
-        "ar": "ملاحظة نقص ملحوظ أو تغير في حركة طفلكِ المعتادة.",
-        "en": "A noticeable drop or change in your baby's usual movement."
+        "ar": "دوار أو إغماء أو ضعف أو تعب شديد: إفطار فوري، ثم ماء مع ملح وسكر أو محلول الإماهة الفموي، ثم اتصال فوري بالطبيب.",
+        "en": "Dizziness, fainting, weakness or severe tiredness: break the fast at once, drink water with salt and sugar or an oral rehydration solution, then call the doctor immediately."
       },
       {
-        "ar": "الشعور بالإعياء المفاجئ أو التعب الشديد خلال ساعات النهار.",
-        "en": "Sudden faintness or severe fatigue during daylight hours."
+        "ar": "حالة طارئة تستدعي الإسعاف أو قسم الطوارئ فوراً: تشوش، أو نعاس غير معتاد أو صعوبة في الاستيقاظ، أو تنفس سريع أو صعب، أو شفاه أو جلد بلون أزرق أو رمادي أو شاحب، أو برودة الجلد.",
+        "en": "Emergency, call an ambulance or go to the emergency department immediately: confusion, unusual sleepiness or being hard to wake, fast or difficult breathing, blue, grey or pale lips or skin, or cold skin."
+      },
+      {
+        "ar": "عطش شديد مع بول داكن قوي الرائحة أو تبول قليل: إفطار، واتصال بالطبيب في أقرب وقت.",
+        "en": "Strong thirst with dark, strong-smelling urine or passing little urine: break the fast and contact the doctor as soon as possible."
+      },
+      {
+        "ar": "قيء متكرر، أو غثيان، أو حمى، أو صداع أو آلام أخرى، أو نقص في الوزن أو عدم زيادته: اتصال بالطبيب في أقرب وقت.",
+        "en": "Repeated vomiting, nausea, fever, headache or other pains, or losing weight or not gaining enough: contact the doctor as soon as possible."
       }
     ]
   },
   "cta": {
-    "headline": {
-      "ar": "تابعي جسمكِ أثناء الصيام مع نواة",
-      "en": "Track your body through a fast with Nawah"
-    },
     "body": {
-      "ar": "تابعي كميات الماء التي تشربينها بين الإفطار والسحور وسجلي أي أعراض جديدة تشعرين بها باستخدام أداة تتبع الأعراض في تطبيق نواة.",
-      "en": "Track how much water you drink between iftar and suhoor, and log any new symptom you notice, using the symptom tracker in the Nawah app."
+      "ar": "في تطبيق نواة قائمة «أسئلتي للزيارة القادمة»: تكتب فيها الأم أسئلتها عن الصيام والفحوص والمكملات، وتضع علامة على كل سؤال أثناء الزيارة، ثم تحذفه.",
+      "en": "The Nawah app has a list called \"My questions for the next visit\": the mother writes her questions about fasting, checks and supplements, ticks each one at the visit, then deletes it."
     },
     "button": {
-      "ar": "جربي نواة",
-      "en": "Try Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
+    },
+    "headline": {
+      "ar": "جهّزوا أسئلة زيارة ما قبل رمضان",
+      "en": "Get the questions ready for the visit before Ramadan"
     }
   },
   "faqs": [
     {
       "q": {
-        "ar": "هل يؤثر صيام الحامل على وزن الجنين؟",
-        "en": "Does fasting while pregnant affect the baby's weight?"
+        "ar": "هل صيام الحامل يؤثر على الجنين؟",
+        "en": "Does fasting during pregnancy affect the baby?"
       },
       "a": {
-        "ar": "لا توجد أدلة قوية من مصادر موثوقة تثبت أن الصيام في حمل صحي غير مصاب بالسكري يقلل وزن الطفل بشكل مباشر، لكن من الضروري مراقبة حركة الجنين يوميًا واستشارة الطبيب.",
-        "en": "There is no strong evidence from reliable sources that fasting in a healthy, non-diabetic pregnancy directly reduces a baby's weight, but daily fetal-movement monitoring and a doctor's advice remain essential."
+        "ar": "لم تجد مراجعة لجامعة مانشستر عام ٢٠١٨ شملت ٣١٬٣٧٤ حملاً تغيّراً في وزن المواليد، لكن الأدلة على النتائج الأخرى غير كافية. ووجدت مراجعة عام ٢٠٢٥ فارقاً متوسطه نحو ٩٤ غراماً وصفه الباحثون بأنه صغير. وتشير دراسات أخرى إلى أن الصيام قد يخفض السائل الأمنيوسي، لذلك يُتخذ القرار مع الطبيب.",
+        "en": "A 2018 University of Manchester review of 31,374 pregnancies found no change in birth weight, but the evidence on other outcomes is insufficient. A 2025 review found an average difference of about 94 g, which its authors call small. Other studies suggest fasting may lower the amniotic fluid, so the decision is made with the doctor."
       }
     },
     {
       "q": {
-        "ar": "كيف أتجنب الجفاف أثناء صيام الحامل؟",
-        "en": "How do I avoid dehydration while fasting during pregnancy?"
+        "ar": "هل صيام الحامل خطر؟",
+        "en": "Is fasting during pregnancy dangerous?"
       },
       "a": {
-        "ar": "اشربي كميات وفيرة من الماء بين الإفطار والسحور، وانتبهي لعلامات الجفاف المبكرة مثل الدوار والتعب وتغير لون البول.",
-        "en": "Drink plenty of water between iftar and suhoor, and watch for early dehydration signs like dizziness, fatigue, and darker urine."
+        "ar": "قد يكون خطراً مع القيء المستمر أو السكري أو ارتفاع ضغط الدم أو فقر الدم، وتنصح مؤسسة حمد الطبية بتجنب الصيام في هذه الحالات. وتقول جمعية السكري الكندية إن الحامل المعالَجة بالإنسولين يجب ألا تصوم. وفي كل حمل، يستدعي الدوار أو تغيّر حركة الجنين أو آلام تشبه الانقباضات الإفطار والاتصال بالطبيب فوراً.",
+        "en": "It can be, with constant vomiting, diabetes, high blood pressure or anaemia, and Hamad Medical Corporation advises avoiding fasting in these cases. Diabetes Canada says a pregnant woman treated with insulin must not fast. In any pregnancy, dizziness, a change in the baby's movements or contraction-like pains mean breaking the fast and calling the doctor immediately."
       }
     },
     {
       "q": {
-        "ar": "هل يمكن لمصابة سكري الحمل الصيام؟",
-        "en": "Can a woman with gestational diabetes fast?"
+        "ar": "هل يمكن للحامل الصيام في الشهر الثاني؟",
+        "en": "Can a pregnant woman fast in the second month?"
       },
       "a": {
-        "ar": "التوصية الطبية الموثقة هي عدم الصيام لمصابات سكري الحمل أو السكري من النوع الأول، لارتفاع خطر هبوط السكر الحاد، وخاصة في الساعات الأخيرة من اليوم. استشيري طبيبكِ المتابع لحالتكِ قبل أي قرار.",
-        "en": "The documented medical recommendation is against fasting for women with gestational or type 1 diabetes, given the elevated risk of severe hypoglycemia, especially in the day's final hours. Consult the doctor following your case before deciding."
+        "ar": "يُقرَّر ذلك مع الطبيب بعد فحص السكر وضغط الدم. وتنصح مؤسسة حمد الطبية بعدم الصيام في الأشهر الأولى إذا استمر القيء وفقدان السوائل، لأن ذلك قد يسبب جفافاً شديداً. ولا يُوقف حمض الفوليك خلال هذه الأسابيع.",
+        "en": "That is decided with the doctor, after a check of blood sugar and blood pressure. Hamad Medical Corporation advises against fasting in the early months when vomiting and fluid loss are constant, because it may cause severe dehydration. Folic acid does not stop during these weeks."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الرأي الطبي في صيام الحامل في الشهر الرابع؟",
+        "en": "What is the medical view on fasting in the fourth month of pregnancy?"
+      },
+      "a": {
+        "ar": "الشهر الرابع هو بداية الثلث الثاني، وكثير من الأطباء لا ينصحون بالصيام فيه، بحسب خدمة الحمل والولادة والطفل الأسترالية. ومن ترغب في الصيام تراجع الطبيب أولاً لفحص السكر وضغط الدم.",
+        "en": "The fourth month is the start of the second trimester, when many doctors do not recommend fasting, according to Australia's Pregnancy, Birth and Baby service. A woman who wishes to fast sees her doctor first for a check of blood sugar and blood pressure."
+      }
+    },
+    {
+      "q": {
+        "ar": "هل يُنصح بصيام الحامل في الشهر السابع؟",
+        "en": "Is fasting advised in the seventh month of pregnancy?"
+      },
+      "a": {
+        "ar": "كثير من الأطباء لا ينصحون به، لأن الشهر السابع بداية الثلث الثالث، بحسب خدمة الحمل والولادة والطفل الأسترالية. ويُنصح بتجنبه عموماً مع السكري أو ارتفاع ضغط الدم أو فقر الدم.",
+        "en": "Many doctors do not recommend it, as the seventh month begins the third trimester, according to Australia's Pregnancy, Birth and Baby service. With diabetes, high blood pressure or anaemia, the general advice is to avoid fasting."
+      }
+    },
+    {
+      "q": {
+        "ar": "هل صيام الحامل في الشهر الثامن مضر؟",
+        "en": "Is fasting in the eighth month of pregnancy harmful?"
+      },
+      "a": {
+        "ar": "لا توجد أدلة كافية لإجابة واحدة تناسب كل حمل، وكثير من الأطباء لا ينصحون بالصيام في الثلث الثالث. وإذا قلّت حركة الجنين أو تغيّرت، يجب الاتصال بوحدة الولادة فوراً، ليلاً أو نهاراً.",
+        "en": "There is not enough evidence for one answer that fits every pregnancy, and many doctors do not recommend fasting in the third trimester. If the baby moves less or the pattern changes, call the maternity unit immediately, day or night."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما مخاطر صيام الحامل في الشهر التاسع؟",
+        "en": "What are the risks of fasting in the ninth month of pregnancy?"
+      },
+      "a": {
+        "ar": "الجفاف هو الخطر الأول الذي تحذر منه الجهات الصحية. وكثير من الأطباء لا ينصحون بالصيام في الثلث الثالث. وتستدعي الآلام التي تشبه الانقباضات أو أي نقص في حركة الجنين اتصالاً فورياً، لأنها قد تعني بدء الولادة أو مشكلة تحتاج إلى فحص.",
+        "en": "Dehydration is the first risk health bodies warn about, and many doctors do not recommend fasting in the third trimester. Contraction-like pains or any drop in the baby's movements need an immediate call, because they can mean labour is starting or a problem that needs a check."
+      }
+    },
+    {
+      "q": {
+        "ar": "هل صيام الحامل واجب أم يجوز لها الإفطار؟",
+        "en": "Is fasting required during pregnancy, or can a pregnant woman be excused?"
+      },
+      "a": {
+        "ar": "هذا سؤال ديني يُوجَّه إلى مرجعكم الديني، وهذه الصفحة لا تجيب عنه. أما طبياً، فيسبق القرار فحص السكر وضغط الدم ورأي الطبيب في هذا الحمل.",
+        "en": "This is a religious question for your own religious authority, and this page does not answer it. Medically, a check of blood sugar and blood pressure and the doctor's opinion on this pregnancy come before the decision."
       }
     }
   ],
   "citations": [
     {
-      "id": "medlineplus-dehydration",
-      "org": "MedlinePlus",
+      "id": "src1",
+      "org": "Gulf News",
+      "retrieved": "2026-12-30",
       "title": {
-        "en": "Dehydration",
-        "ar": "الجفاف"
+        "ar": "متى يبدأ رمضان ٢٠٢٧؟ الموعد المتوقع ورؤية الهلال والعيد",
+        "en": "When is Ramadan 2027? The expected date, moon sighting and Eid explained"
       },
-      "url": "https://medlineplus.gov/dehydration.html",
-      "retrieved": "2026-09-15"
+      "url": "https://gulfnews.com/uae/ramadan/when-is-ramadan-2027-the-expected-date-moon-sighting-and-eid-explained-1.500630523"
     },
     {
-      "id": "medlineplus-nutrition-third-trimester",
-      "org": "MedlinePlus",
+      "id": "src2",
+      "org": "Saudi Ministry of Health",
+      "retrieved": "2026-12-30",
       "title": {
-        "en": "Eating right during pregnancy",
-        "ar": "التغذية السليمة أثناء الحمل"
+        "ar": "الحامل والمرضع في رمضان",
+        "en": "Pregnant & Breastfeeding Women in Ramadan"
       },
-      "url": "https://medlineplus.gov/ency/patientinstructions/000584.htm",
-      "retrieved": "2026-09-15"
+      "url": "https://www.moh.gov.sa/en/awarenessplateform/seasonalandfestivalhealth/educational-content/pages/pregnant-breastfeeding-women.aspx"
     },
     {
-      "id": "pmc-ramadan-diabetes-pregnancy",
-      "org": "PMC / NCBI",
+      "id": "src3",
+      "org": "Hamad Medical Corporation",
+      "retrieved": "2026-12-30",
       "title": {
-        "en": "Ramadan Fasting and Maternal and Fetal Outcomes in Pregnant Women with Diabetes Mellitus: Literature Review",
-        "ar": "صيام رمضان والنتائج على الأم والجنين لدى الحوامل المصابات بداء السكري: مراجعة أدبية"
+        "ar": "مؤسسة حمد الطبية تنصح الحوامل والمرضعات باتخاذ الاحتياطات اللازمة عند الصيام في رمضان",
+        "en": "HMC precautions for pregnant women fasting in Ramadan"
       },
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9263982/",
-      "retrieved": "2026-09-15"
+      "url": "https://hamad.qa/EN/your%20health/Ramadan%20Health/Press-Releases/2023/Pages/HMC-advises-pregnant-and-breastfeeding-women-to-take-necessary-precautions-if-fasting-during-Ramadan.aspx"
+    },
+    {
+      "id": "src4",
+      "org": "Hamad Medical Corporation",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "مؤسسة حمد الطبية تصدر إرشادات حول الصيام أثناء الحمل",
+        "en": "HMC issues advice on fasting during Pregnancy"
+      },
+      "url": "https://hamad.qa/EN/news/2016/June/Pages/HMC-issues-advice-On-Fasting-During-Pregnancy.aspx"
+    },
+    {
+      "id": "src5",
+      "org": "Pregnancy, Birth and Baby",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "الصيام الديني: الحمل والرضاعة الطبيعية",
+        "en": "Religious fasting: pregnancy and breastfeeding"
+      },
+      "url": "https://www.pregnancybirthbaby.org.au/religious-fasting-pregnancy-and-breastfeeding"
+    },
+    {
+      "id": "src6",
+      "org": "British Nutrition Foundation",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "رمضان والحمل",
+        "en": "Ramadan and pregnancy"
+      },
+      "url": "https://www.nutrition.org.uk/nutrition-for/pregnancy/ramadan-and-pregnancy"
+    },
+    {
+      "id": "src7",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "الجفاف",
+        "en": "Dehydration"
+      },
+      "url": "https://www.nhs.uk/conditions/dehydration/"
+    },
+    {
+      "id": "src8",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "حركات الجنين",
+        "en": "Your baby's movements"
+      },
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/"
+    },
+    {
+      "id": "src9",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "الأطعمة التي يجب تجنبها في الحمل",
+        "en": "Foods to avoid in pregnancy"
+      },
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
+    },
+    {
+      "id": "src10",
+      "org": "University of Manchester (PMC)",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "تأثير صيام رمضان أثناء الحمل في النتائج المحيطة بالولادة: مراجعة منهجية وتحليل تلوي",
+        "en": "The effect of Ramadan fasting during pregnancy on perinatal outcomes: a systematic review and meta-analysis"
+      },
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6202808/"
+    },
+    {
+      "id": "src11",
+      "org": "Nutrients (MDPI)",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "الصيام المتقطع أثناء الحمل ووزن المولود: مراجعة منهجية وتحليل تلوي",
+        "en": "Intermittent Fasting During Pregnancy and Neonatal Birth Weight: A Systematic Review and Meta-Analysis"
+      },
+      "url": "https://www.mdpi.com/2072-6643/17/22/3546"
+    },
+    {
+      "id": "src12",
+      "org": "Diabetes Canada",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "رمضان والسكري",
+        "en": "Ramadan and Diabetes"
+      },
+      "url": "https://www.diabetes.ca/ramadan-and-diabetes"
     }
   ],
-  "updated": "2026-09-15",
+  "updated": "2026-12-30",
   "datePublished": "2026-09-16"
 }

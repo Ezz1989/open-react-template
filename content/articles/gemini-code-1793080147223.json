@@ -398,8 +398,8 @@
         "en": "Feeling unwell after eating raw tuna or a pre-packaged tuna sandwich that was not kept chilled."
       },
       {
-        "ar": "حمى أو قشعريرة أو آلام في الجسم أو قيء أو إسهال أو ألم في البطن، أو حركة للجنين أقل من المعتاد: قد تكون عدوى الليستيريا، وتحتاج الحامل إلى موعد عاجل مع الطبيب.",
-        "en": "A fever, chills, body aches, vomiting, diarrhea or stomach ache, or a baby moving less than usual: this can be listeriosis, and a pregnant woman needs an urgent doctor's appointment."
+        "ar": "حمى أو قشعريرة أو آلام في الجسم أو قيء أو إسهال أو ألم في البطن: قد تكون عدوى الليستيريا، وتحتاج الحامل إلى موعد عاجل مع الطبيب. وإذا كانت حركة الجنين أقل من المعتاد، يجب الاتصال بالطبيب أو المستشفى فوراً، حتى في منتصف الليل.",
+        "en": "A fever, chills, body aches, vomiting, diarrhea or stomach ache: this can be listeriosis, and a pregnant woman needs an urgent doctor's appointment. If the baby moves less than usual, call the doctor or hospital immediately, even in the middle of the night."
       },
       {
         "ar": "قيء متكرر يمنع بقاء السوائل في الجسم، أو قيء يستمر أكثر من يومين، أو إسهال فيه دم.",
@@ -639,5 +639,5 @@
     "ar": "وعاء سلطة فيه تونة وخس وقطع طماطم",
     "en": "A bowl of salad with tuna, lettuce and tomato pieces"
   },
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }
