@@ -819,158 +819,688 @@
       "height": 4000
     },
     "eyebrow": {
-      "ar": "خرافات شائعة",
-      "en": "Common myths"
+      "ar": "تحديد جنس الجنين",
+      "en": "Fetal sex identification"
     },
     "title": {
-      "ar": "تحديد جنس الجنين: الطرق الموثوقة والخرافات الشائعة",
-      "en": "Predicting Your Baby's Sex: What's Reliable and What's a Myth"
+      "ar": "نوع الجنين: متى يظهر وكيف يُعرف وما صحة الطرق الشعبية",
+      "en": "Baby's sex: when you can know, and do folk methods work?"
     },
     "metaTitle": {
-      "ar": "تحديد جنس الجنين: الطرق الموثوقة والخرافات الشائعة",
-      "en": "Predicting Your Baby's Sex: What Works, What Is a Myth"
+      "ar": "نوع الجنين: متى يظهر وما صحة الطرق الشعبية | نواة",
+      "en": "Baby's sex: when you can know and folk myths | Nawah"
     },
     "description": {
-      "ar": "تعرّفي على الطرق الطبية الموثوقة لمعرفة جنس جنينكِ، ولماذا لا تستند طرق شعبية شائعة كشكل البطن ونبض القلب إلى أي أساس علمي.",
-      "en": "Learn the medically reliable ways to find out your baby's sex, and why popular folk methods like belly shape and heart rate have no scientific basis."
+      "ar": "يظهر نوع الجنين طبياً بفحص الدم من الأسبوع ١٠ أو السونار بين الأسبوعين ١٨ و٢١، ولا توجد أي طريقة شعبية موثوقة لمعرفة جنس المولود.",
+      "en": "A baby's sex can be seen by NIPT blood screening from week 10 or an ultrasound at 18 to 21 weeks, while no folk method reliably predicts it."
     },
     "standfirst": {
-      "ar": "تنتشر خرافات كثيرة حول تحديد جنس الجنين، لكن طريقتين فقط تعتمدان على أساس طبي موثوق.",
-      "en": "Plenty of myths circulate about predicting a baby's sex — only two methods actually rest on reliable medical evidence."
+      "ar": "يُعرف نوع الجنين بفحص دم الأم من الأسبوع ١٠، أو بالسونار بين الأسبوعين ١٨ و٢١ غالبًا. أما الجدول الصيني وشكل البطن ونبض الجنين فقد اختبرتها الدراسات، ولم تكن أفضل من التخمين.",
+      "en": "A baby's sex can be known from a blood test on the mother from week 10, or often on the scan between 18 and 21 weeks. The Chinese calendar, belly shape and heart rate have all been studied, and did no better than guessing."
     },
     "sections": [
       {
-        "heading": {
-          "ar": "شكل البطن ونبض القلب: هل يكشفان جنس الجنين؟",
-          "en": "Belly shape and heart rate: do they reveal the sex?"
-        },
         "body": [
           {
-            "ar": "يعتقد كثيرون أن بروز البطن للأمام يعني ولدًا، وأن اتساعه للعرض يعني بنتًا — وهذا غير صحيح طبيًا. يعتمد شكل بطنكِ على قوة عضلاتكِ ووزنكِ ووضعية الجنين، لا على نوعه.",
-            "en": "Many believe a belly that points forward means a boy, and one that spreads wide means a girl — this isn't medically true. Your belly's shape depends on your muscle tone, weight, and the baby's position, not their sex."
+            "ar": "يظهر نوع الجنين في فحص دم الأم من الأسبوع ١٠ (فحص NIPT)، وفي السونار غالبًا بين الأسبوعين ١٨ و٢١. وتقول هيئة الخدمات الصحية البريطانية (NHS) إن رؤيته تتوقف على وضعية الطفل، وعلى سياسة المستشفى في الإخبار به.",
+            "en": "A baby's sex shows in a blood test on the mother from week 10 (called NIPT), and often on the scan between 18 and 21 weeks. The NHS says seeing it depends on how the baby is lying and on whether the hospital tells parents."
           },
           {
-            "ar": "بالمثل، لا علاقة بين سرعة نبض قلب الجنين ونوعه؛ يتغيّر معدل النبض باستمرار حسب نشاطه الحركي في تلك اللحظة، لا حسب كونه ولدًا أو بنتًا.",
-            "en": "Likewise, there's no link between fetal heart rate and sex — heart rate simply changes with how active the baby is at that moment, not with whether it's a boy or a girl."
-          }
-        ]
-      },
-      {
-        "heading": {
-          "ar": "الجدول الصيني وطرق شعبية أخرى",
-          "en": "The Chinese gender chart and other folk methods"
-        },
-        "body": [
+            "ar": "وقد يظهر أبكر: في دراسة نُشرت عام ٢٠٢٤ على ٦٨٣ فحص سونار في الثلث الأول، أمكن تحديد جنس الجنين في ٧٨٪ منها. لكن الخطأ في الأسابيع ١١ و١٢ أكثر مما هو في الأسبوع ١٤.",
+            "en": "It can show earlier. In a 2024 study of 683 first-trimester scans, the sex could be named in 78% of them, but mistakes were more common in weeks 11 and 12 than in week 14."
+          },
           {
-            "ar": "يعتمد الجدول الصيني على عمركِ وشهر حدوث الحمل ليتوقّع نوع الجنين، وهو مخصص للتسلية فقط ولا يستند إلى أي أساس علمي أو طبي موثوق. الأمر نفسه ينطبق على تفسير الوحام أو ملامح الوجه أو غيرها من العلامات الشعبية — لا رابط طبي مثبت بينها وبين نوع الجنين.",
-            "en": "The Chinese gender chart predicts sex based on your age and the month of conception — it's for entertainment only and has no scientific or medical basis. The same goes for reading cravings, facial changes, or other folk signs: none have a proven medical link to the baby's sex."
-          }
-        ]
-      },
-      {
-        "heading": {
-          "ar": "السونار: الطريقة الأكثر شيوعًا",
-          "en": "Ultrasound: the most common method"
-        },
-        "body": [
-          {
-            "ar": "يمكن لطبيبكِ عادة تحديد جنس الجنين خلال سونار الأسبوع العشرين، الذي يُجرى عادة بين الأسبوعين ١٨ و٢١ من الحمل. الغرض الأساسي من هذا الفحص هو متابعة نمو الجنين وأعضائه؛ تحديد الجنس جزء إضافي منه إن رغبتِ في معرفته.",
-            "en": "Your doctor can usually tell your baby's sex during the 20-week scan, typically done between weeks 18 and 21. The scan's main purpose is checking the baby's growth and organs — sex identification is an extra part of it, if you want to know."
+            "ar": "والفحصان يُجريان من أجل صحة الطفل: السونار لمتابعة نموه وأعضائه، وفحص الدم للتحري عن بعض الحالات الكروموسومية. ومعرفة النوع معلومة إضافية، بنتًا كان أو ولدًا.",
+            "en": "Both tests are done for the baby's health: the scan checks growth and organs, and the blood test looks for some chromosome conditions. The sex is an extra, girl or boy."
           }
         ],
         "cites": [
-          "nhs-20-week-scan"
-        ]
-      },
-      {
-        "heading": {
-          "ar": "فحص الحمض النووي غير الجراحي (NIPT)",
-          "en": "Non-invasive prenatal testing (NIPT)"
-        },
-        "body": [
-          {
-            "ar": "يمكنكِ أيضًا معرفة جنس الجنين عبر فحص دم غير جراحي متاح من الأسبوع العاشر من الحمل. يحلّل هذا الفحص المادة الوراثية للجنين في دمكِ، ويُستخدم أساسًا لتقييم احتمال بعض الحالات الصبغية، مع تحديد الجنس كجزء من نتائجه.",
-            "en": "You can also learn the baby's sex through a non-invasive blood test available from as early as week 10. It analyses the baby's genetic material in your blood, and while its main purpose is screening for certain chromosomal conditions, sex determination is part of what it reports."
-          }
+          "medline_nipt",
+          "nhs_20week",
+          "nhs_scans",
+          "study_first_trimester",
+          "jama_2011"
         ],
-        "cites": [
-          "medlineplus-cfdna-screening"
-        ]
-      }
-    ],
-    "cta": {
-      "headline": {
-        "ar": "تابعي تطوّر جنينكِ بمعلومات موثوقة",
-        "en": "Follow your baby's development with reliable information"
-      },
-      "body": {
-        "ar": "حمّلي تطبيق نواة لمتابعة حملكِ أسبوعًا بأسبوع، بمعلومات طبية موثوقة تغنيكِ عن الخرافات الشائعة.",
-        "en": "Get the Nawah app to follow your pregnancy week by week, with reliable medical information instead of common myths."
-      },
-      "button": {
-        "ar": "جربي نواة",
-        "en": "Try Nawah"
-      }
-    },
-    "faqs": [
-      {
-        "q": {
-          "ar": "هل تكشف اشتهاءات الحمل عن جنس الجنين؟",
-          "en": "Do pregnancy cravings reveal the baby's sex?"
-        },
-        "a": {
-          "ar": "لا توجد علاقة طبية مثبتة بين نوع الطعام الذي تشتهينه وجنس طفلكِ؛ ترتبط الرغبة الشديدة في الطعام غالبًا بتغيّرات الهرمونات خلال الحمل.",
-          "en": "There's no proven medical link between what you crave and your baby's sex — strong cravings are generally tied to hormonal changes during pregnancy."
+        "heading": {
+          "ar": "موعد ظهور نوع الجنين في الفحوصات الطبية",
+          "en": "When a baby's sex can be known medically"
         }
       },
       {
-        "q": {
-          "ar": "متى يمكنني معرفة جنس الجنين بشكل مؤكد؟",
-          "en": "When can I know my baby's sex for certain?"
-        },
-        "a": {
-          "ar": "يمكن تحديده بدقة عالية عبر فحص الحمض النووي غير الجراحي من الأسبوع العاشر، أو عبر سونار الأسبوع العشرين بين الأسبوعين ١٨ و٢١.",
-          "en": "It can be identified with high accuracy through non-invasive prenatal testing from week 10, or through the 20-week scan between weeks 18 and 21."
-        },
+        "body": [
+          {
+            "ar": "يجمع الجدول الفحوصات الطبية وأشهر الطرق الشعبية: متى تُستخدم، وما مدى دقتها، وما غرضها الحقيقي.",
+            "en": "The table puts the medical tests next to the best-known folk methods: when each is used, how reliable it is, and what it is really for."
+          }
+        ],
         "cites": [
-          "medlineplus-cfdna-screening",
-          "nhs-20-week-scan"
-        ]
-      }
-    ],
-    "citations": [
-      {
-        "id": "nhs-20-week-scan",
-        "org": "NHS",
-        "title": {
-          "en": "20-week screening scan",
-          "ar": "سونار الأسبوع العشرين"
+          "medline_nipt",
+          "review_nipt_2012",
+          "jama_2011",
+          "study_first_trimester",
+          "nhs_scans",
+          "nhs_20week",
+          "sweden_chinese_calendar",
+          "johns_hopkins_1999",
+          "heart_rate_2023",
+          "najran_placenta_2023"
+        ],
+        "heading": {
+          "ar": "مقارنة طرق معرفة نوع الجنين من حيث التوقيت والدقة",
+          "en": "Comparison of baby sex methods by timing and accuracy"
         },
-        "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/20-week-scan/",
-        "retrieved": "2026-09-16"
+        "table": {
+          "head": [
+            {
+              "ar": "الطريقة",
+              "en": "Method"
+            },
+            {
+              "ar": "الموعد",
+              "en": "When"
+            },
+            {
+              "ar": "مدى الموثوقية",
+              "en": "How reliable"
+            },
+            {
+              "ar": "الغرض الطبي الأساسي",
+              "en": "What it is really for"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "فحص الدم (NIPT)",
+                "en": "Blood test (NIPT)"
+              },
+              {
+                "ar": "بدءاً من الأسبوع ١٠",
+                "en": "From week 10"
+              },
+              {
+                "ar": "صحيح في ٩٦٫٦٪ من الذكور و٩٨٫٩٪ من الإناث (مراجعة ٩٠ دراسة، ٢٠١٢)",
+                "en": "Right in 96.6% of boys and 98.9% of girls (review of 90 studies, 2012)"
+              },
+              {
+                "ar": "التحري عن بعض الحالات الكروموسومية",
+                "en": "Screening for some chromosome conditions"
+              }
+            ],
+            [
+              {
+                "ar": "السونار المبكر",
+                "en": "Early ultrasound scan"
+              },
+              {
+                "ar": "من ١١ أسبوعًا ويومين إلى ١٤ أسبوعًا ويوم",
+                "en": "11 weeks 2 days to 14 weeks 1 day"
+              },
+              {
+                "ar": "حُدِّد النوع في ٧٨٪ من الفحوصات، وصحّ في ٨٨٫٣٪ إلى ٩٨٫٦٪ منها",
+                "en": "Sex named in 78% of scans, and right in 88.3% to 98.6% of those"
+              },
+              {
+                "ar": "متابعة الحمل في الثلث الأول",
+                "en": "First-trimester pregnancy monitoring"
+              }
+            ],
+            [
+              {
+                "ar": "سونار الأسبوع العشرين",
+                "en": "20-week ultrasound scan"
+              },
+              {
+                "ar": "عادةً بين الأسبوعين ١٨ و٢١",
+                "en": "Usually 18 to 21 weeks"
+              },
+              {
+                "ar": "يظهر غالبًا، لكن ليس بيقين كامل",
+                "en": "Often visible, but never 100% certain"
+              },
+              {
+                "ar": "فحص أعضاء الجنين ونموه",
+                "en": "Checking the baby's organs and growth"
+              }
+            ],
+            [
+              {
+                "ar": "الجدول الصيني",
+                "en": "Chinese lunar calendar"
+              },
+              {
+                "ar": "في أي وقت",
+                "en": "Any time"
+              },
+              {
+                "ar": "مثل رمي قطعة نقود (٢٫٨ مليون ولادة في السويد)",
+                "en": "Like tossing a coin (2.8 million births in Sweden)"
+              },
+              {
+                "ar": "لا غرض طبي له",
+                "en": "No medical purpose"
+              }
+            ],
+            [
+              {
+                "ar": "شكل البطن والغثيان",
+                "en": "Belly shape and morning sickness"
+              },
+              {
+                "ar": "أثناء الحمل",
+                "en": "During pregnancy"
+              },
+              {
+                "ar": "لا علاقة لهما بالنوع (١٠٤ حوامل، ١٩٩٩)",
+                "en": "Not related to the sex (104 women, 1999)"
+              },
+              {
+                "ar": "لا غرض طبي له",
+                "en": "No medical purpose"
+              }
+            ],
+            [
+              {
+                "ar": "معدل نبض الجنين",
+                "en": "Fetal heart rate"
+              },
+              {
+                "ar": "الثلث الأول أو بعده",
+                "en": "First trimester or later"
+              },
+              {
+                "ar": "لا فرق يُذكر بين الجنسين (مراجعة ٢٠٢٣)",
+                "en": "No significant difference between the sexes (2023 review)"
+              },
+              {
+                "ar": "الاطمئنان على نبض الجنين",
+                "en": "Checking the baby's heartbeat"
+              }
+            ],
+            [
+              {
+                "ar": "موضع المشيمة",
+                "en": "Placenta position"
+              },
+              {
+                "ar": "أثناء السونار",
+                "en": "During ultrasound scans"
+              },
+              {
+                "ar": "دراسة صغيرة واحدة لا تكفي (١٤٢ امرأة، ٢٠٢٣)",
+                "en": "One small study is not enough (142 women, 2023)"
+              },
+              {
+                "ar": "معرفة مكان المشيمة",
+                "en": "Finding where the placenta lies"
+              }
+            ]
+          ]
+        }
       },
       {
-        "id": "medlineplus-cfdna-screening",
-        "org": "MedlinePlus",
-        "title": {
-          "en": "Prenatal cell-free DNA screening",
-          "ar": "فحص الحمض النووي الجنيني الحر قبل الولادة"
+        "body": [
+          {
+            "ar": "فحص الأسبوع العشرين، ويُجرى عادةً بين ١٨ و٢١ أسبوعًا، هو الموعد الذي يظهر فيه نوع الجنين غالبًا، وفقًا لهيئة الخدمات الصحية البريطانية (NHS). وغرضه الأول فحص أعضاء الطفل ونموه. ماذا يفحصون بالضبط؟ الشرح في [دليل فحص الأسبوع العشرين](/father/scan-20-weeks).",
+            "en": "The 20-week scan, usually done between 18 and 21 weeks, is when the sex often shows, according to the NHS. Its first job is to check the baby's organs and growth. What exactly is checked is in [the guide to the 20-week scan](/father/scan-20-weeks)."
+          },
+          {
+            "ar": "أما قبل ذلك فالدقة ترتفع أسبوعًا بعد أسبوع. ولا تعرفون في أي أسبوع أنتم؟ احسبوه من [حاسبة موعد الولادة](/tools/due-date). هذه نتائج دراسة ٢٠٢٤ في الفحوصات التي أمكن فيها تحديد النوع:",
+            "en": "Before that, accuracy rises week by week. Not sure which week you are in? Work it out with [the due date calculator](/tools/due-date). These are the results of the 2024 study, for the scans where the sex could be named:"
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "من ١١ أسبوعًا ويومين إلى ١٢ أسبوعًا ويوم: صحيح في ٨٨٫٣٪.",
+            "en": "11 weeks 2 days to 12 weeks 1 day: right in 88.3%."
+          },
+          {
+            "ar": "حتى ١٣ أسبوعًا ويوم: صحيح في ٩٤٫٧٪.",
+            "en": "Up to 13 weeks 1 day: right in 94.7%."
+          },
+          {
+            "ar": "من ١٣ أسبوعًا ويومين إلى ١٤ أسبوعًا ويوم: صحيح في ٩٨٫٦٪.",
+            "en": "13 weeks 2 days to 14 weeks 1 day: right in 98.6%."
+          }
+        ],
+        "cites": [
+          "nhs_scans",
+          "nhs_20week",
+          "study_first_trimester"
+        ],
+        "heading": {
+          "ar": "نوع الجنين في السونار أسبوعاً بأسبوع",
+          "en": "Baby's sex on ultrasound week by week"
         },
-        "url": "https://www.medlineplus.gov/lab-tests/prenatal-cell-free-dna-screening/",
-        "retrieved": "2026-09-16"
+        "afterBullets": [
+          {
+            "ar": "ولا يحتاج الأمر إلى سونار إضافي لمعرفة النوع وحده. انتظروا الفحص الذي يطلبه الطبيب، واسألوا عنه وقتها.",
+            "en": "There is no need for an extra scan just to learn the sex. Wait for the scan your doctor asks for, and ask then."
+          }
+        ]
+      },
+      {
+        "body": [
+          {
+            "ar": "يُسحب دم من ذراع الأم، ويُفحص ما فيه من أجزاء الحمض النووي للجنين. ويمكن إجراؤه من الأسبوع ١٠، بحسب المكتبة الوطنية الأمريكية للطب (MedlinePlus). وهو فحص تحرٍّ: يبيّن احتمال بعض الحالات الكروموسومية ولا يؤكد تشخيصًا، ولذلك تُناقش نتيجته مع الطبيب.",
+            "en": "Blood is taken from the mother's arm, and the pieces of the baby's DNA in it are examined. It can be done from week 10, according to MedlinePlus. It is a screening test: it shows how likely some chromosome conditions are and does not confirm a diagnosis, so talk the result over with your doctor."
+          },
+          {
+            "ar": "وهذا ما وجدته المراجعات العلمية عن دقته في معرفة جنس الجنين:",
+            "en": "This is what research reviews found about how well it tells the baby's sex:"
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "من دم الأم: صحيح في ٩٦٫٦٪ من الذكور و٩٨٫٩٪ من الإناث (مراجعة ٩٠ دراسة، ٢٠١٢).",
+            "en": "From the mother's blood: right in 96.6% of boys and 98.9% of girls (review of 90 studies, 2012)."
+          },
+          {
+            "ar": "قبل الأسبوع ٧: لا يُعتمد عليه (مراجعة في مجلة JAMA، ٢٠١١).",
+            "en": "Before week 7: not reliable (review in JAMA, 2011)."
+          },
+          {
+            "ar": "من البول: لا يُعتمد عليه في أي وقت (المراجعة نفسها).",
+            "en": "From urine: not reliable at any time (the same review)."
+          }
+        ],
+        "cites": [
+          "medline_nipt",
+          "review_nipt_2012",
+          "jama_2011"
+        ],
+        "heading": {
+          "ar": "معرفة نوع الجنين بتحليل الدم (NIPT)",
+          "en": "Knowing the baby's sex from a blood test (NIPT)"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "هي جزء جميل من انتظار الطفل في كل عائلة، ولا بأس بها للتسلية. لكن ما اختُبر منها لم يتفوق على التخمين.",
+            "en": "They are a warm part of waiting for a baby in every family, and fine for fun. But the ones that were tested did no better than guessing."
+          },
+          {
+            "ar": "الجدول الصيني: يربط عمر الأم وشهر الحمل بجنس المولود. قورنت توقعاته بـ٢٫٨ مليون ولادة في السويد، فكانت مثل رمي قطعة نقود.",
+            "en": "The Chinese calendar: it links the mother's age and the month of conception to the baby's sex. Checked against 2.8 million births in Sweden, it was like tossing a coin."
+          },
+          {
+            "ar": "شكل البطن والغثيان: تابعت دراسة من جامعة جونز هوبكنز (١٩٩٩) ١٠٤ حوامل، ولم تجد علاقة بين نوع الجنين وشكل البطن أو غثيان الصباح أو اختلاف هذا الحمل عن سابقه.",
+            "en": "Belly shape and morning sickness: a Johns Hopkins study (1999) of 104 pregnant women found no link between the baby's sex and the shape of the belly, morning sickness, or how this pregnancy differed from earlier ones."
+          },
+          {
+            "ar": "نبض الجنين: جمعت مراجعة عام ٢٠٢٣ دراسات سونار الثلث الأول، ولم تجد فرقًا يُذكر بين نبض البنات ونبض الأولاد.",
+            "en": "Heart rate: a 2023 review put together studies of first-trimester scans and found no significant difference between girls' and boys' heart rates."
+          },
+          {
+            "ar": "مكان المشيمة: وجدت دراسة صغيرة على ١٤٢ امرأة في نجران بالسعودية (٢٠٢٣) علاقة بينه وبين جنس الجنين. لكن دراسة صغيرة واحدة لا تكفي للاعتماد عليه.",
+            "en": "Where the placenta lies: one small study of 142 women in Najran, Saudi Arabia (2023) found a link with the baby's sex. One small study is not enough to rely on."
+          },
+          {
+            "ar": "ولم نجد دليلًا موثوقًا على بقية الطرق المنتشرة:",
+            "en": "We found no reliable evidence for the other popular ways:"
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "الوحم واشتهاء الحلو أو المالح.",
+            "en": "Cravings for sweet or salty food."
+          },
+          {
+            "ar": "الخاتم المعلّق فوق البطن.",
+            "en": "A ring hung over the belly."
+          },
+          {
+            "ar": "الملح أو بيكربونات الصوديوم مع البول.",
+            "en": "Salt or baking soda with urine."
+          },
+          {
+            "ar": "تغيّر بشرة الأم.",
+            "en": "Changes in the mother's skin."
+          },
+          {
+            "ar": "شكل كيس الحمل.",
+            "en": "The shape of the pregnancy sac."
+          },
+          {
+            "ar": "رأس الطفل السابق أو فخذه.",
+            "en": "The head or thigh of the previous child."
+          }
+        ],
+        "cites": [
+          "sweden_chinese_calendar",
+          "johns_hopkins_1999",
+          "heart_rate_2023",
+          "najran_placenta_2023",
+          "jama_2011"
+        ],
+        "heading": {
+          "ar": "الطرق الشعبية لمعرفة نوع الجنين: ماذا تقول الدراسات؟",
+          "en": "Folk ways to guess a baby's sex: what do studies say?"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "لأن الاحتمالات اثنان فقط: بنت أو ولد. فأي طريقة، مهما كانت، تصيب في نحو نصف المرات بالصدفة. والعائلة تتذكر التوقع الذي صدق، وتنسى الذي لم يصدق.",
+            "en": "Because there are only two answers: a girl or a boy. Any method, whatever it is, is right about half the time by chance. Families remember the guess that came true and forget the one that did not."
+          },
+          {
+            "ar": "ويتحدد جنس الجنين عند التخصيب. للبنت كروموسومان من نوع X، وللولد كروموسوم X وآخر Y، بحسب المكتبة الوطنية الأمريكية للطب (MedlinePlus). وكروموسوم Y لا يأتي إلا من الأب، وبالصدفة، فلا دور للأم في ذلك ولا ذنب لأحد.",
+            "en": "The baby's sex is set at fertilisation. A girl has two X chromosomes, and a boy has one X and one Y, according to MedlinePlus. The Y can only come from the father, and by chance, so the mother has no part in it and it is nobody's fault."
+          }
+        ],
+        "cites": [
+          "medline_y"
+        ],
+        "heading": {
+          "ar": "لماذا يصيب تخمين نوع الجنين نصف المرات؟",
+          "en": "Why is a guess about the baby's sex right half the time?"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "نوع الجنين لا يتغير أثناء الحمل. الذي يتغير هو وضوح الصورة: قد يخفيه وضع الطفل، والفحص المبكر يخطئ أكثر. وتقول هيئة الخدمات الصحية البريطانية (NHS) إن من يُجري السونار لا يستطيع أن يكون متأكدًا تمامًا.",
+            "en": "The baby's sex does not change during pregnancy. What changes is how clear the picture is: the baby may be lying in the way, and early scans are wrong more often. The NHS says the person doing the scan cannot be 100% certain."
+          },
+          {
+            "ar": "إذا لم يظهر النوع، فغالبًا لأن الطفل كان في وضع يخفيه، وهذا وحده لا يدل على مشكلة. اسألوا في الموعد التالي. وإذا جاءت النتيجة غير ما تمنّته العائلة، فامنحوا أنفسكم وقتًا، وتحدثوا معًا قبل إخبار الآخرين.",
+            "en": "If the sex did not show, the baby was most likely lying in the way, and that alone is not a sign of a problem. Ask at the next appointment. If the news is not what the family hoped for, give yourselves time and talk together before you tell others."
+          }
+        ],
+        "cites": [
+          "nhs_scans",
+          "nhs_20week",
+          "study_first_trimester",
+          "medline_y"
+        ],
+        "heading": {
+          "ar": "إذا اختلف نوع الجنين في السونار عن التوقع",
+          "en": "When the scan says something else"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "بعد أن تعرفوا نوع الجنين تبدأ المهمة الممتعة: الاسم. ابدؤوا من [قائمة أسماء البنات والأولاد ومعانيها](/names)، ثم اتفقوا بهذه الخطوات:",
+            "en": "Once you know, the fun part starts: the name. Begin with [the list of girls' and boys' names and their meanings](/names), then agree in these steps:"
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "يكتب كل واحد قائمته وحده، ثم تقارنون القائمتين.",
+            "en": "Each of you writes a list alone, then you compare the two."
+          },
+          {
+            "ar": "راجعوا معنى كل اسم وأصله.",
+            "en": "Check the meaning and origin of each name."
+          },
+          {
+            "ar": "جرّبوا نطقه مع اسم العائلة، وبالإنجليزية إن كان ذلك يهمكم.",
+            "en": "Say it with the family name, and in English if that matters to you."
+          },
+          {
+            "ar": "احتفظوا بثلاثة أسماء حتى تروا الطفل.",
+            "en": "Keep three names until you see the baby."
+          }
+        ],
+        "heading": {
+          "ar": "اختيار اسم المولود بعد معرفة نوع الجنين",
+          "en": "Choosing the baby's name together after learning the sex"
+        }
       }
     ],
-    "updated": "2026-09-16",
-    "datePublished": "2026-09-16",
+    "redFlags": {
+      "cites": [
+        "nhs_20week",
+        "medline_nipt"
+      ],
+      "intro": {
+        "ar": "سلامة الأم والجنين أهم من معرفة النوع، فانتبهوا لما يلي:",
+        "en": "The health of mother and baby matters more than knowing the sex, so keep this in mind:"
+      },
+      "items": [
+        {
+          "ar": "لا تغني أي طريقة منزلية أو شعبية عن فحوصات الدم والسونار التي يطلبها الطبيب لمتابعة صحة الأم والجنين.",
+          "en": "No home or folk method replaces the blood tests and ultrasound scans your doctor requests to monitor maternal and fetal health."
+        },
+        {
+          "ar": "تجنبوا ابتلاع أي خلطات أو وضع أي مواد داخل المهبل بقصد معرفة نوع الجنين أو تغييره.",
+          "en": "Never swallow mixtures or insert anything into the vagina in an attempt to identify or change the baby's sex."
+        },
+        {
+          "ar": "تواصلوا مع الطبيب فوراً عند حدوث نزيف، أو ألم شديد في البطن، أو ملاحظة قلة حركة الجنين عن المعتاد.",
+          "en": "Contact a doctor promptly if there is vaginal bleeding, severe abdominal pain, or fewer fetal movements than usual."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "a": {
+          "ar": "يظهر في تحليل دم الأم (NIPT) من الأسبوع ١٠، وفي السونار غالبًا بين الأسبوعين ١٨ و٢١ إذا كانت وضعية الطفل تسمح. وقد يظهر في سونار الثلث الأول، لكن الخطأ فيه أكثر.",
+          "en": "In a blood test on the mother (NIPT) from week 10, and often on the scan between 18 and 21 weeks if the baby is lying the right way. It may show on a first-trimester scan, but that one is wrong more often."
+        },
+        "q": {
+          "ar": "نوع الجنين متى يظهر؟",
+          "en": "When does a baby's sex show?"
+        }
+      },
+      {
+        "a": {
+          "ar": "لا. تحليل الدم لا يُعتمد عليه قبل الأسبوع ٧، ويُجرى طبيًا من الأسبوع ١٠، أي في الشهر الثالث. ولا يُظهره السونار في هذا الوقت.",
+          "en": "No. The blood test is not reliable before week 7 and is offered from week 10, which is in the third month. A scan does not show it this early."
+        },
+        "q": {
+          "ar": "هل نوع الجنين يظهر في الشهر الثاني؟",
+          "en": "Does a baby's sex show in the second month?"
+        }
+      },
+      {
+        "a": {
+          "ar": "نعم، بتحليل الدم من الأسبوع ١٠. أما السونار فقد يبيّنه من نهاية الأسبوع ١١، وكان صحيحًا في ٨٨٫٣٪ من الحالات التي ظهر فيها، فلا تشتروا الملابس بعد.",
+          "en": "Yes, with the blood test from week 10. A scan may show it from the end of week 11; it was right in 88.3% of the cases where it could be named, so do not buy the clothes yet."
+        },
+        "q": {
+          "ar": "هل نوع الجنين يظهر في الشهر الثالث؟",
+          "en": "Does a baby's sex show in the third month?"
+        }
+      },
+      {
+        "a": {
+          "ar": "غالبًا نعم إذا سمحت وضعية الطفل: بين ١٣ أسبوعًا ويومين و١٤ أسبوعًا ويوم كان السونار صحيحًا في ٩٨٫٦٪ من الحالات التي ظهر فيها النوع. والموعد المعتاد يبقى فحص الأسبوع العشرين.",
+          "en": "Often yes, if the baby is lying the right way: between 13 weeks 2 days and 14 weeks 1 day the scan was right in 98.6% of the cases where the sex could be named. The usual time is still the 20-week scan."
+        },
+        "q": {
+          "ar": "هل نوع الجنين يظهر في الشهر الرابع؟",
+          "en": "Does a baby's sex show in the fourth month?"
+        }
+      },
+      {
+        "a": {
+          "ar": "لا، النوع محدد منذ التخصيب ولا يتغير. إذا قيل لكم شيء آخر في الشهر الخامس، فالأرجح أن الفحص المبكر أخطأ، لأن الرؤية فيه أصعب.",
+          "en": "No, the sex is set at fertilisation and does not change. If you are told something else in the fifth month, the early scan was most likely wrong, because it is harder to see then."
+        },
+        "q": {
+          "ar": "هل نوع الجنين يتغير في الشهر الخامس؟",
+          "en": "Does a baby's sex change in the fifth month?"
+        }
+      },
+      {
+        "a": {
+          "ar": "لا. قورن بـ٢٫٨ مليون ولادة في السويد، ولم يكن أفضل من رمي قطعة نقود.",
+          "en": "No. Checked against 2.8 million births in Sweden, it was no better than tossing a coin."
+        },
+        "q": {
+          "ar": "هل يُعرف نوع الجنين بالجدول الصيني؟",
+          "en": "Can the Chinese gender chart predict a baby's sex?"
+        }
+      },
+      {
+        "a": {
+          "ar": "لا، ولم نجد دليلًا موثوقًا على ذلك. ما يُعتمد عليه هو تحليل الدم والسونار في موعديهما.",
+          "en": "No, and we found no reliable evidence for it. What you can rely on is the blood test and the scan, each at its right time."
+        },
+        "q": {
+          "ar": "هل يُعرف نوع الجنين من شكل كيس الحمل؟",
+          "en": "Can the shape of the pregnancy sac tell a baby's sex?"
+        }
+      },
+      {
+        "a": {
+          "ar": "من الأب، وبالصدفة. الأم تعطي دائمًا كروموسوم X، والأب يعطي X أو Y: مع X تكون بنتًا (XX)، ومع Y يكون ولدًا (XY).",
+          "en": "From the father, by chance. The mother always gives an X, and the father gives an X or a Y: with an X it is a girl (XX), with a Y a boy (XY)."
+        },
+        "q": {
+          "ar": "هل يتحدد نوع الجنين من الرجل أم المرأة، وما معنى XY؟",
+          "en": "Is a baby's sex determined by the man or the woman, and what does XY mean?"
+        }
+      }
+    ],
+    "cta": {
+      "body": {
+        "ar": "يعرض تطبيق نواة الأسماء بمعانيها وأصولها للبنات والأولاد، بالعربية والإنجليزية. يمرّر كل من الأب والأم الأسماء على هاتفه، وما يعجب الاثنين معًا يظهر كاسم مشترك. التطبيق لا يتوقع نوع الجنين.",
+        "en": "Nawah shows girls' and boys' names with their meaning and origin, in Arabic and English. Each of you swipes through them, and a name you both like becomes a match. The app does not predict the baby's sex."
+      },
+      "button": {
+        "ar": "حمِّلوا تطبيق الحمل",
+        "en": "Download the pregnancy app"
+      },
+      "headline": {
+        "ar": "اختاروا اسم المولود معاً في تطبيق نواة",
+        "en": "Choose your baby's name together in Nawah"
+      }
+    },
+    "citations": [
+      {
+        "id": "nhs_scans",
+        "org": "NHS",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "فحوصات السونار أثناء الحمل",
+          "en": "Ultrasound scans in pregnancy"
+        },
+        "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/ultrasound-scans/"
+      },
+      {
+        "id": "nhs_20week",
+        "org": "NHS",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "فحص الأسبوع العشرين بالموجات فوق الصوتية",
+          "en": "20-week screening scan"
+        },
+        "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/20-week-scan/"
+      },
+      {
+        "id": "study_first_trimester",
+        "org": "PubMed",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "تحديد نوع الجنين بالموجات فوق الصوتية في الثلث الأول من الحمل",
+          "en": "First trimester identification of fetal sex by ultrasound"
+        },
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37138118/"
+      },
+      {
+        "id": "medline_y",
+        "org": "MedlinePlus",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "الكروموسوم Y",
+          "en": "Y chromosome"
+        },
+        "url": "https://medlineplus.gov/genetics/chromosome/y/"
+      },
+      {
+        "id": "medline_nipt",
+        "org": "MedlinePlus",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "فحص الحمض النووي الخلوي الحر قبل الولادة",
+          "en": "Prenatal cell-free DNA screening"
+        },
+        "url": "https://medlineplus.gov/lab-tests/prenatal-cell-free-dna-screening/"
+      },
+      {
+        "id": "review_nipt_2012",
+        "org": "PubMed",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "التحديد غير الجراحي لنوع الجنين قبل الولادة: مراجعة منهجية",
+          "en": "Non-invasive prenatal determination of fetal sex: a systematic review"
+        },
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22937795/"
+      },
+      {
+        "id": "jama_2011",
+        "org": "JAMA (PubMed)",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "تحديد نوع الجنين باستخدام الحمض النووي الجنيني الحر",
+          "en": "Noninvasive fetal sex determination using cell-free fetal DNA"
+        },
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21828326/"
+      },
+      {
+        "id": "sweden_chinese_calendar",
+        "org": "PubMed",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "دقة طريقة التقويم القمري الصيني في توقع نوع الجنين",
+          "en": "Accuracy of the Chinese lunar calendar method to predict a baby's sex"
+        },
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20618730/"
+      },
+      {
+        "id": "johns_hopkins_1999",
+        "org": "PubMed",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "هل تنجب النساء ذوات البطن الكروي ذكوراً حقاً؟",
+          "en": "Are women carrying \"basketballs\" really having boys?"
+        },
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10655817/"
+      },
+      {
+        "id": "heart_rate_2023",
+        "org": "PubMed",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "دور معدل نبض الجنين في سونار الثلث الأول في توقع نوع الجنين",
+          "en": "The role of fetal heart rate in first trimester sonograms in prediction of fetal sex"
+        },
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37573392/"
+      },
+      {
+        "id": "najran_placenta_2023",
+        "org": "PubMed",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "العلاقة بين موضع المشيمة ونوع الجنين باستخدام الموجات فوق الصوتية",
+          "en": "Relationship between placental location and fetal gender using ultrasonography"
+        },
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38158860/"
+      }
+    ],
     "keywords": [
-      "جنس الجنين"
+      "نوع الجنين",
+      "نوع الجنين متى يظهر",
+      "نوع الجنين في السونار",
+      "هل نوع الجنين يظهر في الشهر الثاني",
+      "هل نوع الجنين يظهر في الشهر الثالث",
+      "هل نوع الجنين يظهر في الشهر الرابع",
+      "هل نوع الجنين يتغير في الشهر الخامس",
+      "نوع الجنين بالجدول الصيني",
+      "نوع الجنين من شكل كيس الحمل"
     ],
     "related": [
       "/ar/father/scan-20-weeks",
       "/ar/names",
-      "/ar/articles/mother_expansion/heartburn-during-pregnancy-causes-relief",
       "/ar/tools/due-date"
-    ]
+    ],
+    "updated": "2026-12-30",
+    "datePublished": "2026-09-16"
   },
   {
     "cluster": "birth_cost",
@@ -1959,168 +2489,777 @@
     "hero": {
       "query": "empty hospital room bed calm minimal",
       "src": "/articles/c-section-vs-vaginal-birth-hero.jpg",
-      "photographer": "Odin Reyna",
-      "photographerUrl": "https://www.pexels.com/@odin-reyna-383507",
-      "pexelsUrl": "https://www.pexels.com/photo/empty-hospital-beds-8410648/",
+      "photographer": "Natalia Olivera Amapola",
+      "photographerUrl": "https://www.pexels.com/@natalia-olivera-amapola-381942365",
+      "pexelsUrl": "https://www.pexels.com/photo/close-up-of-baby-feet-resting-in-soft-blanket-30654879/",
       "alt": {
-        "ar": "غرفة مستشفى قديمة هادئة بأسرّة فارغة وإضاءة خافتة",
-        "en": "A dim, quiet vintage hospital room with empty beds"
+        "ar": "قدما مولود جديد تظهران من بطانية محبوكة ناعمة",
+        "en": "A newborn's feet showing from a soft knitted blanket"
       },
       "width": 6016,
       "height": 4016
     },
     "eyebrow": {
-      "ar": "قرار الولادة",
-      "en": "The birth decision"
+      "ar": "قيصري أم طبيعي",
+      "en": "Caesarean or vaginal birth"
     },
     "title": {
-      "ar": "قيصري أم طبيعي: الفروق الطبية ومسار التعافي",
-      "en": "C-Section or Vaginal Birth: The Medical Differences and Recovery Path"
+      "ar": "الولادة القيصرية والطبيعية: الفروق والتعافي والمخاطر",
+      "en": "Caesarean and vaginal birth: differences, recovery, and risks"
     },
     "metaTitle": {
-      "ar": "قيصري أم طبيعي: الفروق الطبية ومسار التعافي",
-      "en": "C-Section or Vaginal Birth: Differences and Recovery | Nawah"
+      "ar": "الولادة القيصرية والطبيعية: الفروق والمخاطر | نواة",
+      "en": "Caesarean vs. vaginal birth: risks and recovery | Nawah"
     },
     "description": {
-      "ar": "مقارنة طبية محايدة بين الولادة القيصرية والطبيعية: الأسباب الطبية لكل خيار، مسار التعافي، والمخاطر التي يناقشها معكِ طبيبكِ.",
-      "en": "C-section and vaginal birth compared: the medical reasons for each, how recovery differs, and the risks your doctor will discuss with you."
+      "ar": "تختلف الولادة القيصرية عن الولادة الطبيعية في الإقامة بالمستشفى وفترة التعافي والمخاطر الموثقة، ويحدد الطبيب معكم القرار بناءً على حالتكم الخاصة.",
+      "en": "Caesarean and vaginal birth differ in hospital stay, recovery, and documented risks; you and your doctor decide based on your specific case."
     },
     "standfirst": {
-      "ar": "لا يوجد خيار \"أفضل\" بإطلاق — يوجد خيار يناسب وضعكِ الصحي. إليكِ الفروق الطبية الفعلية بين الطريقتين، من الأسباب إلى التعافي.",
-      "en": "There's no absolute \"better\" option — only the one that fits your specific health situation. Here are the real medical differences between the two, from reasons to recovery."
+      "ar": "القيصرية عملية كبرى تستغرق ٤٠ إلى ٥٠ دقيقة، وبعدها يوم أو يومان في المستشفى ونحو ٦ أسابيع قبل القيادة والرياضة. وبعد الولادة الطبيعية تبقى معظم الأمهات نحو ٢٤ ساعة، وتلتئم الغرز خلال شهر. لكل طريقة منافع ومخاطر، والقرار مع الطبيب.",
+      "en": "A caesarean is a major operation of 40 to 50 minutes, followed by 1 or 2 days in hospital and about 6 weeks before driving and exercise. After a vaginal birth most mothers stay about 24 hours, and stitches heal within a month. Each way has benefits and risks, and you decide with your doctor."
     },
     "sections": [
       {
-        "heading": {
-          "ar": "أسباب اللجوء إلى الولادة القيصرية",
-          "en": "Reasons for a c-section"
-        },
         "body": [
           {
-            "ar": "يُتّخذ قرار الولادة بناءً على سلامتكِ وسلامة طفلكِ، وقد تتغيّر خطتكِ الأصلية لأسباب طبية تستدعي التدخل. من الحالات التي قد تستدعي قيصرية: أن يكون الجنين في وضعية مقعدية لم يتمكّن الطبيب من تدويرها، أو أن تكون المشيمة منخفضة وتغطي عنق الرحم (المشيمة المنزاحة)، أو أن يمرّ الجنين بضائقة أثناء المخاض، أو أن يكون الحمل بتوأم أو أكثر، أو أن يكون حجم الجنين كبيرًا بما يصعّب الولادة الطبيعية.",
-            "en": "The decision is made around your safety and your baby's, and your original plan can change for medical reasons that call for intervention. Situations that can call for a c-section include: the baby in a breech position that couldn't be turned, a low-lying placenta covering the cervix (placenta praevia), the baby going into distress during labour, carrying twins or more, or the baby being too large for a straightforward vaginal delivery."
+            "ar": "الولادة القيصرية عملية جراحية كبرى تُجرى مخططاً لها أو في حالات الطوارئ لإخراج الجنين عبر جرح في البطن، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). تختلف الولادة القيصرية عن الولادة الطبيعية في مدة البقاء بالمستشفى وتفاصيل التعافي وأنواع المخاطر المحتملة. لا توجد طريقة واحدة تلائم كل الحالات، بل يُحسم القرار مع الطبيب بناءً على وضع الأم والجنين.",
+            "en": "A caesarean section is a major operation performed as a planned or emergency procedure to deliver the baby through an abdominal cut, according to the NHS. Caesarean birth differs from vaginal birth in hospital stay length, recovery details, and the types of possible risks. Neither method fits every case, and the decision is made with your doctor based on the mother and baby."
+          },
+          {
+            "ar": "يلخّص الجدول الفروق دون ترجيح طريقة على أخرى. أما أرقام المخاطر ففي جدول مستقل بعده.",
+            "en": "The table sums up the differences without favouring either way. The risks in numbers have their own table further down."
           }
         ],
         "cites": [
-          "medlineplus-cesarean-delivery"
+          "nhs_overview",
+          "nhs_what_happens",
+          "nhs_recovery",
+          "nhs_risks",
+          "nice_appendix_a",
+          "nhs_episiotomy",
+          "medline_vaginal"
+        ],
+        "heading": {
+          "ar": "الولادة القيصرية والطبيعية: الفروق الأساسية وجدول المقارنة",
+          "en": "Caesarean and vaginal birth: key differences and comparison table"
+        },
+        "table": {
+          "head": [
+            {
+              "ar": "المقارنة",
+              "en": "What"
+            },
+            {
+              "ar": "الولادة القيصرية",
+              "en": "Caesarean birth"
+            },
+            {
+              "ar": "الولادة الطبيعية",
+              "en": "Vaginal birth"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "المدة",
+                "en": "Length"
+              },
+              {
+                "ar": "٤٠ إلى ٥٠ دقيقة، ويخرج الطفل عادةً خلال ٥ إلى ١٠ دقائق.",
+                "en": "40 to 50 minutes; the baby is usually out in 5 to 10."
+              },
+              {
+                "ar": "تختلف حسب المخاض، وقد تمتد ساعات طويلة.",
+                "en": "Depends on labour, and can take many hours."
+              }
+            ],
+            [
+              {
+                "ar": "الألم أثناء الولادة",
+                "en": "Pain during the birth"
+              },
+              {
+                "ar": "قليل: معظم العمليات بتخدير نصفي أو فوق الجافية والأم مستيقظة.",
+                "en": "Little: most are done awake with a spinal or epidural."
+              },
+              {
+                "ar": "أشد، وتُناقش خيارات التسكين مع الفريق الطبي.",
+                "en": "Stronger; pain relief is discussed with the medical team."
+              }
+            ],
+            [
+              {
+                "ar": "الإقامة في المستشفى",
+                "en": "Hospital stay"
+              },
+              {
+                "ar": "يوم أو يومان في المتوسط.",
+                "en": "1 to 2 days on average."
+              },
+              {
+                "ar": "نحو ٢٤ ساعة لمعظم النساء.",
+                "en": "About 24 hours for most women."
+              }
+            ],
+            [
+              {
+                "ar": "الجرح والغرز",
+                "en": "Wound and stitches"
+              },
+              {
+                "ar": "جرح في أسفل البطن طوله ١٠ إلى ٢٠ سنتيمترًا. الغرز التي لا تذوب تُزال بعد ٥ إلى ٧ أيام.",
+                "en": "A 10 to 20 cm cut low on the tummy. Stitches that do not dissolve come out after 5 to 7 days."
+              },
+              {
+                "ar": "قد تلزم غرز بعد تمزق أو شق، وهي تذوب وتلتئم خلال شهر.",
+                "en": "A tear or cut may need stitches; they dissolve and heal within 1 month."
+              }
+            ],
+            [
+              {
+                "ar": "القيادة والرياضة وحمل الأثقال",
+                "en": "Driving, exercise, lifting"
+              },
+              {
+                "ar": "بعد نحو ٦ أسابيع غالبًا.",
+                "en": "Often after about 6 weeks."
+              },
+              {
+                "ar": "تعود تدريجيًا، والرياضة الشاقة بعد فحص الأسابيع ٦ إلى ٨.",
+                "en": "Step by step; hard exercise after the 6 to 8 week check."
+              }
+            ],
+            [
+              {
+                "ar": "أبرز ما قد يحدث للأم",
+                "en": "Main risks for the mother"
+              },
+              {
+                "ar": "عدوى الجرح أو الرحم شائعة، والنزيف الشديد غير شائع، والجلطات وإصابة المثانة نادرة.",
+                "en": "Wound or womb infection is common, heavy bleeding uncommon, blood clots and bladder damage rare."
+              },
+              {
+                "ar": "تمزق العجان، وتسرب البول أكثر مما هو بعد القيصرية.",
+                "en": "Tears, and leaking urine more often than after a caesarean."
+              }
+            ],
+            [
+              {
+                "ar": "الطفل",
+                "en": "The baby"
+              },
+              {
+                "ar": "جرح جلدي بسيط أو صعوبة في التنفس، وأغلبها قبل الأسبوع ٣٩.",
+                "en": "A small skin cut or breathing trouble, mostly before 39 weeks."
+              },
+              {
+                "ar": "لا يتعرض لهذا الجرح الجراحي.",
+                "en": "No risk of this surgical cut."
+              }
+            ],
+            [
+              {
+                "ar": "الحمل التالي",
+                "en": "The next pregnancy"
+              },
+              {
+                "ar": "كثيرات يلدن طبيعيًا بعدها، مع خطر أعلى على المشيمة والرحم.",
+                "en": "Many women have a vaginal birth later, with a higher risk for the placenta and womb."
+              },
+              {
+                "ar": "خطر أقل على المشيمة والرحم.",
+                "en": "A lower risk for the placenta and womb."
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "ينصح الطبيب بإجراء الولادة القيصرية مخططاً لها أو طارئة عند وجود دوافع طبية تتعلق بوضع الأم أو الجنين، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وتُجرى القيصرية المخطط لها عادةً بدءاً من الأسبوع ٣٩ من الحمل لأن صعوبة التنفس لدى المولود تحدث غالباً قبل هذا الأسبوع.",
+            "en": "A doctor advises a planned or emergency caesarean when medical indications affect the mother or baby, according to the NHS. A planned caesarean is usually scheduled from week 39 of pregnancy because newborn breathing difficulty happens mostly before week 39."
+          },
+          {
+            "ar": "القيصرية الطارئة تُقرَّر أثناء المخاض أو قبله إذا ظهر سبب عاجل. وهذه أسباب القيصرية التي تذكرها الهيئة. وللأب دليل عن [علامات المخاض ومتى تتوجهون إلى المستشفى](/father/labour-signs).",
+            "en": "An emergency caesarean is decided during labour, or before it, when an urgent reason appears. These are the reasons the NHS lists. Fathers have a guide to [the signs of labour and when to go](/father/labour-signs)."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "وضعية الجنين، مثل مجيء القدمين أو المقعدة أولاً.",
+            "en": "The baby being feet or bottom first."
+          },
+          {
+            "ar": "انخفاض موقع المشيمة داخل الرحم.",
+            "en": "A low-lying placenta."
+          },
+          {
+            "ar": "ارتفاع ضغط الدم المرتبط بالحمل.",
+            "en": "Pregnancy-related high blood pressure."
+          },
+          {
+            "ar": "بعض أنواع العدوى.",
+            "en": "Some infections."
+          },
+          {
+            "ar": "عدم حصول الجنين على قدر كافٍ من الأكسجين.",
+            "en": "The baby not getting enough oxygen."
+          },
+          {
+            "ar": "عدم تقدم المخاض.",
+            "en": "Labour not progressing."
+          },
+          {
+            "ar": "حدوث نزيف شديد.",
+            "en": "Heavy bleeding."
+          }
+        ],
+        "cites": [
+          "nhs_overview",
+          "nhs_risks"
+        ],
+        "heading": {
+          "ar": "أسباب الولادة القيصرية المخطط لها والطارئة وتوقيتها",
+          "en": "Reasons and timing for planned and emergency caesarean birth"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "تُجرى معظم عمليات الولادة القيصرية والأم مستيقظة بتخدير نصفي أو تخدير فوق الجافية، وتستغرق العملية نحو ٤٠ إلى ٥٠ دقيقة، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). ويُفتح شق جراحي طوله ١٠ إلى ٢٠ سنتيمتراً في أسفل البطن، بينما يخرج الطفل عادةً خلال ٥ إلى ١٠ دقائق.",
+            "en": "Most caesarean births are carried out awake with a spinal or epidural anaesthetic, and the operation takes about 40 to 50 minutes, according to the NHS. A cut of 10 to 20 cm is made low on the tummy, and the baby is usually out in 5 to 10 minutes."
+          },
+          {
+            "ar": "أما الولادة الطبيعية فتتم دون جرح في البطن، وقد تحتاج إلى غرز تذوب وحدها إذا حدث تمزق أو شق في العجان. وفي مقياس للألم من ١ إلى ١٠ كانت الدرجة أثناء الولادة ١ في القيصرية و٧٫٣ في الطبيعية، ثم تقاربتا بعد ثلاثة أيام: ٤٫٥ و٥٫٢.",
+            "en": "A vaginal birth needs no cut in the tummy, but a tear or a cut in the perineum may need stitches that dissolve. On a pain scale from 1 to 10, the score during the birth was 1.0 for a caesarean and 7.3 for a vaginal birth; three days later they were close, 4.5 and 5.2."
+          }
+        ],
+        "cites": [
+          "nhs_what_happens",
+          "nhs_recovery",
+          "nhs_episiotomy",
+          "medline_vaginal",
+          "nice_appendix_a"
+        ],
+        "heading": {
+          "ar": "تفاصيل يوم الولادة القيصرية والولادة الطبيعية",
+          "en": "What happens on the day of caesarean and vaginal birth"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "التعافي بعد القيصرية أطول لأنها جراحة في البطن: يوم أو يومان في المستشفى، ثم نحو ٦ أسابيع قبل القيادة وحمل الأثقال غالبًا، وفقًا لهيئة الخدمات الصحية البريطانية (NHS).",
+            "en": "Recovery takes longer after a caesarean because it is surgery on the abdomen: 1 or 2 days in hospital, then often about 6 weeks before driving and lifting, according to the NHS."
+          },
+          {
+            "ar": "وبعد الولادة الطبيعية تلتئم غرز العجان خلال شهر. راجعوا الطبيب إذا استمر الألم أكثر من ٢ إلى ٣ أسابيع. وما تحمله الأسابيع الأولى بعد أي من الولادتين مشروح في [دليل النفاس أسبوعًا بأسبوع](/articles/postpartum/postpartum-recovery).",
+            "en": "After a vaginal birth the stitches heal within a month. See a doctor if the pain lasts longer than 2 to 3 weeks. What the first weeks bring after either birth is in [the week-by-week recovery guide](/articles/postpartum/postpartum-recovery)."
+          },
+          {
+            "ar": "وهذه خطوات العناية بعد القيصرية في البيت:",
+            "en": "These are the steps at home after a caesarean:"
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "تُزال الغرز أو الدبابيس غير القابلة للذوبان بعد ٥ إلى ٧ أيام من العملية.",
+            "en": "Non-dissolving stitches or staples come out after 5 to 7 days."
+          },
+          {
+            "ar": "احرصوا على المشي يومياً لتقليل خطر الإصابة بجلطات الدم.",
+            "en": "Walk every day to lower the risk of blood clots."
+          },
+          {
+            "ar": "نظفوا الجرح وجففوه بلطف كل يوم، مع ارتداء ملابس قطنية فضفاضة.",
+            "en": "Clean and dry the wound gently every day, and wear loose cotton clothes."
+          },
+          {
+            "ar": "يُستخدم الباراسيتامول أو الإيبوبروفين لتسكين الألم، مع تجنب الأسبرين والكودايين أثناء الرضاعة الطبيعية.",
+            "en": "Take paracetamol or ibuprofen for pain, with no aspirin or codeine while breastfeeding."
+          },
+          {
+            "ar": "تُؤجَّل القيادة وممارسة الرياضة ورفع الأشياء الثقيلة والعلاقة الزوجية غالباً نحو ٦ أسابيع.",
+            "en": "Driving, exercise, heavy lifting, and sex wait, often about 6 weeks."
+          }
+        ],
+        "cites": [
+          "nhs_recovery",
+          "nhs_episiotomy",
+          "medline_vaginal"
+        ],
+        "heading": {
+          "ar": "التعافي بعد الولادة القيصرية والطبيعية والعناية بالجرح",
+          "en": "Recovery and wound care after caesarean and vaginal birth"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "هذه أرقام المعهد البريطاني للصحة وجودة الرعاية (NICE) من كل ١٠٠٬٠٠٠ امرأة. وهي من دراسات رصدية: تُظهر فرقًا بين المجموعتين، ولا تثبت أن طريقة الولادة هي السبب. ومعظم هذه المضاعفات نادر في الحالتين.",
+            "en": "These are figures from the UK health institute NICE, out of every 100,000 women. They come from observational studies: they show a difference between the two groups, and do not prove that the way of birth caused it. Most of these complications are rare either way."
+          }
+        ],
+        "cites": [
+          "nhs_risks",
+          "nice_appendix_a"
+        ],
+        "heading": {
+          "ar": "مخاطر الولادة القيصرية والطبيعية بالأرقام",
+          "en": "Risks of caesarean and vaginal birth in numbers"
+        },
+        "table": {
+          "head": [
+            {
+              "ar": "من كل ١٠٠٬٠٠٠",
+              "en": "Out of 100,000"
+            },
+            {
+              "ar": "بعد القيصرية",
+              "en": "After a caesarean"
+            },
+            {
+              "ar": "بعد الولادة الطبيعية",
+              "en": "After a vaginal birth"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "وفاة الأم",
+                "en": "Death of the mother"
+              },
+              {
+                "ar": "٢٥",
+                "en": "25"
+              },
+              {
+                "ar": "٤",
+                "en": "4"
+              }
+            ],
+            [
+              {
+                "ar": "استئصال الرحم عند الولادة",
+                "en": "Womb removed at the birth"
+              },
+              {
+                "ar": "٢٠٠",
+                "en": "200"
+              },
+              {
+                "ar": "١٠٠",
+                "en": "100"
+              }
+            ],
+            [
+              {
+                "ar": "انغراس المشيمة في جدار الرحم في حمل لاحق",
+                "en": "Placenta growing into the womb wall in a later pregnancy"
+              },
+              {
+                "ar": "١٠٠",
+                "en": "100"
+              },
+              {
+                "ar": "٣٠",
+                "en": "30"
+              }
+            ],
+            [
+              {
+                "ar": "تمزق الرحم في حمل لاحق",
+                "en": "Womb tearing in a later pregnancy"
+              },
+              {
+                "ar": "٢٠٠",
+                "en": "200"
+              },
+              {
+                "ar": "٧",
+                "en": "7"
+              }
+            ],
+            [
+              {
+                "ar": "الربو عند الطفل",
+                "en": "Asthma in the child"
+              },
+              {
+                "ar": "١٬٨٠٩ بعد قيصرية مخطط لها",
+                "en": "1,809 after a planned caesarean"
+              },
+              {
+                "ar": "١٬٥٠٠",
+                "en": "1,500"
+              }
+            ],
+            [
+              {
+                "ar": "تسرب البول بعد أكثر من سنة",
+                "en": "Leaking urine more than a year later"
+              },
+              {
+                "ar": "١٩٬٦٠٠",
+                "en": "19,600"
+              },
+              {
+                "ar": "٤٨٬٧٠٠ بعد ولادة دون أدوات",
+                "en": "48,700 after a birth without instruments"
+              }
+            ],
+            [
+              {
+                "ar": "تمزق شديد في الولادة الأولى",
+                "en": "Severe tear in a first birth"
+              },
+              {
+                "ar": "لا يحدث",
+                "en": "None"
+              },
+              {
+                "ar": "٦٬٣٦٠",
+                "en": "6,360"
+              }
+            ],
+            [
+              {
+                "ar": "تمزق شديد في الولادات التالية",
+                "en": "Severe tear in later births"
+              },
+              {
+                "ar": "لا يحدث",
+                "en": "None"
+              },
+              {
+                "ar": "١٬٢٢٠",
+                "en": "1,220"
+              }
+            ]
+          ]
+        },
+        "afterBullets": [
+          {
+            "ar": "أما النزيف الشديد عند الولادة فاحتماله متقارب في الحالتين. واسألوا الطبيب أي هذه الأرقام يعنيكم فعلًا: فهي متوسطات، ولا تعرف حالتكم.",
+            "en": "Major bleeding at the birth is about as likely either way. Ask your doctor which of these numbers matters for you: they are averages and do not know your case."
+          }
         ]
       },
       {
-        "heading": {
-          "ar": "مسار التعافي: قيصري مقابل طبيعي",
-          "en": "Recovery: c-section vs vaginal birth"
-        },
         "body": [
           {
-            "ar": "يختلف مسار التعافي بوضوح بين الطريقتين. بعد الولادة القيصرية، يستغرق بقاؤكِ في المستشفى عادة يومًا أو يومين، وقد تحتاجين إلى التمهّل في أسابيعكِ الأولى — القيادة والتمارين الرياضية والعلاقة الزوجية غالبًا لا تُستأنف قبل نحو ستة أسابيع. تعافي الولادة القيصرية يأخذ وقتًا أطول عمومًا من تعافي الولادة الطبيعية، لأنها جراحة كبرى في البطن.",
-            "en": "Recovery clearly differs between the two. After a c-section, your hospital stay is usually one or two days, and you'll likely need to take it easy in the first weeks — driving, exercise, and sex are generally not resumed before around six weeks. Recovering from a c-section generally takes longer than recovering from a vaginal birth, since it's major abdominal surgery."
+            "ar": "تنص توصيات المعهد الوطني للصحة وجودة الرعاية (NICE) في المملكة المتحدة على ضرورة الاستماع إلى الأم التي تطلب الولادة القيصرية دون وجود سبب طبي. يستكشف الفريق الطبي معها أسباب هذا الطلب، ويقدم معلومات متوازنة حول خياري الولادة القيصرية والولادة الطبيعية.",
+            "en": "NICE guidelines in the UK state that a woman who asks for a caesarean without a medical reason should be heard. The healthcare team explores why she is asking and gives balanced information on both caesarean and vaginal birth."
           },
           {
-            "ar": "يبقى قرار قيصري أم طبيعي دائمًا قرارًا يُحسم بالتشاور مع طبيبكِ المتابع، بناءً على وضعكِ الصحي الدقيق — لا وفق تفضيل عام لطريقة على أخرى.",
-            "en": "Whether you have a c-section or a vaginal birth is always decided together with the doctor following your specific case — not by a general preference for one method over the other."
+            "ar": "إذا كان الدافع هو الخوف من الولادة، يعرض الفريق مساعدة على هذا الخوف، ثم يدعم قرار الأم. هذه إرشادات بريطانية، وقد تختلف القواعد في مستشفيات بلدكم، فاسألوا الطبيب وإدارة المستشفى مبكرًا. والتكلفة تختلف أيضًا: [مصر](/articles/birth_cost/birth-cost-in-egypt) و[السعودية](/articles/birth_cost/saudi-arabia-birth-cost-2026) و[الإمارات](/articles/birth_cost/birth-cost-in-uae).",
+            "en": "When the reason is fear of birth, the team offers help with that fear and then supports her choice. This is British guidance; hospitals in your country may have other rules, so ask your doctor and the hospital early. The cost differs too: [Egypt](/articles/birth_cost/birth-cost-in-egypt), [Saudi Arabia](/articles/birth_cost/saudi-arabia-birth-cost-2026), [the UAE](/articles/birth_cost/birth-cost-in-uae)."
           }
         ],
         "cites": [
-          "nhs-caesarean-recovery"
-        ]
+          "nice_ng192"
+        ],
+        "heading": {
+          "ar": "طلب الولادة القيصرية دون سبب طبي",
+          "en": "Asking for a caesarean without a medical reason"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "كثير من النساء يلدن ولادة طبيعية بعد قيصرية سابقة، وفقًا لهيئة الخدمات الصحية البريطانية (NHS). وأحيانًا تلزم قيصرية أخرى.",
+            "en": "Many women have a vaginal birth after an earlier caesarean, according to the NHS. Sometimes another caesarean is needed."
+          },
+          {
+            "ar": "افتحوا الموضوع مع الطبيب من بداية الحمل. سيسأل عن سبب العملية السابقة وعددها، ويتابع مكان المشيمة، لأن خطر انغراسها وخطر تمزق الرحم أعلى بعد القيصرية، وإن ظلّا نادرين كما في الجدول.",
+            "en": "Raise it with your doctor early in the pregnancy. The doctor will ask why and how many times you had the operation, and will check where the placenta lies: the risk of it growing into the womb wall, and of the womb tearing, is higher after a caesarean, though still rare, as the table shows."
+          }
+        ],
+        "cites": [
+          "nhs_risks",
+          "nice_appendix_a"
+        ],
+        "heading": {
+          "ar": "الولادة الطبيعية بعد القيصرية",
+          "en": "Vaginal birth after a caesarean"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "اكتبوا الأسئلة التي تخصكم قبل الزيارة، واختاروا منها:",
+            "en": "Write down the questions that concern you before the visit. You can choose from these:"
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "هل توجد دوافع طبية حالياً تستدعي الولادة القيصرية المخطط لها، مثل وضعية الجنين أو انخفاض المشيمة أو ضغط الدم؟",
+            "en": "Are there current medical indications for a planned caesarean, such as the baby's position, low placenta, or blood pressure?"
+          },
+          {
+            "ar": "إذا أوصى الطبيب بولادة قيصرية مخطط لها، هل ستُحدد بدءاً من الأسبوع ٣٩ لتقليل صعوبة تنفس المولود؟",
+            "en": "If a planned caesarean is advised, will it be scheduled from week 39 to lower the chance of newborn breathing difficulty?"
+          },
+          {
+            "ar": "ما خيارات تسكين الألم المتاحة أثناء الولادة وبعدها، وما المسكنات الملائمة أثناء الرضاعة الطبيعية؟",
+            "en": "What pain relief options are available during and after birth, and which painkillers suit breastfeeding?"
+          },
+          {
+            "ar": "كم يوماً يُتوقع أن تبقى الأم في المستشفى، ومتى تُزال الغرز غير القابلة للذوبان أو تلتئم غرز العجان؟",
+            "en": "How many days is the hospital stay expected to last, and when are non-dissolving stitches removed or tear stitches expected to heal?"
+          },
+          {
+            "ar": "ما سياسة المستشفى إذا طلبت الأم الولادة القيصرية دون سبب طبي أو عند وجود خوف من الولادة؟",
+            "en": "What is the hospital's policy if a mother requests a caesarean without a medical reason or due to fear of birth?"
+          },
+          {
+            "ar": "كيف تؤثر طريقة الولادة الحالية على فرص الولادة الطبيعية في الحمل القادم وعلى مخاطر المشيمة والرحم مستقبلاً؟",
+            "en": "How does this birth method affect chances of a later vaginal birth and future placenta and womb risks?"
+          }
+        ],
+        "cites": [
+          "nhs_overview",
+          "nhs_recovery",
+          "nhs_risks",
+          "nice_ng192"
+        ],
+        "heading": {
+          "ar": "أسئلة لتحضيرها للطبيب قبل قرار الولادة القيصرية أو الطبيعية",
+          "en": "Questions to prepare for the doctor before deciding on caesarean or vaginal birth"
+        }
       }
     ],
     "redFlags": {
+      "cites": [
+        "nhs_recovery",
+        "nhs_risks",
+        "nhs_episiotomy"
+      ],
       "intro": {
-        "ar": "اتصلي بطبيبكِ فورًا إذا لاحظتِ أيًا مما يلي بعد الولادة:",
-        "en": "Contact your doctor right away if you notice any of the following after birth:"
+        "ar": "توجهوا إلى الطوارئ أو تواصلوا مع الطبيب فوراً بعد الولادة القيصرية أو الولادة الطبيعية عند ظهور أي من العلامات التالية:",
+        "en": "Seek urgent medical care or contact your doctor immediately after either a caesarean or a vaginal birth if any of these signs appear:"
       },
       "items": [
         {
-          "ar": "حمّى أو قشعريرة مع ألم أو احمرار حول جرح القيصرية.",
-          "en": "Fever or chills with pain or redness around the c-section wound."
+          "ar": "نزيف مفاجئ أو شديد جداً، أو نزيف مصحوب بدوار.",
+          "en": "Sudden or very heavy bleeding, or bleeding with dizziness."
         },
         {
-          "ar": "نزيف مفاجئ أو غزير، خصوصًا مع شعوركِ بالدوار.",
-          "en": "Sudden or heavy bleeding, especially if you feel dizzy."
+          "ar": "ارتفاع درجة الحرارة فوق ٣٨ درجة مئوية أو قشعريرة.",
+          "en": "Temperature over 38C or shivering."
         },
         {
-          "ar": "ضيق في التنفس أو ألم في الصدر.",
-          "en": "Shortness of breath or chest pain."
+          "ar": "احمرار الجرح أو تورمه أو ازدياد ألمه أو تسرب صديد أو سائل ذي رائحة كريهة منه.",
+          "en": "The wound is red, swollen, more painful, or leaks pus or bad-smelling fluid."
         },
         {
-          "ar": "ألم أو تورّم أو احمرار في ربلة الساق.",
-          "en": "Pain, swelling, or redness in your calf."
+          "ar": "ألم عند التبول أو تسرب البول.",
+          "en": "Pain when passing urine or leaking urine."
+        },
+        {
+          "ar": "ضيق في التنفس أو ألم في الصدر أو سعال.",
+          "en": "Shortness of breath, chest pain, or cough."
+        },
+        {
+          "ar": "ألم أو تورم في أسفل الساق.",
+          "en": "Pain or swelling in the lower leg."
+        },
+        {
+          "ar": "ألم شديد.",
+          "en": "Severe pain."
         }
-      ],
-      "cites": [
-        "medlineplus-cesarean-delivery"
       ]
-    },
-    "cta": {
-      "headline": {
-        "ar": "جهّزي أسئلتكِ لطبيبكِ مع نواة",
-        "en": "Get your questions ready for your doctor with Nawah"
-      },
-      "body": {
-        "ar": "تابعي تطوّر حملكِ أسبوعًا بأسبوع في نواة، ودوّني أسئلتكِ عن قرار الولادة لمناقشتها في زيارتكِ القادمة.",
-        "en": "Track your pregnancy week by week in Nawah, and jot down your questions about the birth decision to bring to your next visit."
-      },
-      "button": {
-        "ar": "جربي نواة",
-        "en": "Try Nawah"
-      }
     },
     "faqs": [
       {
-        "q": {
-          "ar": "هل يمكنني طلب ولادة قيصرية دون سبب طبي؟",
-          "en": "Can I request a c-section without a medical reason?"
-        },
         "a": {
-          "ar": "ناقشي أسباب رغبتكِ مع طبيبكِ. يفضّل الأطباء عمومًا تجنّب الجراحة الكبرى دون حاجة طبية واضحة، نظرًا لمخاطرها ومسار تعافيها الأطول.",
-          "en": "Talk through your reasons with your doctor. Doctors generally prefer to avoid major surgery without a clear medical need, given its risks and longer recovery path."
+          "ar": "عملية جراحية كبرى يخرج فيها الطفل من جرح في أسفل البطن والرحم. تكون مخططًا لها أو طارئة، وتُجرى غالبًا والأم مستيقظة بتخدير نصفي أو فوق الجافية.",
+          "en": "A major operation in which the baby is born through a cut low on the tummy and in the womb. It is planned or an emergency, and is mostly done awake with a spinal or epidural."
+        },
+        "q": {
+          "ar": "ما هي الولادة القيصرية؟",
+          "en": "What is a caesarean?"
         }
       },
       {
-        "q": {
-          "ar": "هل يمكنني الولادة الطبيعية بعد قيصرية سابقة؟",
-          "en": "Can I have a vaginal birth after a previous c-section?"
-        },
         "a": {
-          "ar": "هذا ممكن للكثير من النساء، وتعتمد الإمكانية على سبب الجراحة السابقة ونوع الشق الجراحي في رحمكِ — ناقشي الأمر مع طبيبكِ المتابع مبكرًا في حملكِ.",
-          "en": "This is possible for many women, and depends on the reason for the earlier surgery and the type of incision in your uterus — discuss it with the doctor following your case, early in your pregnancy."
+          "ar": "تكون الولادة القيصرية مخططاً لها أو طارئة عند وجود دوافع طبية توثقها هيئة الخدمات الصحية البريطانية (NHS)، مثل مجيء الجنين بالقدمين أو المقعدة أولاً أو انخفاض المشيمة أو ارتفاع ضغط الدم المرتبط بالحمل. كما تشمل الأسباب بعض حالات العدوى أو نقص الأكسجين لدى الجنين أو توقف تقدم المخاض أو النزيف الشديد. ويراجع الطبيب هذه المؤشرات قبل الولادة أو أثناء المخاض لتحديد الإجراء المناسب.",
+          "en": "A caesarean section is planned or emergency when medical reasons documented by the NHS arise, such as the baby being feet or bottom first, a low placenta, or pregnancy-related high blood pressure. Reasons also include some infections, the baby not getting enough oxygen, labour not progressing, or heavy bleeding. Your doctor evaluates these factors before birth or during labour to decide the required procedure."
+        },
+        "q": {
+          "ar": "الولادة القيصرية متى تكون مخططاً لها أو طارئة؟",
+          "en": "When is a caesarean section planned or emergency?"
+        }
+      },
+      {
+        "a": {
+          "ar": "تُجرى الولادة القيصرية المخطط لها عادةً بدءاً من الأسبوع ٣٩ من الحمل، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). ويعود هذا التوقيت إلى أن صعوبة التنفس لدى المولود تحدث في أغلب الحالات عند الولادة قبل الأسبوع ٣٩. ويناقش الطبيب معكم التوقيت الطبي الدقيق وفق وضع الأم والجنين.",
+          "en": "A planned caesarean is usually performed from week 39 of pregnancy, according to the NHS. This timing reflects that newborn breathing difficulty occurs mostly when babies are born before 39 weeks. Your doctor discusses the exact medical timing with you based on the mother and baby."
+        },
+        "q": {
+          "ar": "الولادة القيصرية في أي أسبوع تُجرى عادةً؟",
+          "en": "In which week is a planned caesarean usually done?"
+        }
+      },
+      {
+        "a": {
+          "ar": "أثناء العملية يمنع التخدير الألم الحاد، وقد تشعر الأم بشدّ. الألم يأتي بعدها: بعد ثلاثة أيام كان قريبًا من ألم الولادة الطبيعية، ٤٫٥ مقابل ٥٫٢ من ١٠. ويناسب الرضاعةَ الباراسيتامول أو الإيبوبروفين، لا الأسبرين ولا الكودايين.",
+          "en": "During the operation the anaesthetic stops sharp pain, though the mother may feel tugging. The pain comes afterwards: three days later it was close to that of a vaginal birth, 4.5 against 5.2 out of 10. Paracetamol or ibuprofen suit breastfeeding; aspirin and codeine do not."
+        },
+        "q": {
+          "ar": "هل الولادة القيصرية مؤلمة؟",
+          "en": "Is a caesarean painful?"
+        }
+      },
+      {
+        "a": {
+          "ar": "هي جراحة كبرى، ومعظم النساء يتعافين منها جيدًا. العدوى أكثر مضاعفاتها شيوعًا، والمضاعفات الخطيرة نادرة لكنها أكثر مما هي بعد الولادة الطبيعية. وحين يوجد سبب طبي، قد يكون الانتظار أخطر من العملية.",
+          "en": "It is a major operation, and most women recover well. Infection is the most common complication; the serious ones are rare, but more frequent than after a vaginal birth. When there is a medical reason, waiting can be more dangerous than the operation."
+        },
+        "q": {
+          "ar": "هل الولادة القيصرية خطيرة؟",
+          "en": "Is a caesarean dangerous?"
+        }
+      },
+      {
+        "a": {
+          "ar": "تُزال الغرز أو الدبابيس غير القابلة للذوبان بعد ٥ إلى ٧ أيام من الولادة القيصرية، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وتتطلب العناية اليومية تنظيف الجرح وتجفيفه بلطف وارتداء ملابس قطنية فضفاضة، بينما تنتظر القيادة والرياضة والأثقال والعلاقة الزوجية غالباً نحو ٦ أسابيع. وتجب مراجعة الطبيب فوراً عند احمرار الجرح أو تورمه أو ازدياد ألمه أو خروج إفرازات منه.",
+          "en": "Non-dissolving stitches or staples are removed 5 to 7 days after a caesarean, according to the NHS. Daily care involves gently cleaning and drying the wound and wearing loose cotton clothes, while driving, exercise, heavy lifting, and sex often wait about 6 weeks. See a doctor urgently if the wound becomes red, swollen, more painful, or leaks fluid."
+        },
+        "q": {
+          "ar": "جرح الولادة القيصرية متى يلتئم ومتى تُزال الغرز؟",
+          "en": "When does a caesarean wound heal and when are stitches removed?"
+        }
+      },
+      {
+        "a": {
+          "ar": "تنتظر ممارسة الرياضة والقيادة وحمل الأشياء الثقيلة والعلاقة الزوجية بعد الولادة القيصرية غالباً نحو ٦ أسابيع، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وتشجع NHS على المشي اليومي خلال فترة التعافي لتقليل خطر الجلطات الدموية قبل استئناف المجهود الأكبر. ويؤكد الطبيب توقيت العودة للأنشطة الرياضية حسب سير التئام الجرح.",
+          "en": "Exercise, driving, heavy lifting, and sex wait after a caesarean, often about 6 weeks, according to the NHS. The NHS encourages walking every day during recovery to lower blood clot risk before resuming heavier effort. Your doctor confirms when to restart exercise based on wound healing progress."
+        },
+        "q": {
+          "ar": "بعد الولادة القيصرية متى يمكن ممارسة الرياضة والقيادة؟",
+          "en": "After a caesarean, when can you resume exercise and driving?"
         }
       }
     ],
+    "cta": {
+      "body": {
+        "ar": "تتيح ميزة أسئلتي للزيارة القادمة في تطبيق نواة إضافة أسئلتكم حول الولادة القيصرية والطبيعية، ثم تأشيرها أثناء الموعد وحذفها بعد انتهائها. لا يقدم التطبيق نصيحة باختيار طريقة الولادة، بل ينظم أسئلتكم لمناقشتها مع الطبيب.",
+        "en": "The My questions for the next visit feature in Nawah lets you add your questions about caesarean and vaginal birth, tick them off during the appointment, and delete them afterward. The app does not advise on the birth method; it organizes your questions to discuss with your doctor."
+      },
+      "button": {
+        "ar": "حمِّلوا تطبيق الحمل",
+        "en": "Download the pregnancy app"
+      },
+      "headline": {
+        "ar": "اكتبوا أسئلتكم عن الولادة للزيارة القادمة",
+        "en": "Write down your birth questions for the next visit"
+      }
+    },
     "citations": [
       {
-        "id": "medlineplus-cesarean-delivery",
-        "org": "MedlinePlus",
+        "id": "nhs_overview",
+        "org": "NHS",
+        "retrieved": "2026-12-30",
         "title": {
-          "en": "Cesarean delivery",
-          "ar": "الولادة القيصرية"
+          "ar": "نظرة عامة على الولادة القيصرية",
+          "en": "Caesarean section overview"
         },
-        "url": "https://medlineplus.gov/cesareandelivery.html",
-        "retrieved": "2026-09-16"
+        "url": "https://www.nhs.uk/tests-and-treatments/caesarean-section/"
       },
       {
-        "id": "nhs-caesarean-recovery",
+        "id": "nhs_what_happens",
         "org": "NHS",
+        "retrieved": "2026-12-30",
         "title": {
-          "en": "Caesarean section — recovery",
-          "ar": "الولادة القيصرية — التعافي"
+          "ar": "ما يحدث أثناء الولادة القيصرية",
+          "en": "What happens during a caesarean"
         },
-        "url": "https://www.nhs.uk/conditions/caesarean-section/recovery/",
-        "retrieved": "2026-09-16"
+        "url": "https://www.nhs.uk/conditions/caesarean-section/what-happens/"
+      },
+      {
+        "id": "nhs_recovery",
+        "org": "NHS",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "التعافي بعد الولادة القيصرية",
+          "en": "Recovery after a caesarean section"
+        },
+        "url": "https://www.nhs.uk/conditions/caesarean-section/recovery/"
+      },
+      {
+        "id": "nhs_risks",
+        "org": "NHS",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "مخاطر الولادة القيصرية",
+          "en": "Risks of a caesarean section"
+        },
+        "url": "https://www.nhs.uk/conditions/caesarean-section/risks/"
+      },
+      {
+        "id": "nice_appendix_a",
+        "org": "NICE",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "الملحق أ: فوائد ومخاطر الولادة المهبلية والقيصرية",
+          "en": "Appendix A: benefits and risks of vaginal and caesarean birth"
+        },
+        "url": "https://www.nice.org.uk/guidance/ng192/resources/appendix-a-benefits-and-risks-of-vaginal-and-caesarean-birth-pdf-9074971693"
+      },
+      {
+        "id": "nice_ng192",
+        "org": "NICE",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "إرشادات الولادة القيصرية: التوصيات",
+          "en": "Caesarean birth: recommendations"
+        },
+        "url": "https://www.nice.org.uk/guidance/ng192/chapter/Recommendations"
+      },
+      {
+        "id": "nhs_episiotomy",
+        "org": "NHS",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "شق العجان وتمزقاته",
+          "en": "Episiotomy and perineal tears"
+        },
+        "url": "https://www.nhs.uk/pregnancy/labour-and-birth/what-happens/episiotomy-and-perineal-tears/"
+      },
+      {
+        "id": "medline_vaginal",
+        "org": "MedlinePlus",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "بعد الولادة المهبلية في المستشفى",
+          "en": "After vaginal delivery - in the hospital"
+        },
+        "url": "https://medlineplus.gov/ency/patientinstructions/000629.htm"
       }
     ],
-    "updated": "2026-09-16",
-    "datePublished": "2026-09-16",
     "keywords": [
-      "قيصري"
+      "الولادة القيصرية",
+      "ماهي الولادة القيصرية",
+      "الولادة القيصرية متى تكون",
+      "الولادة القيصرية في اي اسبوع",
+      "هل الولادة القيصرية مؤلمة",
+      "هل الولادة القيصرية خطيرة",
+      "هل الولادة القيصرية صعبة",
+      "جرح الولادة القيصرية متى يلتئم",
+      "بعد الولادة القيصرية متى يمكن ممارسة الرياضة",
+      "الولادة القيصرية الثانية"
     ],
     "related": [
       "/ar/articles/postpartum/postpartum-recovery",
+      "/ar/father/labour-signs",
       "/ar/articles/birth_cost/birth-cost-in-egypt",
-      "/ar/articles/birth_cost/saudi-arabia-birth-cost-2026",
-      "/ar/father/labour-signs"
-    ]
+      "/ar/articles/birth_cost/saudi-arabia-birth-cost-2026"
+    ],
+    "updated": "2026-12-30",
+    "datePublished": "2026-09-16"
   },
   {
     "cluster": "fasting",
@@ -21898,175 +23037,684 @@
       "height": 3771
     },
     "eyebrow": {
-      "ar": "الأربعين",
-      "en": "The forty days"
+      "ar": "الأربعين (فترة النفاس)",
+      "en": "The Forty Days (Postpartum)"
     },
     "title": {
-      "ar": "الأربعين (فترة النفاس): دليلكِ لأسابيع التعافي",
-      "en": "The Forty Days: Your Guide to Postpartum Recovery"
+      "ar": "النفاس: دليل التعافي الجسدي والنفسي بعد الولادة أسبوعًا بأسبوع",
+      "en": "Postpartum recovery: week-by-week guide to physical and mental healing"
     },
     "metaTitle": {
-      "ar": "الأربعين (فترة النفاس): دليلكِ لأسابيع التعافي",
-      "en": "The Forty Days: Your Guide to Postpartum Recovery"
+      "ar": "النفاس: التعافي الجسدي والنفسي بعد الولادة | نواة",
+      "en": "Postpartum Recovery: Week-by-Week Guide | Nawah"
     },
     "description": {
-      "ar": "دليل لتعافيكِ الجسدي والنفسي بعد الولادة: النزيف، العناية بالعجان والثدي، والفرق بين كآبة الأمومة واكتئاب ما بعد الولادة.",
-      "en": "Recovery in the forty days after birth: bleeding, stitches and breast care, and how the baby blues differ from postpartum depression."
+      "ar": "يستمر دم النفاس طبيًا من ٦ إلى ٨ أسابيع، وتلتئم الغرز خلال شهر، ويعود احتمال الحمل من اليوم ٢١ بعد الولادة، مع ضرورة متابعة علامات الخطر.",
+      "en": "Postpartum bleeding lasts 6 to 8 weeks, stitches heal within 1 month, pregnancy is possible from day 21, and urgent warning signs need same-day care."
     },
     "standfirst": {
-      "ar": "جسدكِ يحتاج أسابيع ليتعافى، ومشاعركِ تستحق الانتباه بقدر جسدكِ. إليكِ ما هو متوقع، وما الذي يستدعي الاتصال بطبيبكِ فورًا.",
-      "en": "Your body needs weeks to recover, and your feelings deserve as much attention as your body does. Here's what's expected, and what means calling your doctor right away."
+      "ar": "يتوقف دم النفاس عادةً خلال ٦ إلى ٨ أسابيع بعد الولادة، وتلتئم الغرز القابلة للذوبان خلال شهر واحد، بينما تزول كآبة الأسبوع الأول خلال أسبوعين. يبدأ احتمال حدوث حمل جديد من اليوم ٢١، ويستدعي أي نزيف مفاجئ غزير أو ألم متزايد أو تغير نفسي حاد تدخلًا طبيًا فوريًا.",
+      "en": "Postpartum bleeding usually stops within 6 to 8 weeks after birth, dissolving stitches heal within 1 month, and first-week baby blues pass within 2 weeks. Pregnancy is possible from day 21, and sudden heavy bleeding, worsening pain, or severe mood changes need immediate medical care."
     },
     "sections": [
       {
-        "heading": {
-          "ar": "النزيف بعد الولادة",
-          "en": "Bleeding after birth"
-        },
         "body": [
           {
-            "ar": "يبدأ جسمكِ بالتعافي فور الولادة. ستلاحظين نزول دم يشبه الدورة الشهرية الغزيرة، يستمر متقطعًا حتى نحو ستة أسابيع. يتغيّر لون الدم تدريجيًا من الأحمر الداكن إلى البني، ثم يقل حتى يتوقف.",
-            "en": "Your body starts recovering right after birth. You'll notice bleeding like a heavy period, continuing on and off for up to around six weeks. The blood gradually shifts from dark red to brown, then lightens and tapers off until it stops."
+            "ar": "النفاس هو مرحلة التعافي بعد الولادة، ويتوقف النزيف بعد ٦ إلى ٨ أسابيع وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وقد يستمر النزيف أحيانًا مدة أطول، بينما تلتئم الغرز القابلة للذوبان خلال شهر واحد. تبدأ هذه المرحلة فور الولادة، وتمكث معظم الأمهات ٢٤ ساعة في المستشفى بعد الولادة المهبلية.",
+            "en": "Postpartum recovery is the healing stage after childbirth, when bleeding usually stops after 6 to 8 weeks, according to the NHS. Bleeding can sometimes last longer, while dissolving stitches heal within 1 month. This stage starts right after birth, and most women stay in the hospital about 24 hours after a vaginal delivery."
           },
           {
-            "ar": "خلال هذه الفترة قد تشعرين أيضًا بألم في منطقة العجان إذا خضعتِ لخياطة — اغسليها يوميًا للمساعدة على منع الالتهاب. وستشعرين بامتلاء وثقل في ثدييكِ حين يبدأ إنتاج الحليب الفعلي في الأيام الأولى.",
-            "en": "During this time you may also feel pain around the perineum if you had stitches — bathe them daily to help prevent infection. Your breasts will feel full and tender once your milk properly comes in during the first few days."
+            "ar": "يشير مصطلح الأربعين في المجتمع إلى الأسابيع الأولى بعد الولادة، لكن التعافي الطبي لا ينحصر دائمًا في أربعين يومًا. ينخفض معظم النزيف في الأسبوع الأول، وتنتظر الأنشطة الشاقة والعلاقة الزوجية نحو ٦ أسابيع. هذه الصفحة دليل طبي للتعافي الجسدي والنفسي، أما أسئلة الصلاة والصيام فجوابها عند الجهة الدينية التي تثقون بها. أعد فريق نواة هذا المحتوى من المصادر الطبية الموثوقة، ولم يكتبه أو يراجعه طبيب.",
+            "en": "In society, the term forty days refers to the first weeks after birth, though medical recovery does not always end at 40 days. Bleeding drops most in the first week, while strenuous activities and sex wait about 6 weeks. This page is a medical guide to physical and mental recovery; for religious questions such as prayer or fasting, please consult your own trusted religious authority. The Nawah team prepared this content from trusted medical sources, and no clinician wrote or reviewed the page."
+          },
+          {
+            "ar": "يتضمن التعافي الطبي متابعة دم النفاس، والتئام الغرز، وتغيرات الثدي، إلى جانب التغيرات النفسية في الأسابيع الأولى. وتنبه هيئة الخدمات الصحية البريطانية (NHS) إلى إمكانية حدوث حمل جديد من اليوم ٢١ بعد الولادة. ويظل هذا الاحتمال قائمًا حتى أثناء الرضاعة الطبيعية وقبل عودة الدورة الشهرية للأم.",
+            "en": "Medical recovery covers monitoring postpartum bleeding, stitch healing, breast changes, and mood shifts during the early weeks. The NHS notes that pregnancy is possible from 21 days after birth. This remains true even while breastfeeding and before a period returns."
+          },
+          {
+            "ar": "قد يبدأ ارتفاع ضغط الدم المرتبط بالحمل بعد الولادة. لذلك تواصلوا مع الطبيب فورًا عند تورم اليدين أو الوجه أو العينين أو زيادة الوزن المفاجئة.",
+            "en": "High blood pressure of pregnancy can also start after birth. Contact the doctor right away for swelling of the hands, face, or eyes, or sudden weight gain."
           }
         ],
         "cites": [
-          "medlineplus-postpartum-care"
-        ]
+          "src1",
+          "src3",
+          "src4",
+          "src5"
+        ],
+        "heading": {
+          "ar": "ما هو النفاس بعد الولادة ومدته الطبية",
+          "en": "What postpartum recovery is medically and how long it takes"
+        }
       },
       {
-        "heading": {
-          "ar": "كآبة الأمومة واكتئاب ما بعد الولادة",
-          "en": "Baby blues and postpartum depression"
-        },
         "body": [
           {
-            "ar": "من الشائع أن تشعري بالحزن أو القلق أو التهيّج لبضعة أيام بعد الولادة — وهو ما يُعرف بكآبة الأمومة، ويزول عادة خلال أسبوعين دون علاج.",
-            "en": "It's common to feel low, anxious, or irritable for a few days after birth — this is the baby blues, and it usually passes within two weeks without treatment."
+            "ar": "يمتد التعافي في النفاس حتى فحص الأسابيع من ٦ إلى ٨ وفقاً لهيئة الخدمات الصحية البريطانية (NHS). تمتد الإقامة المعتادة في المستشفى نحو ٢٤ ساعة بعد الولادة المهبلية. ويلخص الجدول التالي التغيرات الجسدية والمزاجية المتوقعة في كل مرحلة زمنية، وما ينبغي عليكم فعله خلالها.",
+            "en": "Postpartum recovery extends through the 6 to 8 week check, according to the NHS. Most women stay in the hospital about 24 hours after a vaginal birth. The table below summarizes physical and mood changes across each timeframe and what you should do."
           },
           {
-            "ar": "أما إذا استمرت هذه المشاعر أكثر من ذلك، أو ازدادت سوءًا، أو صار من الصعب عليكِ تدبّر يومكِ، فهذا يشير إلى اكتئاب ما بعد الولادة — حالة مختلفة تمامًا، وقابلة للعلاج، تحتاج مساعدة مختصة. لا تحمّلي نفسكِ فوق طاقتها انتظارًا لأن يزول الأمر وحده.",
-            "en": "If these feelings last longer than that, get worse, or make it hard to cope day to day, that points to postpartum depression — a different, treatable condition that needs professional help. Don't push yourself to wait it out alone."
+            "ar": "المدد في الجدول تقريبية. علامات الخطر لا تنتظر موعدها في الجدول: اطلبوا الطبيب في أي يوم تظهر فيه.",
+            "en": "The times in the table are approximate. Warning signs do not wait for their row: call the doctor on any day they appear."
           }
         ],
         "cites": [
-          "medlineplus-postpartum-care"
-        ]
+          "src1",
+          "src2",
+          "src3",
+          "src4",
+          "src5",
+          "src6",
+          "src7",
+          "src8",
+          "src9"
+        ],
+        "heading": {
+          "ar": "النفاس كم يوم يستمر: المراحل أسبوعًا بأسبوع",
+          "en": "How many days postpartum lasts week by week"
+        },
+        "table": {
+          "head": [
+            {
+              "ar": "المرحلة",
+              "en": "Timeframe"
+            },
+            {
+              "ar": "الجسم",
+              "en": "Body"
+            },
+            {
+              "ar": "المزاج",
+              "en": "Mood"
+            },
+            {
+              "ar": "ما ينبغي فعله",
+              "en": "What to do"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "أول ٢٤ ساعة",
+                "en": "First 24 hours"
+              },
+              {
+                "ar": "إقامة ٢٤ ساعة بالمستشفى، ونزيف مع خثرات صغيرة، وحرقة بول.",
+                "en": "About 24 hours in hospital, bleeding with small clots, and stinging urine."
+              },
+              {
+                "ar": "مشاعر متقلبة وحاجة إلى الراحة.",
+                "en": "Changing feelings and a need for rest."
+              },
+              {
+                "ar": "فوط نظيفة، ومراجعة الطبيب باليوم نفسه عند احتباس البول ٦ ساعات.",
+                "en": "Use clean pads; see a doctor the same day if no urine within 6 hours."
+              }
+            ],
+            [
+              {
+                "ar": "الأسبوع الأول",
+                "en": "First week"
+              },
+              {
+                "ar": "انخفاض أكبر بالدم وتغير لونه، وغرز، وألم انقباض الرحم.",
+                "en": "Sharpest drop in bleeding, color shift, stitches, and womb-shrinking tummy cramps."
+              },
+              {
+                "ar": "كآبة الأسبوع الأول شائعة، وقد يظهر الذهان فجأة.",
+                "en": "Common baby blues; start of the onset window for postpartum psychosis."
+              },
+              {
+                "ar": "ثلج بمنشفة، وباراسيتامول، ومشي لطيف، ومراقبة الذهان والتهاب الثدي.",
+                "en": "Towel-wrapped ice, paracetamol, gentle walking, and watch for psychosis and mastitis."
+              }
+            ],
+            [
+              {
+                "ar": "الأسبوعان الثاني والثالث",
+                "en": "Weeks 2 to 3"
+              },
+              {
+                "ar": "دم وردي ثم أصفر أو أبيض، وزيادة الأحمر يوم ٧ إلى ١٤.",
+                "en": "Pink then yellow or white discharge; red bleeding may briefly rise days 7 to 14."
+              },
+              {
+                "ar": "زوال الكآبة بأسبوعين؛ استمرارها يشير للاكتئاب، وقد يظهر الذهان فجأة.",
+                "en": "Blues pass within 2 weeks; lasting low mood may be depression; psychosis can start suddenly."
+              },
+              {
+                "ar": "منع الحمل من اليوم ٢١، ومراجعة الطبيب إن دام ألم الغرز ٢ إلى ٣ أسابيع.",
+                "en": "Contraception from day 21; see a doctor if stitch pain lasts over 2 to 3 weeks."
+              }
+            ],
+            [
+              {
+                "ar": "الأسابيع من الرابع إلى السادس",
+                "en": "Weeks 4 to 6"
+              },
+              {
+                "ar": "التئام الغرز خلال شهر، وتناقص الدم وتوقفه غالبًا بالأسبوع السادس.",
+                "en": "Stitches heal within 1 month; bleeding lessens and may stop around week 6."
+              },
+              {
+                "ar": "احتمال ظهور اكتئاب ما بعد الولادة للأم أو الأب بالسنة الأولى.",
+                "en": "Postnatal depression can affect mothers or fathers anytime in the first year."
+              },
+              {
+                "ar": "تمارين قاع الحوض ١٠ مرات ٣ مرات يوميًا، وانتظار ٦ أسابيع للعلاقة الزوجية والسدادات القطنية والجري.",
+                "en": "Pelvic floor squeezes 10 times, 3 times daily; wait 6 weeks for sex, tampons, and jogging."
+              }
+            ],
+            [
+              {
+                "ar": "فحص الأسابيع من ٦ إلى ٨",
+                "en": "The 6 to 8 week check"
+              },
+              {
+                "ar": "توقف النزيف بالأسبوع ٦ إلى ٨، وانغلاق فجوة البطن بالأسبوع الثامن.",
+                "en": "Bleeding usually stops by 6 to 8 weeks; tummy muscle gap usually closes by 8 weeks."
+              },
+              {
+                "ar": "متابعة مزاج الأم والأب ومناقشة الطبيب عند أي حزن مستمر.",
+                "en": "Monitor both parents' moods and speak to a doctor about any persistent low mood."
+              },
+              {
+                "ar": "إجراء الفحص، والسؤال إن بقيت فجوة البطن، ثم بدء الرياضة الشاقة.",
+                "en": "Attend the check, ask the doctor if the tummy gap remains, then start high-impact exercise."
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "يتناقص دم النفاس تدريجيًا، ويتوقف عادةً بعد ٦ إلى ٨ أسابيع وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وقد يستمر النزيف أحيانًا مدة أطول لدى بعض النساء. يتحول الدم ببطء من اللون الأحمر إلى الوردي، ثم يصبح إفرازًا أصفر أو أبيض.",
+            "en": "Postpartum bleeding gradually lessens and usually stops after 6 to 8 weeks, according to the NHS. It can sometimes last longer for some women. Bleeding slowly turns from red to pink, then becomes a yellow or white discharge."
+          },
+          {
+            "ar": "ينخفض النزيف بأكبر قدر في الأسبوع الأول، وقد تخرج خثرات صغيرة عند الوقوف مبكرًا. ويمكن أن يزداد الدم الأحمر مؤقتًا حول اليوم ٧ إلى ١٤. كما تشعر بعض الأمهات بألم في البطن أثناء انقباض الرحم، خصوصًا وقت الرضاعة. وتشدد موسوعة MedlinePlus الطبية على أن تكون الفوط والمناشف المستخدمة في هذه الفترة نظيفة تمامًا.",
+            "en": "Bleeding drops most in the first week, and small clots can pass early on when getting up. Red bleeding can increase briefly around day 7 to 14. Some women feel tummy pain as the womb shrinks, especially when breastfeeding. MedlinePlus emphasizes that all pads and towels used must be clean."
+          },
+          {
+            "ar": "اتصلوا بالإسعاف أو راجعوا الطبيب في اليوم نفسه إذا ازداد الدم فجأة أو لم يتناقص. ولا تنتظروا أن يتحسن وحده.",
+            "en": "Call an ambulance or see a doctor the same day if the bleeding suddenly gets heavier or does not lessen. Do not wait for it to improve on its own."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "اتصلوا بالإسعاف فورًا عند نزيف مفاجئ غزير جدًا أو مصحوب بإغماء أو دوار أو خفقان.",
+            "en": "Call an ambulance immediately for sudden very heavy bleeding, or bleeding with feeling faint, dizzy, or a pounding heart."
+          },
+          {
+            "ar": "راجعوا الطبيب عند ازدياد الدم أو عدم تناقصه أو خروج خثرات دموية.",
+            "en": "See a doctor if bleeding gets heavier, does not lessen, or passes clots."
+          },
+          {
+            "ar": "راجعوا الطبيب عند رائحة كريهة أو ألم بطن متزايد أو حرارة فوق ٣٨ درجة مئوية.",
+            "en": "See a doctor for a bad smell, worsening tummy pain, or a temperature over 38°C."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src4",
+          "src5"
+        ],
+        "heading": {
+          "ar": "دم النفاس متى ينتهي، وألوانه، ومتى يكون غزيرًا",
+          "en": "When postpartum bleeding ends, its colours, and when it is too heavy"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "تذوب الغرز الناتجة عن التمزق أو الشق وتلتئم خلال شهر واحد وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وقد تشعر الأم بحرقة عند التبول في اليوم الأول بعد الولادة.",
+            "en": "Stitches from a tear or cut dissolve and should heal within 1 month, according to the NHS. Passing urine may sting on the first day after birth."
+          },
+          {
+            "ar": "يُعد الباراسيتامول مناسبًا لتخفيف الألم أثناء الرضاعة الطبيعية، بينما لا يناسبها الأسبرين. ويخفف كيس الثلج الملفوف بمنشفة ألم الغرز، مع تجنب وضع الثلج مباشرة على الجلد. وإذا استمر الألم أكثر من أسبوعين إلى ٣ أسابيع، فالتحدث إلى الطبيب ضروري.",
+            "en": "Paracetamol is suitable for pain relief while breastfeeding, while aspirin is not. An ice pack wrapped in a towel eases stitch pain, and ice must never touch bare skin. Speak to a doctor if pain lasts longer than 2 to 3 weeks."
+          },
+          {
+            "ar": "أما تفاقم الألم بين المهبل والشرج فيتطلب مراجعة الطبيب فورًا. كذلك يتطلب فقدان التحكم بالبول أو البراز مراجعة الطبيب باليوم نفسه. وتنطبق قاعدة المراجعة في اليوم نفسه على مرور ٦ ساعات بعد الولادة دون خروج بول.",
+            "en": "Pain between the vagina and anus that gets worse requires seeing a doctor. Losing control of urine or stool also requires same-day medical care. The same-day rule applies if there is no urine within 6 hours after birth."
+          },
+          {
+            "ar": "بعد الولادة القيصرية يختلف الجرح والتعافي: التفاصيل في [القيصرية والولادة الطبيعية: الفروق والتعافي](/articles/csection/c-section-vs-vaginal-birth).",
+            "en": "After a caesarean the wound and the recovery are different: see [caesarean and vaginal birth compared](/articles/csection/c-section-vs-vaginal-birth)."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "استخدموا ثلجًا ملفوفًا بمنشفة لتخفيف ألم الغرز، وتجنبوا ملامسته للجلد مباشرة.",
+            "en": "Use a towel-wrapped ice pack to ease stitch pain, never placing ice directly on the skin."
+          },
+          {
+            "ar": "تناولوا الباراسيتامول للألم أثناء الرضاعة وتجنبوا الأسبرين.",
+            "en": "Take paracetamol for pain while breastfeeding and avoid aspirin."
+          },
+          {
+            "ar": "راجعوا الطبيب إن دام الألم فوق أسبوعين إلى ٣ أسابيع أو احتبس البول ٦ ساعات أو فُقد التحكم فيه.",
+            "en": "See a doctor if pain lasts over 2 to 3 weeks, no urine passes within 6 hours, or bowel or bladder control is lost."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src3",
+          "src5",
+          "src9"
+        ],
+        "heading": {
+          "ar": "غرز الولادة واستخدام المرحاض وتخفيف الألم في النفاس",
+          "en": "Birth stitches, toilet care, and pain relief during postpartum"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "التهاب الثدي هو ظهور منطقة متورمة وساخنة ومؤلمة غالبًا في ثدي واحد بسرعة وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وقد تصاحب هذا التورم السريع حمى وآلام في الجسم.",
+            "en": "Mastitis is a swollen, hot, painful area, usually in one breast, that comes on quickly, according to the NHS. Fever and body aches can sometimes accompany this sudden swelling."
+          },
+          {
+            "ar": "تنصح هيئة الخدمات الصحية البريطانية (NHS) بالاستمرار في الرضاعة الطبيعية عند الإصابة بالتهاب الثدي. وتفيد الكمادات الباردة دون ضغط قوي، مع استخدام الباراسيتامول أو الإيبوبروفين لتخفيف الألم. وإذا لم تتحسن الأعراض خلال ١٢ إلى ٢٤ ساعة، تجب مراجعة الطبيب.",
+            "en": "The NHS advises continuing to breastfeed when mastitis develops. Cold compresses without firm pressure help, along with paracetamol or ibuprofen for pain. See a doctor if symptoms do not improve within 12 to 24 hours."
+          },
+          {
+            "ar": "إذا ساءت الأعراض بسرعة فاطلبوا طبيبًا بصفة عاجلة في اليوم نفسه. وتجنبوا الضغط القوي على المنطقة المتورمة.",
+            "en": "If the symptoms get worse quickly, see a doctor urgently the same day. Avoid firm pressure on the swollen area."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "استمروا في الرضاعة الطبيعية بانتظام رغم الألم.",
+            "en": "Keep breastfeeding regularly despite pain."
+          },
+          {
+            "ar": "ضعوا كمادة باردة ١٠ دقائق كل ساعة دون ضغط قوي على الثدي المصاب.",
+            "en": "Apply a cold compress for 10 minutes every hour without firm pressure on the affected breast."
+          },
+          {
+            "ar": "تناولوا الباراسيتامول أو الإيبوبروفين وراجعوا الطبيب إن لم يتحسن التهاب الثدي خلال ١٢ إلى ٢٤ ساعة.",
+            "en": "Take paracetamol or ibuprofen and see a doctor if mastitis is not better within 12 to 24 hours."
+          }
+        ],
+        "cites": [
+          "src6"
+        ],
+        "heading": {
+          "ar": "تغيرات الثدي والتهاب الثدي في فترة النفاس",
+          "en": "Breast changes and mastitis during postpartum"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "هبوط المزاج بالأسبوع الأول شائع ويُعرف بكآبة ما بعد الولادة ويزول خلال أسبوعين وفقاً لهيئة الخدمات الصحية البريطانية (NHS). لكن استمرار الحزن أكثر من أسبوعين أو بدايته لاحقًا يميز حالة طبية مختلفة عن الكآبة العابرة. وللزوج دليل مستقل عن [مزاج زوجته ومتى يكون اكتئابًا](/father/her-mood).",
+            "en": "Low mood in the first week is common, known as baby blues, and passes within 2 weeks, according to the NHS. Low mood that starts later or lasts over 2 weeks points to a different condition from passing blues. Husbands have their own guide to [her mood and when it is depression](/father/her-mood)."
+          },
+          {
+            "ar": "اكتئاب ما بعد الولادة هبوط مزاجي يبدأ لاحقًا أو يدوم فوق أسبوعين. يمكن أن يبدأ هذا الاكتئاب في أي وقت خلال السنة الأولى، وقد يصيب الآباء أيضًا. ويُعالج اكتئاب ما بعد الولادة بالعلاج الكلامي أو الأدوية، وتناسب مضادات اكتئاب عديدة الرضاعة الطبيعية.",
+            "en": "Postnatal depression is low mood that starts later or lasts longer than 2 weeks. It can begin any time in the first year, and fathers can experience it too. It is treated with talking therapy or medicines, and many antidepressants can be taken while breastfeeding."
+          },
+          {
+            "ar": "ذهان ما بعد الولادة حالة طارئة تصيب نحو ١ من كل ١٬٠٠٠ أم. يبدأ الذهان عادةً فجأة خلال أسبوعين من الولادة، وقد لا تلاحظ الأم نفسها أنها مريضة. لذلك يجب على الزوج أو الأسرة التحرك باليوم نفسه، وتتعافى معظم النساء تمامًا مع العلاج الطبي.",
+            "en": "Postpartum psychosis is a medical emergency affecting about 1 in 1,000 mothers. It usually starts suddenly within 2 weeks of birth, and the mother may not notice she is ill. The husband or family must act the same day, and most women recover fully with treatment."
+          },
+          {
+            "ar": "أفكار إيذاء النفس أو الطفل أو أي شخص آخر حالة طارئة. لا تتركوا الأم وحدها، واتصلوا بالإسعاف أو توجهوا إلى أقرب قسم طوارئ إذا كان الخطر قريبًا. وهذه علامات الذهان:",
+            "en": "Thoughts of harming yourself, the baby or anyone else are an emergency. Do not leave the mother alone, and call an ambulance or go to the nearest emergency department if the danger is close. These are the signs of psychosis:"
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "سماع أصوات أو رؤية أشياء غير موجودة.",
+            "en": "Hearing or seeing things that are not there."
+          },
+          {
+            "ar": "معتقدات غريبة أو مخاوف غير مبررة تبدأ فجأة لدى الأم.",
+            "en": "Strange beliefs or unexplained fears that start suddenly."
+          },
+          {
+            "ar": "تحدث سريع جدًا مع تململ وتقلبات مزاجية حادة تستلزم تدخل الأسرة باليوم نفسه.",
+            "en": "Very fast talk with restlessness and quick mood changes requiring same-day family action."
+          }
+        ],
+        "cites": [
+          "src7",
+          "src8",
+          "src9"
+        ],
+        "heading": {
+          "ar": "المزاج في النفاس بين الكآبة واكتئاب ما بعد الولادة والذهان",
+          "en": "Mood during postpartum: baby blues, postnatal depression, and psychosis"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "تنتظر الرياضة عالية الشدة فحص الأسابيع ٦ إلى ٨ وفقاً لهيئة الخدمات الصحية البريطانية (NHS). أما المشي والتمدد اللطيف فيمكن أن تبدأهما الأم فور شعورها بالاستعداد الجسدي لذلك. وتوصي موسوعة MedlinePlus الطبية بالانتظار نحو ٦ أسابيع قبل الجري أو رفع الأوزان أو استخدام السدادات القطنية.",
+            "en": "High-impact exercise waits until after the 6 to 8 week check, according to the NHS. Walking and gentle stretching can start when the mother feels physically ready. MedlinePlus advises waiting about 6 weeks for jogging, lifting weights, or using tampons."
+          },
+          {
+            "ar": "تنغلق الفجوة بين عضلات البطن عادةً بحلول الأسبوع الثامن. وإذا بقيت هذه الفجوة بعد الأسبوع الثامن، فيجب سؤال الطبيب عنها أثناء المراجعة.",
+            "en": "The gap between the tummy muscles usually closes by 8 weeks. If the gap is still there after week 8, ask the doctor about it at the visit."
+          },
+          {
+            "ar": "يمكن حدوث الحمل بدءًا من اليوم ٢١ بعد الولادة. ويحدث ذلك حتى مع الرضاعة الطبيعية وقبل عودة الدورة الشهرية لدى الأم. كما تنصح موسوعة MedlinePlus الطبية بالانتظار نحو ٦ أسابيع قبل استئناف العلاقة الزوجية بعد الولادة. لذلك يُستحسن مناقشة وسائل منع الحمل المناسبة مع الطبيب قبل مرور ٢١ يومًا.",
+            "en": "Pregnancy is possible from 21 days after birth. This applies even while breastfeeding and before a period returns. MedlinePlus also recommends waiting about 6 weeks before resuming sexual intercourse. Discuss suitable contraception with a doctor before 21 days pass."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "شد عضلات قاع الحوض ورفعها كحبس البول والغازات ١٠ مرات، ٣ مرات يوميًا.",
+            "en": "Squeeze and lift pelvic floor muscles as if holding in urine and wind, 10 times, 3 times a day."
+          },
+          {
+            "ar": "الانتظار نحو ٦ أسابيع للعلاقة الزوجية والسدادات القطنية والجري والأوزان.",
+            "en": "Wait about 6 weeks before sex, tampons, jogging, or lifting weights."
+          },
+          {
+            "ar": "سؤال الطبيب إذا بقيت الفجوة بين عضلات البطن بعد الأسبوع الثامن.",
+            "en": "Ask a doctor if the gap between tummy muscles remains after 8 weeks."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src2",
+          "src4"
+        ],
+        "heading": {
+          "ar": "الحركة وتمارين قاع الحوض ومنع الحمل في فترة النفاس",
+          "en": "Movement, pelvic floor exercises, and contraception during postpartum"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "يتحرك الزوج والأسرة باليوم نفسه عند ظهور ذهان ما بعد الولادة وفقاً لهيئة الخدمات الصحية البريطانية (NHS). فالأم المصابة بهذا الذهان قد لا تلاحظ أصلًا أنها مريضة وتحتاج إلى علاج عاجل. كما يمكن أن يصيب اكتئاب ما بعد الولادة الآباء أيضًا في أي وقت خلال السنة الأولى.",
+            "en": "The husband and family must act the same day if postpartum psychosis appears, according to the NHS. A mother with psychosis may not realize she is ill and needs urgent treatment. Postnatal depression can affect fathers too at any time in the first year."
+          },
+          {
+            "ar": "جهّزوا الفوط والمناشف النظيفة وكيس الثلج الملفوف بمنشفة. ويمكن للأب أن يتولى [تجشؤ الرضيع بعد الرضاعة](/articles/father_expansion/burping-baby-after-feeding) و[تهدئة بكائه](/father/soothing-crying-baby) و[تجهيز مكان نومه](/father/safe-sleep-setup)، فتنال الأم وقتًا للراحة.",
+            "en": "Keep clean pads and towels ready, and an ice pack wrapped in a towel. The father can take over [burping the baby after feeds](/articles/father_expansion/burping-baby-after-feeding), [soothing the crying](/father/soothing-crying-baby) and [setting up the place where the baby sleeps](/father/safe-sleep-setup), so the mother gets time to rest."
+          },
+          {
+            "ar": "انتبهوا لصحة الأب النفسية أيضًا: [الاكتئاب والقلق يصيبان الآباء الجدد](/father/fathers-mental-health)، ولهما علاج.",
+            "en": "Look after the father too: [new fathers can have depression and anxiety](/father/fathers-mental-health), and both are treatable."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "التحرك باليوم نفسه عند أعراض الذهان لأن الأم قد لا تدرك مرضها.",
+            "en": "Act the same day on psychosis symptoms because the mother may not notice she is ill."
+          },
+          {
+            "ar": "توفير فوط ومناشف نظيفة، وتجهيز كمادات الثلج ملفوفة بمنشفة، ومساعدتها عند التهاب الثدي.",
+            "en": "Provide clean pads and towels, prepare towel-wrapped ice packs, and assist with mastitis cold compresses."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src5",
+          "src6",
+          "src7",
+          "src8",
+          "src9"
+        ],
+        "heading": {
+          "ar": "دور الزوج والأسرة في مساندة الأم خلال فترة النفاس",
+          "en": "How the husband and family can support the mother during postpartum"
+        }
       }
     ],
     "redFlags": {
+      "cites": [
+        "src1",
+        "src4",
+        "src8",
+        "src9"
+      ],
       "intro": {
-        "ar": "اتصلي بطبيبكِ أو القابلة فورًا إذا لاحظتِ أيًا مما يلي:",
-        "en": "Contact your doctor or midwife right away if you notice any of the following:"
+        "ar": "تستدعي الأعراض التالية طلب الإسعاف فورًا أو مراجعة الطبيب في اليوم نفسه دون تأجيل:",
+        "en": "The following symptoms require calling an ambulance immediately or seeing a doctor the same day without delay:"
       },
       "items": [
         {
-          "ar": "نزيف مفاجئ أو غزير، خصوصًا مع شعوركِ بالدوار.",
-          "en": "Sudden or heavy bleeding, especially if you feel dizzy."
+          "ar": "نزيف مفاجئ شديد الغزارة، أو نزيف يرافقه دوار أو إغماء أو تسارع خفقان القلب، ويتطلب الاتصال بالإسعاف فورًا.",
+          "en": "Sudden or very heavy bleeding, or bleeding with dizziness, fainting, or a pounding heart; call an ambulance immediately."
         },
         {
-          "ar": "حمّى أو قشعريرة أو ألم في البطن، خصوصًا مع إفرازات مهبلية كريهة الرائحة.",
-          "en": "Fever, chills, or tummy pain — especially with foul-smelling vaginal discharge."
+          "ar": "ارتفاع الحرارة فوق ٣٨ درجة مئوية، أو قشعريرة، أو إفرازات ذات رائحة كريهة.",
+          "en": "A temperature over 38°C, shivering, or bad-smelling discharge."
         },
         {
-          "ar": "صداع شديد أو مستمر.",
-          "en": "A severe or ongoing headache."
+          "ar": "صداع شديد أو مستمر، أو تورم مفاجئ في اليدين أو الوجه أو العينين، أو زيادة مفاجئة في الوزن.",
+          "en": "A severe or lasting headache, sudden swelling of the hands, face, or eyes, or sudden weight gain."
         },
         {
           "ar": "ضيق في التنفس أو ألم في الصدر.",
           "en": "Shortness of breath or chest pain."
         },
         {
-          "ar": "ألم أو احمرار أو تورّم في ربلة الساق.",
-          "en": "Pain, redness, or swelling in your calf."
+          "ar": "ألم أو احمرار أو تورم في ساق واحدة (ربلة الساق).",
+          "en": "Pain, redness, or swelling in one calf."
         },
         {
-          "ar": "أفكار عن إيذاء نفسكِ أو طفلكِ.",
-          "en": "Thoughts of harming yourself or your baby."
+          "ar": "ألم في البطن أو ألم في الغرز يزداد سوءًا بمرور الوقت.",
+          "en": "Tummy pain or stitches pain that gets worse."
+        },
+        {
+          "ar": "سماع أو رؤية أشياء غير موجودة، أو أفكار مشوشة ومعتقدات غريبة.",
+          "en": "Hearing or seeing things that are not there, or confused thoughts and strange beliefs."
+        },
+        {
+          "ar": "أفكار بإيذاء النفس أو الطفل أو أي شخص آخر: لا تتركوا الأم وحدها، واتصلوا بالإسعاف إن كان الخطر قريبًا.",
+          "en": "Thoughts of harming yourself, the baby, or someone else: do not leave the mother alone, and call an ambulance if the danger is close."
+        },
+        {
+          "ar": "عدم خروج بول خلال ٦ ساعات بعد الولادة، أو فقدان السيطرة على البول أو البراز.",
+          "en": "No urine within 6 hours after birth, or losing control of urine or stool."
         }
-      ],
-      "cites": [
-        "nhs-cuh-postnatal-symptoms"
       ]
-    },
-    "cta": {
-      "headline": {
-        "ar": "تابعي أسابيعكِ بعد الولادة مع نواة",
-        "en": "Track your weeks after birth with Nawah"
-      },
-      "body": {
-        "ar": "سجّلي أعراضكِ ومزاجكِ يوميًا عبر أداة تتبع الأعراض في نواة، لتلاحظي أي تغيّر يستحق مشاركته مع طبيبكِ.",
-        "en": "Log your symptoms and mood day by day with Nawah's symptom tracker, so you notice any change worth raising with your doctor."
-      },
-      "button": {
-        "ar": "جربي نواة",
-        "en": "Try Nawah"
-      }
     },
     "faqs": [
       {
-        "q": {
-          "ar": "متى يجب أن أقلق من النزيف بعد الولادة؟",
-          "en": "When should I worry about postpartum bleeding?"
-        },
         "a": {
-          "ar": "إذا كان النزيف مفاجئًا وغزيرًا خصوصًا مع دوار، أو صاحبته حمّى أو رائحة كريهة، فاتصلي بطبيبكِ فورًا. النزيف الخفيف المتناقص تدريجيًا على مدى أسابيع أمر متوقع.",
-          "en": "If the bleeding is sudden and heavy — especially with dizziness — or comes with fever or a bad smell, call your doctor right away. Light bleeding that gradually tapers off over several weeks is expected."
+          "ar": "من الناحية الطبية، يتوقف دم النفاس عادةً بعد ٦ إلى ٨ أسابيع وقد يستمر أحيانًا مدة أطول وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وتلتئم غرز الولادة القابلة للذوبان خلال شهر واحد، بينما تنغلق فجوة عضلات البطن عادةً بحلول الأسبوع الثامن. لذلك يمتد التعافي الجسدي لما بعد الأربعين يومًا لدى كثير من الأمهات.",
+          "en": "Medically, postpartum bleeding usually stops after 6 to 8 weeks and sometimes lasts longer, according to the NHS. Dissolving birth stitches heal within 1 month, and the abdominal muscle gap usually closes by 8 weeks. Physical recovery therefore often extends beyond 40 days."
         },
-        "cites": [
-          "nhs-cuh-postnatal-symptoms"
-        ]
+        "q": {
+          "ar": "هل النفاس ٤٠ يوم من الناحية الطبية؟",
+          "en": "Does postpartum recovery last 40 days medically?"
+        }
       },
       {
-        "q": {
-          "ar": "هل كآبة الأمومة نفس اكتئاب ما بعد الولادة؟",
-          "en": "Is the baby blues the same as postpartum depression?"
-        },
         "a": {
-          "ar": "لا. كآبة الأمومة أخف وتزول عادة خلال أسبوعين دون علاج. أما اكتئاب ما بعد الولادة فهو أطول وأشد وطأة، ويحتاج إلى مساعدة طبية مختصة.",
-          "en": "No. The baby blues are milder and usually pass within two weeks without treatment. Postpartum depression lasts longer and hits harder, and needs professional medical help."
+          "ar": "يبدأ فور ولادة الطفل. وينخفض النزيف بأكبر قدر خلال الأسبوع الأول، وفيه تظهر أيضًا كآبة ما بعد الولادة الشائعة، وتزول خلال أسبوعين.",
+          "en": "It starts right after the baby is born. Bleeding drops most in the first week, when the common baby blues also appear; they pass within 2 weeks."
         },
-        "cites": [
-          "medlineplus-postpartum-care"
-        ]
+        "q": {
+          "ar": "النفاس متى يبدأ بعد الولادة؟",
+          "en": "When does postpartum recovery start after birth?"
+        }
+      },
+      {
+        "a": {
+          "ar": "هو الفترة التي يستعيد فيها الجسم توازنه بعد الولادة، وتشمل توقف النزيف وانقباض الرحم والتئام الغرز وفقاً لهيئة الخدمات الصحية البريطانية (NHS). كما تشهد هذه المرحلة تغيرات في الثدي وتقلبات مزاجية تختلف بين الكآبة المؤقتة والاكتئاب أو الذهان النادر. وتُختتم المتابعة الأولية عادةً بفحص الأسابيع من ٦ إلى ٨ لدى الطبيب.",
+          "en": "It is the period when the body recovers after childbirth, including bleeding stopping, the womb shrinking, and stitches healing, according to the NHS. This stage also brings breast changes and mood shifts ranging from temporary blues to depression or rare psychosis. Initial follow-up usually ends with the 6 to 8 week medical check."
+        },
+        "q": {
+          "ar": "ما هو النفاس عند المرأة طبيًا؟",
+          "en": "What is the postpartum period for a woman medically?"
+        }
+      },
+      {
+        "a": {
+          "ar": "توصي موسوعة MedlinePlus الطبية بالانتظار نحو ٦ أسابيع بعد الولادة قبل استئناف العلاقة الزوجية. كما ينبغي تقييم أي ألم في الغرز يستمر أكثر من أسبوعين إلى ٣ أسابيع لدى الطبيب وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وإذا استمر الانزعاج أو الألم، فاستشيروا الطبيب قبل استئناف العلاقة.",
+          "en": "MedlinePlus recommends waiting about 6 weeks after childbirth before resuming sexual intercourse. Pain from stitches that lasts longer than 2 to 3 weeks should be discussed with a doctor, according to the NHS. If any pain lingers, seek medical advice before resuming intercourse."
+        },
+        "q": {
+          "ar": "النفاس متى يجامعها زوجها بعد الولادة؟",
+          "en": "When can intercourse resume after childbirth?"
+        }
+      },
+      {
+        "a": {
+          "ar": "يمكن حدوث الحمل بدءًا من اليوم ٢١ بعد الولادة، حتى مع الرضاعة الطبيعية وقبل عودة الدورة الشهرية وفقاً لهيئة الخدمات الصحية البريطانية (NHS). لذلك يُنصح باستشارة الطبيب بشأن وسيلة منع الحمل المناسبة قبل مرور ثلاثة أسابيع على الولادة. ولا تعتمدوا على غياب الدورة الشهرية لمنع الحمل خلال النفاس.",
+          "en": "Pregnancy is possible from 21 days after birth, even while breastfeeding and before a period returns, according to the NHS. Speak to a doctor about suitable contraception before 3 weeks pass after delivery. Do not rely on the absence of a period to prevent pregnancy during postpartum."
+        },
+        "q": {
+          "ar": "النفاس متى تأخذ الأم حبوب منع الحمل، ومتى يعود احتمال الحمل؟",
+          "en": "When is contraception needed and when can pregnancy happen again?"
+        }
+      },
+      {
+        "a": {
+          "ar": "لا. هذه الصفحة طبية فقط، وأسئلة الصلاة والصيام والطهارة جوابها عند الجهة الدينية التي تثقون بها.",
+          "en": "No. This page is medical only. Questions about prayer, fasting and purity belong to the religious authority you trust."
+        },
+        "q": {
+          "ar": "النفاس والصلاة: هل يوضح هذا الدليل الأحكام الدينية؟",
+          "en": "Does this postpartum guide answer religious rulings on prayer and fasting?"
+        }
+      },
+      {
+        "a": {
+          "ar": "كآبة ما بعد الولادة هبوط مزاجي شائع يظهر في الأسبوع الأول ويزول تلقائيًا خلال أسبوعين وفقاً لهيئة الخدمات الصحية البريطانية (NHS). أما اكتئاب ما بعد الولادة فيبدأ لاحقًا أو يستمر أكثر من أسبوعين في أي وقت خلال السنة الأولى، وقد يصيب الآباء أيضًا. ويُعالج الاكتئاب بالعلاج الكلامي أو أدوية تناسب الرضاعة الطبيعية.",
+          "en": "Baby blues is a common low mood in the first week that passes within 2 weeks, according to the NHS. Postnatal depression starts later or lasts longer than 2 weeks at any time in the first year, and can affect fathers too. Depression is treated with talking therapy or medicines that can be taken while breastfeeding."
+        },
+        "q": {
+          "ar": "ما الفرق بين كآبة ما بعد الولادة واكتئاب ما بعد الولادة؟",
+          "en": "What is the difference between baby blues and postnatal depression?"
+        }
       }
     ],
+    "cta": {
+      "body": {
+        "ar": "استخدموا ميزة «أسئلتي للزيارة القادمة» في تطبيق نواة لإضافة تساؤلاتكم حول التئام الغرز أو عضلات البطن أو منع الحمل قبل فحص الأسابيع من ٦ إلى ٨، ثم التأشير عليها عند الطبيب وحذفها بعد الزيارة.",
+        "en": "Use the My Questions for the Next Visit feature in the Nawah app to add your questions about stitches healing, abdominal muscles, or contraception before the 6 to 8 week check, tick them off at the appointment, and delete them afterward."
+      },
+      "button": {
+        "ar": "حمِّلوا تطبيق الحمل",
+        "en": "Download the pregnancy app"
+      },
+      "headline": {
+        "ar": "جهزوا أسئلتكم لفحص الأسابيع من ٦ إلى ٨",
+        "en": "Prepare your questions for the 6 to 8 week check"
+      }
+    },
     "citations": [
       {
-        "id": "medlineplus-postpartum-care",
-        "org": "MedlinePlus",
+        "id": "src1",
+        "org": "NHS",
+        "retrieved": "2026-12-30",
         "title": {
-          "en": "Postpartum care",
-          "ar": "الرعاية بعد الولادة"
+          "ar": "الأيام الأولى بعد الولادة",
+          "en": "Early days after birth"
         },
-        "url": "https://medlineplus.gov/postpartumcare.html",
-        "retrieved": "2026-09-16"
+        "url": "https://www.nhs.uk/pregnancy/labour-and-birth/after-the-birth/early-days/"
       },
       {
-        "id": "nhs-cuh-postnatal-symptoms",
-        "org": "NHS (Cambridge University Hospitals)",
+        "id": "src2",
+        "org": "NHS",
+        "retrieved": "2026-12-30",
         "title": {
-          "en": "Postnatal signs and symptoms and who to call",
-          "ar": "الأعراض بعد الولادة ومتى تتصلين"
+          "ar": "جسم الأم بعد الحمل والولادة",
+          "en": "Your post-pregnancy body"
         },
-        "url": "https://www.cuh.nhs.uk/rosie-hospital/maternity/after-birth/signs-and-symptoms-and-who-to-call/",
-        "retrieved": "2026-09-16"
+        "url": "https://www.nhs.uk/baby/support-and-services/your-post-pregnancy-body/"
+      },
+      {
+        "id": "src3",
+        "org": "NHS",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "شق العجان وتمزقات المنطقة الحساسة",
+          "en": "Episiotomy and perineal tears"
+        },
+        "url": "https://www.nhs.uk/pregnancy/labour-and-birth/what-happens/episiotomy-and-perineal-tears/"
+      },
+      {
+        "id": "src4",
+        "org": "MedlinePlus",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "الولادة المهبلية: الإفرازات بعد الولادة",
+          "en": "Vaginal delivery - discharge"
+        },
+        "url": "https://medlineplus.gov/ency/patientinstructions/000628.htm"
+      },
+      {
+        "id": "src5",
+        "org": "MedlinePlus",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "بعد الولادة المهبلية: الرعاية في المستشفى",
+          "en": "After vaginal delivery - in the hospital"
+        },
+        "url": "https://medlineplus.gov/ency/patientinstructions/000629.htm"
+      },
+      {
+        "id": "src6",
+        "org": "NHS",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "التهاب الثدي",
+          "en": "Mastitis"
+        },
+        "url": "https://www.nhs.uk/conditions/mastitis/"
+      },
+      {
+        "id": "src7",
+        "org": "NHS",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "اكتئاب ما بعد الولادة",
+          "en": "Postnatal depression"
+        },
+        "url": "https://www.nhs.uk/mental-health/conditions/post-natal-depression/overview/"
+      },
+      {
+        "id": "src8",
+        "org": "NHS",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "ذهان ما بعد الولادة",
+          "en": "Postpartum psychosis"
+        },
+        "url": "https://www.nhs.uk/mental-health/conditions/post-partum-psychosis/"
+      },
+      {
+        "id": "src9",
+        "org": "NHS Cambridge University Hospitals",
+        "retrieved": "2026-12-30",
+        "title": {
+          "ar": "علامات ما بعد الولادة وأعراضها ومن تتصلون به",
+          "en": "Postnatal signs and symptoms and who to call"
+        },
+        "url": "https://www.cuh.nhs.uk/rosie-hospital/maternity/after-birth/signs-and-symptoms-and-who-to-call/"
       }
     ],
-    "updated": "2026-09-16",
-    "datePublished": "2026-09-16",
     "keywords": [
-      "النفاس"
+      "النفاس",
+      "النفاس كم يوم",
+      "ما هو النفاس بعد الولاده",
+      "ماهو النفاس عند المرأة",
+      "هل النفاس ٤٠ يوم",
+      "النفاس متى ينتهي",
+      "النفاس متى يبدا",
+      "النفاس متى يجامعها زوجها",
+      "النفاس متى تاخذ حبوب منع الحمل",
+      "النفاس والصلاة"
     ],
     "related": [
+      "/ar/father/her-mood",
       "/ar/articles/csection/c-section-vs-vaginal-birth",
-      "/ar/articles/newborn_admin/registering-newborn-in-egypt",
-      "/ar/articles/father_expansion/burping-baby-after-feeding",
-      "/ar/father/her-mood"
-    ]
+      "/ar/father/soothing-crying-baby",
+      "/ar/father/safe-sleep-setup"
+    ],
+    "updated": "2026-12-30",
+    "datePublished": "2026-09-16"
   },
   {
     "cluster": "mother_expansion",

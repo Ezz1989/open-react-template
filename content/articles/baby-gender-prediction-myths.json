@@ -1,159 +1,692 @@
 {
+  "citations": [
+    {
+      "id": "nhs_scans",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "فحوصات السونار أثناء الحمل",
+        "en": "Ultrasound scans in pregnancy"
+      },
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/ultrasound-scans/"
+    },
+    {
+      "id": "nhs_20week",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "فحص الأسبوع العشرين بالموجات فوق الصوتية",
+        "en": "20-week screening scan"
+      },
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/20-week-scan/"
+    },
+    {
+      "id": "study_first_trimester",
+      "org": "PubMed",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "تحديد نوع الجنين بالموجات فوق الصوتية في الثلث الأول من الحمل",
+        "en": "First trimester identification of fetal sex by ultrasound"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37138118/"
+    },
+    {
+      "id": "medline_y",
+      "org": "MedlinePlus",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "الكروموسوم Y",
+        "en": "Y chromosome"
+      },
+      "url": "https://medlineplus.gov/genetics/chromosome/y/"
+    },
+    {
+      "id": "medline_nipt",
+      "org": "MedlinePlus",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "فحص الحمض النووي الخلوي الحر قبل الولادة",
+        "en": "Prenatal cell-free DNA screening"
+      },
+      "url": "https://medlineplus.gov/lab-tests/prenatal-cell-free-dna-screening/"
+    },
+    {
+      "id": "review_nipt_2012",
+      "org": "PubMed",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "التحديد غير الجراحي لنوع الجنين قبل الولادة: مراجعة منهجية",
+        "en": "Non-invasive prenatal determination of fetal sex: a systematic review"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22937795/"
+    },
+    {
+      "id": "jama_2011",
+      "org": "JAMA (PubMed)",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "تحديد نوع الجنين باستخدام الحمض النووي الجنيني الحر",
+        "en": "Noninvasive fetal sex determination using cell-free fetal DNA"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21828326/"
+    },
+    {
+      "id": "sweden_chinese_calendar",
+      "org": "PubMed",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "دقة طريقة التقويم القمري الصيني في توقع نوع الجنين",
+        "en": "Accuracy of the Chinese lunar calendar method to predict a baby's sex"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20618730/"
+    },
+    {
+      "id": "johns_hopkins_1999",
+      "org": "PubMed",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "هل تنجب النساء ذوات البطن الكروي ذكوراً حقاً؟",
+        "en": "Are women carrying \"basketballs\" really having boys?"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10655817/"
+    },
+    {
+      "id": "heart_rate_2023",
+      "org": "PubMed",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "دور معدل نبض الجنين في سونار الثلث الأول في توقع نوع الجنين",
+        "en": "The role of fetal heart rate in first trimester sonograms in prediction of fetal sex"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37573392/"
+    },
+    {
+      "id": "najran_placenta_2023",
+      "org": "PubMed",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "العلاقة بين موضع المشيمة ونوع الجنين باستخدام الموجات فوق الصوتية",
+        "en": "Relationship between placental location and fetal gender using ultrasonography"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38158860/"
+    }
+  ],
   "cluster": "gender_prediction",
-  "slug": "baby-gender-prediction-myths",
-  "primaryKeyword": "جنس الجنين",
+  "cta": {
+    "body": {
+      "ar": "يعرض تطبيق نواة الأسماء بمعانيها وأصولها للبنات والأولاد، بالعربية والإنجليزية. يمرّر كل من الأب والأم الأسماء على هاتفه، وما يعجب الاثنين معًا يظهر كاسم مشترك. التطبيق لا يتوقع نوع الجنين.",
+      "en": "Nawah shows girls' and boys' names with their meaning and origin, in Arabic and English. Each of you swipes through them, and a name you both like becomes a match. The app does not predict the baby's sex."
+    },
+    "button": {
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
+    },
+    "headline": {
+      "ar": "اختاروا اسم المولود معاً في تطبيق نواة",
+      "en": "Choose your baby's name together in Nawah"
+    }
+  },
+  "description": {
+    "ar": "يظهر نوع الجنين طبياً بفحص الدم من الأسبوع ١٠ أو السونار بين الأسبوعين ١٨ و٢١، ولا توجد أي طريقة شعبية موثوقة لمعرفة جنس المولود.",
+    "en": "A baby's sex can be seen by NIPT blood screening from week 10 or an ultrasound at 18 to 21 weeks, while no folk method reliably predicts it."
+  },
+  "eyebrow": {
+    "ar": "تحديد جنس الجنين",
+    "en": "Fetal sex identification"
+  },
+  "faqs": [
+    {
+      "a": {
+        "ar": "يظهر في تحليل دم الأم (NIPT) من الأسبوع ١٠، وفي السونار غالبًا بين الأسبوعين ١٨ و٢١ إذا كانت وضعية الطفل تسمح. وقد يظهر في سونار الثلث الأول، لكن الخطأ فيه أكثر.",
+        "en": "In a blood test on the mother (NIPT) from week 10, and often on the scan between 18 and 21 weeks if the baby is lying the right way. It may show on a first-trimester scan, but that one is wrong more often."
+      },
+      "q": {
+        "ar": "نوع الجنين متى يظهر؟",
+        "en": "When does a baby's sex show?"
+      }
+    },
+    {
+      "a": {
+        "ar": "لا. تحليل الدم لا يُعتمد عليه قبل الأسبوع ٧، ويُجرى طبيًا من الأسبوع ١٠، أي في الشهر الثالث. ولا يُظهره السونار في هذا الوقت.",
+        "en": "No. The blood test is not reliable before week 7 and is offered from week 10, which is in the third month. A scan does not show it this early."
+      },
+      "q": {
+        "ar": "هل نوع الجنين يظهر في الشهر الثاني؟",
+        "en": "Does a baby's sex show in the second month?"
+      }
+    },
+    {
+      "a": {
+        "ar": "نعم، بتحليل الدم من الأسبوع ١٠. أما السونار فقد يبيّنه من نهاية الأسبوع ١١، وكان صحيحًا في ٨٨٫٣٪ من الحالات التي ظهر فيها، فلا تشتروا الملابس بعد.",
+        "en": "Yes, with the blood test from week 10. A scan may show it from the end of week 11; it was right in 88.3% of the cases where it could be named, so do not buy the clothes yet."
+      },
+      "q": {
+        "ar": "هل نوع الجنين يظهر في الشهر الثالث؟",
+        "en": "Does a baby's sex show in the third month?"
+      }
+    },
+    {
+      "a": {
+        "ar": "غالبًا نعم إذا سمحت وضعية الطفل: بين ١٣ أسبوعًا ويومين و١٤ أسبوعًا ويوم كان السونار صحيحًا في ٩٨٫٦٪ من الحالات التي ظهر فيها النوع. والموعد المعتاد يبقى فحص الأسبوع العشرين.",
+        "en": "Often yes, if the baby is lying the right way: between 13 weeks 2 days and 14 weeks 1 day the scan was right in 98.6% of the cases where the sex could be named. The usual time is still the 20-week scan."
+      },
+      "q": {
+        "ar": "هل نوع الجنين يظهر في الشهر الرابع؟",
+        "en": "Does a baby's sex show in the fourth month?"
+      }
+    },
+    {
+      "a": {
+        "ar": "لا، النوع محدد منذ التخصيب ولا يتغير. إذا قيل لكم شيء آخر في الشهر الخامس، فالأرجح أن الفحص المبكر أخطأ، لأن الرؤية فيه أصعب.",
+        "en": "No, the sex is set at fertilisation and does not change. If you are told something else in the fifth month, the early scan was most likely wrong, because it is harder to see then."
+      },
+      "q": {
+        "ar": "هل نوع الجنين يتغير في الشهر الخامس؟",
+        "en": "Does a baby's sex change in the fifth month?"
+      }
+    },
+    {
+      "a": {
+        "ar": "لا. قورن بـ٢٫٨ مليون ولادة في السويد، ولم يكن أفضل من رمي قطعة نقود.",
+        "en": "No. Checked against 2.8 million births in Sweden, it was no better than tossing a coin."
+      },
+      "q": {
+        "ar": "هل يُعرف نوع الجنين بالجدول الصيني؟",
+        "en": "Can the Chinese gender chart predict a baby's sex?"
+      }
+    },
+    {
+      "a": {
+        "ar": "لا، ولم نجد دليلًا موثوقًا على ذلك. ما يُعتمد عليه هو تحليل الدم والسونار في موعديهما.",
+        "en": "No, and we found no reliable evidence for it. What you can rely on is the blood test and the scan, each at its right time."
+      },
+      "q": {
+        "ar": "هل يُعرف نوع الجنين من شكل كيس الحمل؟",
+        "en": "Can the shape of the pregnancy sac tell a baby's sex?"
+      }
+    },
+    {
+      "a": {
+        "ar": "من الأب، وبالصدفة. الأم تعطي دائمًا كروموسوم X، والأب يعطي X أو Y: مع X تكون بنتًا (XX)، ومع Y يكون ولدًا (XY).",
+        "en": "From the father, by chance. The mother always gives an X, and the father gives an X or a Y: with an X it is a girl (XX), with a Y a boy (XY)."
+      },
+      "q": {
+        "ar": "هل يتحدد نوع الجنين من الرجل أم المرأة، وما معنى XY؟",
+        "en": "Is a baby's sex determined by the man or the woman, and what does XY mean?"
+      }
+    }
+  ],
+  "imageQuery": "parents hands holding knitted baby booties soft light",
+  "keywords": [
+    "نوع الجنين متى يظهر",
+    "نوع الجنين في السونار",
+    "هل نوع الجنين يظهر في الشهر الثاني",
+    "هل نوع الجنين يظهر في الشهر الثالث",
+    "هل نوع الجنين يظهر في الشهر الرابع",
+    "هل نوع الجنين يتغير في الشهر الخامس",
+    "نوع الجنين بالجدول الصيني",
+    "نوع الجنين من شكل كيس الحمل"
+  ],
+  "metaTitle": {
+    "ar": "نوع الجنين: متى يظهر وما صحة الطرق الشعبية | نواة",
+    "en": "Baby's sex: when you can know and folk myths | Nawah"
+  },
+  "primaryKeyword": "نوع الجنين",
+  "redFlags": {
+    "cites": [
+      "nhs_20week",
+      "medline_nipt"
+    ],
+    "intro": {
+      "ar": "سلامة الأم والجنين أهم من معرفة النوع، فانتبهوا لما يلي:",
+      "en": "The health of mother and baby matters more than knowing the sex, so keep this in mind:"
+    },
+    "items": [
+      {
+        "ar": "لا تغني أي طريقة منزلية أو شعبية عن فحوصات الدم والسونار التي يطلبها الطبيب لمتابعة صحة الأم والجنين.",
+        "en": "No home or folk method replaces the blood tests and ultrasound scans your doctor requests to monitor maternal and fetal health."
+      },
+      {
+        "ar": "تجنبوا ابتلاع أي خلطات أو وضع أي مواد داخل المهبل بقصد معرفة نوع الجنين أو تغييره.",
+        "en": "Never swallow mixtures or insert anything into the vagina in an attempt to identify or change the baby's sex."
+      },
+      {
+        "ar": "تواصلوا مع الطبيب فوراً عند حدوث نزيف، أو ألم شديد في البطن، أو ملاحظة قلة حركة الجنين عن المعتاد.",
+        "en": "Contact a doctor promptly if there is vaginal bleeding, severe abdominal pain, or fewer fetal movements than usual."
+      }
+    ]
+  },
   "related": [
     "/ar/father/scan-20-weeks",
     "/ar/names",
-    "/ar/articles/mother_expansion/heartburn-during-pregnancy-causes-relief",
     "/ar/tools/due-date"
   ],
+  "sections": [
+    {
+      "body": [
+        {
+          "ar": "يظهر نوع الجنين في فحص دم الأم من الأسبوع ١٠ (فحص NIPT)، وفي السونار غالبًا بين الأسبوعين ١٨ و٢١. وتقول هيئة الخدمات الصحية البريطانية (NHS) إن رؤيته تتوقف على وضعية الطفل، وعلى سياسة المستشفى في الإخبار به.",
+          "en": "A baby's sex shows in a blood test on the mother from week 10 (called NIPT), and often on the scan between 18 and 21 weeks. The NHS says seeing it depends on how the baby is lying and on whether the hospital tells parents."
+        },
+        {
+          "ar": "وقد يظهر أبكر: في دراسة نُشرت عام ٢٠٢٤ على ٦٨٣ فحص سونار في الثلث الأول، أمكن تحديد جنس الجنين في ٧٨٪ منها. لكن الخطأ في الأسابيع ١١ و١٢ أكثر مما هو في الأسبوع ١٤.",
+          "en": "It can show earlier. In a 2024 study of 683 first-trimester scans, the sex could be named in 78% of them, but mistakes were more common in weeks 11 and 12 than in week 14."
+        },
+        {
+          "ar": "والفحصان يُجريان من أجل صحة الطفل: السونار لمتابعة نموه وأعضائه، وفحص الدم للتحري عن بعض الحالات الكروموسومية. ومعرفة النوع معلومة إضافية، بنتًا كان أو ولدًا.",
+          "en": "Both tests are done for the baby's health: the scan checks growth and organs, and the blood test looks for some chromosome conditions. The sex is an extra, girl or boy."
+        }
+      ],
+      "cites": [
+        "medline_nipt",
+        "nhs_20week",
+        "nhs_scans",
+        "study_first_trimester",
+        "jama_2011"
+      ],
+      "heading": {
+        "ar": "موعد ظهور نوع الجنين في الفحوصات الطبية",
+        "en": "When a baby's sex can be known medically"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "يجمع الجدول الفحوصات الطبية وأشهر الطرق الشعبية: متى تُستخدم، وما مدى دقتها، وما غرضها الحقيقي.",
+          "en": "The table puts the medical tests next to the best-known folk methods: when each is used, how reliable it is, and what it is really for."
+        }
+      ],
+      "cites": [
+        "medline_nipt",
+        "review_nipt_2012",
+        "jama_2011",
+        "study_first_trimester",
+        "nhs_scans",
+        "nhs_20week",
+        "sweden_chinese_calendar",
+        "johns_hopkins_1999",
+        "heart_rate_2023",
+        "najran_placenta_2023"
+      ],
+      "heading": {
+        "ar": "مقارنة طرق معرفة نوع الجنين من حيث التوقيت والدقة",
+        "en": "Comparison of baby sex methods by timing and accuracy"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "الطريقة",
+            "en": "Method"
+          },
+          {
+            "ar": "الموعد",
+            "en": "When"
+          },
+          {
+            "ar": "مدى الموثوقية",
+            "en": "How reliable"
+          },
+          {
+            "ar": "الغرض الطبي الأساسي",
+            "en": "What it is really for"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "فحص الدم (NIPT)",
+              "en": "Blood test (NIPT)"
+            },
+            {
+              "ar": "بدءاً من الأسبوع ١٠",
+              "en": "From week 10"
+            },
+            {
+              "ar": "صحيح في ٩٦٫٦٪ من الذكور و٩٨٫٩٪ من الإناث (مراجعة ٩٠ دراسة، ٢٠١٢)",
+              "en": "Right in 96.6% of boys and 98.9% of girls (review of 90 studies, 2012)"
+            },
+            {
+              "ar": "التحري عن بعض الحالات الكروموسومية",
+              "en": "Screening for some chromosome conditions"
+            }
+          ],
+          [
+            {
+              "ar": "السونار المبكر",
+              "en": "Early ultrasound scan"
+            },
+            {
+              "ar": "من ١١ أسبوعًا ويومين إلى ١٤ أسبوعًا ويوم",
+              "en": "11 weeks 2 days to 14 weeks 1 day"
+            },
+            {
+              "ar": "حُدِّد النوع في ٧٨٪ من الفحوصات، وصحّ في ٨٨٫٣٪ إلى ٩٨٫٦٪ منها",
+              "en": "Sex named in 78% of scans, and right in 88.3% to 98.6% of those"
+            },
+            {
+              "ar": "متابعة الحمل في الثلث الأول",
+              "en": "First-trimester pregnancy monitoring"
+            }
+          ],
+          [
+            {
+              "ar": "سونار الأسبوع العشرين",
+              "en": "20-week ultrasound scan"
+            },
+            {
+              "ar": "عادةً بين الأسبوعين ١٨ و٢١",
+              "en": "Usually 18 to 21 weeks"
+            },
+            {
+              "ar": "يظهر غالبًا، لكن ليس بيقين كامل",
+              "en": "Often visible, but never 100% certain"
+            },
+            {
+              "ar": "فحص أعضاء الجنين ونموه",
+              "en": "Checking the baby's organs and growth"
+            }
+          ],
+          [
+            {
+              "ar": "الجدول الصيني",
+              "en": "Chinese lunar calendar"
+            },
+            {
+              "ar": "في أي وقت",
+              "en": "Any time"
+            },
+            {
+              "ar": "مثل رمي قطعة نقود (٢٫٨ مليون ولادة في السويد)",
+              "en": "Like tossing a coin (2.8 million births in Sweden)"
+            },
+            {
+              "ar": "لا غرض طبي له",
+              "en": "No medical purpose"
+            }
+          ],
+          [
+            {
+              "ar": "شكل البطن والغثيان",
+              "en": "Belly shape and morning sickness"
+            },
+            {
+              "ar": "أثناء الحمل",
+              "en": "During pregnancy"
+            },
+            {
+              "ar": "لا علاقة لهما بالنوع (١٠٤ حوامل، ١٩٩٩)",
+              "en": "Not related to the sex (104 women, 1999)"
+            },
+            {
+              "ar": "لا غرض طبي له",
+              "en": "No medical purpose"
+            }
+          ],
+          [
+            {
+              "ar": "معدل نبض الجنين",
+              "en": "Fetal heart rate"
+            },
+            {
+              "ar": "الثلث الأول أو بعده",
+              "en": "First trimester or later"
+            },
+            {
+              "ar": "لا فرق يُذكر بين الجنسين (مراجعة ٢٠٢٣)",
+              "en": "No significant difference between the sexes (2023 review)"
+            },
+            {
+              "ar": "الاطمئنان على نبض الجنين",
+              "en": "Checking the baby's heartbeat"
+            }
+          ],
+          [
+            {
+              "ar": "موضع المشيمة",
+              "en": "Placenta position"
+            },
+            {
+              "ar": "أثناء السونار",
+              "en": "During ultrasound scans"
+            },
+            {
+              "ar": "دراسة صغيرة واحدة لا تكفي (١٤٢ امرأة، ٢٠٢٣)",
+              "en": "One small study is not enough (142 women, 2023)"
+            },
+            {
+              "ar": "معرفة مكان المشيمة",
+              "en": "Finding where the placenta lies"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "فحص الأسبوع العشرين، ويُجرى عادةً بين ١٨ و٢١ أسبوعًا، هو الموعد الذي يظهر فيه نوع الجنين غالبًا، وفقًا لهيئة الخدمات الصحية البريطانية (NHS). وغرضه الأول فحص أعضاء الطفل ونموه. ماذا يفحصون بالضبط؟ الشرح في [دليل فحص الأسبوع العشرين](/father/scan-20-weeks).",
+          "en": "The 20-week scan, usually done between 18 and 21 weeks, is when the sex often shows, according to the NHS. Its first job is to check the baby's organs and growth. What exactly is checked is in [the guide to the 20-week scan](/father/scan-20-weeks)."
+        },
+        {
+          "ar": "أما قبل ذلك فالدقة ترتفع أسبوعًا بعد أسبوع. ولا تعرفون في أي أسبوع أنتم؟ احسبوه من [حاسبة موعد الولادة](/tools/due-date). هذه نتائج دراسة ٢٠٢٤ في الفحوصات التي أمكن فيها تحديد النوع:",
+          "en": "Before that, accuracy rises week by week. Not sure which week you are in? Work it out with [the due date calculator](/tools/due-date). These are the results of the 2024 study, for the scans where the sex could be named:"
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "من ١١ أسبوعًا ويومين إلى ١٢ أسبوعًا ويوم: صحيح في ٨٨٫٣٪.",
+          "en": "11 weeks 2 days to 12 weeks 1 day: right in 88.3%."
+        },
+        {
+          "ar": "حتى ١٣ أسبوعًا ويوم: صحيح في ٩٤٫٧٪.",
+          "en": "Up to 13 weeks 1 day: right in 94.7%."
+        },
+        {
+          "ar": "من ١٣ أسبوعًا ويومين إلى ١٤ أسبوعًا ويوم: صحيح في ٩٨٫٦٪.",
+          "en": "13 weeks 2 days to 14 weeks 1 day: right in 98.6%."
+        }
+      ],
+      "cites": [
+        "nhs_scans",
+        "nhs_20week",
+        "study_first_trimester"
+      ],
+      "heading": {
+        "ar": "نوع الجنين في السونار أسبوعاً بأسبوع",
+        "en": "Baby's sex on ultrasound week by week"
+      },
+      "afterBullets": [
+        {
+          "ar": "ولا يحتاج الأمر إلى سونار إضافي لمعرفة النوع وحده. انتظروا الفحص الذي يطلبه الطبيب، واسألوا عنه وقتها.",
+          "en": "There is no need for an extra scan just to learn the sex. Wait for the scan your doctor asks for, and ask then."
+        }
+      ]
+    },
+    {
+      "body": [
+        {
+          "ar": "يُسحب دم من ذراع الأم، ويُفحص ما فيه من أجزاء الحمض النووي للجنين. ويمكن إجراؤه من الأسبوع ١٠، بحسب المكتبة الوطنية الأمريكية للطب (MedlinePlus). وهو فحص تحرٍّ: يبيّن احتمال بعض الحالات الكروموسومية ولا يؤكد تشخيصًا، ولذلك تُناقش نتيجته مع الطبيب.",
+          "en": "Blood is taken from the mother's arm, and the pieces of the baby's DNA in it are examined. It can be done from week 10, according to MedlinePlus. It is a screening test: it shows how likely some chromosome conditions are and does not confirm a diagnosis, so talk the result over with your doctor."
+        },
+        {
+          "ar": "وهذا ما وجدته المراجعات العلمية عن دقته في معرفة جنس الجنين:",
+          "en": "This is what research reviews found about how well it tells the baby's sex:"
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "من دم الأم: صحيح في ٩٦٫٦٪ من الذكور و٩٨٫٩٪ من الإناث (مراجعة ٩٠ دراسة، ٢٠١٢).",
+          "en": "From the mother's blood: right in 96.6% of boys and 98.9% of girls (review of 90 studies, 2012)."
+        },
+        {
+          "ar": "قبل الأسبوع ٧: لا يُعتمد عليه (مراجعة في مجلة JAMA، ٢٠١١).",
+          "en": "Before week 7: not reliable (review in JAMA, 2011)."
+        },
+        {
+          "ar": "من البول: لا يُعتمد عليه في أي وقت (المراجعة نفسها).",
+          "en": "From urine: not reliable at any time (the same review)."
+        }
+      ],
+      "cites": [
+        "medline_nipt",
+        "review_nipt_2012",
+        "jama_2011"
+      ],
+      "heading": {
+        "ar": "معرفة نوع الجنين بتحليل الدم (NIPT)",
+        "en": "Knowing the baby's sex from a blood test (NIPT)"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "هي جزء جميل من انتظار الطفل في كل عائلة، ولا بأس بها للتسلية. لكن ما اختُبر منها لم يتفوق على التخمين.",
+          "en": "They are a warm part of waiting for a baby in every family, and fine for fun. But the ones that were tested did no better than guessing."
+        },
+        {
+          "ar": "الجدول الصيني: يربط عمر الأم وشهر الحمل بجنس المولود. قورنت توقعاته بـ٢٫٨ مليون ولادة في السويد، فكانت مثل رمي قطعة نقود.",
+          "en": "The Chinese calendar: it links the mother's age and the month of conception to the baby's sex. Checked against 2.8 million births in Sweden, it was like tossing a coin."
+        },
+        {
+          "ar": "شكل البطن والغثيان: تابعت دراسة من جامعة جونز هوبكنز (١٩٩٩) ١٠٤ حوامل، ولم تجد علاقة بين نوع الجنين وشكل البطن أو غثيان الصباح أو اختلاف هذا الحمل عن سابقه.",
+          "en": "Belly shape and morning sickness: a Johns Hopkins study (1999) of 104 pregnant women found no link between the baby's sex and the shape of the belly, morning sickness, or how this pregnancy differed from earlier ones."
+        },
+        {
+          "ar": "نبض الجنين: جمعت مراجعة عام ٢٠٢٣ دراسات سونار الثلث الأول، ولم تجد فرقًا يُذكر بين نبض البنات ونبض الأولاد.",
+          "en": "Heart rate: a 2023 review put together studies of first-trimester scans and found no significant difference between girls' and boys' heart rates."
+        },
+        {
+          "ar": "مكان المشيمة: وجدت دراسة صغيرة على ١٤٢ امرأة في نجران بالسعودية (٢٠٢٣) علاقة بينه وبين جنس الجنين. لكن دراسة صغيرة واحدة لا تكفي للاعتماد عليه.",
+          "en": "Where the placenta lies: one small study of 142 women in Najran, Saudi Arabia (2023) found a link with the baby's sex. One small study is not enough to rely on."
+        },
+        {
+          "ar": "ولم نجد دليلًا موثوقًا على بقية الطرق المنتشرة:",
+          "en": "We found no reliable evidence for the other popular ways:"
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "الوحم واشتهاء الحلو أو المالح.",
+          "en": "Cravings for sweet or salty food."
+        },
+        {
+          "ar": "الخاتم المعلّق فوق البطن.",
+          "en": "A ring hung over the belly."
+        },
+        {
+          "ar": "الملح أو بيكربونات الصوديوم مع البول.",
+          "en": "Salt or baking soda with urine."
+        },
+        {
+          "ar": "تغيّر بشرة الأم.",
+          "en": "Changes in the mother's skin."
+        },
+        {
+          "ar": "شكل كيس الحمل.",
+          "en": "The shape of the pregnancy sac."
+        },
+        {
+          "ar": "رأس الطفل السابق أو فخذه.",
+          "en": "The head or thigh of the previous child."
+        }
+      ],
+      "cites": [
+        "sweden_chinese_calendar",
+        "johns_hopkins_1999",
+        "heart_rate_2023",
+        "najran_placenta_2023",
+        "jama_2011"
+      ],
+      "heading": {
+        "ar": "الطرق الشعبية لمعرفة نوع الجنين: ماذا تقول الدراسات؟",
+        "en": "Folk ways to guess a baby's sex: what do studies say?"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "لأن الاحتمالات اثنان فقط: بنت أو ولد. فأي طريقة، مهما كانت، تصيب في نحو نصف المرات بالصدفة. والعائلة تتذكر التوقع الذي صدق، وتنسى الذي لم يصدق.",
+          "en": "Because there are only two answers: a girl or a boy. Any method, whatever it is, is right about half the time by chance. Families remember the guess that came true and forget the one that did not."
+        },
+        {
+          "ar": "ويتحدد جنس الجنين عند التخصيب. للبنت كروموسومان من نوع X، وللولد كروموسوم X وآخر Y، بحسب المكتبة الوطنية الأمريكية للطب (MedlinePlus). وكروموسوم Y لا يأتي إلا من الأب، وبالصدفة، فلا دور للأم في ذلك ولا ذنب لأحد.",
+          "en": "The baby's sex is set at fertilisation. A girl has two X chromosomes, and a boy has one X and one Y, according to MedlinePlus. The Y can only come from the father, and by chance, so the mother has no part in it and it is nobody's fault."
+        }
+      ],
+      "cites": [
+        "medline_y"
+      ],
+      "heading": {
+        "ar": "لماذا يصيب تخمين نوع الجنين نصف المرات؟",
+        "en": "Why is a guess about the baby's sex right half the time?"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "نوع الجنين لا يتغير أثناء الحمل. الذي يتغير هو وضوح الصورة: قد يخفيه وضع الطفل، والفحص المبكر يخطئ أكثر. وتقول هيئة الخدمات الصحية البريطانية (NHS) إن من يُجري السونار لا يستطيع أن يكون متأكدًا تمامًا.",
+          "en": "The baby's sex does not change during pregnancy. What changes is how clear the picture is: the baby may be lying in the way, and early scans are wrong more often. The NHS says the person doing the scan cannot be 100% certain."
+        },
+        {
+          "ar": "إذا لم يظهر النوع، فغالبًا لأن الطفل كان في وضع يخفيه، وهذا وحده لا يدل على مشكلة. اسألوا في الموعد التالي. وإذا جاءت النتيجة غير ما تمنّته العائلة، فامنحوا أنفسكم وقتًا، وتحدثوا معًا قبل إخبار الآخرين.",
+          "en": "If the sex did not show, the baby was most likely lying in the way, and that alone is not a sign of a problem. Ask at the next appointment. If the news is not what the family hoped for, give yourselves time and talk together before you tell others."
+        }
+      ],
+      "cites": [
+        "nhs_scans",
+        "nhs_20week",
+        "study_first_trimester",
+        "medline_y"
+      ],
+      "heading": {
+        "ar": "إذا اختلف نوع الجنين في السونار عن التوقع",
+        "en": "When the scan says something else"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "بعد أن تعرفوا نوع الجنين تبدأ المهمة الممتعة: الاسم. ابدؤوا من [قائمة أسماء البنات والأولاد ومعانيها](/names)، ثم اتفقوا بهذه الخطوات:",
+          "en": "Once you know, the fun part starts: the name. Begin with [the list of girls' and boys' names and their meanings](/names), then agree in these steps:"
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "يكتب كل واحد قائمته وحده، ثم تقارنون القائمتين.",
+          "en": "Each of you writes a list alone, then you compare the two."
+        },
+        {
+          "ar": "راجعوا معنى كل اسم وأصله.",
+          "en": "Check the meaning and origin of each name."
+        },
+        {
+          "ar": "جرّبوا نطقه مع اسم العائلة، وبالإنجليزية إن كان ذلك يهمكم.",
+          "en": "Say it with the family name, and in English if that matters to you."
+        },
+        {
+          "ar": "احتفظوا بثلاثة أسماء حتى تروا الطفل.",
+          "en": "Keep three names until you see the baby."
+        }
+      ],
+      "heading": {
+        "ar": "اختيار اسم المولود بعد معرفة نوع الجنين",
+        "en": "Choosing the baby's name together after learning the sex"
+      }
+    }
+  ],
+  "slug": "baby-gender-prediction-myths",
+  "standfirst": {
+    "ar": "يُعرف نوع الجنين بفحص دم الأم من الأسبوع ١٠، أو بالسونار بين الأسبوعين ١٨ و٢١ غالبًا. أما الجدول الصيني وشكل البطن ونبض الجنين فقد اختبرتها الدراسات، ولم تكن أفضل من التخمين.",
+    "en": "A baby's sex can be known from a blood test on the mother from week 10, or often on the scan between 18 and 21 weeks. The Chinese calendar, belly shape and heart rate have all been studied, and did no better than guessing."
+  },
+  "title": {
+    "ar": "نوع الجنين: متى يظهر وكيف يُعرف وما صحة الطرق الشعبية",
+    "en": "Baby's sex: when you can know, and do folk methods work?"
+  },
   "heroAlt": {
     "ar": "يدان تطويان ملابس أطفال ملوّنة بعناية على طاولة بيضاء",
     "en": "A pair of hands carefully folding colourful baby clothes on a white table"
   },
-  "eyebrow": {
-    "ar": "خرافات شائعة",
-    "en": "Common myths"
-  },
-  "title": {
-    "ar": "تحديد جنس الجنين: الطرق الموثوقة والخرافات الشائعة",
-    "en": "Predicting Your Baby's Sex: What's Reliable and What's a Myth"
-  },
-  "metaTitle": {
-    "ar": "تحديد جنس الجنين: الطرق الموثوقة والخرافات الشائعة",
-    "en": "Predicting Your Baby's Sex: What Works, What Is a Myth"
-  },
-  "description": {
-    "ar": "تعرّفي على الطرق الطبية الموثوقة لمعرفة جنس جنينكِ، ولماذا لا تستند طرق شعبية شائعة كشكل البطن ونبض القلب إلى أي أساس علمي.",
-    "en": "Learn the medically reliable ways to find out your baby's sex, and why popular folk methods like belly shape and heart rate have no scientific basis."
-  },
-  "standfirst": {
-    "ar": "تنتشر خرافات كثيرة حول تحديد جنس الجنين، لكن طريقتين فقط تعتمدان على أساس طبي موثوق.",
-    "en": "Plenty of myths circulate about predicting a baby's sex — only two methods actually rest on reliable medical evidence."
-  },
-  "sections": [
-    {
-      "heading": {
-        "ar": "شكل البطن ونبض القلب: هل يكشفان جنس الجنين؟",
-        "en": "Belly shape and heart rate: do they reveal the sex?"
-      },
-      "body": [
-        {
-          "ar": "يعتقد كثيرون أن بروز البطن للأمام يعني ولدًا، وأن اتساعه للعرض يعني بنتًا — وهذا غير صحيح طبيًا. يعتمد شكل بطنكِ على قوة عضلاتكِ ووزنكِ ووضعية الجنين، لا على نوعه.",
-          "en": "Many believe a belly that points forward means a boy, and one that spreads wide means a girl — this isn't medically true. Your belly's shape depends on your muscle tone, weight, and the baby's position, not their sex."
-        },
-        {
-          "ar": "بالمثل، لا علاقة بين سرعة نبض قلب الجنين ونوعه؛ يتغيّر معدل النبض باستمرار حسب نشاطه الحركي في تلك اللحظة، لا حسب كونه ولدًا أو بنتًا.",
-          "en": "Likewise, there's no link between fetal heart rate and sex — heart rate simply changes with how active the baby is at that moment, not with whether it's a boy or a girl."
-        }
-      ]
-    },
-    {
-      "heading": {
-        "ar": "الجدول الصيني وطرق شعبية أخرى",
-        "en": "The Chinese gender chart and other folk methods"
-      },
-      "body": [
-        {
-          "ar": "يعتمد الجدول الصيني على عمركِ وشهر حدوث الحمل ليتوقّع نوع الجنين، وهو مخصص للتسلية فقط ولا يستند إلى أي أساس علمي أو طبي موثوق. الأمر نفسه ينطبق على تفسير الوحام أو ملامح الوجه أو غيرها من العلامات الشعبية — لا رابط طبي مثبت بينها وبين نوع الجنين.",
-          "en": "The Chinese gender chart predicts sex based on your age and the month of conception — it's for entertainment only and has no scientific or medical basis. The same goes for reading cravings, facial changes, or other folk signs: none have a proven medical link to the baby's sex."
-        }
-      ]
-    },
-    {
-      "heading": {
-        "ar": "السونار: الطريقة الأكثر شيوعًا",
-        "en": "Ultrasound: the most common method"
-      },
-      "body": [
-        {
-          "ar": "يمكن لطبيبكِ عادة تحديد جنس الجنين خلال سونار الأسبوع العشرين، الذي يُجرى عادة بين الأسبوعين ١٨ و٢١ من الحمل. الغرض الأساسي من هذا الفحص هو متابعة نمو الجنين وأعضائه؛ تحديد الجنس جزء إضافي منه إن رغبتِ في معرفته.",
-          "en": "Your doctor can usually tell your baby's sex during the 20-week scan, typically done between weeks 18 and 21. The scan's main purpose is checking the baby's growth and organs — sex identification is an extra part of it, if you want to know."
-        }
-      ],
-      "cites": [
-        "nhs-20-week-scan"
-      ]
-    },
-    {
-      "heading": {
-        "ar": "فحص الحمض النووي غير الجراحي (NIPT)",
-        "en": "Non-invasive prenatal testing (NIPT)"
-      },
-      "body": [
-        {
-          "ar": "يمكنكِ أيضًا معرفة جنس الجنين عبر فحص دم غير جراحي متاح من الأسبوع العاشر من الحمل. يحلّل هذا الفحص المادة الوراثية للجنين في دمكِ، ويُستخدم أساسًا لتقييم احتمال بعض الحالات الصبغية، مع تحديد الجنس كجزء من نتائجه.",
-          "en": "You can also learn the baby's sex through a non-invasive blood test available from as early as week 10. It analyses the baby's genetic material in your blood, and while its main purpose is screening for certain chromosomal conditions, sex determination is part of what it reports."
-        }
-      ],
-      "cites": [
-        "medlineplus-cfdna-screening"
-      ]
-    }
-  ],
-  "cta": {
-    "headline": {
-      "ar": "تابعي تطوّر جنينكِ بمعلومات موثوقة",
-      "en": "Follow your baby's development with reliable information"
-    },
-    "body": {
-      "ar": "حمّلي تطبيق نواة لمتابعة حملكِ أسبوعًا بأسبوع، بمعلومات طبية موثوقة تغنيكِ عن الخرافات الشائعة.",
-      "en": "Get the Nawah app to follow your pregnancy week by week, with reliable medical information instead of common myths."
-    },
-    "button": {
-      "ar": "جربي نواة",
-      "en": "Try Nawah"
-    }
-  },
-  "faqs": [
-    {
-      "q": {
-        "ar": "هل تكشف اشتهاءات الحمل عن جنس الجنين؟",
-        "en": "Do pregnancy cravings reveal the baby's sex?"
-      },
-      "a": {
-        "ar": "لا توجد علاقة طبية مثبتة بين نوع الطعام الذي تشتهينه وجنس طفلكِ؛ ترتبط الرغبة الشديدة في الطعام غالبًا بتغيّرات الهرمونات خلال الحمل.",
-        "en": "There's no proven medical link between what you crave and your baby's sex — strong cravings are generally tied to hormonal changes during pregnancy."
-      }
-    },
-    {
-      "q": {
-        "ar": "متى يمكنني معرفة جنس الجنين بشكل مؤكد؟",
-        "en": "When can I know my baby's sex for certain?"
-      },
-      "a": {
-        "ar": "يمكن تحديده بدقة عالية عبر فحص الحمض النووي غير الجراحي من الأسبوع العاشر، أو عبر سونار الأسبوع العشرين بين الأسبوعين ١٨ و٢١.",
-        "en": "It can be identified with high accuracy through non-invasive prenatal testing from week 10, or through the 20-week scan between weeks 18 and 21."
-      },
-      "cites": [
-        "medlineplus-cfdna-screening",
-        "nhs-20-week-scan"
-      ]
-    }
-  ],
-  "citations": [
-    {
-      "id": "nhs-20-week-scan",
-      "org": "NHS",
-      "title": {
-        "en": "20-week screening scan",
-        "ar": "سونار الأسبوع العشرين"
-      },
-      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/20-week-scan/",
-      "retrieved": "2026-09-16"
-    },
-    {
-      "id": "medlineplus-cfdna-screening",
-      "org": "MedlinePlus",
-      "title": {
-        "en": "Prenatal cell-free DNA screening",
-        "ar": "فحص الحمض النووي الجنيني الحر قبل الولادة"
-      },
-      "url": "https://www.medlineplus.gov/lab-tests/prenatal-cell-free-dna-screening/",
-      "retrieved": "2026-09-16"
-    }
-  ],
-  "updated": "2026-09-16",
+  "updated": "2026-12-30",
   "datePublished": "2026-09-16"
 }

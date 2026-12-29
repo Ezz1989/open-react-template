@@ -1,176 +1,688 @@
 {
-  "cluster": "postpartum",
-  "slug": "postpartum-recovery",
-  "primaryKeyword": "النفاس",
-  "related": [
-    "/ar/articles/csection/c-section-vs-vaginal-birth",
-    "/ar/articles/newborn_admin/registering-newborn-in-egypt",
-    "/ar/articles/father_expansion/burping-baby-after-feeding",
-    "/ar/father/her-mood"
-  ],
-  "heroAlt": {
-    "ar": "لقطة مقرّبة لملاءات بيضاء متجعّدة على سرير، بإضاءة طبيعية هادئة",
-    "en": "A close-up of crumpled white bedsheets in soft, natural light"
-  },
-  "eyebrow": {
-    "ar": "الأربعين",
-    "en": "The forty days"
-  },
-  "title": {
-    "ar": "الأربعين (فترة النفاس): دليلكِ لأسابيع التعافي",
-    "en": "The Forty Days: Your Guide to Postpartum Recovery"
-  },
-  "metaTitle": {
-    "ar": "الأربعين (فترة النفاس): دليلكِ لأسابيع التعافي",
-    "en": "The Forty Days: Your Guide to Postpartum Recovery"
-  },
-  "description": {
-    "ar": "دليل لتعافيكِ الجسدي والنفسي بعد الولادة: النزيف، العناية بالعجان والثدي، والفرق بين كآبة الأمومة واكتئاب ما بعد الولادة.",
-    "en": "Recovery in the forty days after birth: bleeding, stitches and breast care, and how the baby blues differ from postpartum depression."
-  },
-  "standfirst": {
-    "ar": "جسدكِ يحتاج أسابيع ليتعافى، ومشاعركِ تستحق الانتباه بقدر جسدكِ. إليكِ ما هو متوقع، وما الذي يستدعي الاتصال بطبيبكِ فورًا.",
-    "en": "Your body needs weeks to recover, and your feelings deserve as much attention as your body does. Here's what's expected, and what means calling your doctor right away."
-  },
-  "sections": [
+  "citations": [
     {
-      "heading": {
-        "ar": "النزيف بعد الولادة",
-        "en": "Bleeding after birth"
+      "id": "src1",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "الأيام الأولى بعد الولادة",
+        "en": "Early days after birth"
       },
-      "body": [
-        {
-          "ar": "يبدأ جسمكِ بالتعافي فور الولادة. ستلاحظين نزول دم يشبه الدورة الشهرية الغزيرة، يستمر متقطعًا حتى نحو ستة أسابيع. يتغيّر لون الدم تدريجيًا من الأحمر الداكن إلى البني، ثم يقل حتى يتوقف.",
-          "en": "Your body starts recovering right after birth. You'll notice bleeding like a heavy period, continuing on and off for up to around six weeks. The blood gradually shifts from dark red to brown, then lightens and tapers off until it stops."
-        },
-        {
-          "ar": "خلال هذه الفترة قد تشعرين أيضًا بألم في منطقة العجان إذا خضعتِ لخياطة — اغسليها يوميًا للمساعدة على منع الالتهاب. وستشعرين بامتلاء وثقل في ثدييكِ حين يبدأ إنتاج الحليب الفعلي في الأيام الأولى.",
-          "en": "During this time you may also feel pain around the perineum if you had stitches — bathe them daily to help prevent infection. Your breasts will feel full and tender once your milk properly comes in during the first few days."
-        }
-      ],
-      "cites": [
-        "medlineplus-postpartum-care"
-      ]
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/after-the-birth/early-days/"
     },
     {
-      "heading": {
-        "ar": "كآبة الأمومة واكتئاب ما بعد الولادة",
-        "en": "Baby blues and postpartum depression"
+      "id": "src2",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "جسم الأم بعد الحمل والولادة",
+        "en": "Your post-pregnancy body"
       },
-      "body": [
-        {
-          "ar": "من الشائع أن تشعري بالحزن أو القلق أو التهيّج لبضعة أيام بعد الولادة — وهو ما يُعرف بكآبة الأمومة، ويزول عادة خلال أسبوعين دون علاج.",
-          "en": "It's common to feel low, anxious, or irritable for a few days after birth — this is the baby blues, and it usually passes within two weeks without treatment."
-        },
-        {
-          "ar": "أما إذا استمرت هذه المشاعر أكثر من ذلك، أو ازدادت سوءًا، أو صار من الصعب عليكِ تدبّر يومكِ، فهذا يشير إلى اكتئاب ما بعد الولادة — حالة مختلفة تمامًا، وقابلة للعلاج، تحتاج مساعدة مختصة. لا تحمّلي نفسكِ فوق طاقتها انتظارًا لأن يزول الأمر وحده.",
-          "en": "If these feelings last longer than that, get worse, or make it hard to cope day to day, that points to postpartum depression — a different, treatable condition that needs professional help. Don't push yourself to wait it out alone."
-        }
-      ],
-      "cites": [
-        "medlineplus-postpartum-care"
-      ]
+      "url": "https://www.nhs.uk/baby/support-and-services/your-post-pregnancy-body/"
+    },
+    {
+      "id": "src3",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "شق العجان وتمزقات المنطقة الحساسة",
+        "en": "Episiotomy and perineal tears"
+      },
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/what-happens/episiotomy-and-perineal-tears/"
+    },
+    {
+      "id": "src4",
+      "org": "MedlinePlus",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "الولادة المهبلية: الإفرازات بعد الولادة",
+        "en": "Vaginal delivery - discharge"
+      },
+      "url": "https://medlineplus.gov/ency/patientinstructions/000628.htm"
+    },
+    {
+      "id": "src5",
+      "org": "MedlinePlus",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "بعد الولادة المهبلية: الرعاية في المستشفى",
+        "en": "After vaginal delivery - in the hospital"
+      },
+      "url": "https://medlineplus.gov/ency/patientinstructions/000629.htm"
+    },
+    {
+      "id": "src6",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "التهاب الثدي",
+        "en": "Mastitis"
+      },
+      "url": "https://www.nhs.uk/conditions/mastitis/"
+    },
+    {
+      "id": "src7",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "اكتئاب ما بعد الولادة",
+        "en": "Postnatal depression"
+      },
+      "url": "https://www.nhs.uk/mental-health/conditions/post-natal-depression/overview/"
+    },
+    {
+      "id": "src8",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "ذهان ما بعد الولادة",
+        "en": "Postpartum psychosis"
+      },
+      "url": "https://www.nhs.uk/mental-health/conditions/post-partum-psychosis/"
+    },
+    {
+      "id": "src9",
+      "org": "NHS Cambridge University Hospitals",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "علامات ما بعد الولادة وأعراضها ومن تتصلون به",
+        "en": "Postnatal signs and symptoms and who to call"
+      },
+      "url": "https://www.cuh.nhs.uk/rosie-hospital/maternity/after-birth/signs-and-symptoms-and-who-to-call/"
     }
   ],
+  "cluster": "postpartum",
+  "cta": {
+    "body": {
+      "ar": "استخدموا ميزة «أسئلتي للزيارة القادمة» في تطبيق نواة لإضافة تساؤلاتكم حول التئام الغرز أو عضلات البطن أو منع الحمل قبل فحص الأسابيع من ٦ إلى ٨، ثم التأشير عليها عند الطبيب وحذفها بعد الزيارة.",
+      "en": "Use the My Questions for the Next Visit feature in the Nawah app to add your questions about stitches healing, abdominal muscles, or contraception before the 6 to 8 week check, tick them off at the appointment, and delete them afterward."
+    },
+    "button": {
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
+    },
+    "headline": {
+      "ar": "جهزوا أسئلتكم لفحص الأسابيع من ٦ إلى ٨",
+      "en": "Prepare your questions for the 6 to 8 week check"
+    }
+  },
+  "description": {
+    "ar": "يستمر دم النفاس طبيًا من ٦ إلى ٨ أسابيع، وتلتئم الغرز خلال شهر، ويعود احتمال الحمل من اليوم ٢١ بعد الولادة، مع ضرورة متابعة علامات الخطر.",
+    "en": "Postpartum bleeding lasts 6 to 8 weeks, stitches heal within 1 month, pregnancy is possible from day 21, and urgent warning signs need same-day care."
+  },
+  "eyebrow": {
+    "ar": "الأربعين (فترة النفاس)",
+    "en": "The Forty Days (Postpartum)"
+  },
+  "faqs": [
+    {
+      "a": {
+        "ar": "من الناحية الطبية، يتوقف دم النفاس عادةً بعد ٦ إلى ٨ أسابيع وقد يستمر أحيانًا مدة أطول وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وتلتئم غرز الولادة القابلة للذوبان خلال شهر واحد، بينما تنغلق فجوة عضلات البطن عادةً بحلول الأسبوع الثامن. لذلك يمتد التعافي الجسدي لما بعد الأربعين يومًا لدى كثير من الأمهات.",
+        "en": "Medically, postpartum bleeding usually stops after 6 to 8 weeks and sometimes lasts longer, according to the NHS. Dissolving birth stitches heal within 1 month, and the abdominal muscle gap usually closes by 8 weeks. Physical recovery therefore often extends beyond 40 days."
+      },
+      "q": {
+        "ar": "هل النفاس ٤٠ يوم من الناحية الطبية؟",
+        "en": "Does postpartum recovery last 40 days medically?"
+      }
+    },
+    {
+      "a": {
+        "ar": "يبدأ فور ولادة الطفل. وينخفض النزيف بأكبر قدر خلال الأسبوع الأول، وفيه تظهر أيضًا كآبة ما بعد الولادة الشائعة، وتزول خلال أسبوعين.",
+        "en": "It starts right after the baby is born. Bleeding drops most in the first week, when the common baby blues also appear; they pass within 2 weeks."
+      },
+      "q": {
+        "ar": "النفاس متى يبدأ بعد الولادة؟",
+        "en": "When does postpartum recovery start after birth?"
+      }
+    },
+    {
+      "a": {
+        "ar": "هو الفترة التي يستعيد فيها الجسم توازنه بعد الولادة، وتشمل توقف النزيف وانقباض الرحم والتئام الغرز وفقاً لهيئة الخدمات الصحية البريطانية (NHS). كما تشهد هذه المرحلة تغيرات في الثدي وتقلبات مزاجية تختلف بين الكآبة المؤقتة والاكتئاب أو الذهان النادر. وتُختتم المتابعة الأولية عادةً بفحص الأسابيع من ٦ إلى ٨ لدى الطبيب.",
+        "en": "It is the period when the body recovers after childbirth, including bleeding stopping, the womb shrinking, and stitches healing, according to the NHS. This stage also brings breast changes and mood shifts ranging from temporary blues to depression or rare psychosis. Initial follow-up usually ends with the 6 to 8 week medical check."
+      },
+      "q": {
+        "ar": "ما هو النفاس عند المرأة طبيًا؟",
+        "en": "What is the postpartum period for a woman medically?"
+      }
+    },
+    {
+      "a": {
+        "ar": "توصي موسوعة MedlinePlus الطبية بالانتظار نحو ٦ أسابيع بعد الولادة قبل استئناف العلاقة الزوجية. كما ينبغي تقييم أي ألم في الغرز يستمر أكثر من أسبوعين إلى ٣ أسابيع لدى الطبيب وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وإذا استمر الانزعاج أو الألم، فاستشيروا الطبيب قبل استئناف العلاقة.",
+        "en": "MedlinePlus recommends waiting about 6 weeks after childbirth before resuming sexual intercourse. Pain from stitches that lasts longer than 2 to 3 weeks should be discussed with a doctor, according to the NHS. If any pain lingers, seek medical advice before resuming intercourse."
+      },
+      "q": {
+        "ar": "النفاس متى يجامعها زوجها بعد الولادة؟",
+        "en": "When can intercourse resume after childbirth?"
+      }
+    },
+    {
+      "a": {
+        "ar": "يمكن حدوث الحمل بدءًا من اليوم ٢١ بعد الولادة، حتى مع الرضاعة الطبيعية وقبل عودة الدورة الشهرية وفقاً لهيئة الخدمات الصحية البريطانية (NHS). لذلك يُنصح باستشارة الطبيب بشأن وسيلة منع الحمل المناسبة قبل مرور ثلاثة أسابيع على الولادة. ولا تعتمدوا على غياب الدورة الشهرية لمنع الحمل خلال النفاس.",
+        "en": "Pregnancy is possible from 21 days after birth, even while breastfeeding and before a period returns, according to the NHS. Speak to a doctor about suitable contraception before 3 weeks pass after delivery. Do not rely on the absence of a period to prevent pregnancy during postpartum."
+      },
+      "q": {
+        "ar": "النفاس متى تأخذ الأم حبوب منع الحمل، ومتى يعود احتمال الحمل؟",
+        "en": "When is contraception needed and when can pregnancy happen again?"
+      }
+    },
+    {
+      "a": {
+        "ar": "لا. هذه الصفحة طبية فقط، وأسئلة الصلاة والصيام والطهارة جوابها عند الجهة الدينية التي تثقون بها.",
+        "en": "No. This page is medical only. Questions about prayer, fasting and purity belong to the religious authority you trust."
+      },
+      "q": {
+        "ar": "النفاس والصلاة: هل يوضح هذا الدليل الأحكام الدينية؟",
+        "en": "Does this postpartum guide answer religious rulings on prayer and fasting?"
+      }
+    },
+    {
+      "a": {
+        "ar": "كآبة ما بعد الولادة هبوط مزاجي شائع يظهر في الأسبوع الأول ويزول تلقائيًا خلال أسبوعين وفقاً لهيئة الخدمات الصحية البريطانية (NHS). أما اكتئاب ما بعد الولادة فيبدأ لاحقًا أو يستمر أكثر من أسبوعين في أي وقت خلال السنة الأولى، وقد يصيب الآباء أيضًا. ويُعالج الاكتئاب بالعلاج الكلامي أو أدوية تناسب الرضاعة الطبيعية.",
+        "en": "Baby blues is a common low mood in the first week that passes within 2 weeks, according to the NHS. Postnatal depression starts later or lasts longer than 2 weeks at any time in the first year, and can affect fathers too. Depression is treated with talking therapy or medicines that can be taken while breastfeeding."
+      },
+      "q": {
+        "ar": "ما الفرق بين كآبة ما بعد الولادة واكتئاب ما بعد الولادة؟",
+        "en": "What is the difference between baby blues and postnatal depression?"
+      }
+    }
+  ],
+  "imageQuery": "warm herbal tea cup folded cotton blanket calm morning light",
+  "keywords": [
+    "النفاس كم يوم",
+    "ما هو النفاس بعد الولاده",
+    "ماهو النفاس عند المرأة",
+    "هل النفاس ٤٠ يوم",
+    "النفاس متى ينتهي",
+    "النفاس متى يبدا",
+    "النفاس متى يجامعها زوجها",
+    "النفاس متى تاخذ حبوب منع الحمل",
+    "النفاس والصلاة"
+  ],
+  "metaTitle": {
+    "ar": "النفاس: التعافي الجسدي والنفسي بعد الولادة | نواة",
+    "en": "Postpartum Recovery: Week-by-Week Guide | Nawah"
+  },
+  "primaryKeyword": "النفاس",
   "redFlags": {
+    "cites": [
+      "src1",
+      "src4",
+      "src8",
+      "src9"
+    ],
     "intro": {
-      "ar": "اتصلي بطبيبكِ أو القابلة فورًا إذا لاحظتِ أيًا مما يلي:",
-      "en": "Contact your doctor or midwife right away if you notice any of the following:"
+      "ar": "تستدعي الأعراض التالية طلب الإسعاف فورًا أو مراجعة الطبيب في اليوم نفسه دون تأجيل:",
+      "en": "The following symptoms require calling an ambulance immediately or seeing a doctor the same day without delay:"
     },
     "items": [
       {
-        "ar": "نزيف مفاجئ أو غزير، خصوصًا مع شعوركِ بالدوار.",
-        "en": "Sudden or heavy bleeding, especially if you feel dizzy."
+        "ar": "نزيف مفاجئ شديد الغزارة، أو نزيف يرافقه دوار أو إغماء أو تسارع خفقان القلب، ويتطلب الاتصال بالإسعاف فورًا.",
+        "en": "Sudden or very heavy bleeding, or bleeding with dizziness, fainting, or a pounding heart; call an ambulance immediately."
       },
       {
-        "ar": "حمّى أو قشعريرة أو ألم في البطن، خصوصًا مع إفرازات مهبلية كريهة الرائحة.",
-        "en": "Fever, chills, or tummy pain — especially with foul-smelling vaginal discharge."
+        "ar": "ارتفاع الحرارة فوق ٣٨ درجة مئوية، أو قشعريرة، أو إفرازات ذات رائحة كريهة.",
+        "en": "A temperature over 38°C, shivering, or bad-smelling discharge."
       },
       {
-        "ar": "صداع شديد أو مستمر.",
-        "en": "A severe or ongoing headache."
+        "ar": "صداع شديد أو مستمر، أو تورم مفاجئ في اليدين أو الوجه أو العينين، أو زيادة مفاجئة في الوزن.",
+        "en": "A severe or lasting headache, sudden swelling of the hands, face, or eyes, or sudden weight gain."
       },
       {
         "ar": "ضيق في التنفس أو ألم في الصدر.",
         "en": "Shortness of breath or chest pain."
       },
       {
-        "ar": "ألم أو احمرار أو تورّم في ربلة الساق.",
-        "en": "Pain, redness, or swelling in your calf."
+        "ar": "ألم أو احمرار أو تورم في ساق واحدة (ربلة الساق).",
+        "en": "Pain, redness, or swelling in one calf."
       },
       {
-        "ar": "أفكار عن إيذاء نفسكِ أو طفلكِ.",
-        "en": "Thoughts of harming yourself or your baby."
+        "ar": "ألم في البطن أو ألم في الغرز يزداد سوءًا بمرور الوقت.",
+        "en": "Tummy pain or stitches pain that gets worse."
+      },
+      {
+        "ar": "سماع أو رؤية أشياء غير موجودة، أو أفكار مشوشة ومعتقدات غريبة.",
+        "en": "Hearing or seeing things that are not there, or confused thoughts and strange beliefs."
+      },
+      {
+        "ar": "أفكار بإيذاء النفس أو الطفل أو أي شخص آخر: لا تتركوا الأم وحدها، واتصلوا بالإسعاف إن كان الخطر قريبًا.",
+        "en": "Thoughts of harming yourself, the baby, or someone else: do not leave the mother alone, and call an ambulance if the danger is close."
+      },
+      {
+        "ar": "عدم خروج بول خلال ٦ ساعات بعد الولادة، أو فقدان السيطرة على البول أو البراز.",
+        "en": "No urine within 6 hours after birth, or losing control of urine or stool."
       }
-    ],
-    "cites": [
-      "nhs-cuh-postnatal-symptoms"
     ]
   },
-  "cta": {
-    "headline": {
-      "ar": "تابعي أسابيعكِ بعد الولادة مع نواة",
-      "en": "Track your weeks after birth with Nawah"
+  "related": [
+    "/ar/father/her-mood",
+    "/ar/articles/csection/c-section-vs-vaginal-birth",
+    "/ar/father/soothing-crying-baby",
+    "/ar/father/safe-sleep-setup"
+  ],
+  "sections": [
+    {
+      "body": [
+        {
+          "ar": "النفاس هو مرحلة التعافي بعد الولادة، ويتوقف النزيف بعد ٦ إلى ٨ أسابيع وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وقد يستمر النزيف أحيانًا مدة أطول، بينما تلتئم الغرز القابلة للذوبان خلال شهر واحد. تبدأ هذه المرحلة فور الولادة، وتمكث معظم الأمهات ٢٤ ساعة في المستشفى بعد الولادة المهبلية.",
+          "en": "Postpartum recovery is the healing stage after childbirth, when bleeding usually stops after 6 to 8 weeks, according to the NHS. Bleeding can sometimes last longer, while dissolving stitches heal within 1 month. This stage starts right after birth, and most women stay in the hospital about 24 hours after a vaginal delivery."
+        },
+        {
+          "ar": "يشير مصطلح الأربعين في المجتمع إلى الأسابيع الأولى بعد الولادة، لكن التعافي الطبي لا ينحصر دائمًا في أربعين يومًا. ينخفض معظم النزيف في الأسبوع الأول، وتنتظر الأنشطة الشاقة والعلاقة الزوجية نحو ٦ أسابيع. هذه الصفحة دليل طبي للتعافي الجسدي والنفسي، أما أسئلة الصلاة والصيام فجوابها عند الجهة الدينية التي تثقون بها. أعد فريق نواة هذا المحتوى من المصادر الطبية الموثوقة، ولم يكتبه أو يراجعه طبيب.",
+          "en": "In society, the term forty days refers to the first weeks after birth, though medical recovery does not always end at 40 days. Bleeding drops most in the first week, while strenuous activities and sex wait about 6 weeks. This page is a medical guide to physical and mental recovery; for religious questions such as prayer or fasting, please consult your own trusted religious authority. The Nawah team prepared this content from trusted medical sources, and no clinician wrote or reviewed the page."
+        },
+        {
+          "ar": "يتضمن التعافي الطبي متابعة دم النفاس، والتئام الغرز، وتغيرات الثدي، إلى جانب التغيرات النفسية في الأسابيع الأولى. وتنبه هيئة الخدمات الصحية البريطانية (NHS) إلى إمكانية حدوث حمل جديد من اليوم ٢١ بعد الولادة. ويظل هذا الاحتمال قائمًا حتى أثناء الرضاعة الطبيعية وقبل عودة الدورة الشهرية للأم.",
+          "en": "Medical recovery covers monitoring postpartum bleeding, stitch healing, breast changes, and mood shifts during the early weeks. The NHS notes that pregnancy is possible from 21 days after birth. This remains true even while breastfeeding and before a period returns."
+        },
+        {
+          "ar": "قد يبدأ ارتفاع ضغط الدم المرتبط بالحمل بعد الولادة. لذلك تواصلوا مع الطبيب فورًا عند تورم اليدين أو الوجه أو العينين أو زيادة الوزن المفاجئة.",
+          "en": "High blood pressure of pregnancy can also start after birth. Contact the doctor right away for swelling of the hands, face, or eyes, or sudden weight gain."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src3",
+        "src4",
+        "src5"
+      ],
+      "heading": {
+        "ar": "ما هو النفاس بعد الولادة ومدته الطبية",
+        "en": "What postpartum recovery is medically and how long it takes"
+      }
     },
-    "body": {
-      "ar": "سجّلي أعراضكِ ومزاجكِ يوميًا عبر أداة تتبع الأعراض في نواة، لتلاحظي أي تغيّر يستحق مشاركته مع طبيبكِ.",
-      "en": "Log your symptoms and mood day by day with Nawah's symptom tracker, so you notice any change worth raising with your doctor."
+    {
+      "body": [
+        {
+          "ar": "يمتد التعافي في النفاس حتى فحص الأسابيع من ٦ إلى ٨ وفقاً لهيئة الخدمات الصحية البريطانية (NHS). تمتد الإقامة المعتادة في المستشفى نحو ٢٤ ساعة بعد الولادة المهبلية. ويلخص الجدول التالي التغيرات الجسدية والمزاجية المتوقعة في كل مرحلة زمنية، وما ينبغي عليكم فعله خلالها.",
+          "en": "Postpartum recovery extends through the 6 to 8 week check, according to the NHS. Most women stay in the hospital about 24 hours after a vaginal birth. The table below summarizes physical and mood changes across each timeframe and what you should do."
+        },
+        {
+          "ar": "المدد في الجدول تقريبية. علامات الخطر لا تنتظر موعدها في الجدول: اطلبوا الطبيب في أي يوم تظهر فيه.",
+          "en": "The times in the table are approximate. Warning signs do not wait for their row: call the doctor on any day they appear."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src2",
+        "src3",
+        "src4",
+        "src5",
+        "src6",
+        "src7",
+        "src8",
+        "src9"
+      ],
+      "heading": {
+        "ar": "النفاس كم يوم يستمر: المراحل أسبوعًا بأسبوع",
+        "en": "How many days postpartum lasts week by week"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "المرحلة",
+            "en": "Timeframe"
+          },
+          {
+            "ar": "الجسم",
+            "en": "Body"
+          },
+          {
+            "ar": "المزاج",
+            "en": "Mood"
+          },
+          {
+            "ar": "ما ينبغي فعله",
+            "en": "What to do"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "أول ٢٤ ساعة",
+              "en": "First 24 hours"
+            },
+            {
+              "ar": "إقامة ٢٤ ساعة بالمستشفى، ونزيف مع خثرات صغيرة، وحرقة بول.",
+              "en": "About 24 hours in hospital, bleeding with small clots, and stinging urine."
+            },
+            {
+              "ar": "مشاعر متقلبة وحاجة إلى الراحة.",
+              "en": "Changing feelings and a need for rest."
+            },
+            {
+              "ar": "فوط نظيفة، ومراجعة الطبيب باليوم نفسه عند احتباس البول ٦ ساعات.",
+              "en": "Use clean pads; see a doctor the same day if no urine within 6 hours."
+            }
+          ],
+          [
+            {
+              "ar": "الأسبوع الأول",
+              "en": "First week"
+            },
+            {
+              "ar": "انخفاض أكبر بالدم وتغير لونه، وغرز، وألم انقباض الرحم.",
+              "en": "Sharpest drop in bleeding, color shift, stitches, and womb-shrinking tummy cramps."
+            },
+            {
+              "ar": "كآبة الأسبوع الأول شائعة، وقد يظهر الذهان فجأة.",
+              "en": "Common baby blues; start of the onset window for postpartum psychosis."
+            },
+            {
+              "ar": "ثلج بمنشفة، وباراسيتامول، ومشي لطيف، ومراقبة الذهان والتهاب الثدي.",
+              "en": "Towel-wrapped ice, paracetamol, gentle walking, and watch for psychosis and mastitis."
+            }
+          ],
+          [
+            {
+              "ar": "الأسبوعان الثاني والثالث",
+              "en": "Weeks 2 to 3"
+            },
+            {
+              "ar": "دم وردي ثم أصفر أو أبيض، وزيادة الأحمر يوم ٧ إلى ١٤.",
+              "en": "Pink then yellow or white discharge; red bleeding may briefly rise days 7 to 14."
+            },
+            {
+              "ar": "زوال الكآبة بأسبوعين؛ استمرارها يشير للاكتئاب، وقد يظهر الذهان فجأة.",
+              "en": "Blues pass within 2 weeks; lasting low mood may be depression; psychosis can start suddenly."
+            },
+            {
+              "ar": "منع الحمل من اليوم ٢١، ومراجعة الطبيب إن دام ألم الغرز ٢ إلى ٣ أسابيع.",
+              "en": "Contraception from day 21; see a doctor if stitch pain lasts over 2 to 3 weeks."
+            }
+          ],
+          [
+            {
+              "ar": "الأسابيع من الرابع إلى السادس",
+              "en": "Weeks 4 to 6"
+            },
+            {
+              "ar": "التئام الغرز خلال شهر، وتناقص الدم وتوقفه غالبًا بالأسبوع السادس.",
+              "en": "Stitches heal within 1 month; bleeding lessens and may stop around week 6."
+            },
+            {
+              "ar": "احتمال ظهور اكتئاب ما بعد الولادة للأم أو الأب بالسنة الأولى.",
+              "en": "Postnatal depression can affect mothers or fathers anytime in the first year."
+            },
+            {
+              "ar": "تمارين قاع الحوض ١٠ مرات ٣ مرات يوميًا، وانتظار ٦ أسابيع للعلاقة الزوجية والسدادات القطنية والجري.",
+              "en": "Pelvic floor squeezes 10 times, 3 times daily; wait 6 weeks for sex, tampons, and jogging."
+            }
+          ],
+          [
+            {
+              "ar": "فحص الأسابيع من ٦ إلى ٨",
+              "en": "The 6 to 8 week check"
+            },
+            {
+              "ar": "توقف النزيف بالأسبوع ٦ إلى ٨، وانغلاق فجوة البطن بالأسبوع الثامن.",
+              "en": "Bleeding usually stops by 6 to 8 weeks; tummy muscle gap usually closes by 8 weeks."
+            },
+            {
+              "ar": "متابعة مزاج الأم والأب ومناقشة الطبيب عند أي حزن مستمر.",
+              "en": "Monitor both parents' moods and speak to a doctor about any persistent low mood."
+            },
+            {
+              "ar": "إجراء الفحص، والسؤال إن بقيت فجوة البطن، ثم بدء الرياضة الشاقة.",
+              "en": "Attend the check, ask the doctor if the tummy gap remains, then start high-impact exercise."
+            }
+          ]
+        ]
+      }
     },
-    "button": {
-      "ar": "جربي نواة",
-      "en": "Try Nawah"
+    {
+      "body": [
+        {
+          "ar": "يتناقص دم النفاس تدريجيًا، ويتوقف عادةً بعد ٦ إلى ٨ أسابيع وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وقد يستمر النزيف أحيانًا مدة أطول لدى بعض النساء. يتحول الدم ببطء من اللون الأحمر إلى الوردي، ثم يصبح إفرازًا أصفر أو أبيض.",
+          "en": "Postpartum bleeding gradually lessens and usually stops after 6 to 8 weeks, according to the NHS. It can sometimes last longer for some women. Bleeding slowly turns from red to pink, then becomes a yellow or white discharge."
+        },
+        {
+          "ar": "ينخفض النزيف بأكبر قدر في الأسبوع الأول، وقد تخرج خثرات صغيرة عند الوقوف مبكرًا. ويمكن أن يزداد الدم الأحمر مؤقتًا حول اليوم ٧ إلى ١٤. كما تشعر بعض الأمهات بألم في البطن أثناء انقباض الرحم، خصوصًا وقت الرضاعة. وتشدد موسوعة MedlinePlus الطبية على أن تكون الفوط والمناشف المستخدمة في هذه الفترة نظيفة تمامًا.",
+          "en": "Bleeding drops most in the first week, and small clots can pass early on when getting up. Red bleeding can increase briefly around day 7 to 14. Some women feel tummy pain as the womb shrinks, especially when breastfeeding. MedlinePlus emphasizes that all pads and towels used must be clean."
+        },
+        {
+          "ar": "اتصلوا بالإسعاف أو راجعوا الطبيب في اليوم نفسه إذا ازداد الدم فجأة أو لم يتناقص. ولا تنتظروا أن يتحسن وحده.",
+          "en": "Call an ambulance or see a doctor the same day if the bleeding suddenly gets heavier or does not lessen. Do not wait for it to improve on its own."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "اتصلوا بالإسعاف فورًا عند نزيف مفاجئ غزير جدًا أو مصحوب بإغماء أو دوار أو خفقان.",
+          "en": "Call an ambulance immediately for sudden very heavy bleeding, or bleeding with feeling faint, dizzy, or a pounding heart."
+        },
+        {
+          "ar": "راجعوا الطبيب عند ازدياد الدم أو عدم تناقصه أو خروج خثرات دموية.",
+          "en": "See a doctor if bleeding gets heavier, does not lessen, or passes clots."
+        },
+        {
+          "ar": "راجعوا الطبيب عند رائحة كريهة أو ألم بطن متزايد أو حرارة فوق ٣٨ درجة مئوية.",
+          "en": "See a doctor for a bad smell, worsening tummy pain, or a temperature over 38°C."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src4",
+        "src5"
+      ],
+      "heading": {
+        "ar": "دم النفاس متى ينتهي، وألوانه، ومتى يكون غزيرًا",
+        "en": "When postpartum bleeding ends, its colours, and when it is too heavy"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "تذوب الغرز الناتجة عن التمزق أو الشق وتلتئم خلال شهر واحد وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وقد تشعر الأم بحرقة عند التبول في اليوم الأول بعد الولادة.",
+          "en": "Stitches from a tear or cut dissolve and should heal within 1 month, according to the NHS. Passing urine may sting on the first day after birth."
+        },
+        {
+          "ar": "يُعد الباراسيتامول مناسبًا لتخفيف الألم أثناء الرضاعة الطبيعية، بينما لا يناسبها الأسبرين. ويخفف كيس الثلج الملفوف بمنشفة ألم الغرز، مع تجنب وضع الثلج مباشرة على الجلد. وإذا استمر الألم أكثر من أسبوعين إلى ٣ أسابيع، فالتحدث إلى الطبيب ضروري.",
+          "en": "Paracetamol is suitable for pain relief while breastfeeding, while aspirin is not. An ice pack wrapped in a towel eases stitch pain, and ice must never touch bare skin. Speak to a doctor if pain lasts longer than 2 to 3 weeks."
+        },
+        {
+          "ar": "أما تفاقم الألم بين المهبل والشرج فيتطلب مراجعة الطبيب فورًا. كذلك يتطلب فقدان التحكم بالبول أو البراز مراجعة الطبيب باليوم نفسه. وتنطبق قاعدة المراجعة في اليوم نفسه على مرور ٦ ساعات بعد الولادة دون خروج بول.",
+          "en": "Pain between the vagina and anus that gets worse requires seeing a doctor. Losing control of urine or stool also requires same-day medical care. The same-day rule applies if there is no urine within 6 hours after birth."
+        },
+        {
+          "ar": "بعد الولادة القيصرية يختلف الجرح والتعافي: التفاصيل في [القيصرية والولادة الطبيعية: الفروق والتعافي](/articles/csection/c-section-vs-vaginal-birth).",
+          "en": "After a caesarean the wound and the recovery are different: see [caesarean and vaginal birth compared](/articles/csection/c-section-vs-vaginal-birth)."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "استخدموا ثلجًا ملفوفًا بمنشفة لتخفيف ألم الغرز، وتجنبوا ملامسته للجلد مباشرة.",
+          "en": "Use a towel-wrapped ice pack to ease stitch pain, never placing ice directly on the skin."
+        },
+        {
+          "ar": "تناولوا الباراسيتامول للألم أثناء الرضاعة وتجنبوا الأسبرين.",
+          "en": "Take paracetamol for pain while breastfeeding and avoid aspirin."
+        },
+        {
+          "ar": "راجعوا الطبيب إن دام الألم فوق أسبوعين إلى ٣ أسابيع أو احتبس البول ٦ ساعات أو فُقد التحكم فيه.",
+          "en": "See a doctor if pain lasts over 2 to 3 weeks, no urine passes within 6 hours, or bowel or bladder control is lost."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src3",
+        "src5",
+        "src9"
+      ],
+      "heading": {
+        "ar": "غرز الولادة واستخدام المرحاض وتخفيف الألم في النفاس",
+        "en": "Birth stitches, toilet care, and pain relief during postpartum"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "التهاب الثدي هو ظهور منطقة متورمة وساخنة ومؤلمة غالبًا في ثدي واحد بسرعة وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وقد تصاحب هذا التورم السريع حمى وآلام في الجسم.",
+          "en": "Mastitis is a swollen, hot, painful area, usually in one breast, that comes on quickly, according to the NHS. Fever and body aches can sometimes accompany this sudden swelling."
+        },
+        {
+          "ar": "تنصح هيئة الخدمات الصحية البريطانية (NHS) بالاستمرار في الرضاعة الطبيعية عند الإصابة بالتهاب الثدي. وتفيد الكمادات الباردة دون ضغط قوي، مع استخدام الباراسيتامول أو الإيبوبروفين لتخفيف الألم. وإذا لم تتحسن الأعراض خلال ١٢ إلى ٢٤ ساعة، تجب مراجعة الطبيب.",
+          "en": "The NHS advises continuing to breastfeed when mastitis develops. Cold compresses without firm pressure help, along with paracetamol or ibuprofen for pain. See a doctor if symptoms do not improve within 12 to 24 hours."
+        },
+        {
+          "ar": "إذا ساءت الأعراض بسرعة فاطلبوا طبيبًا بصفة عاجلة في اليوم نفسه. وتجنبوا الضغط القوي على المنطقة المتورمة.",
+          "en": "If the symptoms get worse quickly, see a doctor urgently the same day. Avoid firm pressure on the swollen area."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "استمروا في الرضاعة الطبيعية بانتظام رغم الألم.",
+          "en": "Keep breastfeeding regularly despite pain."
+        },
+        {
+          "ar": "ضعوا كمادة باردة ١٠ دقائق كل ساعة دون ضغط قوي على الثدي المصاب.",
+          "en": "Apply a cold compress for 10 minutes every hour without firm pressure on the affected breast."
+        },
+        {
+          "ar": "تناولوا الباراسيتامول أو الإيبوبروفين وراجعوا الطبيب إن لم يتحسن التهاب الثدي خلال ١٢ إلى ٢٤ ساعة.",
+          "en": "Take paracetamol or ibuprofen and see a doctor if mastitis is not better within 12 to 24 hours."
+        }
+      ],
+      "cites": [
+        "src6"
+      ],
+      "heading": {
+        "ar": "تغيرات الثدي والتهاب الثدي في فترة النفاس",
+        "en": "Breast changes and mastitis during postpartum"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "هبوط المزاج بالأسبوع الأول شائع ويُعرف بكآبة ما بعد الولادة ويزول خلال أسبوعين وفقاً لهيئة الخدمات الصحية البريطانية (NHS). لكن استمرار الحزن أكثر من أسبوعين أو بدايته لاحقًا يميز حالة طبية مختلفة عن الكآبة العابرة. وللزوج دليل مستقل عن [مزاج زوجته ومتى يكون اكتئابًا](/father/her-mood).",
+          "en": "Low mood in the first week is common, known as baby blues, and passes within 2 weeks, according to the NHS. Low mood that starts later or lasts over 2 weeks points to a different condition from passing blues. Husbands have their own guide to [her mood and when it is depression](/father/her-mood)."
+        },
+        {
+          "ar": "اكتئاب ما بعد الولادة هبوط مزاجي يبدأ لاحقًا أو يدوم فوق أسبوعين. يمكن أن يبدأ هذا الاكتئاب في أي وقت خلال السنة الأولى، وقد يصيب الآباء أيضًا. ويُعالج اكتئاب ما بعد الولادة بالعلاج الكلامي أو الأدوية، وتناسب مضادات اكتئاب عديدة الرضاعة الطبيعية.",
+          "en": "Postnatal depression is low mood that starts later or lasts longer than 2 weeks. It can begin any time in the first year, and fathers can experience it too. It is treated with talking therapy or medicines, and many antidepressants can be taken while breastfeeding."
+        },
+        {
+          "ar": "ذهان ما بعد الولادة حالة طارئة تصيب نحو ١ من كل ١٬٠٠٠ أم. يبدأ الذهان عادةً فجأة خلال أسبوعين من الولادة، وقد لا تلاحظ الأم نفسها أنها مريضة. لذلك يجب على الزوج أو الأسرة التحرك باليوم نفسه، وتتعافى معظم النساء تمامًا مع العلاج الطبي.",
+          "en": "Postpartum psychosis is a medical emergency affecting about 1 in 1,000 mothers. It usually starts suddenly within 2 weeks of birth, and the mother may not notice she is ill. The husband or family must act the same day, and most women recover fully with treatment."
+        },
+        {
+          "ar": "أفكار إيذاء النفس أو الطفل أو أي شخص آخر حالة طارئة. لا تتركوا الأم وحدها، واتصلوا بالإسعاف أو توجهوا إلى أقرب قسم طوارئ إذا كان الخطر قريبًا. وهذه علامات الذهان:",
+          "en": "Thoughts of harming yourself, the baby or anyone else are an emergency. Do not leave the mother alone, and call an ambulance or go to the nearest emergency department if the danger is close. These are the signs of psychosis:"
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "سماع أصوات أو رؤية أشياء غير موجودة.",
+          "en": "Hearing or seeing things that are not there."
+        },
+        {
+          "ar": "معتقدات غريبة أو مخاوف غير مبررة تبدأ فجأة لدى الأم.",
+          "en": "Strange beliefs or unexplained fears that start suddenly."
+        },
+        {
+          "ar": "تحدث سريع جدًا مع تململ وتقلبات مزاجية حادة تستلزم تدخل الأسرة باليوم نفسه.",
+          "en": "Very fast talk with restlessness and quick mood changes requiring same-day family action."
+        }
+      ],
+      "cites": [
+        "src7",
+        "src8",
+        "src9"
+      ],
+      "heading": {
+        "ar": "المزاج في النفاس بين الكآبة واكتئاب ما بعد الولادة والذهان",
+        "en": "Mood during postpartum: baby blues, postnatal depression, and psychosis"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "تنتظر الرياضة عالية الشدة فحص الأسابيع ٦ إلى ٨ وفقاً لهيئة الخدمات الصحية البريطانية (NHS). أما المشي والتمدد اللطيف فيمكن أن تبدأهما الأم فور شعورها بالاستعداد الجسدي لذلك. وتوصي موسوعة MedlinePlus الطبية بالانتظار نحو ٦ أسابيع قبل الجري أو رفع الأوزان أو استخدام السدادات القطنية.",
+          "en": "High-impact exercise waits until after the 6 to 8 week check, according to the NHS. Walking and gentle stretching can start when the mother feels physically ready. MedlinePlus advises waiting about 6 weeks for jogging, lifting weights, or using tampons."
+        },
+        {
+          "ar": "تنغلق الفجوة بين عضلات البطن عادةً بحلول الأسبوع الثامن. وإذا بقيت هذه الفجوة بعد الأسبوع الثامن، فيجب سؤال الطبيب عنها أثناء المراجعة.",
+          "en": "The gap between the tummy muscles usually closes by 8 weeks. If the gap is still there after week 8, ask the doctor about it at the visit."
+        },
+        {
+          "ar": "يمكن حدوث الحمل بدءًا من اليوم ٢١ بعد الولادة. ويحدث ذلك حتى مع الرضاعة الطبيعية وقبل عودة الدورة الشهرية لدى الأم. كما تنصح موسوعة MedlinePlus الطبية بالانتظار نحو ٦ أسابيع قبل استئناف العلاقة الزوجية بعد الولادة. لذلك يُستحسن مناقشة وسائل منع الحمل المناسبة مع الطبيب قبل مرور ٢١ يومًا.",
+          "en": "Pregnancy is possible from 21 days after birth. This applies even while breastfeeding and before a period returns. MedlinePlus also recommends waiting about 6 weeks before resuming sexual intercourse. Discuss suitable contraception with a doctor before 21 days pass."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "شد عضلات قاع الحوض ورفعها كحبس البول والغازات ١٠ مرات، ٣ مرات يوميًا.",
+          "en": "Squeeze and lift pelvic floor muscles as if holding in urine and wind, 10 times, 3 times a day."
+        },
+        {
+          "ar": "الانتظار نحو ٦ أسابيع للعلاقة الزوجية والسدادات القطنية والجري والأوزان.",
+          "en": "Wait about 6 weeks before sex, tampons, jogging, or lifting weights."
+        },
+        {
+          "ar": "سؤال الطبيب إذا بقيت الفجوة بين عضلات البطن بعد الأسبوع الثامن.",
+          "en": "Ask a doctor if the gap between tummy muscles remains after 8 weeks."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src2",
+        "src4"
+      ],
+      "heading": {
+        "ar": "الحركة وتمارين قاع الحوض ومنع الحمل في فترة النفاس",
+        "en": "Movement, pelvic floor exercises, and contraception during postpartum"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "يتحرك الزوج والأسرة باليوم نفسه عند ظهور ذهان ما بعد الولادة وفقاً لهيئة الخدمات الصحية البريطانية (NHS). فالأم المصابة بهذا الذهان قد لا تلاحظ أصلًا أنها مريضة وتحتاج إلى علاج عاجل. كما يمكن أن يصيب اكتئاب ما بعد الولادة الآباء أيضًا في أي وقت خلال السنة الأولى.",
+          "en": "The husband and family must act the same day if postpartum psychosis appears, according to the NHS. A mother with psychosis may not realize she is ill and needs urgent treatment. Postnatal depression can affect fathers too at any time in the first year."
+        },
+        {
+          "ar": "جهّزوا الفوط والمناشف النظيفة وكيس الثلج الملفوف بمنشفة. ويمكن للأب أن يتولى [تجشؤ الرضيع بعد الرضاعة](/articles/father_expansion/burping-baby-after-feeding) و[تهدئة بكائه](/father/soothing-crying-baby) و[تجهيز مكان نومه](/father/safe-sleep-setup)، فتنال الأم وقتًا للراحة.",
+          "en": "Keep clean pads and towels ready, and an ice pack wrapped in a towel. The father can take over [burping the baby after feeds](/articles/father_expansion/burping-baby-after-feeding), [soothing the crying](/father/soothing-crying-baby) and [setting up the place where the baby sleeps](/father/safe-sleep-setup), so the mother gets time to rest."
+        },
+        {
+          "ar": "انتبهوا لصحة الأب النفسية أيضًا: [الاكتئاب والقلق يصيبان الآباء الجدد](/father/fathers-mental-health)، ولهما علاج.",
+          "en": "Look after the father too: [new fathers can have depression and anxiety](/father/fathers-mental-health), and both are treatable."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "التحرك باليوم نفسه عند أعراض الذهان لأن الأم قد لا تدرك مرضها.",
+          "en": "Act the same day on psychosis symptoms because the mother may not notice she is ill."
+        },
+        {
+          "ar": "توفير فوط ومناشف نظيفة، وتجهيز كمادات الثلج ملفوفة بمنشفة، ومساعدتها عند التهاب الثدي.",
+          "en": "Provide clean pads and towels, prepare towel-wrapped ice packs, and assist with mastitis cold compresses."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src5",
+        "src6",
+        "src7",
+        "src8",
+        "src9"
+      ],
+      "heading": {
+        "ar": "دور الزوج والأسرة في مساندة الأم خلال فترة النفاس",
+        "en": "How the husband and family can support the mother during postpartum"
+      }
     }
+  ],
+  "slug": "postpartum-recovery",
+  "standfirst": {
+    "ar": "يتوقف دم النفاس عادةً خلال ٦ إلى ٨ أسابيع بعد الولادة، وتلتئم الغرز القابلة للذوبان خلال شهر واحد، بينما تزول كآبة الأسبوع الأول خلال أسبوعين. يبدأ احتمال حدوث حمل جديد من اليوم ٢١، ويستدعي أي نزيف مفاجئ غزير أو ألم متزايد أو تغير نفسي حاد تدخلًا طبيًا فوريًا.",
+    "en": "Postpartum bleeding usually stops within 6 to 8 weeks after birth, dissolving stitches heal within 1 month, and first-week baby blues pass within 2 weeks. Pregnancy is possible from day 21, and sudden heavy bleeding, worsening pain, or severe mood changes need immediate medical care."
   },
-  "faqs": [
-    {
-      "q": {
-        "ar": "متى يجب أن أقلق من النزيف بعد الولادة؟",
-        "en": "When should I worry about postpartum bleeding?"
-      },
-      "a": {
-        "ar": "إذا كان النزيف مفاجئًا وغزيرًا خصوصًا مع دوار، أو صاحبته حمّى أو رائحة كريهة، فاتصلي بطبيبكِ فورًا. النزيف الخفيف المتناقص تدريجيًا على مدى أسابيع أمر متوقع.",
-        "en": "If the bleeding is sudden and heavy — especially with dizziness — or comes with fever or a bad smell, call your doctor right away. Light bleeding that gradually tapers off over several weeks is expected."
-      },
-      "cites": [
-        "nhs-cuh-postnatal-symptoms"
-      ]
-    },
-    {
-      "q": {
-        "ar": "هل كآبة الأمومة نفس اكتئاب ما بعد الولادة؟",
-        "en": "Is the baby blues the same as postpartum depression?"
-      },
-      "a": {
-        "ar": "لا. كآبة الأمومة أخف وتزول عادة خلال أسبوعين دون علاج. أما اكتئاب ما بعد الولادة فهو أطول وأشد وطأة، ويحتاج إلى مساعدة طبية مختصة.",
-        "en": "No. The baby blues are milder and usually pass within two weeks without treatment. Postpartum depression lasts longer and hits harder, and needs professional medical help."
-      },
-      "cites": [
-        "medlineplus-postpartum-care"
-      ]
-    }
-  ],
-  "citations": [
-    {
-      "id": "medlineplus-postpartum-care",
-      "org": "MedlinePlus",
-      "title": {
-        "en": "Postpartum care",
-        "ar": "الرعاية بعد الولادة"
-      },
-      "url": "https://medlineplus.gov/postpartumcare.html",
-      "retrieved": "2026-09-16"
-    },
-    {
-      "id": "nhs-cuh-postnatal-symptoms",
-      "org": "NHS (Cambridge University Hospitals)",
-      "title": {
-        "en": "Postnatal signs and symptoms and who to call",
-        "ar": "الأعراض بعد الولادة ومتى تتصلين"
-      },
-      "url": "https://www.cuh.nhs.uk/rosie-hospital/maternity/after-birth/signs-and-symptoms-and-who-to-call/",
-      "retrieved": "2026-09-16"
-    }
-  ],
-  "updated": "2026-09-16",
+  "title": {
+    "ar": "النفاس: دليل التعافي الجسدي والنفسي بعد الولادة أسبوعًا بأسبوع",
+    "en": "Postpartum recovery: week-by-week guide to physical and mental healing"
+  },
+  "heroAlt": {
+    "ar": "لقطة مقرّبة لملاءات بيضاء متجعّدة على سرير، بإضاءة طبيعية هادئة",
+    "en": "A close-up of crumpled white bedsheets in soft, natural light"
+  },
+  "updated": "2026-12-30",
   "datePublished": "2026-09-16"
 }

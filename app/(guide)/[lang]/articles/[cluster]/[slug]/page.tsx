@@ -398,7 +398,6 @@ export default async function ClusterArticlePage({
         .g-section h2 { font-family: var(--font-display); font-size: 30px; font-weight: 400; margin-bottom: 14px; }
         .g-section p { margin-bottom: 16px; line-height: 1.75; }
         .g-section[id] { scroll-margin-top: 90px; }
-        .g-inline { color: var(--accent-strong); text-decoration: underline; }
         .g-toc { margin-top: 24px; padding: 14px 18px; background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-md); }
         .g-toc summary { cursor: pointer; font-weight: 500; min-height: 24px; }
         .g-toc ol { margin: 10px 0 0; padding-inline-start: 20px; list-style: decimal; }
@@ -434,13 +433,6 @@ export default async function ClusterArticlePage({
           font-size: 13px; line-height: 1.7; color: var(--fg-muted);
         }
 
-        .g-table-wrap { overflow-x: auto; margin: 0 0 16px; }
-        .g-table { width: 100%; border-collapse: collapse; font-size: 15px; }
-        .g-table th, .g-table td {
-          padding: 10px 12px; border: 1px solid var(--border);
-          text-align: start; vertical-align: top; line-height: 1.6;
-        }
-        .g-table th { background: var(--bg-elev); font-weight: 600; }
 
         .g-next { margin-top: 40px; }
         .g-next h2 { font-size: 20px; font-weight: 500; margin-bottom: 12px; }

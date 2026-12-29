@@ -18,6 +18,7 @@ import {
 } from "@/lib/father-content";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
 import { PanicNormalPanel } from "@/components/PanicNormalPanel";
+import { RichText } from "@/components/guide/RichText";
 
 /**
  * One father article, server-rendered per locale.
@@ -217,17 +218,39 @@ export default async function FatherArticlePage({
               <section key={i} className="g-section">
                 <h2>{s.heading[locale]}</h2>
                 {s.body.map((p, j) => (
-                  <p key={j}>{p[locale]}</p>
+                  <p key={j}><RichText text={p[locale]} locale={locale} /></p>
                 ))}
                 {s.bullets && s.bullets.length > 0 && (
                   <ul className="g-list">
                     {s.bullets.map((b, j) => (
-                      <li key={j}>{b[locale]}</li>
+                      <li key={j}><RichText text={b[locale]} locale={locale} /></li>
                     ))}
                   </ul>
                 )}
+                {s.table && (
+                  <div className="g-table-wrap">
+                    <table className="g-table">
+                      <thead>
+                        <tr>
+                          {s.table.head.map((h, j) => (
+                            <th key={j}>{h[locale]}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {s.table.rows.map((r, j) => (
+                          <tr key={j}>
+                            {r.map((c, k) => (
+                              <td key={k}><RichText text={c[locale]} locale={locale} /></td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
                 {s.afterBullets?.map((p, j) => (
-                  <p key={`a${j}`}>{p[locale]}</p>
+                  <p key={`a${j}`}><RichText text={p[locale]} locale={locale} /></p>
                 ))}
                 {s.cites && s.cites.length > 0 && (
                   <p className="g-cites">
@@ -282,7 +305,7 @@ export default async function FatherArticlePage({
               {doc.faqs.map((f, i) => (
                 <div key={i} className="g-faq">
                   <h3>{f.q[locale]}</h3>
-                  <p>{f.a[locale]}</p>
+                  <p><RichText text={f.a[locale]} locale={locale} /></p>
                 </div>
               ))}
             </section>

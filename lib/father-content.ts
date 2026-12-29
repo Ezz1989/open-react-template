@@ -144,8 +144,8 @@ const CITE_LABOUR: Citation = {
     en: "Signs that labour has begun",
     ar: "علامات بدء المخاض",
   },
-  url: "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/signs-that-labour-has-begun/",
-  retrieved: "2026-08-21",
+  url: "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/",
+  retrieved: "2026-12-30",
 };
 
 const CITE_STAGES: Citation = {
@@ -155,8 +155,8 @@ const CITE_STAGES: Citation = {
     en: "The stages of labour and birth",
     ar: "مراحل المخاض والولادة",
   },
-  url: "https://www.nhs.uk/pregnancy/labour-and-birth/what-happens/the-stages-of-labour-and-birth/",
-  retrieved: "2026-08-21",
+  url: "https://www.nhs.uk/pregnancy/labour-and-birth/the-stages-of-labour-and-birth/",
+  retrieved: "2026-12-30",
 };
 
 const CITE_PRETERM: Citation = {
@@ -166,8 +166,8 @@ const CITE_PRETERM: Citation = {
     en: "Premature labour and birth",
     ar: "المخاض المبكر والولادة المبكرة",
   },
-  url: "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/premature-labour-and-birth/",
-  retrieved: "2026-08-21",
+  url: "https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth/",
+  retrieved: "2026-12-30",
 };
 
 const CITE_PARTNER: Citation = {
@@ -178,7 +178,7 @@ const CITE_PARTNER: Citation = {
     ar: "نصائح لمرافق الولادة",
   },
   url: "https://www.nhs.uk/best-start-in-life/pregnancy/preparing-for-labour-and-birth/tips-for-your-birthing-partner-or-partners/",
-  retrieved: "2026-08-21",
+  retrieved: "2026-12-30",
 };
 
 const CITE_20WEEK: Citation = {
@@ -186,7 +186,7 @@ const CITE_20WEEK: Citation = {
   org: "NHS",
   title: { en: "20-week screening scan", ar: "سونار الأسبوع العشرين" },
   url: "https://www.nhs.uk/pregnancy/your-pregnancy-care/20-week-scan/",
-  retrieved: "2026-08-22",
+  retrieved: "2026-12-30",
 };
 
 const CITE_MOVEMENTS: Citation = {
@@ -194,7 +194,7 @@ const CITE_MOVEMENTS: Citation = {
   org: "NHS",
   title: { en: "Your baby's movements", ar: "حركة الجنين" },
   url: "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/",
-  retrieved: "2026-08-22",
+  retrieved: "2026-12-30",
 };
 
 const CITE_BABYNEEDS: Citation = {
@@ -205,7 +205,7 @@ const CITE_BABYNEEDS: Citation = {
     ar: "ما ستحتاجه من أجل طفلك",
   },
   url: "https://www.nhs.uk/baby/caring-for-a-newborn/what-you-will-need-for-your-baby/",
-  retrieved: "2026-08-22",
+  retrieved: "2026-12-30",
 };
 
 const CITE_BAG: Citation = {
@@ -213,15 +213,15 @@ const CITE_BAG: Citation = {
   org: "NHS",
   title: { en: "Hospital bag checklist", ar: "قائمة حقيبة المستشفى" },
   url: "https://www.nhs.uk/best-start-in-life/pregnancy/preparing-for-labour-and-birth/hospital-bag-checklist/",
-  retrieved: "2026-08-22",
+  retrieved: "2026-12-30",
 };
 
 const CITE_PND: Citation = {
   id: "nhs-postnatal-depression",
   org: "NHS",
   title: { en: "Postnatal depression", ar: "اكتئاب ما بعد الولادة" },
-  url: "https://www.nhs.uk/mental-health/conditions/post-natal-depression/overview/",
-  retrieved: "2026-08-22",
+  url: "https://www.nhs.uk/mental-health/conditions/postnatal-depression/",
+  retrieved: "2026-12-30",
 };
 
 /**
@@ -236,15 +236,15 @@ const CITE_MENTAL: Citation = {
   org: "NHS",
   title: { en: "Your mental health", ar: "صحتك النفسية" },
   url: "https://www.nhs.uk/best-start-in-life/baby/your-mental-health/",
-  retrieved: "2026-08-22",
+  retrieved: "2026-12-30",
 };
 
 const CITE_MENTAL_PREG: Citation = {
   id: "nhs-mental-health-pregnancy",
   org: "NHS",
   title: { en: "Mental health in pregnancy", ar: "الصحة النفسية أثناء الحمل" },
-  url: "https://www.nhs.uk/pregnancy/keeping-well/mental-health/",
-  retrieved: "2026-08-22",
+  url: "https://www.nhs.uk/pregnancy/mental-health-in-pregnancy-and-after-the-birth/mental-health/",
+  retrieved: "2026-12-30",
 };
 
 /* ── P4 father_expansion citations (2026-09-16). ──────────────────────────── */
@@ -253,8 +253,16 @@ const CITE_SOOTHING: Citation = {
   id: "nhs-soothing-crying-baby",
   org: "NHS",
   title: { en: "Soothing a crying baby", ar: "تهدئة بكاء الرضيع" },
-  url: "https://www.nhs.uk/conditions/baby/caring-for-a-newborn/soothing-a-crying-baby/",
-  retrieved: "2026-09-16",
+  url: "https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/",
+  retrieved: "2026-12-30",
+};
+
+const CITE_FEVER: Citation = {
+  id: "nhs-fever-children",
+  org: "NHS",
+  title: { en: "High temperature (fever) in children", ar: "ارتفاع الحرارة عند الأطفال" },
+  url: "https://www.nhs.uk/symptoms/fever-in-children/",
+  retrieved: "2026-12-30",
 };
 
 const CITE_SIDS: Citation = {
@@ -264,27 +272,41 @@ const CITE_SIDS: Citation = {
     en: "Reduce the risk of sudden infant death syndrome (SIDS)",
     ar: "تقليل مخاطر متلازمة موت الرضيع المفاجئ",
   },
-  url: "https://www.nhs.uk/baby/caring-for-a-newborn/reduce-the-risk-of-sudden-infant-death-syndrome/",
-  retrieved: "2026-09-16",
+  url: "https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/",
+  retrieved: "2026-12-30",
 };
 
-/*
- * intimacy (sex-during-pregnancy) deliberately carries NO citation.
- *
- * Checked four routes for a compliant source before writing this: NHS
- * retired its own "sex in pregnancy" page and it now 301-redirects to
- * Tommy's, which the old source rule already bans as a
- * citation; MedlinePlus has no dedicated page on the topic; Ireland's HSE
- * equivalent returns 403 to every automated fetch, same failure class as
- * ACOG/CDC; and the actual PMC literature on sex-and-preterm-birth is
- * genuinely mixed across studies, not a clean fact to assert as settled.
- *
- * Decision (user, 2026-09-16): rather than force a non-compliant source or
- * cut the topic, the article drops medical-safety claims entirely and
- * answers the real underlying question instead — who to ask, and that
- * asking is normal. Nothing in it is a factual medical claim, so nothing
- * needs a citation.
- */
+const CITE_SEX_WALES: Citation = {
+  id: "nhs-wales-sex-pregnancy",
+  org: "NHS Wales",
+  title: { en: "Sex in pregnancy", ar: "العلاقة الزوجية أثناء الحمل" },
+  url: "https://111.wales.nhs.uk/livewell/pregnancy/HealthWellbeingSex/",
+  retrieved: "2026-12-30",
+};
+
+const CITE_SEX_PBB: Citation = {
+  id: "pbb-sex-pregnancy",
+  org: "Pregnancy, Birth and Baby",
+  title: { en: "Sex during pregnancy", ar: "العلاقة الزوجية خلال الحمل" },
+  url: "https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/sex-during-pregnancy",
+  retrieved: "2026-12-30",
+};
+
+const CITE_SEX_NIDIRECT: Citation = {
+  id: "nidirect-sex-pregnancy",
+  org: "nidirect",
+  title: { en: "Sex during pregnancy", ar: "العلاقة الزوجية أثناء الحمل" },
+  url: "https://www.nidirect.gov.uk/articles/sex-during-pregnancy",
+  retrieved: "2026-12-30",
+};
+
+const CITE_AFTER_BIRTH: Citation = {
+  id: "medlineplus-vaginal-discharge",
+  org: "MedlinePlus",
+  title: { en: "Vaginal delivery - discharge", ar: "الخروج من المستشفى بعد الولادة الطبيعية" },
+  url: "https://medlineplus.gov/ency/patientinstructions/000628.htm",
+  retrieved: "2026-12-30",
+};
 
 /* ────────────────────────────────────────────────────────────────────────── */
 
@@ -388,8 +410,8 @@ const labourSigns: FatherArticle = {
       },
       body: [
         {
-          en: "This is the job that is genuinely yours, and the one most men get subtly wrong. Two different numbers matter and they are easy to confuse.",
-          ar: "هذه هي المهمة التي تخصّك أنت فعلاً، وهي التي يخطئ فيها معظم الرجال خطأً دقيقاً. هناك رقمان مختلفان، والخلط بينهما سهل.",
+          en: "This is the job that is genuinely yours, and it is easy to get wrong. Two different numbers matter, and they are often confused.",
+          ar: "هذه هي المهمة التي تخصّك أنت فعلاً، والخطأ فيها سهل. هناك رقمان مختلفان، وكثيراً ما يُخلط بينهما.",
         },
       ],
       bullets: [
@@ -408,8 +430,8 @@ const labourSigns: FatherArticle = {
           ar: "مع ترسّخ المخاض تصبح الانقباضات أطول وأقوى وأكثر تواتراً. الحدّ الذي تتصرّفان عنده هو انقباضات منتظمة تأتي كل خمس دقائق أو أقلّ — عندها تنصح هيئة الصحة البريطانية بالاتصال بالقابلة أو بقسم الولادة.",
         },
         {
-          en: "Write the times down, on paper or on your phone. You will not remember them, and the first thing the hospital asks is how far apart they are and how long each one lasts.",
-          ar: "دوّن الأوقات، على ورقة أو على هاتفك. لن تتذكّرها، وأول ما سيسألكما عنه المستشفى هو كم الفاصل بينها وكم تستمرّ كل واحدة.",
+          en: "Write the times down, or tap them into the free [contraction timer](/tools/contraction-timer) on this site: it works out the gap and the length for you. The hospital will ask how far apart they are and how long each one lasts.",
+          ar: "دوّن الأوقات على ورقة، أو سجّلها في [مؤقّت الانقباضات](/tools/contraction-timer) المجاني على هذا الموقع، فهو يحسب الفاصل والمدّة بدلاً منك. سيسألكما المستشفى كم الفاصل بينها وكم تستمرّ كل واحدة.",
         },
       ],
       cites: ["nhs-labour-signs", "nhs-stages-of-labour"],
@@ -544,12 +566,12 @@ const labourSigns: FatherArticle = {
       ],
       bullets: [
         {
-          en: "Know the birth plan well enough to speak for it — and expect it to change at the last minute.",
-          ar: "اعرف خطة الولادة جيداً بما يكفي لتتحدّث باسمها — وتوقّع أن تتغيّر في اللحظة الأخيرة.",
+          en: "Know the birth plan well enough to speak for it, and expect it to change at the last minute, sometimes to [a caesarean](/articles/csection/c-section-vs-vaginal-birth).",
+          ar: "اعرف خطة الولادة جيداً بما يكفي لتتحدّث باسمها، وتوقّع أن تتغيّر في اللحظة الأخيرة، وقد تصير [ولادة قيصرية](/articles/csection/c-section-vs-vaginal-birth).",
         },
         {
-          en: "Know the route, the journey time, the traffic at that hour, and where you will park. Settle this weeks ahead, not on the night.",
-          ar: "اعرف الطريق، ومدّة الرحلة، وحال المرور في تلك الساعة، وأين ستركن السيارة. احسم هذا قبل أسابيع، لا في تلك الليلة.",
+          en: "Know the route, the journey time, the traffic at that hour, and where you will park. Settle this weeks ahead, together with [the hospital bag](/father/hospital-bag).",
+          ar: "اعرف الطريق، ومدّة الرحلة، وحال المرور في تلك الساعة، وأين ستركن السيارة. احسم هذا قبل أسابيع، ومعه [حقيبة المستشفى](/father/hospital-bag).",
         },
         {
           en: "Keep your phone charged and on, and pack your own small bag: charger, toiletries, snacks, a change of clothes.",
@@ -675,8 +697,8 @@ const labourSigns: FatherArticle = {
       ar: "اضبط الاقتران قبل الأسبوع ٣٧، لا في الثالثة فجراً",
     },
     body: {
-      en: "Nawah links your account to hers. You get the current week and what it means for you, and the alert from her kick counter arrives on your phone — which matters, because reduced movement is on the list above. Installing an app is not something to be doing on the night.",
-      ar: "يربط تطبيق نواة حسابك بحسابها. تحصل على الأسبوع الحالي وما يعنيه لك، ويصل إلى هاتفك تنبيه عدّاد الركلات الذي تسجّله هي — وهذا مهمّ، لأن قلّة الحركة مذكورة في القائمة أعلاه. تحميل تطبيق ليس شيئاً يُفعل في تلك الليلة.",
+      en: "Nawah links your account to hers. You get the current week and what it means for you, and when she saves a kick session with few kicks, your phone tells you to check on her. An alert never replaces the call: less movement means calling the maternity unit at once. Installing an app is not something to be doing on the night.",
+      ar: "يربط تطبيق نواة حسابك بحسابها. تحصل على الأسبوع الحالي وما يعنيه لك، وإذا حفظت جلسة ركلات قليلة العدد وصلك تنبيه لتطمئنّ عليها. والتنبيه لا يغني عن الاتصال: قلّة الحركة تعني الاتصال بقسم الولادة فوراً. تحميل تطبيق ليس شيئاً يُفعل في تلك الليلة.",
     },
     button: {
       en: "Get Nawah free",
@@ -686,7 +708,7 @@ const labourSigns: FatherArticle = {
 
   citations: [CITE_LABOUR, CITE_STAGES, CITE_PRETERM, CITE_PARTNER],
 
-  updated: "2026-08-21",
+  updated: "2026-12-30",
 };
 
 /* ────────────────────────────────────────────────────────────────────────── */
@@ -755,8 +777,8 @@ const herMood: FatherArticle = {
       },
       body: [
         {
-          en: "After the birth, a short spell of low mood is common and \"usually goes away within 2 weeks.\" That is the part people call the baby blues. The line the NHS draws is about persistence: if the symptoms last longer than that, get worse, or make it hard for her to cope, that is when it needs professional help rather than time.",
-          ar: "بعد الولادة، من الشائع أن تمرّ فترة قصيرة من انخفاض المزاج، و«تزول عادةً خلال أسبوعين». هذا ما يسمّيه الناس كآبة النفاس. والخطّ الذي ترسمه هيئة الصحة البريطانية يتعلّق بالاستمرار: إذا امتدّت الأعراض أكثر من ذلك، أو ازدادت سوءاً، أو صعّبت عليها التحمّل، فهنا تحتاج مساعدة مختصّة لا مجرّد وقت.",
+          en: "After the birth, a short spell of low mood is common and \"usually goes away within 2 weeks.\" That is the part people call the baby blues. The line the NHS draws is about persistence: if the symptoms last longer than that, get worse, or make it hard for her to cope, she needs professional help, not more time. The [week-by-week recovery guide](/articles/postpartum/postpartum-recovery) shows what else those weeks bring.",
+          ar: "بعد الولادة، من الشائع أن تمرّ فترة قصيرة من انخفاض المزاج، و«تزول عادةً خلال أسبوعين». هذا ما يسمّيه الناس كآبة النفاس. والخطّ الذي ترسمه هيئة الصحة البريطانية يتعلّق بالاستمرار: إذا امتدّت الأعراض أكثر من ذلك، أو ازدادت سوءاً، أو صعّبت عليها التحمّل، فهنا تحتاج مساعدة مختصّة لا مجرّد وقت. ويوضح [دليل التعافي بعد الولادة](/articles/postpartum/postpartum-recovery) ما تحمله هذه الأسابيع أسبوعاً بأسبوع.",
         },
         {
           en: "One timing detail is worth carrying, because it contradicts the common assumption: symptoms can begin \"while you're pregnant, soon after birth, or up to a year after your baby is born.\" It is not a thing that only happens in the first weeks, and it does not stop being possible once the baby is settled.",
@@ -831,13 +853,17 @@ const herMood: FatherArticle = {
       ar: "متى يتوقّف هذا عن كونه أمراً تراقبه",
     },
     intro: {
-      en: "Any of these means contacting a doctor now rather than at the next appointment.",
-      ar: "أيّ من هذه يعني الاتصال بطبيب الآن، لا في الموعد التالي.",
+      en: "Any of these means contacting a doctor now, not at the next appointment. The first two are an emergency.",
+      ar: "أيّ من هذه يعني الاتصال بطبيب الآن، لا في الموعد التالي. والبندان الأولان حالة طوارئ.",
     },
     items: [
       {
-        en: "Thoughts of suicide, of harming herself, or of harming the baby. This is listed by the NHS among the symptoms and it is the one that cannot wait.",
-        ar: "أفكار عن الانتحار أو إيذاء النفس أو إيذاء الطفل. هذه مذكورة ضمن الأعراض، وهي التي لا تحتمل الانتظار.",
+        en: "Thoughts of suicide, of harming herself, or of harming the baby. Do not leave her alone. Call the emergency number or go to the nearest emergency department.",
+        ar: "أفكار عن الانتحار أو إيذاء النفس أو إيذاء الطفل. لا تتركها وحدها، واتصل برقم الطوارئ أو توجّها إلى أقرب قسم طوارئ.",
+      },
+      {
+        en: "After the birth: she hears or sees things that are not there, holds strange beliefs or fears, talks very fast, or changes mood very quickly. This can be postpartum psychosis. She may not notice she is ill, so you act the same day.",
+        ar: "بعد الولادة: تسمع أو ترى أشياء غير موجودة، أو تراودها معتقدات أو مخاوف غريبة، أو تتكلّم بسرعة شديدة، أو يتقلّب مزاجها بسرعة كبيرة. قد يكون هذا ذهان ما بعد الولادة. وقد لا تدرك أنها مريضة، فتحرّك أنت في اليوم نفسه.",
       },
       {
         en: "Symptoms that have lasted more than two weeks, are getting worse, or are stopping her coping day to day.",
@@ -878,8 +904,8 @@ const herMood: FatherArticle = {
         ar: "هل يمكن أن أكون أنا من يزيد الأمر سوءاً؟",
       },
       a: {
-        en: "The honest answer is that this page cannot tell you. What the guidance does say is that being able to talk about the feelings to someone close is part of what helps — so the useful question is not whether you are the cause, but whether she can currently say the true version of her week out loud in your house.",
-        ar: "الإجابة الصادقة أن هذه الصفحة لا تستطيع إخبارك. لكن ما تقوله الإرشادات هو أن القدرة على الحديث عن المشاعر إلى شخص قريب جزء مما يساعد — فالسؤال المفيد ليس هل أنت السبب، بل هل تستطيع اليوم أن تقول النسخة الحقيقية من أسبوعها بصوت عالٍ في بيتك.",
+        en: "The honest answer is that this page cannot tell you. What the guidance does say is that being able to talk about the feelings to someone close is part of what helps So ask something more useful: can she tell you today how her week really was? And check on yourself too: [new fathers can have depression](/father/fathers-mental-health).",
+        ar: "الإجابة الصادقة أن هذه الصفحة لا تستطيع إخبارك. لكن ما تقوله الإرشادات هو أن القدرة على الحديث عن المشاعر إلى شخص قريب جزء مما يساعد . فاسأل سؤالاً أنفع: هل تستطيع اليوم أن تخبرك كيف كان أسبوعها فعلاً؟ واطمئنّ على نفسك أيضاً: [الاكتئاب يصيب الآباء الجدد](/father/fathers-mental-health).",
       },
       cites: ["nhs-mental-health-pregnancy"],
     },
@@ -896,7 +922,7 @@ const herMood: FatherArticle = {
     button: { en: "Get Nawah free", ar: "حمّل نواة مجاناً" },
   },
   citations: [CITE_MENTAL_PREG, CITE_PND],
-  updated: "2026-08-22",
+  updated: "2026-12-30",
 };
 
 /**
@@ -950,8 +976,8 @@ const scan20Weeks: FatherArticle = {
       },
       body: [
         {
-          en: "It checks for signs of 11 different conditions affecting the baby's health and development, and it also looks at growth, at the placenta, and at the blood flow through the uterus. It is a medical examination that happens to produce an image, not an imaging session that happens to be medical.",
-          ar: "يفحص علامات إحدى عشرة حالة مختلفة تؤثّر في صحة الجنين ونموّه، وينظر كذلك في النمو، وفي المشيمة، وفي تدفّق الدم عبر الرحم. هو فحص طبّي ينتج عنه صورة، لا جلسة تصوير تصادف أنها طبّية.",
+          en: "It checks for signs of 11 different conditions affecting the baby's health and development, and it also looks at growth, at the placenta, and at the blood flow through the uterus. It is usually done between 18 and 21 weeks, in [month five](/guide/5). It is a medical examination that happens to produce an image, not an imaging session that happens to be medical.",
+          ar: "يفحص علامات إحدى عشرة حالة مختلفة تؤثّر في صحة الجنين ونموّه، وينظر كذلك في النمو، وفي المشيمة، وفي تدفّق الدم عبر الرحم. ويُجرى عادةً بين الأسبوعين ١٨ و٢١، أي في [الشهر الخامس](/guide/5). هو فحص طبّي ينتج عنه صورة، لا جلسة تصوير تصادف أنها طبّية.",
         },
       ],
       cites: ["nhs-20-week-scan"],
@@ -1006,8 +1032,8 @@ const scan20Weeks: FatherArticle = {
           ar: "نحو ثلاثين دقيقة، وأطول إذا كان الجنين كثير الحركة أو في وضعية صعبة. الموعد الطويل سببه عادةً وضعية الجنين لا اكتشاف مشكلة — ويستحقّ أن تعرف ذلك قبل أن تقضي عشرين من تلك الدقائق تقرأ ملامح المختصّ.",
         },
         {
-          en: "You may bring someone with you, but most hospitals do not allow children in the room, and policies differ. Check with the clinic beforehand rather than arriving and finding out.",
-          ar: "يمكن أن يرافقها أحد، لكن معظم المستشفيات لا تسمح بدخول الأطفال إلى الغرفة، والسياسات تختلف. تحقّق من العيادة مسبقاً بدل أن تصل فتكتشف ذلك.",
+          en: "You may bring someone with you, but most hospitals do not allow children in the room, and policies differ. Check with the clinic beforehand, and ask whether she should come with a full bladder.",
+          ar: "يمكن أن يرافقها أحد، لكن معظم المستشفيات لا تسمح بدخول الأطفال إلى الغرفة، والسياسات تختلف. تحقّق من العيادة مسبقاً، واسأل هل يجب أن تحضر ومثانتها ممتلئة.",
         },
         {
           en: "On the sex: you may be asked whether you want to know. It is a question, not an automatic part of the report, and the two of you should have answered it between yourselves before someone asks it out loud.",
@@ -1023,8 +1049,8 @@ const scan20Weeks: FatherArticle = {
       },
       body: [
         {
-          en: "You may be offered further scans and tests, such as amniocentesis, and a specialist will explain the results and what they mean for her and for the baby. Nothing is decided in the scan room, and you are not expected to have an answer that day.",
-          ar: "قد يُعرض عليكما فحوص وسونارات إضافية، مثل بزل السائل الأمنيوسي، وسيشرح مختصّ النتائج وما تعنيه لها وللجنين. لا يُحسم شيء داخل غرفة السونار، ولا يُنتظر منكما جواب في ذلك اليوم.",
+          en: "You may be offered further scans and tests, such as amniocentesis, and a specialist will explain the results and what they mean for her and for the baby. You do not have to decide anything in the scan room.",
+          ar: "قد يُعرض عليكما فحوص وسونارات إضافية، مثل بزل السائل الأمنيوسي، وسيشرح مختصّ النتائج وما تعنيه لها وللجنين. ولستما مضطرّين إلى اتّخاذ أيّ قرار داخل غرفة السونار.",
         },
         {
           en: "The practical thing you can do is write down what is actually said, including the words you do not recognise. Under that kind of news almost nobody retains a conversation accurately, and the spelling of one term is the difference between reading about the real condition afterwards and reading about a different one.",
@@ -1041,8 +1067,8 @@ const scan20Weeks: FatherArticle = {
         ar: "هل يستطيعون دائماً تحديد الجنس في الأسبوع العشرين؟",
       },
       a: {
-        en: "The NHS says you may be asked if you would like to know — it does not promise an answer. The scan's purpose is the 11-condition list, and the baby's position governs what is visible. Treat it as a possible bonus rather than the point of the appointment.",
-        ar: "تقول هيئة الصحة البريطانية إنه قد يُسأل إن كنتما تريدان المعرفة — وهي لا تَعِد بجواب. غرض الفحص هو قائمة الحالات الإحدى عشرة، ووضعية الجنين هي ما يحكم ما يمكن رؤيته. اعتبرها مكسباً محتملاً لا هدف الموعد.",
+        en: "The NHS says you may be asked if you would like to know — it does not promise an answer. The scan's purpose is the 11-condition list, and the baby's position governs what is visible. Treat it as a possible bonus. [How and when the sex is known](/articles/gender_prediction/baby-gender-prediction-myths) has its own page.",
+        ar: "تقول هيئة الصحة البريطانية إنه قد يُسأل إن كنتما تريدان المعرفة — وهي لا تَعِد بجواب. غرض الفحص هو قائمة الحالات الإحدى عشرة، ووضعية الجنين هي ما يحكم ما يمكن رؤيته. اعتبرها مكسباً محتملاً لا هدف الموعد. ولهذا السؤال صفحة مستقلّة: [معرفة نوع الجنين، متى وكيف](/articles/gender_prediction/baby-gender-prediction-myths).",
       },
       cites: ["nhs-20-week-scan"],
     },
@@ -1081,7 +1107,7 @@ const scan20Weeks: FatherArticle = {
     button: { en: "Get Nawah free", ar: "حمّل نواة مجاناً" },
   },
   citations: [CITE_20WEEK],
-  updated: "2026-08-22",
+  updated: "2026-12-30",
 };
 
 /**
@@ -1139,8 +1165,8 @@ const babyMovements: FatherArticle = {
       },
       body: [
         {
-          en: "\"You should start to feel your baby move between 16 to 24 weeks of pregnancy. If this is your first baby, you might not feel movements until after 20 weeks.\" That is a wide window, and a first-time mother at week 19 who feels nothing is inside it, not behind.",
-          ar: "«يُفترض أن تبدأي الشعور بحركة جنينكِ بين الأسبوع ١٦ و٢٤ من الحمل. وإذا كان هذا طفلكِ الأول، فقد لا تشعرين بالحركة إلا بعد الأسبوع ٢٠». هذه نافذة واسعة، والحامل لأول مرة في الأسبوع ١٩ التي لا تشعر بشيء داخل النافذة لا متأخّرة عنها.",
+          en: "\"You should start to feel your baby move between 16 to 24 weeks of pregnancy. If this is your first baby, you might not feel movements until after 20 weeks.\" That is a wide window, and a first-time mother at week 19 who feels nothing is inside it, not behind. If she has felt no movement by 24 weeks, tell the midwife or doctor, who will check the heartbeat and the movements.",
+          ar: "«يُفترض أن تبدأي الشعور بحركة جنينكِ بين الأسبوع ١٦ و٢٤ من الحمل. وإذا كان هذا طفلكِ الأول، فقد لا تشعرين بالحركة إلا بعد الأسبوع ٢٠». هذه نافذة واسعة، والحامل لأول مرة في الأسبوع ١٩ التي لا تشعر بشيء داخل النافذة لا متأخّرة عنها. وإذا لم تشعر بأيّ حركة حتى الأسبوع ٢٤ فأخبرا الطبيب أو القابلة لفحص النبض والحركة.",
         },
       ],
       cites: ["nhs-movements"],
@@ -1190,8 +1216,8 @@ const babyMovements: FatherArticle = {
           ar: "تحذّر هيئة الصحة البريطانية من أن أجهزة الدوبلر المنزلية غير موثوقة للاطمئنان على الجنين — حتى حين يُسمع نبض. والخطر دقيق ويسير في اتّجاه واحد: الطمأنينة الناتجة عن سماع شيءٍ ما قد تكون تحديداً ما يمنع الزوجين من الاتصال بقسم الولادة في الليلة التي كان الاتصال فيها مهمّاً.",
         },
         {
-          en: "If you were planning to buy one as a gift, buy something else. A device that can only ever produce a false negative about the thing you are worried about is worse than no device.",
-          ar: "وإن كنت تنوي شراء واحد كهديّة، فاشترِ شيئاً آخر. جهاز لا يمكنه أن ينتج إلا نتيجة سلبية كاذبة بخصوص ما يقلقك أسوأ من عدم وجود جهاز.",
+          en: "If you were planning to buy one as a gift, buy something else. Hearing a heartbeat does not mean the baby is well, so the device can only calm you when you should be calling.",
+          ar: "وإن كنت تنوي شراء واحد كهديّة، فاشترِ شيئاً آخر. سماع النبض لا يعني أن الجنين بخير، فالجهاز قد يطمئنكما في الوقت الذي يجب أن تتصلا فيه.",
         },
       ],
       cites: ["nhs-movements"],
@@ -1237,8 +1263,8 @@ const babyMovements: FatherArticle = {
         ar: "الجنين هادئ اليوم وكان نشطاً أمس. هل نتصل؟",
       },
       a: {
-        en: "A change to the usual pattern is on the NHS list of reasons to call immediately, and \"quiet today, busy yesterday\" is a change. The call costs nothing. Waiting to see whether it picks up is exactly the behaviour the guidance tells you not to adopt.",
-        ar: "تغيّر النمط المعتاد مذكور ضمن أسباب الاتصال الفوري، و«هادئ اليوم ونشط أمس» تغيّر. المكالمة لا تكلّف شيئاً. أما الانتظار لترَيا إن كانت الحركة ستعود فهو تحديداً السلوك الذي تنهى عنه الإرشادات.",
+        en: "A change to the usual pattern is on the NHS list of reasons to call immediately, and \"quiet today, busy yesterday\" is a change. The call costs nothing. Do not wait to see whether it picks up. The other reasons to call are on the [signs of labour](/father/labour-signs) page.",
+        ar: "تغيّر النمط المعتاد مذكور ضمن أسباب الاتصال الفوري، و«هادئ اليوم ونشط أمس» تغيّر. المكالمة لا تكلّف شيئاً. ولا تنتظرا لترَيا إن كانت الحركة ستعود. وبقية أسباب الاتصال في صفحة [علامات المخاض](/father/labour-signs).",
       },
       cites: ["nhs-movements"],
     },
@@ -1256,17 +1282,17 @@ const babyMovements: FatherArticle = {
   ],
   cta: {
     headline: {
-      en: "The alert reaches your phone, not just hers",
-      ar: "التنبيه يصل إلى هاتفك أنت، لا إلى هاتفها فقط",
+      en: "When a session has few kicks, your phone knows too",
+      ar: "حين تكون الركلات قليلة، يعرف هاتفك أنت أيضاً",
     },
     body: {
-      en: "When she logs a session in Nawah, the alert goes to the paired father's phone. That is the part worth having: not a number, but you knowing on the same night she did. Pair the accounts once and it works from then on.",
-      ar: "حين تسجّل هي جلسة في نواة، يصل التنبيه إلى هاتف الأب المقترن. وهذا هو الجزء الذي يستحقّ: ليس رقماً، بل أن تعرف أنت في الليلة نفسها التي عرفت فيها. اقرِن الحسابين مرة واحدة ويعمل بعدها دائماً.",
+      en: "In Nawah she can save a kick session, and you see her sessions on your own screen. If one ends with few kicks, your phone tells you to check on her. It never replaces the call: if the baby moves less than usual, call the maternity unit first.",
+      ar: "في نواة تستطيع هي حفظ جلسة ركلات، وترى أنت جلساتها على شاشتك. وإذا انتهت جلسة بركلات قليلة وصلك تنبيه لتطمئنّ عليها. وهذا لا يغني عن الاتصال أبداً: إذا قلّت حركة الجنين عن المعتاد فاتصلا بقسم الولادة أولاً.",
     },
     button: { en: "Get Nawah free", ar: "حمّل نواة مجاناً" },
   },
   citations: [CITE_MOVEMENTS],
-  updated: "2026-08-22",
+  updated: "2026-12-30",
 };
 
 /**
@@ -1379,8 +1405,8 @@ const babyBudget: FatherArticle = {
           ar: "ينبغي أن يستوفي السرير الجديد معيار السلامة البريطاني BS EN 716، وألّا تزيد المسافة بين قضبانه على ٦٫٥ سنتيمتر.",
         },
         {
-          en: "If you are borrowing or reusing, ideally buy a new mattress even so.",
-          ar: "وإذا كنتما تستعيران أو تعيدان الاستخدام، فالأفضل شراء مرتبة جديدة رغم ذلك.",
+          en: "If you are borrowing or reusing a cot, ideally buy a new mattress. If you cannot, use the old one only when it meets every point above. The rest is in [the safe sleep setup](/father/safe-sleep-setup).",
+          ar: "وإذا كنتما تستعيران سريراً أو تعيدان استخدامه، فالأفضل شراء مرتبة جديدة. وإن تعذّر ذلك فلا تستخدما القديمة إلا إذا استوفت كل ما سبق. والباقي في صفحة [مكان النوم الآمن](/father/safe-sleep-setup).",
         },
       ],
       cites: ["nhs-what-you-need"],
@@ -1431,8 +1457,8 @@ const babyBudget: FatherArticle = {
         ar: "لماذا لا تعطي هذه الصفحة أيّ أسعار؟",
       },
       a: {
-        en: "Because we have not verified what any of this costs in Cairo, Riyadh, Dubai or anywhere else, and a made-up number on a page someone is using to plan their spending is worse than an honest gap. The list is the part that transfers between markets.",
-        ar: "لأننا لم نتحقّق من تكلفة أيّ من هذا في القاهرة أو الرياض أو دبي أو غيرها، ورقمٌ مُختلَق في صفحة يستخدمها أحدهم لتخطيط إنفاقه أسوأ من فجوة صادقة. القائمة هي الجزء الذي ينتقل بين الأسواق.",
+        en: "Because we have not verified what any of this costs in Cairo, Riyadh, Dubai or anywhere else, and a made-up number on a page someone is using to plan their spending is worse than an honest gap. The list is the part that works everywhere. The cost of the birth itself has its own pages: [Egypt](/articles/birth_cost/birth-cost-in-egypt), [Saudi Arabia](/articles/birth_cost/saudi-arabia-birth-cost-2026), [the UAE](/articles/birth_cost/birth-cost-in-uae).",
+        ar: "لأننا لم نتحقّق من تكلفة أيّ من هذا في القاهرة أو الرياض أو دبي أو غيرها، ورقمٌ مُختلَق في صفحة يستخدمها أحدهم لتخطيط إنفاقه أسوأ من فجوة صادقة. القائمة هي الجزء الذي يصلح في كل بلد. أما تكلفة الولادة نفسها فلها صفحات مستقلّة: [مصر](/articles/birth_cost/birth-cost-in-egypt) و[السعودية](/articles/birth_cost/saudi-arabia-birth-cost-2026) و[الإمارات](/articles/birth_cost/birth-cost-in-uae).",
       },
     },
     {
@@ -1459,17 +1485,17 @@ const babyBudget: FatherArticle = {
   ],
   cta: {
     headline: {
-      en: "Put the list somewhere you both edit it",
-      ar: "ضَعا القائمة في مكان تعدّلانه معاً",
+      en: "Put the list and the numbers in one place",
+      ar: "ضَع القائمة والأرقام في مكان واحد",
     },
     body: {
-      en: "Nawah has a baby budget the father can open and edit, not only view. Agreeing what is on the list before the shopping starts is most of the argument avoided.",
-      ar: "في نواة ميزانية للمولود يستطيع الأب فتحها وتعديلها، لا الاطّلاع عليها فقط. والاتفاق على ما في القائمة قبل أن يبدأ الشراء هو معظم الخلاف متفادى.",
+      en: "Nawah's baby budget is on the father's side of the app: a ready list from the cot to the vaccinations, with what you expected to pay and what you paid, in your currency. Agree the list with her before the shopping starts.",
+      ar: "ميزانية المولود في نواة موجودة في جهة الأب: قائمة جاهزة من السرير إلى التطعيمات، وفيها ما توقّعت دفعه وما دفعته بعملتك. اتّفق معها على القائمة قبل أن يبدأ الشراء.",
     },
     button: { en: "Get Nawah free", ar: "حمّل نواة مجاناً" },
   },
   citations: [CITE_BABYNEEDS],
-  updated: "2026-08-22",
+  updated: "2026-12-30",
 };
 
 /**
@@ -1519,8 +1545,8 @@ const hospitalBag: FatherArticle = {
       },
       body: [
         {
-          en: "\"It might be a good idea to get your hospital bag packed at least 3 weeks ahead of the due date.\" Three weeks ahead of the due date is roughly week 37 — which is also the week before which labour counts as premature, so the two deadlines land in the same place and are easy to remember together.",
-          ar: "«قد يكون من الجيد تجهيز حقيبة المستشفى قبل موعد الولادة المتوقّع بثلاثة أسابيع على الأقل». وثلاثة أسابيع قبل الموعد المتوقّع تعني نحو الأسبوع ٣٧ — وهو أيضاً الأسبوع الذي يُعدّ المخاض قبله مبكّراً، فيقع الموعدان في المكان نفسه ويسهل تذكّرهما معاً.",
+          en: "\"It might be a good idea to get your hospital bag packed at least 3 weeks ahead of the due date.\" Three weeks ahead of the due date is roughly week 37 — which is also the week before which labour counts as premature, so both deadlines land in the same place. The signs that send you out of the door are in [signs of labour](/father/labour-signs).",
+          ar: "«قد يكون من الجيد تجهيز حقيبة المستشفى قبل موعد الولادة المتوقّع بثلاثة أسابيع على الأقل». وثلاثة أسابيع قبل الموعد المتوقّع تعني نحو الأسبوع ٣٧ — وهو أيضاً الأسبوع الذي يُعدّ المخاض قبله مبكّراً، فيقع الموعدان في المكان نفسه. أما العلامات التي تخرجكما من البيت فهي في صفحة [علامات المخاض](/father/labour-signs).",
         },
       ],
       cites: ["nhs-hospital-bag"],
@@ -1545,8 +1571,8 @@ const hospitalBag: FatherArticle = {
       },
       body: [
         {
-          en: "This is the list the guidance gives specifically for the birth partner. It is short, and almost nobody packs it.",
-          ar: "هذه هي القائمة التي تقدّمها الإرشادات لمرافق الولادة تحديداً. قصيرة، ولا يكاد أحد يحزمها.",
+          en: "This is the list the guidance gives specifically for the birth partner. It is short, and easy to forget.",
+          ar: "هذه هي القائمة التي تقدّمها الإرشادات لمرافق الولادة تحديداً. قصيرة، ويسهل نسيانها.",
         },
       ],
       bullets: [
@@ -1588,8 +1614,8 @@ const hospitalBag: FatherArticle = {
           ar: "هي من ستحزم هاتين، وعليك أن تعرف ما فيهما، لأنك أنت من سيُطلب منه العثور على شيء. حقيبتها تشمل خطة الولادة والأوراق، وملابس فضفاضة للمخاض، وروب، وشبشب، وملابس نوم تُفتح من الأمام، وملابس للتبديل، وجوارب، وملابس داخلية للاستعمال مرة واحدة، وحمّالات للرضاعة، وضمادات للصدر، وفوط نفاسية، وحقيبة أدوات نظافة، ومناشف، ومأكولات خفيفة وزجاجة ماء، ودواء، ونظارة، وكيساً إضافياً للملابس المتّسخة.",
         },
         {
-          en: "The baby's: bodysuits and sleepsuits, an outfit for going home, a hat and scratch mittens, socks or booties, nappies, cotton wool or wipes, muslin squares, a blanket or shawl — and the car seat, which is the one item that cannot be improvised on the day and without which you may not be able to leave.",
-          ar: "وحقيبة الطفل: صدريات وأفرولات نوم، وملابس للعودة إلى البيت، وقبّعة وقفّازات تمنع الخدش، وجوارب أو أحذية صغيرة، وحفّاضات، وقطن طبّي أو مناديل مبلّلة، وقطع شاش قطنية، وبطّانية أو شال — ومقعد السيارة، وهو البند الوحيد الذي لا يمكن تدبيره في اليوم نفسه والذي قد لا تستطيعا المغادرة بدونه.",
+          en: "The baby's: bodysuits and sleepsuits, an outfit for going home, a hat and scratch mittens, socks or booties, nappies, cotton wool or wipes, muslin squares, a blanket or shawl — and the car seat, which is the one item that cannot be improvised on the day and without which you may not be able to leave. How to choose one is in [the newborn list](/father/baby-budget).",
+          ar: "وحقيبة الطفل: صدريات وأفرولات نوم، وملابس للعودة إلى البيت، وقبّعة وقفّازات تمنع الخدش، وجوارب أو أحذية صغيرة، وحفّاضات، وقطن طبّي أو مناديل مبلّلة، وقطع شاش قطنية، وبطّانية أو شال — ومقعد السيارة، وهو البند الوحيد الذي لا يمكن تدبيره في اليوم نفسه والذي قد لا تستطيعان المغادرة بدونه. وكيف تختاره مذكور في [قائمة احتياجات المولود](/father/baby-budget).",
         },
       ],
       cites: ["nhs-hospital-bag"],
@@ -1621,17 +1647,17 @@ const hospitalBag: FatherArticle = {
   ],
   cta: {
     headline: {
-      en: "Tick your half of the list off in the app",
-      ar: "أنجِز نصفك من القائمة داخل التطبيق",
+      en: "Carry the whole checklist on your phone",
+      ar: "احمل القائمة كلها على هاتفك",
     },
     body: {
-      en: "Nawah's hospital bag list opens on the father's side too, so your bag is not the one nobody was tracking. Pack it at week 37 and stop thinking about it.",
-      ar: "قائمة حقيبة المستشفى في نواة تُفتح من جهة الأب أيضاً، فلا تكون حقيبتك هي التي لم يتابعها أحد. احزمها في الأسبوع ٣٧ وتوقّف عن التفكير فيها.",
+      en: "In Nawah the hospital bag list lives on the father's phone: one tab for her, one for the baby, one for you. You carry the checklist so she does not have to. Have it packed by week 37.",
+      ar: "قائمة حقيبة المستشفى في نواة موجودة على هاتف الأب: قسم لها، وقسم للطفل، وقسم لك. تحمل أنت القائمة فلا تحملها هي في رأسها. اجعلها جاهزة قبل الأسبوع ٣٧.",
     },
     button: { en: "Get Nawah free", ar: "حمّل نواة مجاناً" },
   },
   citations: [CITE_BAG, CITE_BABYNEEDS],
-  updated: "2026-08-22",
+  updated: "2026-12-30",
 };
 
 /**
@@ -1766,8 +1792,8 @@ const fathersMentalHealth: FatherArticle = {
           ar: "ليس كل ما هنا مرضاً. بعضه رجل لم يأكل منذ الأمس. وتنتهي إرشادات مرافق الولادة بهذه التعليمة بالذات — احرص على ما يكفي من الطعام والشراب لتحافظ على طاقتك أنت، وخذ استراحة قصيرة متى أمكن.",
         },
         {
-          en: "It reads like a footnote and it is in the official list for a reason. Depleted is not a character trait, and it is not a form of loyalty either.",
-          ar: "تبدو كحاشية، وهي في القائمة الرسمية لسبب. الإنهاك ليس سمة شخصية، وليس شكلاً من أشكال الوفاء أيضاً.",
+          en: "It reads like a footnote and it is in the official list for a reason. Being worn out helps nobody. If the crying is what wears you down, start with [soothing a crying baby](/father/soothing-crying-baby).",
+          ar: "تبدو كحاشية، وهي في القائمة الرسمية لسبب. الإنهاك لا يفيد أحداً. وإن كان البكاء هو ما ينهكك، فابدأ بصفحة [تهدئة بكاء الرضيع](/father/soothing-crying-baby).",
         },
       ],
       cites: ["nhs-birth-partner"],
@@ -1784,8 +1810,8 @@ const fathersMentalHealth: FatherArticle = {
     },
     items: [
       {
-        en: "Thoughts of suicide, or of harming yourself, or of harming the baby. These appear on the NHS symptom list, and they are the point at which this stops being something to monitor.",
-        ar: "أفكار عن الانتحار أو إيذاء نفسك أو إيذاء الطفل. ترد هذه في قائمة الأعراض، وهي النقطة التي يتوقّف عندها الأمر عن كونه شيئاً تراقبه.",
+        en: "Thoughts of suicide, or of harming yourself, or of harming the baby. Tell someone now, do not stay alone, and call the emergency number.",
+        ar: "أفكار عن الانتحار أو إيذاء نفسك أو إيذاء الطفل. أخبر أحداً الآن، ولا تبقَ وحدك، واتصل برقم الطوارئ.",
       },
       {
         en: "Symptoms that have lasted more than a couple of weeks, are getting worse, or are making it hard to cope.",
@@ -1816,8 +1842,8 @@ const fathersMentalHealth: FatherArticle = {
         ar: "هي من تعاني. أليس من الأنانية أن أطرح هذا؟",
       },
       a: {
-        en: "The guidance treats both as ordinary and treatable rather than as a competition, and one of the listed risk contexts for either parent is the other parent struggling. Getting yourself seen is not a withdrawal from her care.",
-        ar: "تتعامل الإرشادات مع الحالتين بوصفهما أمراً عادياً قابلاً للعلاج لا منافسة، وأحد سياقات الخطر المذكورة لأيّ من الوالدين هو معاناة الآخر. وأن تعرض نفسك على مختصّ ليس انسحاباً من رعايتها.",
+        en: "The guidance treats both as ordinary and treatable rather than as a competition, not a contest over who has it worse. Getting yourself seen takes nothing from her care; the signs to watch for in her are in [her mood in pregnancy](/father/her-mood).",
+        ar: "تتعامل الإرشادات مع الحالتين بوصفهما أمراً عادياً قابلاً للعلاج لا منافسة، وأن تعرض نفسك على مختصّ لا ينقص شيئاً من رعايتها. أما العلامات التي تراقبها عندها فهي في صفحة [مزاج زوجتك في الحمل](/father/her-mood).",
       },
       cites: ["nhs-your-mental-health"],
     },
@@ -1844,21 +1870,16 @@ const fathersMentalHealth: FatherArticle = {
     button: { en: "Get Nawah free", ar: "حمّل نواة مجاناً" },
   },
   citations: [CITE_MENTAL, CITE_PND, CITE_PARTNER],
-  updated: "2026-08-22",
+  updated: "2026-12-30",
 };
 
 /**
  * Article — العلاقة الزوجية أثناء الحمل.
  *
- * The intimacy cluster (clusters.js) is deliberately father-voiced — research
- * found this fits the "asking on behalf of, privately" pattern better than a
- * mother-voiced article would. See the CITE block comment above for why this
- * article carries no citations: no NHS/MedlinePlus/WHO source survived
- * verification, so it answers "who do we ask" rather than asserting a
- * medical safety fact nobody could confirm.
- *
- * Register: clinical-warm, never coy, never explicit. No red-flag block —
- * the whole point of the article is "ask her doctor", not a symptom list.
+ * Rewritten 2026-12-30 from four health sources: the first version had none
+ * and could only say "ask the doctor". Medical only, never a religious ruling.
+ * Register: clinical-warm, never coy, never explicit. Her wish and the
+ * "no complications" condition stay next to every "it is fine".
  */
 const intimacy: FatherArticle = {
   slug: "sex-during-pregnancy",
@@ -1875,86 +1896,146 @@ const intimacy: FatherArticle = {
     width: 1890,
     height: 1080,
   },
-  title: {
-    en: "Sex during pregnancy: the question most couples don't ask out loud",
-    ar: "العلاقة الزوجية أثناء الحمل: السؤال الذي لا يُطرح بصوت عالٍ",
-  },
-  metaTitle: {
-    en: "Sex During Pregnancy: A Father's Guide | Nawah",
-    ar: "العلاقة الزوجية أثناء الحمل: دليل الأب | نواة",
-  },
-  description: {
-    en: "A plain answer to a question most couples feel awkward asking out loud — and why the real answer depends on her specific pregnancy, not a generic rule.",
-    ar: "إجابة واضحة عن سؤال يشعر أغلب الأزواج بالحرج من طرحه بصوت عالٍ — ولماذا تعتمد الإجابة الحقيقية على حالة حملها هي تحديدًا، لا على قاعدة عامة.",
-  },
-  standfirst: {
-    en: "There's no single universal answer here, and any page that gives you a confident yes-or-no is oversimplifying. What actually helps is knowing who to ask — and that asking is completely normal.",
-    ar: "لا توجد إجابة عامة واحدة هنا، وأي صفحة تعطيك «نعم» أو «لا» قاطعة تبسّط الأمر أكثر مما ينبغي. ما يفيدك فعلاً هو معرفة من تسأل — وأن السؤال نفسه أمر طبيعي تمامًا.",
-  },
+  title: { en: "Sex during pregnancy: when it is fine and when to stop", ar: "العلاقة الزوجية أثناء الحمل: متى لا مانع منها ومتى تتوقفان" },
+  metaTitle: { en: "Sex During Pregnancy: When to Avoid It | Nawah", ar: "العلاقة الزوجية أثناء الحمل: متى تمنع؟ | نواة" },
+  description: { en: "Sex is fine in a pregnancy without complications unless the doctor says otherwise. When to stop, what cannot wait, and what to do if your wife does not want to.", ar: "لا مانع من العلاقة الزوجية في حمل دون مضاعفات إذا لم يمنعها الطبيب. متى تتوقفان، وما الذي لا ينتظر، وماذا تفعل إذا لم تكن زوجتك تريد." },
+  standfirst: { en: "In a pregnancy without complications, and unless the doctor has advised against it, sex does not hurt the baby. Stop and ask the doctor about any bleeding, pain or leaking fluid. And what your wife wants comes first, always.", ar: "في حمل دون مضاعفات، وإذا لم يمنعها الطبيب، لا تؤذي العلاقة الزوجية الجنين. توقفا واسألا الطبيب عند أي نزيف أو ألم أو نزول ماء. ورغبة زوجتك تأتي أولًا، دائمًا." },
   sections: [
     {
-      heading: {
-        en: "Why there's no one-size-fits-all answer",
-        ar: "لماذا لا توجد إجابة واحدة تناسب الجميع",
-      },
+      heading: { en: "Sex during pregnancy: the short answer", ar: "العلاقة الزوجية أثناء الحمل: الإجابة المختصرة" },
       body: [
-        {
-          en: "Every pregnancy is different, and whether it's fine at any given point depends on things specific to her — how the pregnancy is progressing, whether anything unusual came up at a checkup, what stage she's in. That's exactly the kind of question her doctor or midwife can answer directly, with her actual chart in front of them — not a general page written for every reader.",
-          ar: "كل حمل مختلف، وما إذا كان الأمر مناسبًا في أي مرحلة يعتمد على تفاصيل خاصة بحالتها — كيف يسير الحمل، وهل ظهر أي شيء غير معتاد في فحص سابق، وفي أي مرحلة هي الآن. هذا بالضبط نوع السؤال الذي يستطيع طبيبها أو قابلتها الإجابة عنه مباشرة، وأمامهما ملفها الفعلي — لا صفحة عامة مكتوبة لكل قارئ.",
-        },
+        { en: "Sex during pregnancy is fine when the pregnancy has no complications and the doctor or midwife has not advised against it. It does not hurt the baby and, in that case, does not raise the risk of miscarriage or early labour, according to NHS Wales.", ar: "لا مانع من العلاقة الزوجية أثناء الحمل إذا كان الحمل دون مضاعفات ولم يمنعها الطبيب أو القابلة. وهي لا تؤذي الجنين، ولا ترفع في هذه الحالة خطر الإجهاض أو الولادة المبكرة، وفقًا لهيئة الخدمات الصحية في ويلز (NHS Wales)." },
+        { en: "Two conditions go together: no medical reason against it, and that your wife wants to. She can say no at any time, and she does not have to explain why. This page is medical only; take a religious question to the authority you trust.", ar: "والشرطان لا ينفصلان: لا مانع طبي، ورغبة زوجتك. لها أن ترفض في أي وقت، وليس عليها أن تشرح السبب. هذه الصفحة طبية فقط، والسؤال الديني مكانه من تثق به من أهل العلم." },
       ],
+      cites: ["nhs-wales-sex-pregnancy", "nidirect-sex-pregnancy"],
     },
     {
-      heading: { en: "The one thing worth knowing: just ask", ar: "الشيء الوحيد المهم معرفته: فقط اسأل" },
+      heading: { en: "When should you avoid sex during pregnancy?", ar: "متى تمنع العلاقة الزوجية أثناء الحمل؟" },
       body: [
-        {
-          en: "Most couples feel awkward raising this with a doctor. It helps to know it's one of the most ordinary questions a maternity appointment gets — asking directly, by name, gets you a real answer instead of a guess from a search result.",
-          ar: "يشعر معظم الأزواج بالحرج من طرح هذا على الطبيب. يفيد أن تعرف أنه من أكثر الأسئلة اعتيادية في زيارة الحمل — وطرحه مباشرة وبوضوح يمنحكما إجابة حقيقية بدل تخمين من نتيجة بحث.",
-        },
+        { en: "The table brings together the situations the health sources name. If your wife's doctor says something else, follow the doctor, who knows her case.", ar: "الجدول يجمع الحالات التي تذكرها المصادر الصحية. وإذا قال طبيب زوجتك غير ذلك، فكلامه هو المتّبع لأنه يعرف حالتها." },
       ],
+      table: {
+        head: [{ en: "Situation", ar: "الحالة" }, { en: "What to do", ar: "ماذا تفعلان" }],
+        rows: [
+          [{ en: "No complications, and the doctor has not advised against it", ar: "حمل دون مضاعفات، ولم يمنع الطبيب" }, { en: "Fine, if she wants to.", ar: "لا مانع، إذا كانت ترغب." }],
+          [{ en: "Bleeding in this pregnancy", ar: "نزيف في هذا الحمل" }, { en: "Stop and ask the doctor, even if the bleeding has stopped.", ar: "توقفا واسألا الطبيب، حتى لو توقف النزيف." }],
+          [{ en: "A low placenta (placenta praevia)", ar: "مشيمة منخفضة (منزاحة)" }, { en: "Avoid it.", ar: "تجنّباها." }],
+          [{ en: "Her waters have broken, or may have", ar: "نزل ماء الرأس، أو تشكّان في ذلك" }, { en: "Avoid it because of the risk of infection, and call the doctor now.", ar: "تجنّباها بسبب خطر العدوى، واتصلا بالطبيب الآن." }],
+          [{ en: "A risk of early labour, or a weak or stitched cervix", ar: "خطر ولادة مبكرة، أو ضعف في عنق الرحم أو ربطه" }, { en: "Avoid it.", ar: "تجنّباها." }],
+          [{ en: "Strong cramps or belly pain, or signs of miscarriage", ar: "تقلصات قوية أو ألم في البطن، أو علامات إجهاض" }, { en: "Avoid it and call the doctor.", ar: "تجنّباها واتصلا بالطبيب." }],
+          [{ en: "Twins, or an earlier miscarriage or early labour", ar: "توأم، أو إجهاض أو ولادة مبكرة من قبل" }, { en: "Ask the doctor first.", ar: "اسألا الطبيب أولًا." }],
+          [{ en: "Pain when passing urine, or discharge that looks or smells different", ar: "ألم عند التبول، أو إفرازات تغيّر شكلها أو رائحتها" }, { en: "Ask the doctor first.", ar: "اسألا الطبيب أولًا." }],
+        ],
+      },
+      cites: ["nhs-wales-sex-pregnancy", "pbb-sex-pregnancy", "nidirect-sex-pregnancy", "medlineplus-vaginal-discharge"],
     },
     {
-      heading: {
-        en: "If anything feels different, that's your answer to pause",
-        ar: "إذا شعرتما بأي شيء مختلف، فتلك إشارتكما للتوقف",
-      },
+      heading: { en: "Does sex harm the baby?", ar: "هل تضر العلاقة الزوجية الجنين؟" },
       body: [
-        {
-          en: "You don't need a medical checklist to know when to stop and ask instead of guessing: any bleeding, any pain that isn't ordinary, or her simply telling you something feels wrong — that's reason enough to check with her doctor before continuing, not after.",
-          ar: "لا تحتاجان قائمة طبية لتعرفا متى تتوقفان لتسألا بدل أن تخمّنا: أي نزيف، أو ألم غير معتاد، أو مجرد أن تخبرك أن شيئًا يبدو خطأ — هذا سبب كافٍ للتأكد من طبيبها قبل الاستمرار، لا بعده.",
-        },
+        { en: "No, not in a pregnancy without complications. The womb and its muscles surround the baby, and a plug of mucus closes the cervix. That is how the Australian government service Pregnancy, Birth and Baby explains it.", ar: "لا، في حمل دون مضاعفات. الرحم وعضلاته يحيطان بالجنين، وفي عنق الرحم سدادة من المخاط تغلقه. هكذا تشرحه خدمة «الحمل والولادة والطفل» الحكومية في أستراليا (Pregnancy, Birth and Baby)." },
+        { en: "As the belly grows, comfort changes: she should not lie flat on her back, and nothing should press on her belly. Ask her, and stop if she is not comfortable.", ar: "ومع كبر البطن تتغير الراحة: لا تستلقي زوجتك على ظهرها، ولا يقع ضغط على بطنها. اسألها، وتوقف إذا لم تكن مرتاحة." },
       ],
+      cites: ["pbb-sex-pregnancy", "nhs-wales-sex-pregnancy"],
+    },
+    {
+      heading: { en: "Sex month by month: what changes?", ar: "العلاقة الزوجية في شهور الحمل: ما الذي يتغير؟" },
+      body: [
+        { en: "It is normal for desire to change in pregnancy, hers and yours. This is the common pattern, and yours may differ:", ar: "تغيّر الرغبة أثناء الحمل طبيعي، عندها وعندك. وهذا هو النمط الشائع، وقد لا يشبه حالتكما:" },
+      ],
+      bullets: [
+        { en: "First three months: tiredness and nausea can lower it.", ar: "الأشهر الثلاثة الأولى: التعب والغثيان قد يخفضان الرغبة." },
+        { en: "Middle months: it may rise.", ar: "الأشهر الوسطى: قد ترتفع." },
+        { en: "Near the birth: it often drops.", ar: "قرب الولادة: كثيرًا ما تنخفض." },
+      ],
+      cites: ["pbb-sex-pregnancy", "nhs-wales-sex-pregnancy"],
+    },
+    {
+      heading: { en: "Contractions or bleeding afterwards", ar: "انقباضات أو دم بعد العلاقة الزوجية" },
+      body: [
+        { en: "Late in pregnancy her belly may go hard afterwards: mild practice contractions called Braxton Hicks. She lies down and relaxes until they pass. If they do not pass, or keep coming back, call the doctor, above all before week 37. The difference is explained in [the signs of labour](/father/labour-signs).", ar: "في أواخر الحمل قد يتصلّب بطنها بعد العلاقة: انقباضات تدريبية خفيفة تُسمّى براكستون هيكس. تستلقي وترتاح حتى تزول. وإذا لم تزل أو صارت تتكرر، فاتصلا بالطبيب، وبخاصة قبل الأسبوع ٣٧. وتعرف الفرق أكثر في [علامات المخاض](/father/labour-signs)." },
+        { en: "A little blood can come from the cervix. Do not judge it yourselves: tell the doctor about any bleeding, even if it was light and has stopped.", ar: "وقد ينزل دم خفيف مصدره عنق الرحم. لكن لا تحكما بأنفسكما: أي دم يُبلَّغ به الطبيب، حتى لو كان قليلًا وتوقف." },
+      ],
+      cites: ["nhs-wales-sex-pregnancy", "pbb-sex-pregnancy", "nidirect-sex-pregnancy"],
+    },
+    {
+      heading: { en: "When your wife does not want to", ar: "إذا كانت زوجتك لا تريد" },
+      body: [
+        { en: "This is common, and it is not a rejection of you. Her body is changing, and she may be tired, in pain or worried about the baby. NHS Wales advises talking about it, and reminds couples that there are other ways to be close.", ar: "هذا شائع، وليس رفضًا لك. جسدها يتغير، وقد تكون متعبة أو متألمة أو قلقة على الجنين. وتنصح هيئة الخدمات الصحية في ويلز بأن تتحدثا عن الأمر، وتذكّر بأن للقرب أشكالًا أخرى." },
+      ],
+      bullets: [
+        { en: "Tell her that her comfort comes first, and do not ask again and again.", ar: "قل لها إن راحتها تأتي أولًا، ولا تكرر الطلب." },
+        { en: "Ask what would feel good: a hug, a foot rub, an early night.", ar: "اسألها عمّا يريحها: حضن، أو تدليك القدمين، أو نوم مبكر." },
+        { en: "If the reason is pain or unusual discharge, encourage her to tell the doctor.", ar: "إذا كان السبب ألمًا أو إفرازات غير معتادة، فشجعها على إخبار الطبيب." },
+        { en: "If she has been sad or withdrawn for more than two weeks, read [the guide to her mood in pregnancy](/father/her-mood).", ar: "إذا كانت حزينة أو منسحبة أكثر من أسبوعين، فاقرأ [دليل مزاج زوجتك أثناء الحمل](/father/her-mood)." },
+      ],
+      cites: ["nhs-wales-sex-pregnancy"],
+    },
+    {
+      heading: { en: "How to ask the doctor without embarrassment", ar: "كيف تسألان الطبيب دون حرج؟" },
+      body: [
+        { en: "One short question is enough: \"Is there any reason to avoid sex in this pregnancy?\" Doctors hear it often. Mention anything that could change the answer:", ar: "سؤال قصير يكفي: «هل هناك ما يمنع العلاقة الزوجية في هذا الحمل؟». الأطباء يسمعونه كثيرًا. واذكرا معه ما قد يغيّر الجواب:" },
+      ],
+      bullets: [
+        { en: "Any bleeding in this pregnancy, even weeks ago.", ar: "أي نزيف في هذا الحمل، حتى لو كان قديمًا." },
+        { en: "An earlier miscarriage or early birth.", ar: "إجهاض أو ولادة مبكرة من قبل." },
+        { en: "What the scan said about where the placenta lies.", ar: "ما قاله السونار عن مكان المشيمة." },
+        { en: "Pain during or after sex.", ar: "ألم أثناء العلاقة أو بعدها." },
+      ],
+      cites: ["nidirect-sex-pregnancy", "pbb-sex-pregnancy"],
+    },
+    {
+      heading: { en: "Sex after the birth", ar: "العلاقة الزوجية بعد الولادة" },
+      body: [
+        { en: "After a vaginal birth you wait about 6 weeks, and until the bleeding or discharge has stopped, according to MedlinePlus. Even then, the right time is when she is ready. What her body goes through in those weeks is in [the postpartum recovery guide](/articles/postpartum/postpartum-recovery).", ar: "بعد الولادة الطبيعية تنتظران نحو ٦ أسابيع، وحتى يتوقف النزيف أو الإفرازات، بحسب المكتبة الوطنية الأمريكية للطب (MedlinePlus). وبعدها أيضًا الموعد هو حين تكون مستعدة. وما يمر به جسدها في هذه الأسابيع مشروح في [دليل النفاس](/articles/postpartum/postpartum-recovery)." },
+      ],
+      cites: ["medlineplus-vaginal-discharge"],
     },
   ],
+  redFlags: {
+    intro: { en: "Stop and call the doctor now, not at the next appointment, if any of these appears:", ar: "توقفا واتصلا بالطبيب الآن، ولا تنتظرا الموعد القادم، إذا ظهر أي من هذه:" },
+    items: [
+      { en: "Any bleeding, even if it is light or has stopped.", ar: "أي نزيف، حتى لو كان خفيفًا أو توقف." },
+      { en: "Strong or lasting belly pain, or cramps.", ar: "ألم قوي أو مستمر في البطن، أو تقلصات." },
+      { en: "Fluid leaking from the vagina.", ar: "سائل يتسرب من المهبل." },
+      { en: "Contractions that keep coming, above all before week 37.", ar: "انقباضات تتكرر ولا تهدأ، وبخاصة قبل الأسبوع ٣٧." },
+      { en: "The baby moving less than usual.", ar: "حركة الجنين أقل من المعتاد." },
+      { en: "Fever, or discharge with a bad smell.", ar: "حمى، أو إفرازات كريهة الرائحة." },
+    ],
+    cites: ["nhs-wales-sex-pregnancy", "pbb-sex-pregnancy", "nidirect-sex-pregnancy"],
+  },
   faqs: [
     {
-      q: {
-        en: "Is it normal for how she feels about intimacy to change during pregnancy?",
-        ar: "هل من الطبيعي أن يتغيّر شعورها تجاه العلاقة خلال الحمل؟",
-      },
-      a: {
-        en: "Yes — fatigue, nausea, and simply how her body feels can shift things month to month. That's a conversation between the two of you, not a problem to fix.",
-        ar: "نعم — الإرهاق والغثيان وشعورها بجسدها يمكن أن يغيّر الأمر شهرًا بعد شهر. هذا حديث بينكما، لا مشكلة عليكما حلّها.",
-      },
+      q: { en: "Is sex during pregnancy dangerous for the baby?", ar: "هل العلاقة الزوجية أثناء الحمل خطر على الجنين؟" },
+      a: { en: "No, when the pregnancy has no complications and the doctor has not advised against it. The womb, its muscles and the mucus plug protect the baby.", ar: "لا، إذا كان الحمل دون مضاعفات ولم يمنعها الطبيب. الرحم وعضلاته والسدادة المخاطية تحميه." },
     },
     {
-      q: { en: "Who do we actually ask?", ar: "من نسأل فعليًا؟" },
-      a: {
-        en: "Whoever is following her pregnancy — her doctor or midwife, at any regular appointment. It's a normal question to raise, not one that needs a special visit.",
-        ar: "من يتابع حملها — طبيبها أو قابلتها، في أي زيارة اعتيادية. إنه سؤال طبيعي يُطرح، لا يحتاج زيارة خاصة.",
-      },
+      q: { en: "Is sex fine in the first days of pregnancy?", ar: "هل العلاقة الزوجية مسموحة في الأيام الأولى من الحمل؟" },
+      a: { en: "Yes, on the same condition: no complications, and no advice against it. If there is bleeding, or there was an earlier miscarriage, ask the doctor first.", ar: "نعم، بالشرط نفسه: لا مضاعفات ولا منع من الطبيب. وإذا ظهر نزيف، أو حدث إجهاض من قبل، فاسألا الطبيب أولًا." },
+    },
+    {
+      q: { en: "Does sex in the ninth month bring on labour?", ar: "هل تسبّب العلاقة الزوجية في الشهر التاسع الولادة؟" },
+      a: { en: "There is no evidence that it starts early labour in a healthy, low-risk pregnancy. It can set off mild contractions that pass with rest. If her waters have broken, avoid it and call the doctor.", ar: "لا دليل على أنها تبدأ الولادة المبكرة في حمل سليم منخفض الخطورة. وقد تثير انقباضات خفيفة تزول بالراحة. وإذا نزل ماء الرأس فتجنّباها واتصلا بالطبيب." },
+    },
+    {
+      q: { en: "Why is there bleeding after sex in pregnancy?", ar: "ما سبب نزول دم بعد العلاقة الزوجية أثناء الحمل؟" },
+      a: { en: "Light bleeding can come from the cervix, but bleeding has other causes that only an examination can tell. Stop, tell the doctor, and wait until the doctor says it is fine.", ar: "قد يأتي دم خفيف من عنق الرحم، لكن للنزيف أسبابًا أخرى لا تُعرف إلا بالفحص. توقفا، وأخبرا الطبيب، ولا تعودا قبل أن يسمح." },
+    },
+    {
+      q: { en: "What does religion say about sex during pregnancy?", ar: "ما حكم العلاقة الزوجية أثناء الحمل؟" },
+      a: { en: "This page is medical and does not answer religious questions. Ask the religious authority you trust.", ar: "هذه الصفحة طبية ولا تجيب عن الحكم الشرعي. اسأل دار الإفتاء في بلدك أو من تثق به من أهل العلم." },
+    },
+    {
+      q: { en: "When can we have sex again after the birth?", ar: "متى نعود إلى العلاقة الزوجية بعد الولادة؟" },
+      a: { en: "About 6 weeks after a vaginal birth, once the bleeding has stopped, and when she is ready. After a caesarean, ask the doctor at the follow-up visit.", ar: "بعد الولادة الطبيعية بنحو ٦ أسابيع، وبعد توقف النزيف، وحين تكون هي مستعدة. وبعد القيصرية اسألا الطبيب في زيارة المتابعة." },
     },
   ],
   cta: {
-    headline: { en: "Keep the whole pregnancy in view, together", ar: "تابعا الحمل كاملاً معًا" },
-    body: {
-      en: "Nawah's father mode gives you your own week-by-week view alongside hers, so questions like this come up naturally as part of following along — not as something you have to bring up cold.",
-      ar: "يمنحك وضع الأب في نواة عرضك الأسبوعي الخاص إلى جانب عرضها، فتُطرح أسئلة كهذه بشكل طبيعي كجزء من المتابعة — لا كأمر عليك طرحه فجأة.",
-    },
+    headline: { en: "Write the question down before you forget it", ar: "اكتب السؤال قبل أن تنساه" },
+    body: { en: "Nawah keeps one list of appointments for the two of you. Either can add to it, and the phone that added a visit gets the reminder. Check when the next visit is and take your question with you. The app does not give medical advice.", ar: "في نواة قائمة مواعيد واحدة لكما، يضيف إليها أي منكما، ويصل التذكير إلى هاتف من أضاف الموعد. راجعا فيها موعد الزيارة القادمة وخذا سؤالكما معكما. التطبيق لا يقدم نصيحة طبية." },
     button: { en: "Get Nawah free", ar: "حمّل نواة مجاناً" },
   },
-  citations: [],
-  updated: "2026-09-16",
+  citations: [CITE_SEX_WALES, CITE_SEX_PBB, CITE_SEX_NIDIRECT, CITE_AFTER_BIRTH],
+  updated: "2026-12-30",
 };
 
 /**
@@ -1964,8 +2045,8 @@ const intimacy: FatherArticle = {
  * budget: something he can actually go and set up before the baby arrives,
  * with a real safety payoff (SIDS risk) rather than a decorating task.
  *
- * No red-flag block — this is a one-time setup job, not something with an
- * ongoing symptom to watch for.
+ * Rewritten 2026-12-30 from the NHS SIDS page: the first version never said
+ * "on his back", nor when bed sharing is dangerous. Both stay.
  */
 const safeSleepSetup: FatherArticle = {
   slug: "safe-sleep-setup",
@@ -1991,14 +2072,31 @@ const safeSleepSetup: FatherArticle = {
     ar: "تجهيز مكان نوم آمن للمولود: دليل الأب | نواة",
   },
   description: {
-    en: "What the NHS actually recommends for a newborn's sleep space: room-sharing, the mattress, what to keep out of the cot, and room temperature.",
-    ar: "ما توصي به هيئة الصحة البريطانية فعليًا لمكان نوم المولود: مشاركة الغرفة، المرتبة، ما تبعده عن السرير، ودرجة حرارة الغرفة.",
+    en: "How a newborn should sleep: on the back, in his own cot in your room, on a firm flat mattress, at 16 to 20°C, and when never to share a bed with him.",
+    ar: "كيف ينام المولود بأمان: على ظهره، في سريره الخاص داخل غرفتكما، على مرتبة صلبة مستوية، بحرارة ١٦ إلى ٢٠ درجة، ومتى لا تشاركه الفراش أبدًا.",
   },
   standfirst: {
-    en: "This is a task, not a mood board. Four decisions, made once before she comes home from hospital, that measurably lower the risk of SIDS.",
-    ar: "هذه مهمة لا لوحة تصميم. أربعة قرارات تتّخذها مرة واحدة قبل عودتهما من المستشفى، تقلّل فعليًا من خطر متلازمة موت الرضيع المفاجئ.",
+    en: "Put the baby on his back, in his own cot, in your room, for every sleep. These and a few other decisions, most of them made before the birth, lower the risk of sudden infant death syndrome (SIDS).",
+    ar: "ضع طفلك على ظهره، في سريره الخاص، في غرفتكما، في كل نومة. هذه القاعدة وقرارات قليلة أخرى تُتَّخذ أغلبها قبل الولادة، وهي تقلّل خطر متلازمة موت الرضيع المفاجئ.",
   },
   sections: [
+    {
+      heading: {
+        en: "On his back, for every sleep",
+        ar: "نوم الرضيع على ظهره في كل نومة",
+      },
+      body: [
+        {
+          en: "Always put the baby down on his back, at night and for naps, with his feet at the bottom of the cot. If he rolls onto his front while he sleeps, turn him back, until he can roll both ways by himself.",
+          ar: "ضع طفلك دائمًا على ظهره، ليلاً وفي القيلولة، وقدماه عند نهاية السرير. وإذا انقلب على بطنه وهو نائم فأعده إلى ظهره، إلى أن يتقن الانقلاب في الاتجاهين وحده.",
+        },
+        {
+          en: "SIDS is rare. It is more likely in the first 6 months, and more likely for babies born before 37 weeks or weighing under 2.5 kg.",
+          ar: "متلازمة موت الرضيع المفاجئ نادرة. وهي أكثر احتمالاً في الأشهر الستة الأولى، ولدى من وُلد قبل الأسبوع ٣٧ أو كان وزنه عند الولادة أقل من ٢٫٥ كيلوغرام.",
+        },
+      ],
+      cites: ["nhs-reduce-sids-risk"],
+    },
     {
       heading: {
         en: "His own sleep space, in your room",
@@ -2019,14 +2117,15 @@ const safeSleepSetup: FatherArticle = {
       },
       body: [
         {
-          en: "Use a firm, flat mattress with a fitted sheet — nothing soft or raised. Then place him feet-to-foot: his feet at the bottom of the cot, so he can't wriggle down under the covers.",
-          ar: "استخدم مرتبة صلبة ومستوية مع شرشف مثبّت — دون أي شيء طري أو مرتفع. ثم ضعه بوضعية «القدمين عند الحافة»: قدماه عند نهاية السرير، حتى لا ينزلق تحت الغطاء.",
+          en: "Use a firm, flat mattress with a fitted sheet, nothing soft or raised. What else to look for when you buy the cot is in [the newborn list](/father/baby-budget).",
+          ar: "استخدم مرتبة صلبة ومستوية مع شرشف مثبّت، دون أي شيء طري أو مرتفع. وما تنتبه إليه عند شراء السرير مذكور في [قائمة احتياجات المولود](/father/baby-budget).",
         },
       ],
       bullets: [
         { en: "No pillows or duvets.", ar: "لا وسائد ولا لحف." },
         { en: "No cot bumpers.", ar: "لا حواجز سرير مبطّنة." },
         { en: "No loose blankets or soft toys.", ar: "لا بطانيات فضفاضة ولا ألعاب محشوّة." },
+        { en: "No pods or nests to hold him in place.", ar: "لا أعشاش أطفال ولا وسائد تثبيت." },
       ],
       cites: ["nhs-reduce-sids-risk"],
     },
@@ -2037,22 +2136,71 @@ const safeSleepSetup: FatherArticle = {
       },
       body: [
         {
-          en: "Keep the room between 16°C and 20°C, and dress him for that rather than piling on blankets. A baby who is too hot is a real, documented risk factor — not just a comfort question.",
-          ar: "حافظ على حرارة الغرفة بين ١٦ و٢٠ درجة مئوية، وألبسه وفق ذلك بدل تكديس البطانيات. حرارة الطفل الزائدة عامل خطر حقيقي وموثّق، لا مجرد مسألة راحة.",
+          en: "Keep the room between 16°C and 20°C, and dress him for that rather than piling on blankets. Overheating raises the risk. Feel his chest or the back of his neck: if the skin is hot or sweaty, take off a layer. Cool hands and feet are normal. If you swaddle him, follow [the safe steps and when to stop](/articles/father_expansion/how-to-swaddle-a-newborn).",
+          ar: "حافظ على حرارة الغرفة بين ١٦ و٢٠ درجة مئوية، وألبسه وفق ذلك بدل تكديس البطانيات. الحرارة الزائدة ترفع الخطر. تحسّس صدره أو خلف رقبته: إذا كان الجلد ساخنًا أو متعرّقًا فاخلع عنه طبقة. أما برودة اليدين والقدمين فطبيعية. وإن كنت تقمّطه فاتبع [خطوات التقميط ومتى تتوقف عنه](/articles/father_expansion/how-to-swaddle-a-newborn).",
+        },
+      ],
+      cites: ["nhs-reduce-sids-risk"],
+    },
+    {
+      heading: {
+        en: "When you must never sleep next to him",
+        ar: "متى لا تنام بجانب طفلك أبدًا",
+      },
+      body: [
+        {
+          en: "The safest place is his own cot. Falling asleep with him is dangerous in these cases:",
+          ar: "أكثر الأماكن أمانًا هو سريره الخاص. والنوم بجانبه خطر في هذه الحالات:",
+        },
+      ],
+      bullets: [
+        { en: "On a sofa or in an armchair, even for a few minutes.", ar: "على أريكة أو كرسي، ولو لدقائق." },
+        { en: "In your bed, if he was born before 37 weeks or weighed under 2.5 kg.", ar: "في فراشكما، إذا وُلد قبل الأسبوع ٣٧ أو كان وزنه عند الولادة أقل من ٢٫٥ كيلوغرام." },
+        { en: "In your bed, if you or his mother smoke, even when neither of you smokes in bed.", ar: "في فراشكما، إذا كنت أنت أو أمه من المدخنين، حتى لو لم يدخّن أحدكما في الفراش." },
+        { en: "In your bed, after alcohol, drugs, or any medicine that makes you sleepy.", ar: "في فراشكما، بعد كحول أو مخدرات أو أي دواء يسبب النعاس." },
+      ],
+      afterBullets: [
+        {
+          en: "Let nobody smoke in the same room as the baby. How to protect them both, in pregnancy and after, is in [the smoking husband and pregnancy](/articles/father_expansion/smoking-husband-during-pregnancy).",
+          ar: "ولا تسمح لأحد بالتدخين في غرفة فيها الطفل. كيف تحميهما في الحمل وبعده: [الزوج المدخن والحمل](/articles/father_expansion/smoking-husband-during-pregnancy).",
         },
       ],
       cites: ["nhs-reduce-sids-risk"],
     },
   ],
+  redFlags: {
+    heading: { en: "When to call an ambulance at once", ar: "متى تتصل بالإسعاف فورًا" },
+    intro: {
+      en: "Do not wait if you see any of these.",
+      ar: "لا تنتظر إذا رأيت أيًا من هذه العلامات.",
+    },
+    items: [
+      { en: "He stops breathing, or is struggling for breath.", ar: "توقف عن التنفس، أو يتنفس بصعوبة." },
+      { en: "He will not wake up.", ar: "لا يستيقظ." },
+      { en: "He is stiff, shaking or jerking: this may be a seizure.", ar: "جسمه متصلّب أو يرتجف أو ينتفض: قد يكون هذا تشنجًا." },
+    ],
+    cites: ["nhs-reduce-sids-risk"],
+  },
   faqs: [
+    {
+      q: {
+        en: "Can a baby sleep on his side or his front?",
+        ar: "هل ينام الرضيع على جنبه أو بطنه؟",
+      },
+      a: {
+        en: "No. The advice is the back, for every sleep. Only when he can roll both ways by himself can you leave him in the position he finds.",
+        ar: "لا. النصيحة هي الظهر في كل نومة. وحين يتقن الانقلاب في الاتجاهين وحده يمكنك أن تتركه على الوضعية التي يختارها.",
+      },
+      cites: ["nhs-reduce-sids-risk"],
+    },
     {
       q: {
         en: "Can he nap in the pram or car seat during the day?",
         ar: "هل يمكنه أن ينام قيلولته في العربة أو مقعد السيارة؟",
       },
       a: {
-        en: "For a short trip, yes — but a flat, firm cot in your room stays the recommended setup for his main sleeps. Don't let a car-seat nap become his default at home.",
-        ar: "لرحلة قصيرة، نعم — لكن السرير المستوي الصلب في غرفتكما يبقى الإعداد الموصى به لنومه الأساسي. لا تجعل قيلولة مقعد السيارة نمطه الافتراضي في البيت.",
+        en: "He may fall asleep in the car seat while you are driving. Take him out as soon as you arrive, and lay him on his back on a firm, flat surface. Do not leave him to sleep in the seat at home.",
+        ar: "لا بأس أن يغفو في مقعد السيارة أثناء الطريق. أخرجه منه فور الوصول، وضعه على ظهره على سطح صلب مستوٍ. ولا تتركه ينام في المقعد داخل البيت.",
       },
     },
     {
@@ -2061,8 +2209,8 @@ const safeSleepSetup: FatherArticle = {
         ar: "متى ننقله إلى غرفته الخاصة؟",
       },
       a: {
-        en: "The guidance covers at least the first six months in your room. There's no rush before that point, and no feature or gadget replaces the room-sharing rule itself.",
-        ar: "توصي الإرشادات بستة أشهر على الأقل في غرفتكما. لا داعي للاستعجال قبل ذلك، ولا يغني أي جهاز أو ميزة عن قاعدة مشاركة الغرفة نفسها.",
+        en: "After at least six months in your room, for naps as well as nights. No baby monitor replaces being in the same room.",
+        ar: "بعد ستة أشهر على الأقل في غرفتكما، في الليل والقيلولة. ولا يغني أي جهاز مراقبة عن وجودكما معه في الغرفة نفسها.",
       },
     },
   ],
@@ -2072,13 +2220,13 @@ const safeSleepSetup: FatherArticle = {
       ar: "جهّز هذا قبل موعد الولادة، لا بعده",
     },
     body: {
-      en: "Nawah's father mode gives you the week-by-week view of what's left to prepare, so the cot gets set up with the same attention as the hospital bag — before the night you actually need it.",
-      ar: "يمنحك وضع الأب في نواة عرضًا أسبوعيًا لما تبقّى تجهيزه، ليُعَدّ السرير باهتمام كحقيبة المستشفى تمامًا — قبل الليلة التي تحتاجه فيها فعلًا.",
+      en: "Nawah's father side has the baby budget, with the cot and the mattress on the list, and the hospital bag checklist. Tick them off before the last weeks.",
+      ar: "في جهة الأب في نواة تجد ميزانية المولود، والسرير والمرتبة ضمن قائمتها، ومعها قائمة حقيبة المستشفى. أنجزها قبل الأسابيع الأخيرة.",
     },
     button: { en: "Get Nawah free", ar: "حمّل نواة مجاناً" },
   },
   citations: [CITE_SIDS],
-  updated: "2026-09-16",
+  updated: "2026-12-30",
 };
 
 /**
@@ -2113,8 +2261,8 @@ const soothingCryingBaby: FatherArticle = {
     ar: "تهدئة بكاء الرضيع: دليل الأب | نواة",
   },
   description: {
-    en: "The common reasons a newborn cries, practical steps to soothe him, and what to do if you're the one who's overwhelmed.",
-    ar: "الأسباب الشائعة لبكاء المولود، خطوات عملية لتهدئته، وماذا تفعل إن شعرت أنت بالإرهاق.",
+    en: "Why a newborn cries, steps that calm him, when crying means a doctor or an ambulance, and what to do when your own patience runs out.",
+    ar: "أسباب بكاء المولود، وخطوات عملية لتهدئته، ومتى يعني البكاء طبيبًا أو إسعافًا، وماذا تفعل حين ينفد صبرك أنت.",
   },
   standfirst: {
     en: "Crying is the only way your baby has to tell you something. This page breaks down what it usually means, what actually helps — and what to do when your own patience runs out.",
@@ -2158,8 +2306,26 @@ const soothingCryingBaby: FatherArticle = {
       heading: { en: "If you're the one who's overwhelmed", ar: "إذا شعرت أنت بالإرهاق" },
       body: [
         {
-          en: "Your calm genuinely affects him. If the crying won't stop and you feel yourself getting tense: put him down safely in his cot, close the door, and go to another room. Set yourself a limit — ten minutes, say — then go back. Ask someone around you for help rather than pushing through alone.",
-          ar: "هدوؤك يؤثّر فيه فعلًا. إن استمر البكاء وشعرت بالتوتر: ضعه بأمان في سريره، أغلق الباب، واذهب إلى غرفة أخرى. حدّد لنفسك وقتًا — عشر دقائق مثلًا — ثم عُد إليه. اطلب المساعدة ممن حولك بدل أن تتحمّل الأمر وحدك.",
+          en: "Never shake a baby, however frustrated you are: shaking can cause brain damage. If you feel you are losing control, lay him on his back in his cot, make sure he is safe, close the door, and go to another room. Set a limit, 10 minutes for example, then go back to him.",
+          ar: "لا تهزّ الرضيع بعنف أبدًا، مهما بلغ بك الضيق: الهزّ العنيف قد يسبب تلفًا في الدماغ. إذا شعرت أنك تفقد السيطرة فضعه على ظهره في سريره، وتأكّد أنه آمن، وأغلق الباب، واذهب إلى غرفة أخرى. حدّد وقتًا، عشر دقائق مثلًا، ثم عُد إليه.",
+        },
+        {
+          en: "This happens to many parents, and asking for help is nothing to be ashamed of. Take turns with her or with someone you both trust. If the low or angry feeling stays for days, read [depression and anxiety in new fathers](/father/fathers-mental-health).",
+          ar: "يحدث هذا لكثير من الآباء والأمهات، وطلب المساعدة ليس عيبًا. تناوبا أنتما الاثنان، أو مع شخص تثقان به. وإن استمر الضيق أو الغضب أيامًا فاقرأ [الاكتئاب والقلق عند الآباء الجدد](/father/fathers-mental-health).",
+        },
+      ],
+      cites: ["nhs-soothing-crying-baby"],
+    },
+    {
+      heading: { en: "Why he cries more in the evening, and until when", ar: "بكاء الرضيع في المساء: لماذا يزداد ومتى يخفّ" },
+      body: [
+        {
+          en: "Many babies cry most in the afternoon and evening. Crying tends to increase at around 2 weeks old and to ease at around 3 months. Hours of crying in a baby under 5 months who is otherwise well can be colic, and nobody knows exactly what causes it. Your doctor makes sure it is nothing else.",
+          ar: "يبكي كثير من الرضّع أكثر بعد الظهر وفي المساء. يزداد البكاء عادةً نحو عمر أسبوعين، ويخفّ نحو عمر ثلاثة أشهر. والبكاء ساعات عند رضيع دون خمسة أشهر، وهو بخير فيما عدا ذلك، قد يكون مغصًا لا يُعرف سببه بالضبط. ويتأكد الطبيب من عدم وجود سبب آخر.",
+        },
+        {
+          en: "If he cries around feeds, start with [burping him after the feed](/articles/father_expansion/burping-baby-after-feeding). When he falls asleep on you, lay him on his back in his own cot: [the safe sleep setup](/father/safe-sleep-setup) explains why.",
+          ar: "إذا كان بكاؤه حول وقت الرضاعة فابدأ بـ[تجشؤ الرضيع بعد الرضاعة](/articles/father_expansion/burping-baby-after-feeding). وحين يغفو عليك فضعه على ظهره في سريره: السبب في صفحة [مكان النوم الآمن](/father/safe-sleep-setup).",
         },
       ],
       cites: ["nhs-soothing-crying-baby"],
@@ -2168,22 +2334,26 @@ const soothingCryingBaby: FatherArticle = {
   redFlags: {
     heading: { en: "When crying is a medical sign, not just crying", ar: "حين يكون البكاء علامة طبية لا مجرد بكاء" },
     intro: {
-      en: "Contact your doctor if the crying comes with any of these — they point to something beyond the ordinary reasons above.",
-      ar: "تواصل مع طبيبكما إذا رافق البكاء أيًا مما يلي — فهي تشير إلى ما هو أبعد من الأسباب المعتادة أعلاه.",
+      en: "The first four mean an ambulance. The rest mean a doctor the same day. Trust your instinct: you know his normal cry.",
+      ar: "الأربع الأولى تعني الإسعاف، والباقي يعني الطبيب في اليوم نفسه. ثق بإحساسك: أنت تعرف بكاءه المعتاد.",
     },
     items: [
-      { en: "A fever.", ar: "ارتفاع في الحرارة." },
-      { en: "Repeated vomiting, or refusing feeds altogether.", ar: "قيء متكرر، أو رفض تام للرضاعة." },
-      { en: "Visible difficulty breathing.", ar: "صعوبة واضحة في التنفس." },
-      { en: "A cry that sounds unusually high-pitched or weak, or won't settle no matter what you try.", ar: "بكاء يبدو حادًا أو ضعيفًا بشكل غير معتاد، أو لا يهدأ مهما حاولت." },
+      { en: "Ambulance: difficulty breathing, grunting, breathing very fast, or the belly sucking in under the ribs.", ar: "إسعاف: صعوبة في التنفس، أو أنين مع كل نفس، أو تنفس سريع جدًا، أو انسحاب البطن تحت الأضلاع." },
+      { en: "Ambulance: blue, grey, pale or blotchy skin, lips or tongue.", ar: "إسعاف: زرقة أو شحوب أو لون رمادي أو مبقّع في الجلد أو الشفتين أو اللسان." },
+      { en: "Ambulance: he is floppy, does not respond, does not wake as easily as usual, or has a seizure.", ar: "إسعاف: جسمه رخو، أو لا يستجيب، أو لا يستيقظ بسهولته المعتادة، أو أصابه تشنج." },
+      { en: "Ambulance: a rash that does not fade when you press it, or violent vomiting that keeps coming.", ar: "إسعاف: طفح لا يختفي عند الضغط عليه، أو قيء شديد مندفع يتكرر." },
+      { en: "A temperature of 38°C or more in a baby under 3 months: get medical help at once, day or night.", ar: "حرارة ٣٨ درجة أو أكثر عند رضيع دون ثلاثة أشهر: اطلب المساعدة الطبية فورًا، ليلاً أو نهارًا." },
+      { en: "No wet nappy for 8 hours, or he is not interested in feeding.", ar: "لا حفاض مبللًا منذ ٨ ساعات، أو لا يرغب في الرضاعة." },
+      { en: "A cry that is not his normal cry, or constant crying that nothing calms.", ar: "بكاء لا يشبه بكاءه المعتاد، أو بكاء متواصل لا يهدّئه شيء." },
     ],
+    cites: ["nhs-soothing-crying-baby", "nhs-fever-children"],
   },
   faqs: [
     {
       q: { en: "When should I worry about how much he's crying?", ar: "متى يجب أن أقلق من كثرة بكائه؟" },
       a: {
-        en: "Ordinary crying responds, eventually, to feeding, changing, holding or sleep. If nothing works, or the crying comes with a fever, vomiting, or breathing trouble, call your doctor.",
-        ar: "البكاء العادي يستجيب في النهاية للرضاعة أو التغيير أو الاحتضان أو النوم. إذا لم ينفع شيء، أو رافقه ارتفاع حرارة أو قيء أو صعوبة تنفس، اتصل بطبيبكما.",
+        en: "Ordinary crying responds, eventually, to feeding, changing, holding or sleep. If nothing calms him, or the cry is not his usual one, call your doctor the same day. Trouble breathing, blue or grey skin, floppiness or a seizure mean an ambulance.",
+        ar: "البكاء العادي يستجيب في النهاية للرضاعة أو التغيير أو الاحتضان أو النوم. إذا لم يهدّئه شيء، أو كان بكاؤه غير معتاد، فاتصل بالطبيب في اليوم نفسه. أما صعوبة التنفس أو الزرقة أو ارتخاء الجسم أو التشنج فتعني الإسعاف.",
       },
     },
     {
@@ -2195,15 +2365,15 @@ const soothingCryingBaby: FatherArticle = {
     },
   ],
   cta: {
-    headline: { en: "You don't have to figure this out alone at 3am", ar: "لست مضطرًا لحلّ هذا وحدك في الثالثة فجراً" },
+    headline: { en: "Tell each other how the night went", ar: "احكيا لبعضكما كيف كانت الليلة" },
     body: {
-      en: "Nawah's father mode keeps you looped into what the week actually involves for a newborn, so a hard night is expected rather than alarming.",
-      ar: "يبقيك وضع الأب في نواة مطّلعًا على ما يحمله الأسبوع فعليًا مع مولود، فتكون الليلة الصعبة أمرًا متوقعًا لا مقلقًا.",
+      en: "Nawah has a journal for each of you. Write down a hard night, and share the entry with her only if you want to. Some things are easier to write than to say.",
+      ar: "في نواة دفتر يوميات لكل منكما. اكتب عن ليلة صعبة، وشاركها معها إن أردت. بعض الأشياء كتابتها أسهل من قولها.",
     },
     button: { en: "Get Nawah free", ar: "حمّل نواة مجاناً" },
   },
-  citations: [CITE_SOOTHING],
-  updated: "2026-09-16",
+  citations: [CITE_SOOTHING, CITE_FEVER],
+  updated: "2026-12-30",
 };
 
 /* ────────────────────────────────────────────────────────────────────────── */

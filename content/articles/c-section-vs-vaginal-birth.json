@@ -1,158 +1,770 @@
 {
-  "cluster": "csection",
-  "slug": "c-section-vs-vaginal-birth",
-  "primaryKeyword": "قيصري",
-  "related": [
-    "/ar/articles/postpartum/postpartum-recovery",
-    "/ar/articles/birth_cost/birth-cost-in-egypt",
-    "/ar/articles/birth_cost/saudi-arabia-birth-cost-2026",
-    "/ar/father/labour-signs"
-  ],
-  "heroAlt": {
-    "ar": "غرفة مستشفى قديمة هادئة بأسرّة فارغة وإضاءة خافتة",
-    "en": "A dim, quiet vintage hospital room with empty beds"
-  },
-  "eyebrow": {
-    "ar": "قرار الولادة",
-    "en": "The birth decision"
-  },
-  "title": {
-    "ar": "قيصري أم طبيعي: الفروق الطبية ومسار التعافي",
-    "en": "C-Section or Vaginal Birth: The Medical Differences and Recovery Path"
-  },
-  "metaTitle": {
-    "ar": "قيصري أم طبيعي: الفروق الطبية ومسار التعافي",
-    "en": "C-Section or Vaginal Birth: Differences and Recovery | Nawah"
-  },
-  "description": {
-    "ar": "مقارنة طبية محايدة بين الولادة القيصرية والطبيعية: الأسباب الطبية لكل خيار، مسار التعافي، والمخاطر التي يناقشها معكِ طبيبكِ.",
-    "en": "C-section and vaginal birth compared: the medical reasons for each, how recovery differs, and the risks your doctor will discuss with you."
-  },
-  "standfirst": {
-    "ar": "لا يوجد خيار \"أفضل\" بإطلاق — يوجد خيار يناسب وضعكِ الصحي. إليكِ الفروق الطبية الفعلية بين الطريقتين، من الأسباب إلى التعافي.",
-    "en": "There's no absolute \"better\" option — only the one that fits your specific health situation. Here are the real medical differences between the two, from reasons to recovery."
-  },
-  "sections": [
+  "citations": [
     {
-      "heading": {
-        "ar": "أسباب اللجوء إلى الولادة القيصرية",
-        "en": "Reasons for a c-section"
+      "id": "nhs_overview",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "نظرة عامة على الولادة القيصرية",
+        "en": "Caesarean section overview"
       },
-      "body": [
-        {
-          "ar": "يُتّخذ قرار الولادة بناءً على سلامتكِ وسلامة طفلكِ، وقد تتغيّر خطتكِ الأصلية لأسباب طبية تستدعي التدخل. من الحالات التي قد تستدعي قيصرية: أن يكون الجنين في وضعية مقعدية لم يتمكّن الطبيب من تدويرها، أو أن تكون المشيمة منخفضة وتغطي عنق الرحم (المشيمة المنزاحة)، أو أن يمرّ الجنين بضائقة أثناء المخاض، أو أن يكون الحمل بتوأم أو أكثر، أو أن يكون حجم الجنين كبيرًا بما يصعّب الولادة الطبيعية.",
-          "en": "The decision is made around your safety and your baby's, and your original plan can change for medical reasons that call for intervention. Situations that can call for a c-section include: the baby in a breech position that couldn't be turned, a low-lying placenta covering the cervix (placenta praevia), the baby going into distress during labour, carrying twins or more, or the baby being too large for a straightforward vaginal delivery."
-        }
-      ],
-      "cites": [
-        "medlineplus-cesarean-delivery"
-      ]
+      "url": "https://www.nhs.uk/tests-and-treatments/caesarean-section/"
     },
     {
-      "heading": {
-        "ar": "مسار التعافي: قيصري مقابل طبيعي",
-        "en": "Recovery: c-section vs vaginal birth"
+      "id": "nhs_what_happens",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "ما يحدث أثناء الولادة القيصرية",
+        "en": "What happens during a caesarean"
       },
-      "body": [
-        {
-          "ar": "يختلف مسار التعافي بوضوح بين الطريقتين. بعد الولادة القيصرية، يستغرق بقاؤكِ في المستشفى عادة يومًا أو يومين، وقد تحتاجين إلى التمهّل في أسابيعكِ الأولى — القيادة والتمارين الرياضية والعلاقة الزوجية غالبًا لا تُستأنف قبل نحو ستة أسابيع. تعافي الولادة القيصرية يأخذ وقتًا أطول عمومًا من تعافي الولادة الطبيعية، لأنها جراحة كبرى في البطن.",
-          "en": "Recovery clearly differs between the two. After a c-section, your hospital stay is usually one or two days, and you'll likely need to take it easy in the first weeks — driving, exercise, and sex are generally not resumed before around six weeks. Recovering from a c-section generally takes longer than recovering from a vaginal birth, since it's major abdominal surgery."
-        },
-        {
-          "ar": "يبقى قرار قيصري أم طبيعي دائمًا قرارًا يُحسم بالتشاور مع طبيبكِ المتابع، بناءً على وضعكِ الصحي الدقيق — لا وفق تفضيل عام لطريقة على أخرى.",
-          "en": "Whether you have a c-section or a vaginal birth is always decided together with the doctor following your specific case — not by a general preference for one method over the other."
-        }
-      ],
-      "cites": [
-        "nhs-caesarean-recovery"
-      ]
+      "url": "https://www.nhs.uk/conditions/caesarean-section/what-happens/"
+    },
+    {
+      "id": "nhs_recovery",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "التعافي بعد الولادة القيصرية",
+        "en": "Recovery after a caesarean section"
+      },
+      "url": "https://www.nhs.uk/conditions/caesarean-section/recovery/"
+    },
+    {
+      "id": "nhs_risks",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "مخاطر الولادة القيصرية",
+        "en": "Risks of a caesarean section"
+      },
+      "url": "https://www.nhs.uk/conditions/caesarean-section/risks/"
+    },
+    {
+      "id": "nice_appendix_a",
+      "org": "NICE",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "الملحق أ: فوائد ومخاطر الولادة المهبلية والقيصرية",
+        "en": "Appendix A: benefits and risks of vaginal and caesarean birth"
+      },
+      "url": "https://www.nice.org.uk/guidance/ng192/resources/appendix-a-benefits-and-risks-of-vaginal-and-caesarean-birth-pdf-9074971693"
+    },
+    {
+      "id": "nice_ng192",
+      "org": "NICE",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "إرشادات الولادة القيصرية: التوصيات",
+        "en": "Caesarean birth: recommendations"
+      },
+      "url": "https://www.nice.org.uk/guidance/ng192/chapter/Recommendations"
+    },
+    {
+      "id": "nhs_episiotomy",
+      "org": "NHS",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "شق العجان وتمزقاته",
+        "en": "Episiotomy and perineal tears"
+      },
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/what-happens/episiotomy-and-perineal-tears/"
+    },
+    {
+      "id": "medline_vaginal",
+      "org": "MedlinePlus",
+      "retrieved": "2026-12-30",
+      "title": {
+        "ar": "بعد الولادة المهبلية في المستشفى",
+        "en": "After vaginal delivery - in the hospital"
+      },
+      "url": "https://medlineplus.gov/ency/patientinstructions/000629.htm"
     }
   ],
-  "redFlags": {
-    "intro": {
-      "ar": "اتصلي بطبيبكِ فورًا إذا لاحظتِ أيًا مما يلي بعد الولادة:",
-      "en": "Contact your doctor right away if you notice any of the following after birth:"
-    },
-    "items": [
-      {
-        "ar": "حمّى أو قشعريرة مع ألم أو احمرار حول جرح القيصرية.",
-        "en": "Fever or chills with pain or redness around the c-section wound."
-      },
-      {
-        "ar": "نزيف مفاجئ أو غزير، خصوصًا مع شعوركِ بالدوار.",
-        "en": "Sudden or heavy bleeding, especially if you feel dizzy."
-      },
-      {
-        "ar": "ضيق في التنفس أو ألم في الصدر.",
-        "en": "Shortness of breath or chest pain."
-      },
-      {
-        "ar": "ألم أو تورّم أو احمرار في ربلة الساق.",
-        "en": "Pain, swelling, or redness in your calf."
-      }
-    ],
-    "cites": [
-      "medlineplus-cesarean-delivery"
-    ]
-  },
+  "cluster": "csection",
   "cta": {
-    "headline": {
-      "ar": "جهّزي أسئلتكِ لطبيبكِ مع نواة",
-      "en": "Get your questions ready for your doctor with Nawah"
-    },
     "body": {
-      "ar": "تابعي تطوّر حملكِ أسبوعًا بأسبوع في نواة، ودوّني أسئلتكِ عن قرار الولادة لمناقشتها في زيارتكِ القادمة.",
-      "en": "Track your pregnancy week by week in Nawah, and jot down your questions about the birth decision to bring to your next visit."
+      "ar": "تتيح ميزة أسئلتي للزيارة القادمة في تطبيق نواة إضافة أسئلتكم حول الولادة القيصرية والطبيعية، ثم تأشيرها أثناء الموعد وحذفها بعد انتهائها. لا يقدم التطبيق نصيحة باختيار طريقة الولادة، بل ينظم أسئلتكم لمناقشتها مع الطبيب.",
+      "en": "The My questions for the next visit feature in Nawah lets you add your questions about caesarean and vaginal birth, tick them off during the appointment, and delete them afterward. The app does not advise on the birth method; it organizes your questions to discuss with your doctor."
     },
     "button": {
-      "ar": "جربي نواة",
-      "en": "Try Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
+    },
+    "headline": {
+      "ar": "اكتبوا أسئلتكم عن الولادة للزيارة القادمة",
+      "en": "Write down your birth questions for the next visit"
     }
+  },
+  "description": {
+    "ar": "تختلف الولادة القيصرية عن الولادة الطبيعية في الإقامة بالمستشفى وفترة التعافي والمخاطر الموثقة، ويحدد الطبيب معكم القرار بناءً على حالتكم الخاصة.",
+    "en": "Caesarean and vaginal birth differ in hospital stay, recovery, and documented risks; you and your doctor decide based on your specific case."
+  },
+  "eyebrow": {
+    "ar": "قيصري أم طبيعي",
+    "en": "Caesarean or vaginal birth"
   },
   "faqs": [
     {
-      "q": {
-        "ar": "هل يمكنني طلب ولادة قيصرية دون سبب طبي؟",
-        "en": "Can I request a c-section without a medical reason?"
-      },
       "a": {
-        "ar": "ناقشي أسباب رغبتكِ مع طبيبكِ. يفضّل الأطباء عمومًا تجنّب الجراحة الكبرى دون حاجة طبية واضحة، نظرًا لمخاطرها ومسار تعافيها الأطول.",
-        "en": "Talk through your reasons with your doctor. Doctors generally prefer to avoid major surgery without a clear medical need, given its risks and longer recovery path."
+        "ar": "عملية جراحية كبرى يخرج فيها الطفل من جرح في أسفل البطن والرحم. تكون مخططًا لها أو طارئة، وتُجرى غالبًا والأم مستيقظة بتخدير نصفي أو فوق الجافية.",
+        "en": "A major operation in which the baby is born through a cut low on the tummy and in the womb. It is planned or an emergency, and is mostly done awake with a spinal or epidural."
+      },
+      "q": {
+        "ar": "ما هي الولادة القيصرية؟",
+        "en": "What is a caesarean?"
       }
     },
     {
-      "q": {
-        "ar": "هل يمكنني الولادة الطبيعية بعد قيصرية سابقة؟",
-        "en": "Can I have a vaginal birth after a previous c-section?"
-      },
       "a": {
-        "ar": "هذا ممكن للكثير من النساء، وتعتمد الإمكانية على سبب الجراحة السابقة ونوع الشق الجراحي في رحمكِ — ناقشي الأمر مع طبيبكِ المتابع مبكرًا في حملكِ.",
-        "en": "This is possible for many women, and depends on the reason for the earlier surgery and the type of incision in your uterus — discuss it with the doctor following your case, early in your pregnancy."
+        "ar": "تكون الولادة القيصرية مخططاً لها أو طارئة عند وجود دوافع طبية توثقها هيئة الخدمات الصحية البريطانية (NHS)، مثل مجيء الجنين بالقدمين أو المقعدة أولاً أو انخفاض المشيمة أو ارتفاع ضغط الدم المرتبط بالحمل. كما تشمل الأسباب بعض حالات العدوى أو نقص الأكسجين لدى الجنين أو توقف تقدم المخاض أو النزيف الشديد. ويراجع الطبيب هذه المؤشرات قبل الولادة أو أثناء المخاض لتحديد الإجراء المناسب.",
+        "en": "A caesarean section is planned or emergency when medical reasons documented by the NHS arise, such as the baby being feet or bottom first, a low placenta, or pregnancy-related high blood pressure. Reasons also include some infections, the baby not getting enough oxygen, labour not progressing, or heavy bleeding. Your doctor evaluates these factors before birth or during labour to decide the required procedure."
+      },
+      "q": {
+        "ar": "الولادة القيصرية متى تكون مخططاً لها أو طارئة؟",
+        "en": "When is a caesarean section planned or emergency?"
+      }
+    },
+    {
+      "a": {
+        "ar": "تُجرى الولادة القيصرية المخطط لها عادةً بدءاً من الأسبوع ٣٩ من الحمل، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). ويعود هذا التوقيت إلى أن صعوبة التنفس لدى المولود تحدث في أغلب الحالات عند الولادة قبل الأسبوع ٣٩. ويناقش الطبيب معكم التوقيت الطبي الدقيق وفق وضع الأم والجنين.",
+        "en": "A planned caesarean is usually performed from week 39 of pregnancy, according to the NHS. This timing reflects that newborn breathing difficulty occurs mostly when babies are born before 39 weeks. Your doctor discusses the exact medical timing with you based on the mother and baby."
+      },
+      "q": {
+        "ar": "الولادة القيصرية في أي أسبوع تُجرى عادةً؟",
+        "en": "In which week is a planned caesarean usually done?"
+      }
+    },
+    {
+      "a": {
+        "ar": "أثناء العملية يمنع التخدير الألم الحاد، وقد تشعر الأم بشدّ. الألم يأتي بعدها: بعد ثلاثة أيام كان قريبًا من ألم الولادة الطبيعية، ٤٫٥ مقابل ٥٫٢ من ١٠. ويناسب الرضاعةَ الباراسيتامول أو الإيبوبروفين، لا الأسبرين ولا الكودايين.",
+        "en": "During the operation the anaesthetic stops sharp pain, though the mother may feel tugging. The pain comes afterwards: three days later it was close to that of a vaginal birth, 4.5 against 5.2 out of 10. Paracetamol or ibuprofen suit breastfeeding; aspirin and codeine do not."
+      },
+      "q": {
+        "ar": "هل الولادة القيصرية مؤلمة؟",
+        "en": "Is a caesarean painful?"
+      }
+    },
+    {
+      "a": {
+        "ar": "هي جراحة كبرى، ومعظم النساء يتعافين منها جيدًا. العدوى أكثر مضاعفاتها شيوعًا، والمضاعفات الخطيرة نادرة لكنها أكثر مما هي بعد الولادة الطبيعية. وحين يوجد سبب طبي، قد يكون الانتظار أخطر من العملية.",
+        "en": "It is a major operation, and most women recover well. Infection is the most common complication; the serious ones are rare, but more frequent than after a vaginal birth. When there is a medical reason, waiting can be more dangerous than the operation."
+      },
+      "q": {
+        "ar": "هل الولادة القيصرية خطيرة؟",
+        "en": "Is a caesarean dangerous?"
+      }
+    },
+    {
+      "a": {
+        "ar": "تُزال الغرز أو الدبابيس غير القابلة للذوبان بعد ٥ إلى ٧ أيام من الولادة القيصرية، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وتتطلب العناية اليومية تنظيف الجرح وتجفيفه بلطف وارتداء ملابس قطنية فضفاضة، بينما تنتظر القيادة والرياضة والأثقال والعلاقة الزوجية غالباً نحو ٦ أسابيع. وتجب مراجعة الطبيب فوراً عند احمرار الجرح أو تورمه أو ازدياد ألمه أو خروج إفرازات منه.",
+        "en": "Non-dissolving stitches or staples are removed 5 to 7 days after a caesarean, according to the NHS. Daily care involves gently cleaning and drying the wound and wearing loose cotton clothes, while driving, exercise, heavy lifting, and sex often wait about 6 weeks. See a doctor urgently if the wound becomes red, swollen, more painful, or leaks fluid."
+      },
+      "q": {
+        "ar": "جرح الولادة القيصرية متى يلتئم ومتى تُزال الغرز؟",
+        "en": "When does a caesarean wound heal and when are stitches removed?"
+      }
+    },
+    {
+      "a": {
+        "ar": "تنتظر ممارسة الرياضة والقيادة وحمل الأشياء الثقيلة والعلاقة الزوجية بعد الولادة القيصرية غالباً نحو ٦ أسابيع، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وتشجع NHS على المشي اليومي خلال فترة التعافي لتقليل خطر الجلطات الدموية قبل استئناف المجهود الأكبر. ويؤكد الطبيب توقيت العودة للأنشطة الرياضية حسب سير التئام الجرح.",
+        "en": "Exercise, driving, heavy lifting, and sex wait after a caesarean, often about 6 weeks, according to the NHS. The NHS encourages walking every day during recovery to lower blood clot risk before resuming heavier effort. Your doctor confirms when to restart exercise based on wound healing progress."
+      },
+      "q": {
+        "ar": "بعد الولادة القيصرية متى يمكن ممارسة الرياضة والقيادة؟",
+        "en": "After a caesarean, when can you resume exercise and driving?"
       }
     }
   ],
-  "citations": [
-    {
-      "id": "medlineplus-cesarean-delivery",
-      "org": "MedlinePlus",
-      "title": {
-        "en": "Cesarean delivery",
-        "ar": "الولادة القيصرية"
+  "imageQuery": "newborn baby blanket folded",
+  "keywords": [
+    "ماهي الولادة القيصرية",
+    "الولادة القيصرية متى تكون",
+    "الولادة القيصرية في اي اسبوع",
+    "هل الولادة القيصرية مؤلمة",
+    "هل الولادة القيصرية خطيرة",
+    "هل الولادة القيصرية صعبة",
+    "جرح الولادة القيصرية متى يلتئم",
+    "بعد الولادة القيصرية متى يمكن ممارسة الرياضة",
+    "الولادة القيصرية الثانية"
+  ],
+  "metaTitle": {
+    "ar": "الولادة القيصرية والطبيعية: الفروق والمخاطر | نواة",
+    "en": "Caesarean vs. vaginal birth: risks and recovery | Nawah"
+  },
+  "primaryKeyword": "الولادة القيصرية",
+  "redFlags": {
+    "cites": [
+      "nhs_recovery",
+      "nhs_risks",
+      "nhs_episiotomy"
+    ],
+    "intro": {
+      "ar": "توجهوا إلى الطوارئ أو تواصلوا مع الطبيب فوراً بعد الولادة القيصرية أو الولادة الطبيعية عند ظهور أي من العلامات التالية:",
+      "en": "Seek urgent medical care or contact your doctor immediately after either a caesarean or a vaginal birth if any of these signs appear:"
+    },
+    "items": [
+      {
+        "ar": "نزيف مفاجئ أو شديد جداً، أو نزيف مصحوب بدوار.",
+        "en": "Sudden or very heavy bleeding, or bleeding with dizziness."
       },
-      "url": "https://medlineplus.gov/cesareandelivery.html",
-      "retrieved": "2026-09-16"
+      {
+        "ar": "ارتفاع درجة الحرارة فوق ٣٨ درجة مئوية أو قشعريرة.",
+        "en": "Temperature over 38C or shivering."
+      },
+      {
+        "ar": "احمرار الجرح أو تورمه أو ازدياد ألمه أو تسرب صديد أو سائل ذي رائحة كريهة منه.",
+        "en": "The wound is red, swollen, more painful, or leaks pus or bad-smelling fluid."
+      },
+      {
+        "ar": "ألم عند التبول أو تسرب البول.",
+        "en": "Pain when passing urine or leaking urine."
+      },
+      {
+        "ar": "ضيق في التنفس أو ألم في الصدر أو سعال.",
+        "en": "Shortness of breath, chest pain, or cough."
+      },
+      {
+        "ar": "ألم أو تورم في أسفل الساق.",
+        "en": "Pain or swelling in the lower leg."
+      },
+      {
+        "ar": "ألم شديد.",
+        "en": "Severe pain."
+      }
+    ]
+  },
+  "related": [
+    "/ar/articles/postpartum/postpartum-recovery",
+    "/ar/father/labour-signs",
+    "/ar/articles/birth_cost/birth-cost-in-egypt",
+    "/ar/articles/birth_cost/saudi-arabia-birth-cost-2026"
+  ],
+  "sections": [
+    {
+      "body": [
+        {
+          "ar": "الولادة القيصرية عملية جراحية كبرى تُجرى مخططاً لها أو في حالات الطوارئ لإخراج الجنين عبر جرح في البطن، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). تختلف الولادة القيصرية عن الولادة الطبيعية في مدة البقاء بالمستشفى وتفاصيل التعافي وأنواع المخاطر المحتملة. لا توجد طريقة واحدة تلائم كل الحالات، بل يُحسم القرار مع الطبيب بناءً على وضع الأم والجنين.",
+          "en": "A caesarean section is a major operation performed as a planned or emergency procedure to deliver the baby through an abdominal cut, according to the NHS. Caesarean birth differs from vaginal birth in hospital stay length, recovery details, and the types of possible risks. Neither method fits every case, and the decision is made with your doctor based on the mother and baby."
+        },
+        {
+          "ar": "يلخّص الجدول الفروق دون ترجيح طريقة على أخرى. أما أرقام المخاطر ففي جدول مستقل بعده.",
+          "en": "The table sums up the differences without favouring either way. The risks in numbers have their own table further down."
+        }
+      ],
+      "cites": [
+        "nhs_overview",
+        "nhs_what_happens",
+        "nhs_recovery",
+        "nhs_risks",
+        "nice_appendix_a",
+        "nhs_episiotomy",
+        "medline_vaginal"
+      ],
+      "heading": {
+        "ar": "الولادة القيصرية والطبيعية: الفروق الأساسية وجدول المقارنة",
+        "en": "Caesarean and vaginal birth: key differences and comparison table"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "المقارنة",
+            "en": "What"
+          },
+          {
+            "ar": "الولادة القيصرية",
+            "en": "Caesarean birth"
+          },
+          {
+            "ar": "الولادة الطبيعية",
+            "en": "Vaginal birth"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "المدة",
+              "en": "Length"
+            },
+            {
+              "ar": "٤٠ إلى ٥٠ دقيقة، ويخرج الطفل عادةً خلال ٥ إلى ١٠ دقائق.",
+              "en": "40 to 50 minutes; the baby is usually out in 5 to 10."
+            },
+            {
+              "ar": "تختلف حسب المخاض، وقد تمتد ساعات طويلة.",
+              "en": "Depends on labour, and can take many hours."
+            }
+          ],
+          [
+            {
+              "ar": "الألم أثناء الولادة",
+              "en": "Pain during the birth"
+            },
+            {
+              "ar": "قليل: معظم العمليات بتخدير نصفي أو فوق الجافية والأم مستيقظة.",
+              "en": "Little: most are done awake with a spinal or epidural."
+            },
+            {
+              "ar": "أشد، وتُناقش خيارات التسكين مع الفريق الطبي.",
+              "en": "Stronger; pain relief is discussed with the medical team."
+            }
+          ],
+          [
+            {
+              "ar": "الإقامة في المستشفى",
+              "en": "Hospital stay"
+            },
+            {
+              "ar": "يوم أو يومان في المتوسط.",
+              "en": "1 to 2 days on average."
+            },
+            {
+              "ar": "نحو ٢٤ ساعة لمعظم النساء.",
+              "en": "About 24 hours for most women."
+            }
+          ],
+          [
+            {
+              "ar": "الجرح والغرز",
+              "en": "Wound and stitches"
+            },
+            {
+              "ar": "جرح في أسفل البطن طوله ١٠ إلى ٢٠ سنتيمترًا. الغرز التي لا تذوب تُزال بعد ٥ إلى ٧ أيام.",
+              "en": "A 10 to 20 cm cut low on the tummy. Stitches that do not dissolve come out after 5 to 7 days."
+            },
+            {
+              "ar": "قد تلزم غرز بعد تمزق أو شق، وهي تذوب وتلتئم خلال شهر.",
+              "en": "A tear or cut may need stitches; they dissolve and heal within 1 month."
+            }
+          ],
+          [
+            {
+              "ar": "القيادة والرياضة وحمل الأثقال",
+              "en": "Driving, exercise, lifting"
+            },
+            {
+              "ar": "بعد نحو ٦ أسابيع غالبًا.",
+              "en": "Often after about 6 weeks."
+            },
+            {
+              "ar": "تعود تدريجيًا، والرياضة الشاقة بعد فحص الأسابيع ٦ إلى ٨.",
+              "en": "Step by step; hard exercise after the 6 to 8 week check."
+            }
+          ],
+          [
+            {
+              "ar": "أبرز ما قد يحدث للأم",
+              "en": "Main risks for the mother"
+            },
+            {
+              "ar": "عدوى الجرح أو الرحم شائعة، والنزيف الشديد غير شائع، والجلطات وإصابة المثانة نادرة.",
+              "en": "Wound or womb infection is common, heavy bleeding uncommon, blood clots and bladder damage rare."
+            },
+            {
+              "ar": "تمزق العجان، وتسرب البول أكثر مما هو بعد القيصرية.",
+              "en": "Tears, and leaking urine more often than after a caesarean."
+            }
+          ],
+          [
+            {
+              "ar": "الطفل",
+              "en": "The baby"
+            },
+            {
+              "ar": "جرح جلدي بسيط أو صعوبة في التنفس، وأغلبها قبل الأسبوع ٣٩.",
+              "en": "A small skin cut or breathing trouble, mostly before 39 weeks."
+            },
+            {
+              "ar": "لا يتعرض لهذا الجرح الجراحي.",
+              "en": "No risk of this surgical cut."
+            }
+          ],
+          [
+            {
+              "ar": "الحمل التالي",
+              "en": "The next pregnancy"
+            },
+            {
+              "ar": "كثيرات يلدن طبيعيًا بعدها، مع خطر أعلى على المشيمة والرحم.",
+              "en": "Many women have a vaginal birth later, with a higher risk for the placenta and womb."
+            },
+            {
+              "ar": "خطر أقل على المشيمة والرحم.",
+              "en": "A lower risk for the placenta and womb."
+            }
+          ]
+        ]
+      }
     },
     {
-      "id": "nhs-caesarean-recovery",
-      "org": "NHS",
-      "title": {
-        "en": "Caesarean section — recovery",
-        "ar": "الولادة القيصرية — التعافي"
+      "body": [
+        {
+          "ar": "ينصح الطبيب بإجراء الولادة القيصرية مخططاً لها أو طارئة عند وجود دوافع طبية تتعلق بوضع الأم أو الجنين، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). وتُجرى القيصرية المخطط لها عادةً بدءاً من الأسبوع ٣٩ من الحمل لأن صعوبة التنفس لدى المولود تحدث غالباً قبل هذا الأسبوع.",
+          "en": "A doctor advises a planned or emergency caesarean when medical indications affect the mother or baby, according to the NHS. A planned caesarean is usually scheduled from week 39 of pregnancy because newborn breathing difficulty happens mostly before week 39."
+        },
+        {
+          "ar": "القيصرية الطارئة تُقرَّر أثناء المخاض أو قبله إذا ظهر سبب عاجل. وهذه أسباب القيصرية التي تذكرها الهيئة. وللأب دليل عن [علامات المخاض ومتى تتوجهون إلى المستشفى](/father/labour-signs).",
+          "en": "An emergency caesarean is decided during labour, or before it, when an urgent reason appears. These are the reasons the NHS lists. Fathers have a guide to [the signs of labour and when to go](/father/labour-signs)."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "وضعية الجنين، مثل مجيء القدمين أو المقعدة أولاً.",
+          "en": "The baby being feet or bottom first."
+        },
+        {
+          "ar": "انخفاض موقع المشيمة داخل الرحم.",
+          "en": "A low-lying placenta."
+        },
+        {
+          "ar": "ارتفاع ضغط الدم المرتبط بالحمل.",
+          "en": "Pregnancy-related high blood pressure."
+        },
+        {
+          "ar": "بعض أنواع العدوى.",
+          "en": "Some infections."
+        },
+        {
+          "ar": "عدم حصول الجنين على قدر كافٍ من الأكسجين.",
+          "en": "The baby not getting enough oxygen."
+        },
+        {
+          "ar": "عدم تقدم المخاض.",
+          "en": "Labour not progressing."
+        },
+        {
+          "ar": "حدوث نزيف شديد.",
+          "en": "Heavy bleeding."
+        }
+      ],
+      "cites": [
+        "nhs_overview",
+        "nhs_risks"
+      ],
+      "heading": {
+        "ar": "أسباب الولادة القيصرية المخطط لها والطارئة وتوقيتها",
+        "en": "Reasons and timing for planned and emergency caesarean birth"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "تُجرى معظم عمليات الولادة القيصرية والأم مستيقظة بتخدير نصفي أو تخدير فوق الجافية، وتستغرق العملية نحو ٤٠ إلى ٥٠ دقيقة، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). ويُفتح شق جراحي طوله ١٠ إلى ٢٠ سنتيمتراً في أسفل البطن، بينما يخرج الطفل عادةً خلال ٥ إلى ١٠ دقائق.",
+          "en": "Most caesarean births are carried out awake with a spinal or epidural anaesthetic, and the operation takes about 40 to 50 minutes, according to the NHS. A cut of 10 to 20 cm is made low on the tummy, and the baby is usually out in 5 to 10 minutes."
+        },
+        {
+          "ar": "أما الولادة الطبيعية فتتم دون جرح في البطن، وقد تحتاج إلى غرز تذوب وحدها إذا حدث تمزق أو شق في العجان. وفي مقياس للألم من ١ إلى ١٠ كانت الدرجة أثناء الولادة ١ في القيصرية و٧٫٣ في الطبيعية، ثم تقاربتا بعد ثلاثة أيام: ٤٫٥ و٥٫٢.",
+          "en": "A vaginal birth needs no cut in the tummy, but a tear or a cut in the perineum may need stitches that dissolve. On a pain scale from 1 to 10, the score during the birth was 1.0 for a caesarean and 7.3 for a vaginal birth; three days later they were close, 4.5 and 5.2."
+        }
+      ],
+      "cites": [
+        "nhs_what_happens",
+        "nhs_recovery",
+        "nhs_episiotomy",
+        "medline_vaginal",
+        "nice_appendix_a"
+      ],
+      "heading": {
+        "ar": "تفاصيل يوم الولادة القيصرية والولادة الطبيعية",
+        "en": "What happens on the day of caesarean and vaginal birth"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "التعافي بعد القيصرية أطول لأنها جراحة في البطن: يوم أو يومان في المستشفى، ثم نحو ٦ أسابيع قبل القيادة وحمل الأثقال غالبًا، وفقًا لهيئة الخدمات الصحية البريطانية (NHS).",
+          "en": "Recovery takes longer after a caesarean because it is surgery on the abdomen: 1 or 2 days in hospital, then often about 6 weeks before driving and lifting, according to the NHS."
+        },
+        {
+          "ar": "وبعد الولادة الطبيعية تلتئم غرز العجان خلال شهر. راجعوا الطبيب إذا استمر الألم أكثر من ٢ إلى ٣ أسابيع. وما تحمله الأسابيع الأولى بعد أي من الولادتين مشروح في [دليل النفاس أسبوعًا بأسبوع](/articles/postpartum/postpartum-recovery).",
+          "en": "After a vaginal birth the stitches heal within a month. See a doctor if the pain lasts longer than 2 to 3 weeks. What the first weeks bring after either birth is in [the week-by-week recovery guide](/articles/postpartum/postpartum-recovery)."
+        },
+        {
+          "ar": "وهذه خطوات العناية بعد القيصرية في البيت:",
+          "en": "These are the steps at home after a caesarean:"
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "تُزال الغرز أو الدبابيس غير القابلة للذوبان بعد ٥ إلى ٧ أيام من العملية.",
+          "en": "Non-dissolving stitches or staples come out after 5 to 7 days."
+        },
+        {
+          "ar": "احرصوا على المشي يومياً لتقليل خطر الإصابة بجلطات الدم.",
+          "en": "Walk every day to lower the risk of blood clots."
+        },
+        {
+          "ar": "نظفوا الجرح وجففوه بلطف كل يوم، مع ارتداء ملابس قطنية فضفاضة.",
+          "en": "Clean and dry the wound gently every day, and wear loose cotton clothes."
+        },
+        {
+          "ar": "يُستخدم الباراسيتامول أو الإيبوبروفين لتسكين الألم، مع تجنب الأسبرين والكودايين أثناء الرضاعة الطبيعية.",
+          "en": "Take paracetamol or ibuprofen for pain, with no aspirin or codeine while breastfeeding."
+        },
+        {
+          "ar": "تُؤجَّل القيادة وممارسة الرياضة ورفع الأشياء الثقيلة والعلاقة الزوجية غالباً نحو ٦ أسابيع.",
+          "en": "Driving, exercise, heavy lifting, and sex wait, often about 6 weeks."
+        }
+      ],
+      "cites": [
+        "nhs_recovery",
+        "nhs_episiotomy",
+        "medline_vaginal"
+      ],
+      "heading": {
+        "ar": "التعافي بعد الولادة القيصرية والطبيعية والعناية بالجرح",
+        "en": "Recovery and wound care after caesarean and vaginal birth"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "هذه أرقام المعهد البريطاني للصحة وجودة الرعاية (NICE) من كل ١٠٠٬٠٠٠ امرأة. وهي من دراسات رصدية: تُظهر فرقًا بين المجموعتين، ولا تثبت أن طريقة الولادة هي السبب. ومعظم هذه المضاعفات نادر في الحالتين.",
+          "en": "These are figures from the UK health institute NICE, out of every 100,000 women. They come from observational studies: they show a difference between the two groups, and do not prove that the way of birth caused it. Most of these complications are rare either way."
+        }
+      ],
+      "cites": [
+        "nhs_risks",
+        "nice_appendix_a"
+      ],
+      "heading": {
+        "ar": "مخاطر الولادة القيصرية والطبيعية بالأرقام",
+        "en": "Risks of caesarean and vaginal birth in numbers"
       },
-      "url": "https://www.nhs.uk/conditions/caesarean-section/recovery/",
-      "retrieved": "2026-09-16"
+      "table": {
+        "head": [
+          {
+            "ar": "من كل ١٠٠٬٠٠٠",
+            "en": "Out of 100,000"
+          },
+          {
+            "ar": "بعد القيصرية",
+            "en": "After a caesarean"
+          },
+          {
+            "ar": "بعد الولادة الطبيعية",
+            "en": "After a vaginal birth"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "وفاة الأم",
+              "en": "Death of the mother"
+            },
+            {
+              "ar": "٢٥",
+              "en": "25"
+            },
+            {
+              "ar": "٤",
+              "en": "4"
+            }
+          ],
+          [
+            {
+              "ar": "استئصال الرحم عند الولادة",
+              "en": "Womb removed at the birth"
+            },
+            {
+              "ar": "٢٠٠",
+              "en": "200"
+            },
+            {
+              "ar": "١٠٠",
+              "en": "100"
+            }
+          ],
+          [
+            {
+              "ar": "انغراس المشيمة في جدار الرحم في حمل لاحق",
+              "en": "Placenta growing into the womb wall in a later pregnancy"
+            },
+            {
+              "ar": "١٠٠",
+              "en": "100"
+            },
+            {
+              "ar": "٣٠",
+              "en": "30"
+            }
+          ],
+          [
+            {
+              "ar": "تمزق الرحم في حمل لاحق",
+              "en": "Womb tearing in a later pregnancy"
+            },
+            {
+              "ar": "٢٠٠",
+              "en": "200"
+            },
+            {
+              "ar": "٧",
+              "en": "7"
+            }
+          ],
+          [
+            {
+              "ar": "الربو عند الطفل",
+              "en": "Asthma in the child"
+            },
+            {
+              "ar": "١٬٨٠٩ بعد قيصرية مخطط لها",
+              "en": "1,809 after a planned caesarean"
+            },
+            {
+              "ar": "١٬٥٠٠",
+              "en": "1,500"
+            }
+          ],
+          [
+            {
+              "ar": "تسرب البول بعد أكثر من سنة",
+              "en": "Leaking urine more than a year later"
+            },
+            {
+              "ar": "١٩٬٦٠٠",
+              "en": "19,600"
+            },
+            {
+              "ar": "٤٨٬٧٠٠ بعد ولادة دون أدوات",
+              "en": "48,700 after a birth without instruments"
+            }
+          ],
+          [
+            {
+              "ar": "تمزق شديد في الولادة الأولى",
+              "en": "Severe tear in a first birth"
+            },
+            {
+              "ar": "لا يحدث",
+              "en": "None"
+            },
+            {
+              "ar": "٦٬٣٦٠",
+              "en": "6,360"
+            }
+          ],
+          [
+            {
+              "ar": "تمزق شديد في الولادات التالية",
+              "en": "Severe tear in later births"
+            },
+            {
+              "ar": "لا يحدث",
+              "en": "None"
+            },
+            {
+              "ar": "١٬٢٢٠",
+              "en": "1,220"
+            }
+          ]
+        ]
+      },
+      "afterBullets": [
+        {
+          "ar": "أما النزيف الشديد عند الولادة فاحتماله متقارب في الحالتين. واسألوا الطبيب أي هذه الأرقام يعنيكم فعلًا: فهي متوسطات، ولا تعرف حالتكم.",
+          "en": "Major bleeding at the birth is about as likely either way. Ask your doctor which of these numbers matters for you: they are averages and do not know your case."
+        }
+      ]
+    },
+    {
+      "body": [
+        {
+          "ar": "تنص توصيات المعهد الوطني للصحة وجودة الرعاية (NICE) في المملكة المتحدة على ضرورة الاستماع إلى الأم التي تطلب الولادة القيصرية دون وجود سبب طبي. يستكشف الفريق الطبي معها أسباب هذا الطلب، ويقدم معلومات متوازنة حول خياري الولادة القيصرية والولادة الطبيعية.",
+          "en": "NICE guidelines in the UK state that a woman who asks for a caesarean without a medical reason should be heard. The healthcare team explores why she is asking and gives balanced information on both caesarean and vaginal birth."
+        },
+        {
+          "ar": "إذا كان الدافع هو الخوف من الولادة، يعرض الفريق مساعدة على هذا الخوف، ثم يدعم قرار الأم. هذه إرشادات بريطانية، وقد تختلف القواعد في مستشفيات بلدكم، فاسألوا الطبيب وإدارة المستشفى مبكرًا. والتكلفة تختلف أيضًا: [مصر](/articles/birth_cost/birth-cost-in-egypt) و[السعودية](/articles/birth_cost/saudi-arabia-birth-cost-2026) و[الإمارات](/articles/birth_cost/birth-cost-in-uae).",
+          "en": "When the reason is fear of birth, the team offers help with that fear and then supports her choice. This is British guidance; hospitals in your country may have other rules, so ask your doctor and the hospital early. The cost differs too: [Egypt](/articles/birth_cost/birth-cost-in-egypt), [Saudi Arabia](/articles/birth_cost/saudi-arabia-birth-cost-2026), [the UAE](/articles/birth_cost/birth-cost-in-uae)."
+        }
+      ],
+      "cites": [
+        "nice_ng192"
+      ],
+      "heading": {
+        "ar": "طلب الولادة القيصرية دون سبب طبي",
+        "en": "Asking for a caesarean without a medical reason"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "كثير من النساء يلدن ولادة طبيعية بعد قيصرية سابقة، وفقًا لهيئة الخدمات الصحية البريطانية (NHS). وأحيانًا تلزم قيصرية أخرى.",
+          "en": "Many women have a vaginal birth after an earlier caesarean, according to the NHS. Sometimes another caesarean is needed."
+        },
+        {
+          "ar": "افتحوا الموضوع مع الطبيب من بداية الحمل. سيسأل عن سبب العملية السابقة وعددها، ويتابع مكان المشيمة، لأن خطر انغراسها وخطر تمزق الرحم أعلى بعد القيصرية، وإن ظلّا نادرين كما في الجدول.",
+          "en": "Raise it with your doctor early in the pregnancy. The doctor will ask why and how many times you had the operation, and will check where the placenta lies: the risk of it growing into the womb wall, and of the womb tearing, is higher after a caesarean, though still rare, as the table shows."
+        }
+      ],
+      "cites": [
+        "nhs_risks",
+        "nice_appendix_a"
+      ],
+      "heading": {
+        "ar": "الولادة الطبيعية بعد القيصرية",
+        "en": "Vaginal birth after a caesarean"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "اكتبوا الأسئلة التي تخصكم قبل الزيارة، واختاروا منها:",
+          "en": "Write down the questions that concern you before the visit. You can choose from these:"
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "هل توجد دوافع طبية حالياً تستدعي الولادة القيصرية المخطط لها، مثل وضعية الجنين أو انخفاض المشيمة أو ضغط الدم؟",
+          "en": "Are there current medical indications for a planned caesarean, such as the baby's position, low placenta, or blood pressure?"
+        },
+        {
+          "ar": "إذا أوصى الطبيب بولادة قيصرية مخطط لها، هل ستُحدد بدءاً من الأسبوع ٣٩ لتقليل صعوبة تنفس المولود؟",
+          "en": "If a planned caesarean is advised, will it be scheduled from week 39 to lower the chance of newborn breathing difficulty?"
+        },
+        {
+          "ar": "ما خيارات تسكين الألم المتاحة أثناء الولادة وبعدها، وما المسكنات الملائمة أثناء الرضاعة الطبيعية؟",
+          "en": "What pain relief options are available during and after birth, and which painkillers suit breastfeeding?"
+        },
+        {
+          "ar": "كم يوماً يُتوقع أن تبقى الأم في المستشفى، ومتى تُزال الغرز غير القابلة للذوبان أو تلتئم غرز العجان؟",
+          "en": "How many days is the hospital stay expected to last, and when are non-dissolving stitches removed or tear stitches expected to heal?"
+        },
+        {
+          "ar": "ما سياسة المستشفى إذا طلبت الأم الولادة القيصرية دون سبب طبي أو عند وجود خوف من الولادة؟",
+          "en": "What is the hospital's policy if a mother requests a caesarean without a medical reason or due to fear of birth?"
+        },
+        {
+          "ar": "كيف تؤثر طريقة الولادة الحالية على فرص الولادة الطبيعية في الحمل القادم وعلى مخاطر المشيمة والرحم مستقبلاً؟",
+          "en": "How does this birth method affect chances of a later vaginal birth and future placenta and womb risks?"
+        }
+      ],
+      "cites": [
+        "nhs_overview",
+        "nhs_recovery",
+        "nhs_risks",
+        "nice_ng192"
+      ],
+      "heading": {
+        "ar": "أسئلة لتحضيرها للطبيب قبل قرار الولادة القيصرية أو الطبيعية",
+        "en": "Questions to prepare for the doctor before deciding on caesarean or vaginal birth"
+      }
     }
   ],
-  "updated": "2026-09-16",
+  "slug": "c-section-vs-vaginal-birth",
+  "standfirst": {
+    "ar": "القيصرية عملية كبرى تستغرق ٤٠ إلى ٥٠ دقيقة، وبعدها يوم أو يومان في المستشفى ونحو ٦ أسابيع قبل القيادة والرياضة. وبعد الولادة الطبيعية تبقى معظم الأمهات نحو ٢٤ ساعة، وتلتئم الغرز خلال شهر. لكل طريقة منافع ومخاطر، والقرار مع الطبيب.",
+    "en": "A caesarean is a major operation of 40 to 50 minutes, followed by 1 or 2 days in hospital and about 6 weeks before driving and exercise. After a vaginal birth most mothers stay about 24 hours, and stitches heal within a month. Each way has benefits and risks, and you decide with your doctor."
+  },
+  "title": {
+    "ar": "الولادة القيصرية والطبيعية: الفروق والتعافي والمخاطر",
+    "en": "Caesarean and vaginal birth: differences, recovery, and risks"
+  },
+  "heroAlt": {
+    "ar": "قدما مولود جديد تظهران من بطانية محبوكة ناعمة",
+    "en": "A newborn's feet showing from a soft knitted blanket"
+  },
+  "updated": "2026-12-30",
   "datePublished": "2026-09-16"
 }
