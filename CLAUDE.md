@@ -6,9 +6,8 @@
 
 ## ▶ Open work — tracked under `NAWAHSOCIAL` (no trigger word here since 2026-09-28)
 
-The website task list lives in `../Social Media/CLAUDE.md` (NAWAHSOCIAL block). The finished
-2026-09-15 traffic session + the finished 2026-04-18 prototype port are in
-[`docs/ARCHIVE_2026-09.md`](docs/ARCHIVE_2026-09.md).
+Website pipeline (what to do for each request, checks, publishing, text rules): `../Social Media/WEBSITE.md`, the only one.
+This file = code rules of the site.
 
 ## Design tokens (prototype-aligned)
 
@@ -54,7 +53,7 @@ a SHA pointer and **cannot commit these files**.
 - `git add` from the parent silently does nothing useful. Commit **from inside
   this directory**, then bump the parent's pointer as its own commit.
 - ⚠️ **Vercel deploys on push.** A push here is an outward-facing action on a live
-  public site — confirm with the user first. A local commit is not a deploy, and
+  public site — only through `../store_assets/build/site_publish.py` (owner 2026-12-29). A local commit is not a deploy, and
   saying "fixed" before the push is a false claim.
 
 ## Architecture rules
@@ -105,7 +104,7 @@ Real fixes applied:
 
 ## Deployment
 
-- Push to `master` → Vercel auto-deploys in ~30s
+- `python store_assets/build/site_publish.py` pushes `master` → Vercel deploys (a direct push is blocked by a hook)
 - Package manager: npm with `--legacy-peer-deps` (`vercel.json` pins `npm install --legacy-peer-deps`)
 - Never push broken builds — run `npm run build` locally first
 - Git remote is named `open-react-template.git` because the repo was bootstrapped from that starter — it IS the active Nawah repo, don't be confused
@@ -128,7 +127,7 @@ Examples of the right tone:
 
 ## Component inventory (home page A2, 2026-11-06)
 
-Spec: `docs/REVAMP_A2_SPEC.md`. `app/(home)/page.tsx` (own root layout, server-renders `lang="ar" dir="rtl"`) trims the
+`app/(home)/page.tsx` (own root layout, server-renders `lang="ar" dir="rtl"`) trims the
 articles on the server and renders `components/home/HomePage.tsx`:
 
 - `Hero.tsx` (+ `../Navbar.tsx`) - full-screen bump video, giant two-half line, CTA pill

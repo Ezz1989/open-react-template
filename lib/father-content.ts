@@ -273,7 +273,7 @@ const CITE_SIDS: Citation = {
  *
  * Checked four routes for a compliant source before writing this: NHS
  * retired its own "sex in pregnancy" page and it now 301-redirects to
- * Tommy's, which docs/ARTICLE_PATTERN.md §5's NEVER list already bans as a
+ * Tommy's, which the old source rule already bans as a
  * citation; MedlinePlus has no dedicated page on the topic; Ireland's HSE
  * equivalent returns 403 to every automated fetch, same failure class as
  * ACOG/CDC; and the actual PMC literature on sex-and-preterm-birth is

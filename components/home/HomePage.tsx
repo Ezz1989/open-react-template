@@ -9,7 +9,7 @@ import s from "./home.module.css";
 // Client-only and out of the first bundle: purely decorative, no server HTML.
 const BabyFootsteps = dynamic(() => import("../BabyFootsteps"), { ssr: false });
 
-/** Home page A2 (docs/REVAMP_A2_SPEC.md): hero video → one app on two phones → articles → download → footer. */
+/** Home page A2 (owner's design of 2026-11-06): hero video → one app on two phones → articles → download → footer. */
 export function HomePage({ articles }: { articles: Record<Chip, HomeArticle[]> }) {
   return (
     <div className={s.root}>

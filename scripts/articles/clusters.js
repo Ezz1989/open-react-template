@@ -29,7 +29,7 @@ const CLUSTERS = {
     note: 'Built first (plan order). Every month/father/tool article can link a term here instead '
         + 'of re-explaining it inline — this is infrastructure for the rest of P4, not just '
         + 'content of its own. Terms come from the app\'s own screens and the GSC export '
-        + '(`docs/gsc/`) where available; do not invent a term nobody actually searches.',
+        + '(Search Console) where available; do not invent a term nobody actually searches.',
     topicGate: `The gate, asked first:
 
 > Does a NAME appear on Nawah's own screens, or in another article, that a reader would not
@@ -81,7 +81,7 @@ it) AND names concrete red flags that need a doctor same-day.
     deepResearch: true,
     voice: 'neutral',
     ctaFeature: 'Baby Budget (multi-currency) — the one Nawah feature this pairs with directly',
-    note: `🔎 RUN THIS IN GEMINI DEEP RESEARCH (user decision 2026-10-04). Real 2026 prices, not
+    note: `Real prices, not
 guesses. Every price or range in the article must come from a page you actually found, published
 or updated in 2025 or 2026 (hospital price list, hospital/clinic page, insurer page, or a named
 news report), and that URL goes in the section's \`cites\`. Currency: EGP for مصر, SAR for
@@ -140,11 +140,11 @@ searchability that makes this cluster work.`,
     note: `Extends the father articles already live on the site (the full list is injected below
 under "Already covered"). This batch must not duplicate an angle already covered there.
 🔴 Same rule as the father article/reel pillar: he is always LEARNING, never FAILING. No
-useless-husband jokes, no content that reads as being about him instead of to him.`,
+useless-husband jokes.`,
     topicGate: `The gate, asked first (identical to the دليل الأب reel pillar's gate, ported to article
 length):
 
-> Is this something a father could actually DO, told TO him, second person, not ABOUT him?
+> Is this something a father could actually DO? (The text still speaks to both parents in the plural.)
 
 **TIER 1 — both true:** a concrete situation he will actually face (not a generic "supporting your
 wife" abstraction) · states plainly why it matters to her or the baby, never played for a laugh at
@@ -181,7 +181,7 @@ sourceable at NHS / MedlinePlus / WHO.`,
     shape: 'single',
     medical: true,
     voice: 'neutral',
-    ctaFeature: 'general app install, or symptom/hydration tracking if such a feature exists',
+    ctaFeature: 'My questions for the next visit (she writes her questions for the doctor before Ramadan). The app has no water or fasting tracker',
     note: `Sits at a medical/religious intersection. This article answers the MEDICAL safety
 question only (hydration, blood sugar, which trimester carries more risk, warning signs to break
 the fast) — it must NEVER issue a religious ruling on whether fasting is obligatory or exempted.
@@ -305,8 +305,7 @@ shape, the Chinese gender chart, cravings) are predictive, and they are not. The
 to correct that, clearly, while still naming the folk methods (that IS the searched term) —
 never presenting one as reliable, even hedged as "some say." Only ultrasound (from ~18-20 weeks)
 and NIPT (from ~10 weeks) are medically reliable, sourced to NHS/MedlinePlus. This is the same
-"no fabricated credibility" discipline the site already applies to bylines (ARTICLE_PATTERN.md
-§5) — applied here to methods instead of authors.`,
+"no fabricated credibility" discipline the site already applies to bylines (no invented reviewer), applied here to methods instead of authors.`,
     topicGate: `The gate, asked first:
 
 > Does the article correct a specific named folk method rather than just listing methods

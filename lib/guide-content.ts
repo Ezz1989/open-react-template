@@ -570,7 +570,7 @@ const month1: GuideMonth = {
  *
  * Sources are NHS and MedlinePlus rather than ACOG. ACOG returns HTTP 402 to
  * every automated fetch, so its pages cannot be opened and checked the way
- * §5 of ARTICLE_PATTERN.md requires.
+ * the site's source rule requires.
  */
 const month2: GuideMonth = {
   month: 2,

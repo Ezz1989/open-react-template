@@ -462,7 +462,7 @@ export default async function GuideMonthPage({
         }
 
         .g-back { margin-top: 32px; font-size: 14px; }
-        .g-back a { text-decoration: underline; }
+        .g-back a { display: inline-block; padding-block: 4px; text-decoration: underline; }
 
         @media (max-width: 600px) {
           .g-stand { font-size: 18px; }

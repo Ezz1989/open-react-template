@@ -1,7 +1,7 @@
 export const content = {
   en: {
     // Home page revamp A2 (2026-11-06). The Arabic block below is copied EXACTLY from
-    // docs/REVAMP_A2_SPEC.md §1 (owner + Gemini #54); this English one is written from the
+    // the A2 wording of 2026-11-06 (owner + Gemini #54); this English one is written from the
     // #54 back-translations. Address both parents, never one.
     home: {
       nav: {
@@ -462,7 +462,7 @@ export const content = {
   },
 
   ar: {
-    // A2 strings, copied EXACTLY from docs/REVAMP_A2_SPEC.md §1 — Claude does not write Arabic
+    // A2 strings, copied EXACTLY from the A2 wording of 2026-11-06 — Claude does not write Arabic
     // copy (memory arabic_copy_by_gemini). Missing string → Gemini or the owner.
     home: {
       nav: {

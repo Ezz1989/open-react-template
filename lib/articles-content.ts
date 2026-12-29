@@ -24,7 +24,7 @@ import generated from "./articles-generated.json";
  * change with the content type — only `cluster`/`slug` as the new index does.
  *
  * Source texts live in `content/articles/*.json` (all 38 since 2026-12-29); `scripts/articles/ingest.mjs`
- * checks them and writes `articles-generated.json`. Rules: `../Social Media/SEO_STANDARD.md`.
+ * checks them and writes `articles-generated.json`. Rules: `../Social Media/WEBSITE.md`.
  */
 export interface Article {
   /** Which of the 11 clusters in `scripts/articles/clusters.js` this is. */
@@ -35,7 +35,7 @@ export interface Article {
 
   hero: GuideImage;
 
-  /** Block 1 of the structure per `docs/ARTICLE_PATTERN.md` §3. */
+  /** Block 1 of the structure (eyebrow, title, standfirst, ... in the order they are shown). */
   eyebrow: Localized;
   title: Localized;
   metaTitle: Localized;

@@ -29,7 +29,7 @@
   --ink-900: #26241E;
   --ink-700: #3A362E;
   --ink-500: #5A554A;
-  --ink-400: #877F70;
+  --ink-400: #736C5F;
   --ink-300: #B0AA99;
 
   /* Home A2 (2026-11-06): page background "old lace", hero body text on video,
@@ -44,7 +44,7 @@
   --fg:        var(--ink-900);
   --fg-muted:  var(--ink-500);
   --fg-soft:   var(--ink-400);
-  --accent:    var(--rose-400);
+  --accent:    #A95F71; /* rose-400 darkened: white text on it reads at 4.6:1 */
   --accent-strong: var(--rose-600);
   --accent-ink: #ffffff;
   --border:    rgba(20,14,12,0.08);
@@ -119,6 +119,9 @@ html, body {
 [dir="rtl"] :is(.display-xl, .display-lg, .display-md, .display-sm) { font-weight: 700; letter-spacing: 0; line-height: 1.25; }
 [dir="rtl"] :is(.display-xl, .display-lg, .display-md, .display-sm) em { font-style: normal; }
 [dir="rtl"] .serif { letter-spacing: 0; }
+/* letter spacing tears joined Arabic letters apart */
+[dir="rtl"] :is(.eyebrow, .t-result-label) { letter-spacing: 0; }
+[dir="rtl"] .eyebrow { font-size: 13px; }
 
 img { max-width: 100%; display: block; }
 button { font: inherit; border: none; background: none; color: inherit; cursor: pointer; }

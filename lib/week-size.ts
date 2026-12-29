@@ -1,6 +1,6 @@
 /**
  * Per-week baby size for the converter's week table (/[lang]/tools/weeks-months#week-<n>). Was on one page per
- * week (2026-11-06, WEBSITE_PLAN_2026-11 §1c); those redirect to the converter since the SEO prune of 2026-12-17.
+ * week (2026-11-06, website plan); those redirect to the converter since the SEO prune of 2026-12-17.
  *
  * Mirrors the app exactly: `../lib/core/utils/baby_size.dart` (lengths + comparison ladder) and the MSA `ar` /
  * `en` ARB strings (babySize*, babySizeLengthCm). Length = the figure on that week's NHS page (fetched by the app

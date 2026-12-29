@@ -1,12 +1,14 @@
 /**
  * ingest.mjs — Gemini article JSON → checked, published article.
  *
- *   node scripts/articles/ingest.mjs          check every content/articles/*.json, publish the ones that pass
- *   node scripts/articles/ingest.mjs --dry    check only, write nothing
- *   node scripts/articles/ingest.mjs --dry --only=<slug>    check one article
+ *   node scripts/articles/ingest.mjs --dry                     check every content/articles/*.json, write nothing
+ *   node scripts/articles/ingest.mjs --dry --only=<slug>,<slug>  check these
+ *   node scripts/articles/ingest.mjs --only=<slug>,<slug>      put these in, every other article stays as it is live
+ *   node scripts/articles/ingest.mjs --file=<answer.json>     only the text rules, for an answer that is not in the folder yet
+ * A real run must name its articles: an unfinished one that passes the checks would go out with the rest.
  *
  * For each file:
- *   1. SEO gate (docs/ARTICLE_PATTERN.md §12): keyword placement, title/description length,
+ *   1. SEO gate: keyword placement, title/description length,
  *      length, FAQ count, section count. ERRORS block publishing; WARNINGS are printed.
  *   2. Every citation URL is requested — anything that doesn't answer 2xx/3xx is an error.
  *      This only proves the page exists. Claude still opens each one and checks it says what the
@@ -30,8 +32,9 @@ const IN_DIR = join(REPO, "content", "articles");
 const OUT = join(REPO, "lib", "articles-generated.json");
 const IMG_DIR = join(REPO, "public", "articles");
 const DRY = process.argv.includes("--dry");
-const ONLY = process.argv.find((a) => a.startsWith("--only="))?.slice(7);
-if (ONLY && !DRY) throw new Error("--only checks one article; publishing always runs over all of them");
+const FILE = process.argv.find((a) => a.startsWith("--file="))?.slice(7); // gemini_run.py: errors as JSON, sent back to Gemini
+const ONLY = process.argv.find((a) => a.startsWith("--only="))?.slice(7).split(",").filter(Boolean);
+if (!ONLY?.length && !DRY && !FILE) throw new Error("name the articles: --only=<slug>,<slug> (or --dry to check all of them)");
 const { CLUSTERS } = createRequire(import.meta.url)("./clusters.js");
 const TODAY = new Date().toISOString().slice(0, 10);
 
@@ -211,16 +214,25 @@ async function hero(a) {
   return credit;
 }
 
+if (FILE) {
+  const a = parseFile(FILE);
+  const E = CLUSTERS[a.cluster] ? seoCheck(a).E : [`unknown cluster "${a.cluster}"`];
+  if (a.redFlags && !(a.redFlags.intro?.ar && a.redFlags.intro?.en)) E.push("redFlags needs intro {ar, en}");
+  console.log(JSON.stringify(E));
+  process.exit(0);
+}
+
 const files = readdirSync(IN_DIR).filter((f) => f.endsWith(".json"));
 const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : [];
 const out = [];
+const seen = new Set();
 let failed = 0;
 
 // Open every page now, so the loop below waits for the slowest one instead of for all of them in turn.
 for (const f of files) {
   try {
     const a = parseFile(join(IN_DIR, f));
-    if (CLUSTERS[a.cluster] && (!ONLY || a.slug === ONLY) && !seoCheck(a).E.length) a.citations.filter(scriptable).forEach((c) => checkUrl(c.url));
+    if (CLUSTERS[a.cluster] && (!ONLY || ONLY.includes(a.slug)) && !seoCheck(a).E.length) a.citations.filter(scriptable).forEach((c) => checkUrl(c.url));
   } catch { /* the loop below reports a broken file */ }
 }
 
@@ -228,7 +240,12 @@ for (const f of files) {
   let a;
   try { a = parseFile(join(IN_DIR, f)); } catch (e) { console.log(`✗ ${f}: not valid JSON (${e.message})`); failed++; continue; }
   if (!CLUSTERS[a.cluster]) continue; // legacy Sept draft, already hand-ported
-  if (ONLY && a.slug !== ONLY) continue;
+  if (ONLY && !ONLY.includes(a.slug)) {
+    const live = prev.find((p) => p.slug === a.slug);
+    if (live) out.push(live);
+    continue;
+  }
+  seen.add(a.slug);
 
   const { E, W, words: n } = seoCheck(a);
   // 2026-11-13: Gemini wrote redFlags.title instead of .intro and the build crashed on .intro.ar — catch it here.
@@ -274,6 +291,7 @@ for (const f of files) {
   });
 }
 
+for (const slug of ONLY ?? []) if (!seen.has(slug)) { console.log(`✗ ${slug}: no such article in content/articles`); failed++; }
 if (!DRY) writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n");
 console.log(`\n${out.length} article(s) in lib/articles-generated.json${DRY ? " (dry run, nothing written)" : ""} · ${failed} need fixing`);
 process.exitCode = failed ? 1 : 0;

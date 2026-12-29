@@ -4,7 +4,7 @@ import s from "./home/home.module.css";
 
 /**
  * Tiny baby footprints that walk the page background (A2, logic ported from the
- * <script> in docs/revamp/A2.dc.html).
+ * <script> in the A2 design board, 2026-11).
  *
  * Desktop: the walker keeps 10–15 cm from the cursor; when the cursor has been still
  * for 5 s it walks up to it, rests 2.5 s, then comes back in from a random edge.

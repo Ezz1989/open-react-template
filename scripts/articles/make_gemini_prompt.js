@@ -1,20 +1,13 @@
 /**
- * make_gemini_prompt.js — assemble a paste-ready Gemini prompt for one website-article cluster.
+ * make_gemini_prompt.js: one website article -> the prompt + the JSON schema that gemini_run.py sends to Gemini.
  *
- *   node scripts/articles/make_gemini_prompt.js topics <cluster> [--count=8]
- *   node scripts/articles/make_gemini_prompt.js article <cluster> "<topic>" [--split=<label>]
-  node scripts/articles/make_gemini_prompt.js batch <cluster>          (after topics → content/topics/<cluster>.json)
+ *   node scripts/articles/make_gemini_prompt.js <cluster> "<topic>" --facts=<facts.md> [--seed="<search words>"] [--rewrite=<slug>]
+ *   --rewrite = the new text replaces a live article: same address, and its own page is not offered as a link.
  *
- * Output: ALT AI/prompts/02-website-articles/<mode>_<slug>.txt — paste that file into Gemini
- * with the `nawah-02-website-articles` skill on.
- *
- * Lives entirely inside nawah-landing, standalone — no dependency on `Social Media/Tiktok/
- * pipeline` (different repo, different register: MSA here, Egyptian dialect there). See
- * `clusters.js` for why the two pipelines are shaped alike but never share code.
- *
- * Same loop as the reel pipeline: this script builds the prompt locally with the site's own
- * rules injected verbatim (`docs/ARTICLE_PATTERN.md`), the user pastes it into Gemini, the JSON
- * comes back, Claude validates and renders it. Claude never writes the article body.
+ * Facts file = what Claude read on real pages: one "- fact | page title | https://... | date read" line per fact, then a
+ * line "# APP" and the matching lines of Social Media/APP_FEATURES.md. Gemini runs without web access, so every number,
+ * price and source it may use has to be in that file.
+ * Output: ALT AI/prompts/02-website-articles/article_<cluster>_<topic>_AGY.txt + article_schema.json. Next command is printed.
  */
 const fs = require('fs');
 const path = require('path');
@@ -27,40 +20,25 @@ const OUT_DIR = path.join(ROOT, '..', '..', 'ALT AI', 'prompts', '02-website-art
 
 // ------------------------------------------------------------------ injected blocks
 
-function blockMsaVoice(c) {
-  return `## اللغة والنبرة — Modern Standard Arabic, SuperMama's register
+function blockMsaVoice() {
+  return `## Language and tone: Modern Standard Arabic, warm, spoken to BOTH parents
 
-Researched against the two sites that own these queries (\`docs/ARTICLE_PATTERN.md\` §2a).
-WebTeb is MSA but clinical and impersonal — third person, 15–20+ word sentences. SuperMama is
-ALSO entirely MSA and still reads warm, because in Arabic warmth comes from WHO you address, not
-from dialect vocabulary. Match SuperMama, not WebTeb.
-
-| Do | Not |
-|---|---|
-| \`يُحسب عمر حملكِ\` | \`يُحسب عمر الحمل\` |
-| \`قد يقول لكِ الطبيب\` | \`تُخبَر المرأة\` |
-| \`ما قد تلاحظينه\` | \`ما تلاحظه المرأة\` |
-| Open by addressing her directly | Open with an abstraction |
-| Symptoms/steps as a bulleted list | Buried in a paragraph |
-| Sentences of 8–15 words | Sentences of 25+ words |
-
-- Second-person feminine (ـكِ) throughout the body — this is an MSA suffix, not dialect.
-- **Headings are noun phrases that repeat the actual search term**, never a question, never a
-  literary sentence. \`أعراض الحمل في الشهر الأول\`, not \`لماذا يبدأ العدّ قبل حدوث الحمل\`. A
-  reader scanning for a term must find it verbatim in a heading.
-- Arabic-Indic digits in prose (١٢ not 12).
-- No dialect words at all — the app carries the dialect, this page does not.${c && c.voice === 'father'
-  ? `\n- 🔴 **This is a FATHER article: second-person MASCULINE (ـكَ) throughout, spoken TO him.** He is
-  always learning, never failing — no jokes at his expense.`
-  : ''}`;
+- Address both parents in the PLURAL («أنتم»: احرصوا، طفلكم، يمكنكم) or use a verbal noun (يُنصح بشرب الماء). A script rejects
+  every word that speaks to the mother alone (حملكِ، تعرفي، تشعرين) or to exactly two people (أنتما، لكما، تابعا).
+- A sentence about her body says «الحامل» or «الأم» (تورّم قدمي الحامل), not «أنتم».
+- Warm and direct, never clinical and cold. Sentences of 8 to 15 words, 20 at most. Paragraphs of 2 to 4 sentences.
+- **Headings are noun phrases that repeat the real search term** (أعراض الحمل في الشهر الأول), never a joke or a literary line.
+- Arabic digits in Arabic text (١٢ not 12), thousands separator «٬». No dialect words. The app's name is «نواة» with ة.
+- No fillers or sales talk: «دليلكم الشامل», «بكل ثقة واطمئنان», "comprehensive guide", "crucial", "journey".`;
 }
 
 function blockArticleStructure() {
-  return `## Structure — fixed order, per \`docs/ARTICLE_PATTERN.md\` §3
+  return `## Structure: fixed order
 
 1. Eyebrow (names the cluster/topic)
 2. \`title\` (h1) — written for a person, repeats the search term per the heading rule above
-3. \`standfirst\` — one promise, no "in this article we will..."
+3. \`standfirst\`: the direct answer itself in 30 to 55 words, with the key number, date or yes/no. Never a promise
+   of what the article explains ("a direct medical answer about...", "in this article we will...")
 4. \`sections[]\` — 5 to 8 H2 sections (see SEO block for length). A section cites only if it
    makes a factual claim. Use \`bullets\` for lists/steps and \`table\` for any comparison
 5. \`redFlags\` — **before the CTA**, if this topic has any (required whenever medical: true and a
@@ -71,7 +49,7 @@ function blockArticleStructure() {
    deprecated the FAQ rich result 2026-05-08)
 8. \`citations\` — full URL list
 
-Prose rules (\`docs/ARTICLE_PATTERN.md\` §9, also the \`humanizer\` skill): no em dash as a rhythm
+Prose rules: no em dash as a rhythm
 device, no "not only X but also Y", no forced groups of three, no \`stands as/serves as/boasts/
 plays a vital role\`, no trailing "-ing" clauses bolted on, no vague "experts say" — name the body
 or cut the claim, sentence case in headings, no curly quotes, no emoji in body prose.`;
@@ -87,28 +65,13 @@ that no clinician wrote or reviewed the page. This rule has no exception for tra
 }
 
 function blockSources() {
-  return `## Medical claims — sourced or cut
+  return `## Facts: only from the list above
 
-Per \`docs/ARTICLE_PATTERN.md\` §5 — this is the site's article rule, NOT the reel pipeline's
-source list, and the two must not be conflated:
-
-- **Don't hunt for sources (user decision 2026-10-05).** ONE main source for the whole article is
-  enough (decision 2026-10-04). Pick one page that covers the core medical claims and write the
-  rest from established medical consensus. (Price/admin articles are the exception: see the Deep
-  Research block.)
-- **Only MEDICAL information needs verifying, and ANY real source you opened will do** — a health
-  body (MedlinePlus, NHS, WHO), a hospital page, a medical site, a paper. Non-medical content
-  (customs, practical tips, the father's role, app features) needs no citation.
-- Never invent a specific number, threshold, or study finding — if a figure isn't on a page you
-  opened, soften it to the general shape of the fact.
-- **🔴 ACOG returns HTTP 402 and CDC returns 403 to automated fetches**, so the publish script
-  rejects them. Cite another page that says the same thing.
-- Every URL you list must be real, opened by you, and actually say the claim it backs — the
-  script opens each one. A plausible-looking URL that was never opened is a fabrication.
-- 🔴 If you cannot verify a medical claim anywhere, DROP IT. Don't attribute it vaguely to
-  "studies" or "doctors".
-- The source decides the FACT. The user decides the WORD — never ship a literal translation of
-  an English medical term because a source used it.`;
+- Every number, price, date, law, deadline and medical claim comes from the FACTS list, with that line's page in \`citations\`
+  and its id in the section's \`cites\`. Never invent, round or estimate one. Not in the list = leave it out.
+- Use only the URLs of the FACTS list, copied exactly. Never write another URL.
+- Never attribute anything vaguely to "studies" or "doctors". Never soften a warning sign.
+- Where rules or prices change often, say when they were checked and name the authority to ask.`;
 }
 
 function blockSeo(topic, searches, live) {
@@ -130,7 +93,7 @@ Rules — each is checked by a script before publishing; a failed check sends th
 2. **Secondary keywords**: 6–12 other searches from the list, in \`keywords\`. Each becomes an H2
    heading or a FAQ question, worded as people type it. No stuffing — each used once or twice.
 3. **\`metaTitle.ar\` ≤ 60 characters**, keyword first, ends with " | نواة". \`metaTitle.en\` ≤ 60.
-4. **\`description.ar\` 120–155 characters**, contains the primary keyword, promises the answer.
+4. **\`description.ar\` 120–155 characters**, contains the primary keyword, gives the answer. \`description.en\` ≤ 155.
 5. **Answer first (AI-quotable):** the first paragraph of section 1 answers the search directly in
    2–3 sentences that make sense quoted alone. No preamble.
 6. **Length: 1,200–1,800 Arabic words** across sections. Short paragraphs (2–4 sentences).
@@ -146,9 +109,7 @@ Rules — each is checked by a script before publishing; a failed check sends th
 13. **Name the source inside the sentence** for every key medical fact: \`وفقاً لهيئة الخدمات
     الصحية البريطانية (NHS)، …\` — not only in the citation list. AI answer engines quote sentences
     that carry their own attribution (GEO audit of this site, 2026-10-05: 0 inline attributions).
-14. **Concrete numbers, only from the source:** where the main source gives a figure (weeks, days,
-    ml, %), state it with its unit and attribution. Never round, estimate or invent one; no figure in
-    the source = no figure in the article.
+14. **Concrete numbers, only from the FACTS list,** with their unit and attribution.
 15. **Each H2 opens with one plain fact sentence** that answers that heading on its own — the
     sentence an AI would lift. Context and reassurance come after it, never before.
 
@@ -156,91 +117,26 @@ Rules — each is checked by a script before publishing; a failed check sends th
 ${live.map(x => `- ${x}`).join('\n')}`;
 }
 
-function blockDeepResearch(c) {
-  if (!c.deepResearch) return '';
-  return `## 🔎 Use Gemini DEEP RESEARCH for this one
-
-Turn on Deep Research before sending. Every concrete figure, office, document or deadline must
-come from a page you actually opened, dated 2025 or 2026, and its URL goes in \`citations\` and in
-that section's \`cites\`. Here MORE than one citation is allowed — one per distinct source used.
-Put prices/steps in a \`table\` where possible, with the source and month/year per row. Anything
-you cannot source is left out, never estimated. Write "تحقّق من [الجهة] قبل التنفيذ" where rules
-change often.
-`;
-}
 
 function blockArticleCta(c) {
   return `## The CTA — one real feature, never a generic ask
 
-Per \`docs/ARTICLE_PATTERN.md\` §4: "People install because the content was useful, not because
+"People install because the content was useful, not because
 you asked them to." A generic "download our app" block is the named failure mode.
 
 This cluster's CTA anchor: **${c.ctaFeature}**
 
 - Name the actual Nawah feature and why it answers what THIS article just explained — not a
   generic pitch.
-- Do not write a Play Store URL yourself. State which feature the CTA should point to; the human
-  wires the real link through \`articlesPlayUrl()\` in \`lib/constants.ts\` — never a hand-written
-  link in the article body.
+- Use only what the APP lines of the FACTS say. The baby budget is on the father's account only. The app has no vaccination
+  schedule, no paperwork list and no price comparison. No "free", no prices, no ratings, no user numbers.
+- Do not write a store URL. The site adds the link.
 - One ask only, placed after \`redFlags\`, never before it.`;
 }
 
-function blockClusterUsedTopics(c) {
-  return `## Already covered — do not propose a duplicate
-
-Check the cluster's own note above for what already exists (e.g. \`father_expansion\` must not
-repeat an angle already live in \`lib/father-content.ts\`; \`glossary\` must not repeat a term
-already explained inline in a shipped article). There is no automated topic bank for articles yet
-— this check is manual, so be conservative and flag anything you're unsure is new.`;
-}
 
 // ------------------------------------------------------------------ modes
 
-function promptTopics(c, count) {
-  const shapeLine = c.shape === 'split'
-    ? `This cluster is SPLIT: propose ${c.splitLabels.length} topics, one per label — ${c.splitLabels.join(' and ')} — never a merged topic covering both.`
-    : c.shape === 'hub'
-      ? `This cluster is a HUB (open-ended list of short entries under one page). Propose ${count} entries, not ${count} separate articles.`
-      : `This cluster produces exactly ONE article. Propose ${count} candidate angles/titles for that one article; the human picks one.`;
-
-  return `You are an Arabic pregnancy-content strategist for **نواة (Nawah)**, an Arabic
-pregnancy-tracking app used in Egypt and the Gulf, writing for the **website**, not social video.
-You are proposing TOPICS/TITLES ONLY — no article bodies yet.
-
-# THE TASK
-
-Cluster: **${c.name}** (\`${c.tag}\`)
-Job: **${c.job}**
-${shapeLine}
-${c.note ? `\nCluster rules: ${c.note}` : ''}
-
-${c.topicGate}
-
-${c.medical ? blockSources() + '\n' : ''}${blockClusterUsedTopics(c)}
-
-**Live pages on nawahapp.net right now:**
-${livePages().map(x => `- ${x}`).join('\n')}
-
-# OUTPUT FORMAT — a JSON array, nothing else
-
-\`\`\`json
-[
-  {
-    "title": "the exact article <h1>, as a noun phrase repeating the search term — MSA",
-    "cluster": "${c.name}",
-    ${c.shape === 'split' ? '"split_label": "which of the cluster\'s labels this topic is for",\n    ' : ''}"tier": 1,
-    "search_term": "the SHORT phrase a reader actually types into Google (2–4 words) — it is checked against real Google autocomplete and topics nobody searches are dropped",
-    "why": "one line: what makes this cluster's own gate true for this topic"
-  }
-]
-\`\`\`
-
-Rules:
-- Titles are noun phrases that repeat the search term, never questions (unless the cluster's own
-  gate explicitly requires a question form — food_safety does, via Gate A's \`آمن للحامل؟\`).
-- No duplicates of anything already covered (see the "already covered" note above).
-- ...   ← if the user added any extra constraint for this run, it is here`;
-}
 
 function promptArticle(c, topic, opts) {
   return `You are an Arabic pregnancy-content writer for **نواة (Nawah)**, an Arabic
@@ -252,23 +148,28 @@ Standard Arabic, plus its English version. This is NOT social-video content — 
 Write one complete article for the cluster **${c.name}** on this topic:
 
 > **${topic}**
-${opts.splitLabel ? `\nSplit label: **${opts.splitLabel}**` : ''}
+${opts.old ? `This text replaces an article that is already live: keep the slug "${opts.old}".\n` : ''}
 
 This cluster's job: **${c.job}**
 ${c.note ? `Cluster rules: ${c.note}` : ''}
 
 ${c.topicGate}
 
-${blockDeepResearch(c)}
+# FACTS (read on the real pages by Claude; the only facts you may use)
+
+${opts.facts}
+
 ${blockSeo(topic, opts.searches, opts.live)}
 
-${blockMsaVoice(c)}
+${blockMsaVoice()}
 
 ${blockArticleStructure()}
 
 ${blockByline()}
 
-${c.medical ? blockSources() + '\n' : ''}${blockArticleCta(c)}
+${blockSources()}
+
+${blockArticleCta(c)}
 
 # OUTPUT FORMAT — one JSON code block, nothing else
 
@@ -282,7 +183,7 @@ the Arabic (not a different article). Section/FAQ/redFlags \`cites\` hold citati
   "primaryKeyword": "the Arabic primary keyword, verbatim from the search list",
   "keywords": ["secondary search 1", "secondary search 2"],
   "imageQuery": "english pexels query",
-  "related": ["/ar/guide/3", "/ar/articles/fasting/fasting-during-pregnancy"],
+  "related": ["/ar/guide/3", "/ar/articles/food_safety/dates-during-pregnancy"],
   "eyebrow": { "ar": "...", "en": "..." },
   "title": { "ar": "...", "en": "..." },
   "metaTitle": { "ar": "... | نواة", "en": "... | Nawah" },
@@ -298,15 +199,14 @@ the Arabic (not a different article). Section/FAQ/redFlags \`cites\` hold citati
     }
   ],
   "redFlags": ${c.medical ? '{ "intro": { "ar": "...", "en": "..." }, "items": [ { "ar": "...", "en": "..." } ], "cites": ["src1"] }' : 'null'},
-  "cta": { "headline": { "ar": "...", "en": "..." }, "body": { "ar": "names the ONE feature", "en": "..." }, "button": { "ar": "${c.voice === 'father' ? 'حمّل نواة' : 'حمّلي نواة'}", "en": "Get Nawah" } },
+  "cta": { "headline": { "ar": "...", "en": "..." }, "body": { "ar": "names the ONE feature", "en": "..." }, "button": { "ar": "حمِّلوا تطبيق الحمل", "en": "Download the pregnancy app" } },
   "faqs": [ { "q": { "ar": "...", "en": "..." }, "a": { "ar": "...", "en": "..." } } ],
   "citations": [ { "id": "src1", "org": "NHS", "title": { "ar": "...", "en": "..." }, "url": "https://...", "retrieved": "YYYY-MM-DD" } ]
 }
 \`\`\`
 
 Omit \`bullets\`/\`table\`/\`cites\` on a section that has none.${c.medical ? ' Omit \`redFlags\` only if the topic genuinely has none.' : ''}
-Before the JSON, write at most TWO lines: anything you could not source and dropped. After the
-JSON, write nothing.`;
+The FACTS list is complete. Don't run any tool or command, don't search the web. Return the JSON only.`;
 }
 
 /** Every live page path, so Gemini links to real pages and never duplicates one. Read from the
@@ -322,66 +222,51 @@ function livePages() {
   return out;
 }
 
-// ------------------------------------------------------------------ dispatch
+// ------------------------------------------------------------------ schema
 
-function slug(s) {
-  return String(s).replace(/[^\w؀-ۿ]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
-}
+const obj = (properties, optional = []) => ({ type: 'object', properties, required: Object.keys(properties).filter(k => !optional.includes(k)) });
+const list = items => ({ type: 'array', items });
+const str = { type: 'string' };
+const both = obj({ ar: str, en: str });
+const SCHEMA = obj({
+  cluster: str, slug: str, primaryKeyword: str, keywords: list(str), imageQuery: str, related: list(str),
+  eyebrow: both, title: both, metaTitle: both, description: both, standfirst: both,
+  sections: list(obj({
+    heading: both, body: list(both), bullets: list(both),
+    table: obj({ head: list(both), rows: list(list(both)) }), cites: list(str),
+  }, ['bullets', 'table', 'cites'])),
+  redFlags: obj({ intro: both, items: list(both), cites: list(str) }, ['cites']),
+  cta: obj({ headline: both, body: both, button: both }),
+  faqs: list(obj({ q: both, a: both })),
+  citations: list(obj({ id: str, org: str, title: both, url: str, retrieved: str })),
+}, ['redFlags']);
 
-const [, , mode, tag, topicArg] = process.argv;
-const flags = process.argv.slice(2).filter(a => a.startsWith('--'));
-const flag = (name, dflt) => {
-  const f = flags.find(x => x.startsWith(`--${name}=`));
-  return f ? f.split('=')[1] : dflt;
-};
+// ------------------------------------------------------------------ run
 
-if (!mode || !tag) {
-  console.log(`
-  node scripts/articles/make_gemini_prompt.js topics <cluster> [--count=8]
-  node scripts/articles/make_gemini_prompt.js article <cluster> "<topic>" [--split=<label>]
-  node scripts/articles/make_gemini_prompt.js batch <cluster>          (after topics → content/topics/<cluster>.json)
+const slug = s => String(s).replace(/[^\w؀-ۿ]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+const flag = name => process.argv.find(a => a.startsWith(`--${name}=`))?.slice(name.length + 3);
+const stop = why => { console.error(`❌ ${why}`); process.exit(1); };
 
-  clusters: ${CLUSTER_TAGS.join(' · ')}
-`);
-  process.exit(mode ? 1 : 0);
-}
-
+const [, , tag, topic] = process.argv;
 const c = resolveCluster(tag);
-if (!c) { console.error(`❌ unknown cluster "${tag}". Known: ${CLUSTER_TAGS.join(', ')}`); process.exit(1); }
-
-function write(outName, text) {
-  fs.mkdirSync(OUT_DIR, { recursive: true });
-  const out = path.join(OUT_DIR, outName);
-  fs.writeFileSync(out, text + '\n', 'utf8');
-  console.log(`✓ ${path.relative(ROOT, out)}  (${(text.length / 1000).toFixed(1)}k chars)`);
-}
+if (!c || !topic || topic.startsWith('--')) stop(`use: make_gemini_prompt.js <cluster> "<topic>" --facts=<facts.md>\n   clusters: ${CLUSTER_TAGS.join(' · ')}`);
+if (!flag('facts') || !fs.existsSync(flag('facts'))) stop('--facts=<facts.md> is missing: Gemini has no web access, the facts go into the prompt');
+const facts = fs.readFileSync(flag('facts'), 'utf8').trim();
+if (!/https?:\/\//.test(facts)) stop('the facts file has no source address');
+if (!/^# APP/m.test(facts)) stop('the facts file has no "# APP" part (lines copied from Social Media/APP_FEATURES.md)');
 
 (async () => {
-  if (mode === 'topics') {
-    write(`topics_${c.tag}.txt`, promptTopics(c, parseInt(flag('count', '8'), 10)));
-    console.log(`\n  Paste into Gemini → save its JSON array as content/topics/${c.tag}.json → then:\n` +
-      `    node scripts/articles/make_gemini_prompt.js batch ${c.tag}\n`);
-  } else if (mode === 'article') {
-    if (!topicArg || topicArg.startsWith('--')) { console.error('❌ need a topic: ... <cluster> "<topic>"'); process.exit(1); }
-    const searches = await suggest(flag('seed') || topicArg);
-    write(`article_${c.tag}_${slug(topicArg)}.txt`,
-      promptArticle(c, topicArg, { splitLabel: flag('split'), searches, live: livePages() }));
-    console.log(`  ${searches.length} real Google searches injected.\n`);
-  } else if (mode === 'batch') {
-    // Gemini's topic list → one article prompt per topic that real people actually search.
-    const raw = fs.readFileSync(path.join(ROOT, 'content/topics', `${c.tag}.json`), 'utf8');
-    const topics = JSON.parse(raw.slice(raw.indexOf('['), raw.lastIndexOf(']') + 1));
-    let kept = 0;
-    for (const t of topics) {
-      const seed = t.search_term || t.title;
-      const searches = await suggest(seed);
-      if (!searches.length) { console.log(`✗ dropped (no Google searches): ${seed}`); continue; }
-      write(`article_${c.tag}_${slug(t.title)}.txt`,
-        promptArticle(c, t.title, { splitLabel: t.split_label, searches, live: livePages() }));
-      kept++;
-    }
-    console.log(`\n  ${kept}/${topics.length} topics have real search demand → prompts written.\n`);
-  } else {
-    console.error(`❌ unknown mode "${mode}"`); process.exit(1);
-  }
+  const old = flag('rewrite');
+  if (old && !livePages().some(x => x.endsWith('/' + old))) stop(`--rewrite=${old}: no such live article`);
+  const searches = await suggest(flag('seed') || topic);
+  if (!searches.length) stop(`nobody types "${flag('seed') || topic}" into Google (or this computer is offline): choose other search words with --seed=`);
+  const name = `article_${c.tag}_${slug(topic)}`;
+  const head = `▶ WHERE TO RUN: agy, through ALT AI/Automation/scripts/gemini_run.py\nWebsite article · ${c.tag} · ${new Date().toISOString().slice(0, 10)}\nChecked answer is copied to nawah-landing/content/articles/<slug>.json\n\n`;
+  fs.mkdirSync(OUT_DIR, { recursive: true });
+  const file = path.join(OUT_DIR, `${name}_AGY.txt`), schema = path.join(OUT_DIR, 'article_schema.json');
+  fs.writeFileSync(file, head + promptArticle(c, topic, { searches, facts, live: livePages().filter(x => !old || !x.endsWith('/' + old)), old }) + '\n', 'utf8');
+  fs.writeFileSync(schema, JSON.stringify(SCHEMA, null, 1) + '\n', 'utf8');
+  const here = f => f.replace(/\\/g, '/');
+  console.log(`✓ ${searches.length} real Google searches, ${facts.length} characters of facts\nNext, from ALT AI/Automation (add --check first, it costs nothing):\n` +
+    `python scripts/gemini_run.py "${here(file)}" "${here(path.join(OUT_DIR, name + '.json'))}" --schema "${here(schema)}" --kind article`);
 })();

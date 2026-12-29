@@ -7,6 +7,15 @@ const nextConfig = {
     return [
       {
         source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+        ],
+      },
+      {
+        source: "/:path*",
         has: [{ type: "host", value: "babynawah.vercel.app" }],
         headers: [{ key: "X-Robots-Tag", value: "noindex" }],
       },

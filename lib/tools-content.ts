@@ -5,7 +5,7 @@ import type { Citation, Localized } from "./guide-content";
  *
  * Every Arabic pregnancy competitor (WebTeb, SuperMama, البيبي) ships
  * calculators; this site shipped none. See the traffic plan
- * (docs/gsc/ once exported) for the payoff ranking.
+ * (Search Console) for the payoff ranking.
  *
  * Same discipline as `guide-content.ts`: content is data, `Localized` has no
  * fallback, every health claim carries a `Citation` that was actually fetched

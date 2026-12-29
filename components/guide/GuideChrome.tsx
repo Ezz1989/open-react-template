@@ -143,6 +143,7 @@ export function GuideFooter({ locale }: { locale: Locale }) {
           align-items: center; justify-content: space-between;
         }
         .guide-foot-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+        .guide-foot-links a { padding-block: 4px; }
         .guide-foot-links a:hover { color: var(--fg); }
       `}</style>
     </footer>

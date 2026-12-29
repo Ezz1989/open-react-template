@@ -442,7 +442,7 @@ export default async function FatherArticlePage({
         .g-seq-next { text-align: end; }
 
         .g-back { margin-top: 32px; font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 24px; }
-        .g-back a { text-decoration: underline; }
+        .g-back a { display: inline-block; padding-block: 4px; text-decoration: underline; }
 
         @media (max-width: 600px) {
           .g-seq { grid-template-columns: 1fr; }
