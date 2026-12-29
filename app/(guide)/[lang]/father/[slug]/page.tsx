@@ -257,12 +257,11 @@ export default async function FatherArticlePage({
                 needs to say something other than "call a doctor", since its
                 list is about the reader himself). */}
             <PanicNormalPanel
-              sections={doc.sections}
               redFlags={doc.redFlags}
               locale={locale}
               redHeadingOverride={
                 doc.redFlags?.heading?.[locale] ??
-                (doc.redFlags ? (locale === "ar" ? "متى تتصلان فوراً" : "When to call straight away") : undefined)
+                (doc.redFlags ? (locale === "ar" ? "متى تتصل فوراً" : "When to call straight away") : undefined)
               }
             />
 

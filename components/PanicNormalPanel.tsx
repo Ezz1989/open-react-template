@@ -4,9 +4,12 @@ import type { RedFlags, Section } from "@/lib/guide-content";
 /**
  * "What's common" (green) next to "call now" (red) — the market-research
  * report's "Panic vs Normal" pattern, built from data the site already has:
- * green comes from flattening every section's `bullets` (the same
- * already-written, already-cited common-symptom lists each article shows
- * inline), red is the existing `redFlags` block, unchanged.
+ * green comes from flattening every section's `bullets`, red is the existing
+ * `redFlags` block, unchanged.
+ *
+ * Pass `sections` ONLY where every bullet is a normal symptom: the month pages
+ * of the mother's guide. In articles the bullets are advice, limits or danger
+ * signs, and "vaginal bleeding" once stood under "What's common" (E173).
  *
  * Deliberately NOT a click-to-reveal toggle. `guide/[month]/page.tsx`'s own
  * comment calls the red-flags block "the highest-stakes content on the
@@ -24,12 +27,12 @@ const T = {
 } as const;
 
 export function PanicNormalPanel({
-  sections,
+  sections = [],
   redFlags,
   locale,
   redHeadingOverride,
 }: {
-  sections: Section[];
+  sections?: Section[];
   redFlags: RedFlags | undefined;
   locale: Locale;
   /** `FatherArticle.redFlags.heading` — some father articles (e.g. the

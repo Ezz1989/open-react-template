@@ -299,7 +299,7 @@ export default async function ClusterArticlePage({
             </section>
           ))}
 
-          <PanicNormalPanel sections={doc.sections} redFlags={doc.redFlags} locale={locale} />
+          <PanicNormalPanel redFlags={doc.redFlags} locale={locale} />
 
           <section className="g-cta">
             <h2>{doc.cta.headline[locale]}</h2>
