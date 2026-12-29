@@ -33,7 +33,7 @@ export function NamesCta({
           ? `أعجبكم اسم ${display}؟ اختاروا الاسم معًا: تتصفح الأم الأسماء من هاتفها ويتصفحها الأب من هاتفه، ولا تُظهر نواة إلا الأسماء التي أعجبت الاثنين.`
           : `Like the name ${display}? Choose it together: you each swipe names on your own phone, and Nawah shows you only the names you both loved.`}
       </p>
-      <a className="btn btn-primary" href={namesPlayUrl(locale, where)} rel="noopener">
+      <a className="btn btn-primary" href={namesPlayUrl(locale, where)} rel="nofollow noopener">
         {ar ? "حمِّلوا تطبيق الحمل" : "Get the app"}
       </a>
       <style>{`

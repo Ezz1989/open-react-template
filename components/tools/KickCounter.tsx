@@ -10,8 +10,8 @@ const T = {
   elapsed: { en: "Time elapsed", ar: "الوقت المنقضي" },
   reset: { en: "Reset", ar: "إعادة" },
   reached: {
-    en: "10 movements within two hours: the typical range ACOG describes.",
-    ar: "١٠ حركات خلال ساعتين: هذا هو المدى المعتاد الذي تصفه ACOG.",
+    en: "10 movements within two hours: the typical range ACOG describes. If the movement still feels different from usual, call your doctor straight away.",
+    ar: "١٠ حركات خلال ساعتين: هذا هو المدى المعتاد الذي تصفه ACOG. وإذا بدت الحركة مختلفة عن المعتاد، يجب الاتصال بالطبيب فوراً.",
   },
   // Two hours without 10 movements must never end in a green "typical" message (fixed 2026-12-29).
   slow: {

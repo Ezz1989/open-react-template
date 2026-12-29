@@ -18,7 +18,7 @@
         "ar": "ما يحدث أثناء الولادة القيصرية",
         "en": "What happens during a caesarean"
       },
-      "url": "https://www.nhs.uk/conditions/caesarean-section/what-happens/"
+      "url": "https://www.nhs.uk/tests-and-treatments/caesarean-section/what-happens/"
     },
     {
       "id": "nhs_recovery",
@@ -28,7 +28,7 @@
         "ar": "التعافي بعد الولادة القيصرية",
         "en": "Recovery after a caesarean section"
       },
-      "url": "https://www.nhs.uk/conditions/caesarean-section/recovery/"
+      "url": "https://www.nhs.uk/tests-and-treatments/caesarean-section/recovery/"
     },
     {
       "id": "nhs_risks",
@@ -38,7 +38,7 @@
         "ar": "مخاطر الولادة القيصرية",
         "en": "Risks of a caesarean section"
       },
-      "url": "https://www.nhs.uk/conditions/caesarean-section/risks/"
+      "url": "https://www.nhs.uk/tests-and-treatments/caesarean-section/risks/"
     },
     {
       "id": "nice_appendix_a",

@@ -294,7 +294,7 @@ export default async function FatherArticlePage({
               <a
                 className="btn btn-primary"
                 href={fatherPlayUrl(locale, doc.slug)}
-                rel="noopener"
+                rel="nofollow noopener"
               >
                 {doc.cta.button[locale]}
               </a>

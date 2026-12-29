@@ -20,6 +20,7 @@ export type FatherMonth = {
   whatHappens: Localized;
   howToHelp: { ar: string[]; en: string[] };
   callDoctor: Localized | null;
+  doctorSigns: { ar: string[]; en: string[] };
   appLine: Localized;
   sources: { name: string; url: string }[];
 };

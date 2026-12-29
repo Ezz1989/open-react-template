@@ -49,8 +49,8 @@ export const ABOUT_META: {
 } = {
   title: { en: "The small seed everything grows from", ar: "البذرة الصغيرة التي يبدأ منها كل شيء" },
   metaTitle: {
-    en: "About Nawah — Why We Built It | Nawah",
-    ar: "من نحن — لماذا بنينا نواة | نواة",
+    en: "About Nawah: Why We Built It | Nawah",
+    ar: "من نحن: لماذا بنينا نواة | نواة",
   },
   description: {
     en: "We watched my sister go through pregnancy surrounded by people, and still alone in one specific way. Support is not sharing. That is why Nawah exists.",
@@ -147,8 +147,8 @@ export const ABOUT_STORY: AboutBlock[] = [
         ar: "لا لنحلّ محلّه، بل لنوصله بها.",
       },
       {
-        en: "Let the kick reach his phone the second it happens. Let him wake up knowing what week they are in, and what her body is doing today. Give him something to say, something to do, and a moment to share.",
-        ar: "أن تصل الركلة إلى هاتفه في اللحظة ذاتها. أن يستيقظ فيعرف في أي أسبوع هما، وما الذي يمرّ به جسدها اليوم. أن يجد ما يقوله، وما يفعله، ولحظة يشاركها إياها.",
+        en: "Let her kick sessions reach his phone. Let him wake up knowing what week they are in, and what her body is doing today. Give him something to say, something to do, and a moment to share.",
+        ar: "أن تصل جلسات الركلات إلى هاتفه. أن يستيقظ فيعرف في أي أسبوع هما، وما الذي يمرّ به جسدها اليوم. أن يجد ما يقوله، وما يفعله، ولحظة يشاركها إياها.",
       },
       {
         en: "We built Nawah to turn pregnancy from something she goes through alone into something they go through together.",
@@ -172,6 +172,9 @@ export const ABOUT_STORY: AboutBlock[] = [
  *   hospital bag       → hospital_bag_screen.dart
  *   budget by currency → baby_budget_screen.dart (EGP, SAR, AED, USD)
  *   note she finds     → journal_entries with is_shared
+ *   ready care cards   → nudges, 8 of his (APP_FEATURES.md #6)
+ *
+ * The alert is sent only when a kick session ends with 1 to 9 kicks (APP_FEATURES.md #7), never for every kick.
  *
  * If a feature is ever removed from the app, the matching line here goes too.
  */
@@ -206,22 +209,22 @@ export const ABOUT_FATHER: {
     {
       title: { en: "He knows before you have to ask", ar: "يعرف قبل أن تطلبي" },
       body: {
-        en: "When you log the baby's kicks, an alert reaches his phone. He is not asking whether the baby moved today. He already knows.",
-        ar: "حين تسجّلين ركلات الطفل، يصله تنبيه على هاتفه. لا يسأل «هل تحرّك اليوم؟» بل يعرف.",
+        en: "When you count the baby's kicks, he sees the session on his phone. If it ends with fewer than ten, he gets an alert to check on you.",
+        ar: "حين تعدّين ركلات الطفل، يرى الجلسة على هاتفه. وإذا انتهت بأقل من عشر ركلات، يصله تنبيه ليطمئن عليكِ.",
       },
     },
     {
       title: { en: "Something to do, not something to say", ar: "شيء يفعله، لا شيء يقوله" },
       body: {
-        en: "The hospital bag splits three ways: yours, the baby's, his. The baby budget in his own currency.",
-        ar: "حقيبة المستشفى مقسّمة ثلاثة: لكِ، للطفل، له. وميزانية الطفل بعملته هو.",
+        en: "The hospital bag is a list on his phone, in three parts: yours, the baby's, his. So is the baby budget, in his own currency.",
+        ar: "حقيبة المستشفى قائمة على هاتفه، مقسّمة ثلاثة: لكِ، للطفل، له. ومعها ميزانية الطفل بعملته هو.",
       },
     },
     {
       title: { en: "Words for when he has none", ar: "كلمات حين تعجز الكلمات" },
       body: {
-        en: "He leaves you a note you will find at 4 a.m. And weekly prompts, so he never goes quiet just because he did not know where to start.",
-        ar: "يترك لكِ رسالة تجدينها في الرابعة فجراً. وأسئلة أسبوعية جاهزة، فلا يقف صامتاً لأنه لم يعرف من أين يبدأ.",
+        en: "He leaves you a note you will find at 4 a.m. And care cards ready to send, so he never goes quiet just because he did not know where to start.",
+        ar: "يترك لكِ رسالة تجدينها في الرابعة فجراً. وبطاقات اهتمام جاهزة للإرسال، فلا يقف صامتاً لأنه لم يعرف من أين يبدأ.",
       },
     },
   ],
@@ -244,8 +247,8 @@ export const ABOUT_PROMISES: { heading: Localized; items: AboutPromise[] } = {
     {
       title: { en: "We will be there at 3 a.m.", ar: "أن نكون معكِ في الثالثة فجراً" },
       body: {
-        en: "Nawal is awake. Ask her anything, any hour, with no waiting for morning.",
-        ar: "نوال مستيقظة. تسألينها في أي وقت، ولا تنتظرين الصباح.",
+        en: "Nawal is awake. She is an AI assistant for general information, not a doctor. Ask her at any hour, without waiting for morning.",
+        ar: "نوال مستيقظة، وهي مساعِدة ذكاء اصطناعي للمعلومات العامة وليست طبيبة. تسألينها في أي وقت، ولا تنتظرين الصباح.",
       },
     },
     {
@@ -258,8 +261,8 @@ export const ABOUT_PROMISES: { heading: Localized; items: AboutPromise[] } = {
     {
       title: { en: "We will tell you the truth", ar: "أن نقول لكِ الحقيقة" },
       body: {
-        en: "Every fact in our guide has a source, and the date we last checked it.",
-        ar: "كل معلومة في دليلنا لها مصدر، ومكتوب متى راجعناه.",
+        en: "Every page of our guide lists its sources and the date we last checked them.",
+        ar: "كل صفحة في دليلنا تذكر مصادرها وتاريخ آخر مراجعة لها.",
       },
     },
   ],
@@ -324,7 +327,7 @@ export const ABOUT_CTA: { body: Localized; button: Localized } = {
     en: "Nawah is free, in Arabic and English, for both of you.",
     ar: "نواة مجاني، بالعربية والإنجليزية، لكما معاً.",
   },
-  button: { en: "Get Nawah on Google Play", ar: "حمّلوا نواة من جوجل بلاي" },
+  button: { en: "Download the pregnancy app", ar: "حمِّلوا تطبيق الحمل" },
 };
 
 /** Locale-aware helper so the page never reaches into a Localized by hand. */

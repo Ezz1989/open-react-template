@@ -30,9 +30,11 @@ function computeOvulation(lmp: Date, cycleLength: number) {
 
 export function OvulationCalculator({ locale }: { locale: Locale }) {
   const [value, setValue] = useState("");
-  const [cycleLength, setCycleLength] = useState(28);
+  const [cycleLength, setCycleLength] = useState("28");
   const lmp = value ? new Date(value + "T00:00:00") : null;
-  const result = lmp ? computeOvulation(lmp, cycleLength) : null;
+  // Limited here, not while typing: clamping each keystroke turned "32" into 20 and then 40.
+  const days = Math.min(40, Math.max(20, Number(cycleLength) || 28));
+  const result = lmp ? computeOvulation(lmp, days) : null;
 
   return (
     <div className="t-card">
@@ -58,7 +60,8 @@ export function OvulationCalculator({ locale }: { locale: Locale }) {
         min={20}
         max={40}
         value={cycleLength}
-        onChange={(e) => setCycleLength(Math.min(40, Math.max(20, Number(e.target.value) || 28)))}
+        onChange={(e) => setCycleLength(e.target.value)}
+        onBlur={() => setCycleLength(String(days))}
       />
 
       {result && (

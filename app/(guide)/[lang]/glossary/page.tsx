@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { HREFLANG, LOCALES, SITE_URL, X_DEFAULT_LOCALE, playStoreUrl, type Locale, shareImage } from "@/lib/constants";
+import { HREFLANG, LOCALES, SITE_URL, X_DEFAULT_LOCALE, glossaryPlayUrl, type Locale, shareImage } from "@/lib/constants";
 import { GLOSSARY, GLOSSARY_HUB } from "@/lib/glossary";
 import { MEDICAL_DISCLAIMER } from "@/lib/guide-content";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
@@ -99,8 +99,7 @@ export default async function GlossaryHubPage({ params }: { params: Promise<{ la
         ))}
         <aside className="q-cta">
           <p>{ar ? "تابعوا الحمل معاً أسبوعاً بأسبوع في تطبيق نواة." : "Follow your pregnancy week by week, together, in the Nawah app."}</p>
-          <a className="btn btn-primary" rel="noopener"
-            href={playStoreUrl({ source: "nawahapp.net", medium: "organic_glossary", campaign: "glossary", content: `${locale}_hub` })}>
+          <a className="btn btn-primary" rel="nofollow noopener" href={glossaryPlayUrl(locale)}>
             {/* Owner-approved download label (2026-11-06): plural, both parents. */}
             {ar ? "حمِّلوا تطبيق الحمل" : "Get the app"}
           </a>

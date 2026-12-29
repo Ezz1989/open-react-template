@@ -6,6 +6,7 @@ import { getAllNames } from "@/lib/names-data";
 import { NAMES_HUB } from "@/lib/names-content";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
 import { NameGrid } from "@/components/names/NameGrid";
+import { NamesQa } from "@/components/names/NamesQa";
 
 /**
  * The names hub: two big links (boys/girls), then every name, paged five at
@@ -83,6 +84,7 @@ export default async function NamesHubPage({
 
         <h2 className="n-all-heading">{locale === "ar" ? "كل الأسماء" : "All names"}</h2>
         <NameGrid names={all} locale={locale} />
+        <NamesQa page="hub" count={all.length} locale={locale} />
       </main>
 
       <GuideFooter locale={locale} />

@@ -5,7 +5,7 @@ import {
   LOCALES,
   SITE_URL,
   X_DEFAULT_LOCALE,
-  playStoreUrl,
+  aboutPlayUrl,
   type Locale,
   shareImage,
 } from "@/lib/constants";
@@ -195,13 +195,8 @@ export default async function AboutPage({
           <p>{ABOUT_CTA.body[locale]}</p>
           <a
             className="btn btn-primary"
-            href={playStoreUrl({
-              source: "nawahapp.net",
-              medium: "organic_page",
-              campaign: "about",
-              content: `${locale}_about`,
-            })}
-            rel="noopener"
+            href={aboutPlayUrl(locale)}
+            rel="nofollow noopener"
           >
             {ABOUT_CTA.button[locale]}
           </a>

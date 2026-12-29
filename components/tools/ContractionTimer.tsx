@@ -12,8 +12,13 @@ const T = {
   gap: { en: "Since the last one", ar: "منذ الانقباضة السابقة" },
   history: { en: "Recent contractions", ar: "آخر الانقباضات" },
   matched: {
-    en: "Pattern matches the 5-1-1 rule — this usually means it's time to head to your hospital or midwife. Call them to confirm.",
+    en: "The pattern matches the 5-1-1 rule. This usually means it is time to go to the hospital. Call the doctor or midwife to confirm.",
     ar: "الانقباضات تطابق قاعدة ٥-١-١. يعني هذا عادةً أن وقت الذهاب إلى المستشفى قد حان، ويجب الاتصال بالطبيب أو القابلة للتأكيد.",
+  },
+  // NHS, "Signs that labour has begun": both mean an urgent call, whatever the 5-1-1 count says.
+  urgent: {
+    en: "Call the hospital now: a contraction lasted longer than 2 minutes, or there were 6 or more in 10 minutes.",
+    ar: "يجب الاتصال بالمستشفى الآن: استمرت انقباضة أكثر من دقيقتين، أو تكررت الانقباضات ٦ مرات أو أكثر خلال ١٠ دقائق.",
   },
 } as const;
 
@@ -58,6 +63,13 @@ function matches511(history: Contraction[]): boolean {
   return span >= 60 * 60_000;
 }
 
+/** `history` is most-recent-first. The sixth latest starting within 10 minutes of the latest = 6 in 10 minutes. */
+function isUrgent(history: Contraction[], liveMs: number): boolean {
+  const last = history[0];
+  if (liveMs > 120_000 || (last && last.end - last.start > 120_000)) return true;
+  return history.length >= 6 && last.start - history[5].start <= 10 * 60_000;
+}
+
 export function ContractionTimer({ locale }: { locale: Locale }) {
   const [isContracting, setIsContracting] = useState(false);
   const [contractionStart, setContractionStart] = useState<number | null>(null);
@@ -91,6 +103,7 @@ export function ContractionTimer({ locale }: { locale: Locale }) {
   const liveDuration = isContracting && contractionStart ? Date.now() - contractionStart : 0;
   const last = history[0];
   const flagged = matches511(history);
+  const urgent = isUrgent(history, liveDuration);
 
   return (
     <div className="t-card t-card-center">
@@ -118,7 +131,11 @@ export function ContractionTimer({ locale }: { locale: Locale }) {
         </div>
       )}
 
-      {flagged && <p className="t-hint t-hint-warn">{T.matched[locale]}</p>}
+      {urgent ? (
+        <p className="t-hint t-hint-warn" role="alert">{T.urgent[locale]}</p>
+      ) : (
+        flagged && <p className="t-hint t-hint-warn" role="alert">{T.matched[locale]}</p>
+      )}
 
       {history.length > 0 && (
         <div className="t-history">

@@ -5,6 +5,7 @@ import { getAllNames } from "@/lib/names-data";
 import { NAMES_GIRLS } from "@/lib/names-content";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
 import { NameGrid } from "@/components/names/NameGrid";
+import { NamesQa } from "@/components/names/NamesQa";
 import { NamesIntro } from "@/components/names/NamesIntro";
 
 export const dynamicParams = false;
@@ -62,6 +63,7 @@ export default async function GirlNamesPage({
         <div style={{ marginTop: 40 }}>
           <NameGrid names={girls} locale={locale} />
         </div>
+        <NamesQa page="girls" count={girls.length} locale={locale} />
       </main>
       <GuideFooter locale={locale} />
       <style>{`

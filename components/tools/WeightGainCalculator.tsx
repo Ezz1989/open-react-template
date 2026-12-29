@@ -18,10 +18,9 @@ const T = {
 } as const;
 
 /**
- * CDC total-gestational-weight-gain ranges by pre-pregnancy BMI, for a
- * singleton pregnancy — fetched from cdc.gov/maternal-infant-health/
- * pregnancy-weight/index.html on 2026-09-15 (source given in `lib/
- * tools-content.ts`'s citation for this tool). CDC states pounds; these kg
+ * Total weight-gain ranges by pre-pregnancy BMI, for a singleton pregnancy:
+ * NIH (NIDDK), "Health Tips for Pregnant Women", read 2026-12-30 (cited in
+ * `lib/tools-content.ts` for this tool). The page states pounds; these kg
  * figures are that same lb range × 0.45359237, rounded to one decimal —
  * not re-derived from a different (unfetched) kg table, so they trace to
  * one source rather than mixing two.

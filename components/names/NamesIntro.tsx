@@ -26,7 +26,7 @@ export function NamesIntro({ locale, active }: { locale: Locale; active: "boys" 
       </nav>
       <p className="ni-lead">
         {intro.lead}
-        <a href={namesPlayUrl(locale, `intro_${active}`)} rel="noopener">{intro.link}</a>
+        <a href={namesPlayUrl(locale, `intro_${active}`)} rel="nofollow noopener">{intro.link}</a>
         {intro.tail}
       </p>
       <style>{`

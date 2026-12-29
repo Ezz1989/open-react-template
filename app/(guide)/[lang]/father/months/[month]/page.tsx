@@ -5,6 +5,7 @@ import { HREFLANG, LOCALES, SITE_URL, X_DEFAULT_LOCALE, fatherPlayUrl, type Loca
 import { FATHER_HUB } from "@/lib/father-content";
 import { FATHER_MONTHS, getFatherMonth } from "@/lib/father-months";
 import { MEDICAL_DISCLAIMER, MONTH_LABEL } from "@/lib/guide-content";
+import { RichText } from "@/components/guide/RichText";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
 
 /**
@@ -115,12 +116,12 @@ export default async function FatherMonthPage({ params }: { params: Promise<{ la
             <p className="fm-intro">{doc.intro[locale]}</p>
 
             <h2 className="fm-h2">{H.what[locale]}</h2>
-            <p>{doc.whatHappens[locale]}</p>
+            <p><RichText text={doc.whatHappens[locale]} locale={locale} /></p>
 
             <h2 className="fm-h2">{H.how(doc.month)[locale]}</h2>
             <ul className="fm-list">
               {doc.howToHelp[locale].map((t) => (
-                <li key={t}>{t}</li>
+                <li key={t}><RichText text={t} locale={locale} /></li>
               ))}
             </ul>
 
@@ -128,6 +129,11 @@ export default async function FatherMonthPage({ params }: { params: Promise<{ la
               <>
                 <h2 className="fm-h2">{H.doctor[locale]}</h2>
                 <p>{doc.callDoctor[locale]}</p>
+                <ul className="fm-list">
+                  {doc.doctorSigns[locale].map((t) => (
+                    <li key={t}>{t}</li>
+                  ))}
+                </ul>
               </>
             )}
 
@@ -145,7 +151,7 @@ export default async function FatherMonthPage({ params }: { params: Promise<{ la
 
             <section className="fm-cta">
               <p>{doc.appLine[locale]}</p>
-              <a className="btn btn-primary" href={fatherPlayUrl(locale, `month_${doc.month}`)} rel="noopener">
+              <a className="btn btn-primary" href={fatherPlayUrl(locale, `month_${doc.month}`)} rel="nofollow noopener">
                 {H.app[locale]}
               </a>
             </section>

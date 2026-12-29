@@ -387,8 +387,8 @@ const month1: GuideMonth = {
           ar: "التوقيت هنا هو كل شيء. فالتراكيب التي يحميها حمض الفوليك تتكوّن في الأسابيع الأولى، وغالباً قبل أن تعرفي أنكِ حامل. لهذا تبدأ التوصية قبل الحمل، لا عند أول موعد مع الطبيب.",
         },
         {
-          en: "If you are reading this after a positive test, you have not missed your chance. The recommendation runs through week 12, and starting late is better than not starting.",
-          ar: "وإن كنتِ تقرأين هذا بعد نتيجة إيجابية، فأنتِ لم تفوّتي الفرصة. التوصية تمتدّ حتى الأسبوع الثاني عشر، والبدء متأخرة أفضل من عدم البدء.",
+          en: "If you are reading this after a positive test, you have not missed it. The recommendation runs to week 12, and starting late is better than not starting. Doses and foods are in [the guide to folic acid in pregnancy](/articles/mother_expansion/folic-acid-during-pregnancy).",
+          ar: "وإن كنتِ تقرئين هذا بعد نتيجة إيجابية، فأنتِ لم تفوّتي الفرصة. التوصية تمتدّ حتى الأسبوع الثاني عشر، والبدء متأخرة أفضل من عدم البدء. الجرعات والأطعمة في [دليل حمض الفوليك للحامل](/articles/mother_expansion/folic-acid-during-pregnancy).",
         },
       ],
       cites: ["who-folic-acid"],
@@ -412,15 +412,15 @@ const month1: GuideMonth = {
       },
       body: [
         {
-          en: "ACOG advises starting prenatal care in the first trimester, ideally before 10 weeks. Booking usually takes longer than you expect, so arrange it on the day of a positive test rather than the week after.",
-          ar: "توصي الكلية الأمريكية لأطباء النساء والولادة ببدء متابعة الحمل في الثلث الأول، ويُفضَّل قبل الأسبوع العاشر. الحجز عادةً يستغرق وقتاً أطول ممّا تتوقعين، لذا رتّبي الموعد يوم ظهور النتيجة الإيجابية، لا في الأسبوع الذي يليه.",
+          en: "The World Health Organization recommends a first visit within the first 12 weeks, then visits at 20, 26, 30, 34, 36, 38 and 40 weeks. Booking can take time, so arrange it on the day of the positive test.",
+          ar: "توصي منظمة الصحة العالمية بأن تكون أول زيارة خلال الأسابيع الاثني عشر الأولى، ثم زيارات في الأسابيع ٢٠ و٢٦ و٣٠ و٣٤ و٣٦ و٣٨ و٤٠. والحجز قد يستغرق وقتاً، فرتّبي الموعد يوم ظهور النتيجة الإيجابية.",
         },
         {
-          en: "The number of visits has changed recently. ACOG's 2025 clinical consensus moved away from the fixed twelve-to-fourteen visit schedule toward a plan tailored to you, citing equivalent outcomes with six to ten visits in average-risk pregnancies. If your doctor suggests fewer appointments than your mother had, that is current practice, not neglect.",
-          ar: "عدد الزيارات تغيّر مؤخراً. فقد ابتعد التوافق السريري للكلية الأمريكية لعام ٢٠٢٥ عن جدول الاثنتي عشرة إلى الأربع عشرة زيارة الثابت، نحو خطة مُفصَّلة على حالتكِ، استناداً إلى تكافؤ النتائج مع ست إلى عشر زيارات في الحمل متوسط الخطورة. فإن اقترح طبيبكِ مواعيد أقلّ ممّا كان لدى والدتكِ، فهذا هو المعمول به اليوم، وليس إهمالاً.",
+          en: "The number of visits differs between countries and between pregnancies: in the UK it is at least 10 in a first pregnancy, and at least 7 for a woman who has given birth before. If your doctor has another plan, ask why. To find your week and your expected date, use [the due date calculator](/tools/due-date).",
+          ar: "وعدد الزيارات يختلف من بلد إلى آخر ومن حمل إلى آخر: في بريطانيا ١٠ مواعيد على الأقل في الحمل الأول، و٧ على الأقل لمن ولدت من قبل. إذا كانت خطة طبيبكِ مختلفة فاسأليه عن السبب. ولمعرفة أسبوعكِ وموعدكِ المتوقع استخدمي [حاسبة موعد الولادة](/tools/due-date).",
         },
       ],
-      cites: ["acog-prenatal-care", "acog-tailored-2025"],
+      cites: ["who-antenatal-care", "nhs-antenatal-appointments"],
     },
   ],
 
@@ -446,6 +446,7 @@ const month1: GuideMonth = {
         en: "Fainting, or dizziness that does not pass on sitting down",
         ar: "إغماء، أو دوخة لا تزول عند الجلوس",
       },
+      { en: "A sharp, sudden, intense pain in the tummy with severe dizziness, fainting or looking very pale: this is an emergency, call an ambulance now", ar: "ألم حاد ومفاجئ وشديد في البطن مع دوخة شديدة أو إغماء أو شحوب: حالة طوارئ، اتصلي بالإسعاف فوراً" },
       {
         en: "Fever, or pain and burning while urinating",
         ar: "ارتفاع في الحرارة، أو ألم وحرقان أثناء التبوّل",
@@ -508,8 +509,8 @@ const month1: GuideMonth = {
       ar: "تحسب نواة أسبوع الحمل انطلاقاً من آخر دورة شهرية، فيتوقّف الفارق الموضّح أعلاه عن كونه شيئاً يُعاد حسابه في كل مرة. وتضمّ كذلك جدول المواعيد، وسجلّ أعراض يستطيع الطبيب قراءته، وعرضاً مرتبطاً للأب يُظهر الأسبوع نفسه. بالعربية والإنجليزية، مجاناً.",
     },
     button: {
-      en: "Get Nawah on Google Play",
-      ar: "حمّلي نواة من جوجل بلاي",
+      en: "Get Nawah free",
+      ar: "حمّلي نواة مجاناً",
     },
   },
 
@@ -535,28 +536,29 @@ const month1: GuideMonth = {
       retrieved: "2026-08-21",
     },
     {
-      id: "acog-prenatal-care",
-      org: "American College of Obstetricians and Gynecologists (ACOG)",
-      title: {
-        en: "Prenatal Care, frequently asked questions",
-        ar: "متابعة الحمل، أسئلة شائعة",
-      },
-      url: "https://www.acog.org/womens-health/faqs/prenatal-care",
-      retrieved: "2026-08-21",
+      id: "who-antenatal-care",
+      org: "World Health Organization (WHO)",
+      title: { en: "New guidelines on antenatal care for a positive pregnancy experience", ar: "إرشادات متابعة الحمل" },
+      url: "https://www.who.int/news/item/07-11-2016-new-guidelines-on-antenatal-care-for-a-positive-pregnancy-experience",
+      retrieved: "2026-12-30",
     },
     {
-      id: "acog-tailored-2025",
-      org: "American College of Obstetricians and Gynecologists (ACOG)",
-      title: {
-        en: "Tailored Prenatal Care Delivery for Pregnant Individuals, clinical consensus, April 2025",
-        ar: "تقديم رعاية حمل مُفصَّلة للحوامل، توافق سريري، أبريل ٢٠٢٥",
-      },
-      url: "https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2025/04/tailored-prenatal-care-delivery-for-pregnant-individuals",
-      retrieved: "2026-08-21",
+      id: "nhs-antenatal-appointments",
+      org: "NHS",
+      title: { en: "Antenatal care and appointments", ar: "مواعيد متابعة الحمل" },
+      url: "https://www.nhs.uk/pregnancy/your-pregnancy-care/your-antenatal-care-and-appointments/",
+      retrieved: "2026-12-30",
+    },
+    {
+      id: "nhs-ectopic",
+      org: "NHS",
+      title: { en: "Ectopic pregnancy", ar: "الحمل خارج الرحم" },
+      url: "https://www.nhs.uk/conditions/ectopic-pregnancy/",
+      retrieved: "2026-12-30",
     },
   ],
 
-  updated: "2026-08-21",
+  updated: "2026-12-30",
 };
 
 /* ────────────────────────────────────────────────────────────────────────── */
@@ -631,8 +633,8 @@ const month2: GuideMonth = {
       ],
       afterBullets: [
         {
-          en: "Mild cramping alone is common as the uterus grows. Cramping with bleeding is not, and belongs in the list further down.",
-          ar: "المغص الخفيف وحده شائع مع تمدّد الرحم. أما المغص مع نزيف فليس كذلك، وهو مذكور في القائمة أدناه.",
+          en: "Mild cramping alone is common as the uterus grows. Cramping with bleeding is not, and belongs in the list further down. For discharge in these weeks, what is normal and what needs a doctor, see [the guide to pregnancy discharge](/articles/mother_expansion/pregnancy-discharge-types).",
+          ar: "المغص الخفيف وحده شائع مع تمدّد الرحم. أما المغص مع نزيف فليس كذلك، وهو مذكور في القائمة أدناه. وعن الإفرازات في هذه الأسابيع، ما الطبيعي منها وما يستدعي الطبيب، اقرئي [دليل إفرازات الحمل](/articles/mother_expansion/pregnancy-discharge-types).",
         },
       ],
     },
@@ -651,8 +653,8 @@ const month2: GuideMonth = {
           ar: "وينتهي عادةً مع الأسبوع السادس عشر إلى العشرين. هذه مدة طويلة وأنتِ في الأسبوع السادس، وقول ذلك بصراحة أنفع من التظاهر بأنه يزول سريعاً.",
         },
         {
-          en: "What tends to help: eating small amounts often rather than full meals, keeping something plain within reach for the morning before you sit up, and drinking in small sips through the day rather than a glass at once.",
-          ar: "ما يساعد عادةً: تناول كميات صغيرة على فترات متقاربة بدل الوجبات الكاملة، وإبقاء شيء خفيف في متناول يدكِ لتأكليه قبل النهوض من السرير، وشرب الماء برشفات صغيرة على مدار اليوم بدل كوب دفعة واحدة.",
+          en: "What tends to help: eating small amounts often rather than full meals, keeping something plain within reach for the morning before you sit up, and drinking in small sips through the day rather than a glass at once. Whoever cooks at home will find light ideas in [the meal plan for pregnancy](/articles/father_expansion/healthy-pregnancy-meals-father-guide).",
+          ar: "ما يساعد عادةً: تناول كميات صغيرة على فترات متقاربة بدل الوجبات الكاملة، وإبقاء شيء خفيف في متناول يدكِ لتأكليه قبل النهوض من السرير، وشرب الماء برشفات صغيرة على مدار اليوم بدل كوب دفعة واحدة. ومن يطبخ في البيت يجد أفكاراً خفيفة في [جدول وجبات الحامل](/articles/father_expansion/healthy-pregnancy-meals-father-guide).",
         },
         {
           en: "Feeling no nausea at all is also normal and is not a sign that anything is wrong.",
@@ -776,8 +778,8 @@ const month2: GuideMonth = {
       ar: "تسجّل نواة الأعراض وشدّتها يوماً بيوم، فتتحوّل «كان سيئاً، أظن يوم الثلاثاء؟» إلى سجلّ يقرأه طبيبكِ في عشر ثوانٍ. وتضمّ كذلك جدول المواعيد، ونوال مستيقظة حين تأتي الأسئلة في الثالثة فجراً. بالعربية والإنجليزية، مجاناً.",
     },
     button: {
-      en: "Get Nawah on Google Play",
-      ar: "حمّلي نواة من جوجل بلاي",
+      en: "Get Nawah free",
+      ar: "حمّلي نواة مجاناً",
     },
   },
 
@@ -789,7 +791,7 @@ const month2: GuideMonth = {
         en: "Vomiting and morning sickness",
         ar: "القيء وغثيان الحمل",
       },
-      url: "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/vomiting-and-morning-sickness/",
+      url: "https://www.nhs.uk/pregnancy/common-symptoms/vomiting-and-morning-sickness/",
       retrieved: "2026-08-21",
     },
     {
@@ -801,7 +803,7 @@ const month2: GuideMonth = {
     },
   ],
 
-  updated: "2026-08-21",
+  updated: "2026-12-30",
 };
 
 /**
@@ -889,12 +891,12 @@ const month3: GuideMonth = {
           ar: "وتذكر الهيئة ما يتحقّق منه: «في أي أسبوع أنتِ وتحديد موعد الولادة»، و«ما إذا كنتِ تحملين أكثر من جنين»، و«أن الجنين ينمو في المكان الصحيح»، و«تطوّر الجنين».",
         },
         {
-          en: "You may also be offered screening in the same visit. The combined test pairs a blood test with a measurement of the fluid at the back of the baby's neck, called nuchal translucency. It is offered, not required, and the choice is yours.",
-          ar: "وقد يُعرض عليكِ فحص في الزيارة نفسها. الفحص المشترك يجمع بين تحليل دم وقياس السائل خلف رقبة الجنين، ويُسمّى الشفافية القفوية. وهو يُعرض ولا يُفرض، والقرار قراركِ.",
+          en: "You may also be offered screening in the same visit. The combined test pairs a blood test with a measurement of the fluid at the back of the baby's neck, called nuchal translucency. It is offered, not required, and the choice is yours. Does the baby's sex show now? The answer is in [when you can know the baby's sex](/articles/gender_prediction/baby-gender-prediction-myths).",
+          ar: "وقد يُعرض عليكِ فحص في الزيارة نفسها. الفحص المشترك يجمع بين تحليل دم وقياس السائل خلف رقبة الجنين، ويُسمّى الشفافية القفوية. وهو يُعرض ولا يُفرض، والقرار قراركِ. وهل يظهر نوع الجنين الآن؟ الإجابة في [متى يظهر نوع الجنين](/articles/gender_prediction/baby-gender-prediction-myths).",
         },
         {
-          en: "This scan sets the dates your whole pregnancy is measured against, so it is worth booking rather than assuming it will be arranged for you.",
-          ar: "هذا السونار يضبط التواريخ التي يُقاس عليها حملكِ كله، لذا يستحقّ أن تحجزيه بنفسكِ لا أن تفترضي أنه سيُرتَّب تلقائياً.",
+          en: "This scan sets the dates your whole pregnancy is measured against, so it is worth booking rather than assuming it will be arranged for you. If your date changes after the scan, work it out again with [the due date calculator](/tools/due-date).",
+          ar: "هذا السونار يضبط التواريخ التي يُقاس عليها حملكِ كله، لذا يستحقّ أن تحجزيه بنفسكِ لا أن تفترضي أنه سيُرتَّب تلقائياً. وإذا تغيّر موعدكِ بعد السونار، فأعيدي الحساب من [حاسبة موعد الولادة](/tools/due-date).",
         },
       ],
       cites: ["nhs-12-week-scan"],
@@ -939,8 +941,8 @@ const month3: GuideMonth = {
           ar: "أمران يتغيّران مع الأسبوع الثاني عشر، ويستحقّان الدقة.",
         },
         {
-          en: "Folic acid. The World Health Organization's recommendation of 400 micrograms daily runs \"until 12 weeks of gestation.\" Ask your doctor what to continue, because a prenatal vitamin usually carries other things you still need.",
-          ar: "حمض الفوليك: توصية منظمة الصحة العالمية بـ ٤٠٠ ميكروغرام يومياً تمتدّ «حتى الأسبوع الثاني عشر من الحمل». اسألي طبيبكِ عمّا تواصلين تناوله، فمكمّلات الحمل تحتوي عادةً على عناصر أخرى ما زلتِ تحتاجينها.",
+          en: "Folic acid. The World Health Organization's recommendation of 400 micrograms daily runs \"until 12 weeks of gestation.\" Ask your doctor what to continue, because a prenatal vitamin usually carries other things you still need. When to stop and when to go on is explained in [the folic acid guide](/articles/mother_expansion/folic-acid-during-pregnancy).",
+          ar: "حمض الفوليك: توصية منظمة الصحة العالمية بـ ٤٠٠ ميكروغرام يومياً تمتدّ «حتى الأسبوع الثاني عشر من الحمل». اسألي طبيبكِ عمّا تواصلين تناوله، فمكمّلات الحمل تحتوي عادةً على عناصر أخرى ما زلتِ تحتاجينها. متى تتوقفين ومتى تواصلين مشروح في [دليل حمض الفوليك](/articles/mother_expansion/folic-acid-during-pregnancy).",
         },
         {
           en: "Risk. Most miscarriages \"occur during the first 7 weeks of pregnancy,\" and the rate \"drops after the fetus's heartbeat is detected.\" So the reassurance is real, but it is tied to a confirmed heartbeat rather than to the number 12 on a calendar.",
@@ -1039,8 +1041,8 @@ const month3: GuideMonth = {
       ar: "تحتفظ نواة بجدول المواعيد، وتُظهر التحاليل في الأسبوع الذي تحتاجينها فيه، وبمجرد تأكيد تواريخكِ تحسب الأسابيع بدلاً عنكِ. ويرى الأب الأسبوع نفسه من جهته. بالعربية والإنجليزية، مجاناً.",
     },
     button: {
-      en: "Get Nawah on Google Play",
-      ar: "حمّلي نواة من جوجل بلاي",
+      en: "Get Nawah free",
+      ar: "حمّلي نواة مجاناً",
     },
   },
 
@@ -1078,7 +1080,7 @@ const month3: GuideMonth = {
     },
   ],
 
-  updated: "2026-08-21",
+  updated: "2026-12-30",
 };
 
 /* ── Shared citations, so months 4 to 9 do not each re-declare them ──────── */
@@ -1119,7 +1121,7 @@ const CITE_PRETERM: Citation = {
   id: "nhs-premature-labour",
   org: "NHS",
   title: { en: "Premature labour and birth", ar: "الولادة المبكرة" },
-  url: "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/premature-labour-and-birth/",
+  url: "https://www.nhs.uk/pregnancy/labour-and-birth/premature-labour-and-birth/",
   retrieved: "2026-08-21",
 };
 
@@ -1127,7 +1129,7 @@ const CITE_LABOUR: Citation = {
   id: "nhs-labour-signs",
   org: "NHS",
   title: { en: "Signs that labour has begun", ar: "علامات بدء الولادة" },
-  url: "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/signs-that-labour-has-begun/",
+  url: "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/",
   retrieved: "2026-08-21",
 };
 
@@ -1179,8 +1181,8 @@ const month4: GuideMonth = {
       },
       body: [
         {
-          en: "This month usually gives more than it takes. What tends to change:",
-          ar: "هذا الشهر يعطي عادةً أكثر ممّا يأخذ. وما يتغيّر غالباً:",
+          en: "This month usually gives more than it takes. If your appetite is slow to return, or constipation comes with it, that is common, and what helps is in [the guide to constipation in pregnancy](/articles/mother_expansion/constipation-during-pregnancy-treatment). What often changes:",
+          ar: "هذا الشهر يعطي عادةً أكثر ممّا يأخذ. وإذا تأخرت عودة الشهية أو جاء معها الإمساك، فهذا شائع، وعلاجه في [دليل الإمساك للحامل](/articles/mother_expansion/constipation-during-pregnancy-treatment). وما يتغيّر غالباً:",
         },
       ],
       bullets: [
@@ -1227,8 +1229,8 @@ const month4: GuideMonth = {
           ar: "تحدّد هيئة الخدمات الصحية البريطانية الفترة بمرونة: «من المفترض أن تبدئي بالشعور بحركة جنينكِ بين الأسبوع السادس عشر والرابع والعشرين». هذه فترة تمتدّ ثمانية أسابيع، وكلها طبيعية.",
         },
         {
-          en: "In a first pregnancy it is usually later. The first movements feel like bubbles, a flutter, or a muscle twitching, and are easy to mistake for digestion. Feeling nothing at week 16 means nothing at all.",
-          ar: "في الحمل الأول يكون ذلك متأخراً عادةً. والحركات الأولى تشبه فقاعات أو رفرفة أو ارتعاش عضلة، ويسهل الخلط بينها وبين الهضم. وعدم الشعور بشيء في الأسبوع السادس عشر لا يعني شيئاً إطلاقاً.",
+          en: "In a first pregnancy it is usually later. The first movements feel like bubbles, a flutter, or a muscle twitching, and are easy to mistake for digestion. Feeling nothing at week 16 means nothing at all. If you reach week 24 and have not felt any movement, tell your doctor so the baby can be checked.",
+          ar: "في الحمل الأول يكون ذلك متأخراً عادةً. والحركات الأولى تشبه فقاعات أو رفرفة أو ارتعاش عضلة، ويسهل الخلط بينها وبين الهضم. وعدم الشعور بشيء في الأسبوع السادس عشر لا يعني شيئاً إطلاقاً. وإذا وصلتِ إلى الأسبوع ٢٤ ولم تشعري بأي حركة، فأخبري الطبيب ليفحص الجنين.",
         },
       ],
       cites: ["nhs-movements"],
@@ -1281,10 +1283,10 @@ const month4: GuideMonth = {
       en: "Nawah gives you a journal you can share with him, week-by-week content written for both of you, and a father's view showing the same week from his side. In Arabic and English, free.",
       ar: "تمنحكِ نواة مفكّرة تشاركينها معه، ومحتوى أسبوعياً مكتوباً لكما معاً، وواجهة للأب تُظهر الأسبوع نفسه من جهته. بالعربية والإنجليزية، مجاناً.",
     },
-    button: { en: "Get Nawah on Google Play", ar: "حمّلي نواة من جوجل بلاي" },
+    button: { en: "Get Nawah free", ar: "حمّلي نواة مجاناً" },
   },
   citations: [CITE_FETAL, CITE_MOVEMENTS],
-  updated: "2026-08-21",
+  updated: "2026-12-30",
 };
 
 const month5: GuideMonth = {
@@ -1325,8 +1327,8 @@ const month5: GuideMonth = {
       heading: { en: "Symptoms in month 5 of pregnancy", ar: "أعراض الحمل في الشهر الخامس" },
       body: [
         {
-          en: "The bump is now doing things to the rest of you. What most women notice:",
-          ar: "البطن الآن يؤثر على بقية جسمكِ. وأكثر ما تلاحظه معظم النساء:",
+          en: "The bump now affects the rest of your body. This is what most women notice, and there is help in [the guide to heartburn in pregnancy](/articles/mother_expansion/heartburn-during-pregnancy-causes-relief) and [sleeping positions in pregnancy](/articles/mother_expansion/pregnancy-sleeping-positions):",
+          ar: "البطن الآن يؤثر على بقية جسمكِ. وأكثر ما تلاحظه معظم النساء، ولكلٍّ منها حلول في [دليل حموضة الحامل](/articles/mother_expansion/heartburn-during-pregnancy-causes-relief) و[وضعيات نوم الحامل](/articles/mother_expansion/pregnancy-sleeping-positions):",
         },
       ],
       bullets: [
@@ -1343,8 +1345,8 @@ const month5: GuideMonth = {
       heading: { en: "The 20-week scan", ar: "سونار الأسبوع العشرين" },
       body: [
         {
-          en: "This is the anomaly scan, and it is the most detailed look at your baby you will get. The NHS offers it \"when you're between 18 and 21 weeks pregnant,\" and it \"usually takes around 30 minutes.\"",
-          ar: "هذا هو سونار الكشف عن التشوّهات، وهو أدقّ نظرة ستحصلين عليها على جنينكِ. تقدّمه الهيئة البريطانية «حين تكونين بين الأسبوع الثامن عشر والحادي والعشرين»، و«يستغرق عادةً نحو ثلاثين دقيقة».",
+          en: "This is the anomaly scan, and it is the most detailed look at your baby you will get. The NHS offers it \"when you're between 18 and 21 weeks pregnant,\" and it \"usually takes around 30 minutes.\" Your husband has a page on [what this scan checks and what to ask](/father/scan-20-weeks).",
+          ar: "هذا هو سونار الكشف عن التشوّهات، وهو أدقّ نظرة ستحصلين عليها على جنينكِ. تقدّمه الهيئة البريطانية «حين تكونين بين الأسبوع الثامن عشر والحادي والعشرين»، و«يستغرق عادةً نحو ثلاثين دقيقة». ولزوجكِ صفحة تشرح له [ماذا يفحص هذا السونار وماذا يسأل](/father/scan-20-weeks).",
         },
         {
           en: "The baby \"will be checked for signs of 11 different conditions.\" It also checks growth, and \"your placenta and the blood flow in your uterus will also be checked.\"",
@@ -1422,8 +1424,8 @@ const month5: GuideMonth = {
     {
       q: { en: "I still have not felt movement. Should I worry?", ar: "لم أشعر بالحركة بعد. هل أقلق؟" },
       a: {
-        en: "The normal window runs to 24 weeks, and first pregnancies are usually later. Mention it at your next appointment so it is on record, but on its own at week 18 it is not a warning sign.",
-        ar: "الفترة الطبيعية تمتدّ حتى الأسبوع الرابع والعشرين، والحمل الأول يكون متأخراً عادةً. اذكري ذلك في موعدكِ التالي ليُسجَّل، لكنه وحده في الأسبوع الثامن عشر ليس علامة تحذير.",
+        en: "The normal window runs to week 24, and a first pregnancy is usually later. Mention it at your next appointment. If you reach week 24 without any movement, tell your doctor.",
+        ar: "الفترة الطبيعية تمتدّ حتى الأسبوع الرابع والعشرين، والحمل الأول يكون متأخراً عادةً. اذكري ذلك في موعدكِ التالي. وإذا بلغتِ الأسبوع ٢٤ دون أي حركة، فأخبري الطبيب.",
       },
       cites: ["nhs-movements"],
     },
@@ -1431,13 +1433,13 @@ const month5: GuideMonth = {
   cta: {
     headline: { en: "He can talk to the baby now, and be heard", ar: "يستطيع أن يكلّم الجنين الآن، وأن يُسمَع" },
     body: {
-      en: "Nawah shows the father the same week you are living and tells him what he can actually do in it. When you log a kick, an alert reaches his phone. Arabic and English, free.",
-      ar: "تُظهر نواة للأب الأسبوع نفسه الذي تعيشينه وتخبره بما يستطيع فعله فيه. وحين تسجّلين ركلة، يصله تنبيه على هاتفه. بالعربية والإنجليزية، مجاناً.",
+      en: "Nawah shows the father the same week you are living and tells him what he can actually do in it. He sees the kick sessions you log on his own phone. Arabic and English, free.",
+      ar: "تُظهر نواة للأب الأسبوع نفسه الذي تعيشينه، وتخبره بما يستطيع فعله فيه. وجلسات الركلات التي تسجّلينها يراها على هاتفه. بالعربية والإنجليزية، مجاناً.",
     },
-    button: { en: "Get Nawah on Google Play", ar: "حمّلي نواة من جوجل بلاي" },
+    button: { en: "Get Nawah free", ar: "حمّلي نواة مجاناً" },
   },
   citations: [CITE_20WEEK, CITE_FETAL, CITE_MOVEMENTS],
-  updated: "2026-08-21",
+  updated: "2026-12-30",
 };
 
 const month6: GuideMonth = {
@@ -1511,8 +1513,8 @@ const month6: GuideMonth = {
           ar: "يُعرض الفحص على من لديهنّ عوامل خطر معيّنة، وأحدها يهمّنا هنا: تذكر الهيئة البريطانية أن الأصل «الجنوب آسيوي أو الأسود أو الأفريقي الكاريبي أو الشرق أوسطي» من بين هذه العوامل، إلى جانب مؤشر كتلة جسم فوق ٣٠، والعمر فوق ٤٠، وولادة سابقة لطفل وزنه ٤٫٥ كجم أو أكثر، وإصابة سابقة بسكري الحمل، ووجود تاريخ عائلي للسكري.",
         },
         {
-          en: "If you are reading this from Egypt or the Gulf, that last point means the test is more likely to be offered to you than not. It is worth asking about rather than waiting to be told.",
-          ar: "وإن كنتِ تقرئين هذا من مصر أو الخليج، فهذه النقطة الأخيرة تعني أن احتمال عرض الفحص عليكِ أكبر. ويستحقّ أن تسألي عنه بدل انتظار أن يُقال لكِ.",
+          en: "If you are reading this from Egypt or the Gulf, that last point means the test is more likely to be offered to you than not. It is worth asking about rather than waiting to be told. The weight gain that suits you is in [the weight gain calculator](/tools/weight-gain).",
+          ar: "وإن كنتِ تقرئين هذا من مصر أو الخليج، فهذه النقطة الأخيرة تعني أن احتمال عرض الفحص عليكِ أكبر. ويستحقّ أن تسألي عنه بدل انتظار أن يُقال لكِ. وزيادة وزنكِ المناسبة تجدينها في [حاسبة زيادة الوزن](/tools/weight-gain).",
         },
       ],
       cites: ["nhs-gestational-diabetes"],
@@ -1529,8 +1531,8 @@ const month6: GuideMonth = {
           ar: "وما يحلّ محلّه: «المهم أن تتعرّفي على النمط المعتاد لحركة جنينكِ من يوم إلى يوم». وبوضوح: «لا يوجد عدد محدّد من الحركات يجب أن تشعري به يومياً، فكل جنين مختلف».",
         },
         {
-          en: "So the thing to learn this month is your own baby, not a number. When he is usually active, what usually wakes him, what quiet looks like for him. That knowledge is what makes a change detectable.",
-          ar: "إذن ما تتعلّمينه هذا الشهر هو جنينكِ أنتِ، لا رقماً. متى ينشط عادةً، وما الذي يوقظه، وكيف يكون هدوؤه المعتاد. هذه المعرفة هي ما يجعل أي تغيّر قابلاً للملاحظة.",
+          en: "So the thing to learn this month is your own baby, not a number. When he is usually active, what usually wakes him, what quiet looks like for him. That knowledge is what makes a change detectable. To log a session now, here is [the kick counter](/tools/kick-counter).",
+          ar: "إذن ما تتعلّمينه هذا الشهر هو جنينكِ أنتِ، لا رقماً. متى ينشط عادةً، وما الذي يوقظه، وكيف يكون هدوؤه المعتاد. هذه المعرفة هي ما يجعل أي تغيّر قابلاً للملاحظة. وإذا أردتِ تسجيل جلسة الآن، فهذا [عدّاد حركات الجنين](/tools/kick-counter).",
         },
       ],
       cites: ["nhs-movements"],
@@ -1548,6 +1550,7 @@ const month6: GuideMonth = {
       { en: "A gush or trickle of fluid from the vagina", ar: "اندفاع أو تسرّب سائل من المهبل" },
       { en: "A severe headache, blurred vision, or sudden swelling of face or hands", ar: "صداع شديد، أو تشوّش رؤية، أو تورّم مفاجئ في الوجه أو اليدين" },
       { en: "Severe itching, particularly of the hands and feet", ar: "حكّة شديدة، خاصةً في اليدين والقدمين" },
+      { en: "You have reached week 24 and have not felt any movement yet: tell your doctor so the baby can be checked", ar: "بلغتِ الأسبوع ٢٤ ولم تشعري بأي حركة بعد: أخبري الطبيب ليفحص الجنين" },
     ],
     cites: ["nhs-movements"],
   },
@@ -1580,13 +1583,13 @@ const month6: GuideMonth = {
   cta: {
     headline: { en: "A pattern you can see beats a number you have to remember", ar: "نمط تَرينه أفضل من رقم تحفظينه" },
     body: {
-      en: "Nawah's kick counter records sessions by week, so your baby's usual rhythm becomes something visible rather than something you are trying to hold in your head. And the father gets an alert when you log one. Arabic and English, free.",
-      ar: "يسجّل عدّاد الركلات في نواة الجلسات أسبوعاً بأسبوع، فيصبح إيقاع جنينكِ المعتاد شيئاً تَرينه بدل شيء تحاولين تذكّره. ويصل الأب تنبيه حين تسجّلين ركلة. بالعربية والإنجليزية، مجاناً.",
+      en: "Nawah's kick counter keeps your sessions, so your baby's usual rhythm becomes something you can see rather than something you are trying to hold in your head. The father sees those sessions on his phone. If movement drops, do not count first: call the doctor. Arabic and English, free.",
+      ar: "يسجّل عدّاد الركلات في نواة الجلسات، فيصبح إيقاع جنينكِ المعتاد شيئاً تَرينه بدل شيء تحاولين تذكّره. ويرى الأب هذه الجلسات على هاتفه. وإذا قلّت الحركة فلا تعدّي أولاً: اتصلي بالطبيب. بالعربية والإنجليزية، مجاناً.",
     },
-    button: { en: "Get Nawah on Google Play", ar: "حمّلي نواة من جوجل بلاي" },
+    button: { en: "Get Nawah free", ar: "حمّلي نواة مجاناً" },
   },
   citations: [CITE_MOVEMENTS, CITE_GD, CITE_FETAL],
-  updated: "2026-08-21",
+  updated: "2026-12-30",
 };
 
 const month7: GuideMonth = {
@@ -1625,7 +1628,7 @@ const month7: GuideMonth = {
   sections: [
     {
       heading: { en: "Symptoms in month 7 of pregnancy", ar: "أعراض الحمل في الشهر السابع" },
-      body: [{ en: "What tends to arrive or intensify now:", ar: "ما يظهر أو يشتدّ الآن عادةً:" }],
+      body: [{ en: "What usually appears or gets stronger now. For the swelling there is [a guide to swollen feet](/articles/mother_expansion/swollen-feet-during-pregnancy) that shows when it is dangerous:", ar: "ما يظهر أو يشتدّ الآن عادةً، ومنه التورّم، وله [دليل خاص بتورّم القدمين](/articles/mother_expansion/swollen-feet-during-pregnancy) يبيّن متى يكون خطيراً:" }],
       bullets: [
         { en: "Sleep becoming genuinely difficult", ar: "صعوبة حقيقية في النوم" },
         { en: "Heartburn, often worse at night", ar: "حرقة معدة، غالباً أسوأ ليلاً" },
@@ -1716,21 +1719,21 @@ const month7: GuideMonth = {
     {
       q: { en: "I cannot sleep. Does that harm the baby?", ar: "لا أستطيع النوم. هل يضرّ هذا الجنين؟" },
       a: {
-        en: "Poor sleep in the third trimester is close to universal and does not harm the baby. It does make everything else harder, so it is worth raising with your doctor rather than treating as something to endure quietly.",
-        ar: "سوء النوم في الثلث الثالث يكاد يكون عاماً، ولا يضرّ الجنين. لكنه يجعل كل شيء آخر أصعب، لذا يستحقّ أن تذكريه لطبيبكِ بدل اعتباره أمراً يُحتمل بصمت.",
+        en: "Poor sleep in the third trimester is close to universal and does not harm the baby. It does make everything else harder, so it is worth raising with your doctor rather than treating as something to endure quietly. [Sleeping positions in pregnancy](/articles/mother_expansion/pregnancy-sleeping-positions) may help.",
+        ar: "سوء النوم في الثلث الثالث يكاد يكون عاماً، ولا يضرّ الجنين. لكنه يجعل كل شيء آخر أصعب، لذا يستحقّ أن تذكريه لطبيبكِ بدل اعتباره أمراً يُحتمل بصمت. وقد تفيدكِ [وضعيات نوم الحامل](/articles/mother_expansion/pregnancy-sleeping-positions).",
       },
     },
   ],
   cta: {
     headline: { en: "Reduced movement is a call you make at 3 a.m.", ar: "قلّة الحركة اتصال تجرينه في الثالثة فجراً" },
     body: {
-      en: "Nawah's kick counter shows your baby's usual rhythm week by week, so a change is something you can see rather than something you are second-guessing. The father gets the alert too, so you are not the only one watching. Arabic and English, free.",
-      ar: "يُظهر عدّاد الركلات في نواة إيقاع جنينكِ المعتاد أسبوعاً بأسبوع، فيصبح أي تغيّر شيئاً ترينه بدل شيء تشكّكين فيه. ويصل التنبيه إلى الأب أيضاً، فلا تكونين وحدكِ من يراقب. بالعربية والإنجليزية، مجاناً.",
+      en: "Nawah's kick counter keeps your sessions, so a change is something you can see rather than something you are second-guessing. The father sees them on his phone and gets an alert when a session ends with only a few kicks. Do not wait for the app, though: if movement drops, call the doctor straight away. Arabic and English, free.",
+      ar: "يحفظ عدّاد الركلات في نواة جلساتكِ، فيصبح أي تغيّر شيئاً ترينه بدل شيء تشكّكين فيه. ويراها الأب على هاتفه، ويصله تنبيه إذا انتهت جلسة بركلات قليلة. لكن لا تنتظري التطبيق: إذا قلّت الحركة فاتصلي بالطبيب فوراً. بالعربية والإنجليزية، مجاناً.",
     },
-    button: { en: "Get Nawah on Google Play", ar: "حمّلي نواة من جوجل بلاي" },
+    button: { en: "Get Nawah free", ar: "حمّلي نواة مجاناً" },
   },
   citations: [CITE_FETAL, CITE_MOVEMENTS],
-  updated: "2026-08-21",
+  updated: "2026-12-30",
 };
 
 const month8: GuideMonth = {
@@ -1792,8 +1795,8 @@ const month8: GuideMonth = {
           ar: "اتصلي بالقابلة أو قسم الولادة إذا كنتِ قبل الأسبوع السابع والثلاثين وشعرتِ بتقلّصات أو تشنّجات منتظمة، أو آلام تشبه الدورة، أو اندفاع أو تسرّب سائل من المهبل، أو ألم ظهر غير معتاد بالنسبة لكِ.",
         },
         {
-          en: "The NHS adds a line worth taking literally: \"You can also call your midwife or maternity unit if you're unsure or worried about anything.\" Uncertainty is a sufficient reason. You do not need to earn the call.",
-          ar: "وتضيف الهيئة عبارة تستحقّ أن تُؤخذ حرفياً: «يمكنكِ أيضاً الاتصال بالقابلة أو قسم الولادة إن كنتِ غير متأكدة أو قلقة من أي شيء». عدم اليقين سبب كافٍ. ولستِ مضطرة لأن تستحقّي الاتصال.",
+          en: "The NHS adds a line worth taking literally: \"You can also call your midwife or maternity unit if you're unsure or worried about anything.\" Uncertainty is a sufficient reason. You do not need to earn the call. To time the gap between contractions there is [the contraction timer](/tools/contraction-timer).",
+          ar: "وتضيف الهيئة عبارة تستحقّ أن تُؤخذ حرفياً: «يمكنكِ أيضاً الاتصال بالقابلة أو قسم الولادة إن كنتِ غير متأكدة أو قلقة من أي شيء». عدم اليقين سبب كافٍ. ولستِ مضطرة لأن تستحقّي الاتصال. ولقياس الفاصل بين التقلّصات لديكِ [مؤقّت التقلّصات](/tools/contraction-timer).",
         },
       ],
       cites: ["nhs-premature-labour"],
@@ -1806,8 +1809,8 @@ const month8: GuideMonth = {
           ar: "بين الأسبوعين الحادي والثلاثين والرابع والثلاثين «يحدث تنفّس إيقاعي، لكن رئتي الجنين لم تنضجا تماماً». فهو يتدرّب على حركة لن يستخدمها فعلياً حتى الولادة.",
         },
         {
-          en: "Most of what happens now is weight. That is also why the last weeks matter so much, and why a baby born now would usually need help breathing that a baby born at term would not.",
-          ar: "ومعظم ما يحدث الآن هو زيادة الوزن. ولهذا أيضاً تكون الأسابيع الأخيرة بهذه الأهمية، ولهذا يحتاج المولود الآن عادةً إلى مساعدة على التنفّس لا يحتاجها المولود في موعده.",
+          en: "Most of what happens now is weight. That is also why the last weeks matter so much, and why a baby born now would usually need help breathing that a baby born at term would not. If you are thinking about how you will give birth, here are [the differences between a caesarean and a vaginal birth](/articles/csection/c-section-vs-vaginal-birth).",
+          ar: "ومعظم ما يحدث الآن هو زيادة الوزن. ولهذا أيضاً تكون الأسابيع الأخيرة بهذه الأهمية، ولهذا يحتاج المولود الآن عادةً إلى مساعدة على التنفّس لا يحتاجها المولود في موعده. وإذا كنتِ تفكرين في طريقة الولادة، فهذه [الفروق بين القيصرية والطبيعية](/articles/csection/c-section-vs-vaginal-birth).",
         },
       ],
       cites: ["medlineplus-fetal-development"],
@@ -1841,8 +1844,8 @@ const month8: GuideMonth = {
     {
       q: { en: "When should the hospital bag be ready?", ar: "متى تكون حقيبة المستشفى جاهزة؟" },
       a: {
-        en: "This month. Not because labour is likely now, but because a bag packed calmly at week 30 is a better bag than one packed in a hurry at week 34, and because it removes one decision from a day that will have enough of them.",
-        ar: "هذا الشهر. لا لأن الولادة مرجّحة الآن، بل لأن حقيبة تُجهَّز بهدوء في الأسبوع الثلاثين أفضل من حقيبة تُجهَّز على عجل في الأسبوع الرابع والثلاثين، ولأنها تُسقط قراراً واحداً من يوم سيكون مليئاً بالقرارات.",
+        en: "This month. Not because labour is likely now, but because a bag packed calmly at week 30 is a better bag than one packed in a hurry at week 34, and because it removes one decision from a day that will have enough of them. Your husband has [the hospital bag list](/father/hospital-bag).",
+        ar: "هذا الشهر. لا لأن الولادة مرجّحة الآن، بل لأن حقيبة تُجهَّز بهدوء في الأسبوع الثلاثين أفضل من حقيبة تُجهَّز على عجل في الأسبوع الرابع والثلاثين، ولأنها تُسقط قراراً واحداً من يوم سيكون مليئاً بالقرارات. ولزوجكِ [قائمة حقيبة المستشفى](/father/hospital-bag).",
       },
     },
     {
@@ -1856,13 +1859,13 @@ const month8: GuideMonth = {
   cta: {
     headline: { en: "Pack it once, calmly, with him", ar: "جهّزيها مرة واحدة، بهدوء، معه" },
     body: {
-      en: "Nawah's hospital bag list splits three ways: yours, the baby's, and his, so packing is a shared task instead of one more thing on your list. The contraction timer is there for when the tightenings stop being practice. Arabic and English, free.",
-      ar: "قائمة حقيبة المستشفى في نواة مقسّمة ثلاثة أقسام: لكِ، وللطفل، وله، فيصبح التجهيز مهمة مشتركة بدل بند إضافي على قائمتكِ. ومؤقّت التقلّصات جاهز حين تتوقف عن كونها تدريبية. بالعربية والإنجليزية، مجاناً.",
+      en: "Nawah puts a hospital bag list on the father's phone, split into what is yours, the baby's and his, so he can take charge of it. The contraction timer is on your phone for when the tightenings stop being practice. Arabic and English, free.",
+      ar: "في نواة قائمة لحقيبة المستشفى على هاتف الأب، مقسّمة إلى ما يخصّكِ وما يخصّ الطفل وما يخصّه، فيتولّى هو متابعتها. ومؤقّت التقلّصات جاهز على هاتفكِ حين تتوقف عن كونها تدريبية. بالعربية والإنجليزية، مجاناً.",
     },
-    button: { en: "Get Nawah on Google Play", ar: "حمّلي نواة من جوجل بلاي" },
+    button: { en: "Get Nawah free", ar: "حمّلي نواة مجاناً" },
   },
   citations: [CITE_PRETERM, CITE_FETAL, CITE_MOVEMENTS],
-  updated: "2026-08-21",
+  updated: "2026-12-30",
 };
 
 const month9: GuideMonth = {
@@ -1938,16 +1941,16 @@ const month9: GuideMonth = {
       heading: { en: "When to call and when to go in", ar: "متى تتصلين ومتى تذهبين" },
       body: [
         {
-          en: "Call if you think you are in labour, or if you are having regular contractions coming every 5 minutes or more often.",
-          ar: "اتصلي إذا شعرتِ أنكِ في مخاض، أو إذا كانت التقلّصات منتظمة وتأتي كل خمس دقائق أو أكثر تكراراً.",
+          en: "Call if you think you are in labour, or if you are having regular contractions coming every 5 minutes or more often. You can time the gap with [the contraction timer](/tools/contraction-timer).",
+          ar: "اتصلي إذا شعرتِ أنكِ في مخاض، أو إذا كانت التقلّصات منتظمة وتأتي كل خمس دقائق أو أكثر تكراراً. يمكنكِ حساب الفاصل بـ[مؤقّت التقلّصات](/tools/contraction-timer).",
         },
         {
           en: "Call urgently if your waters break, if you have vaginal bleeding, if your baby is moving less than usual, or if you are having 6 or more contractions every 10 minutes.",
           ar: "واتصلي بشكل عاجل إذا نزل ماء الرأس، أو حدث نزيف مهبلي، أو كانت حركة جنينكِ أقلّ من المعتاد، أو جاءتكِ ٦ تقلّصات أو أكثر كل عشر دقائق.",
         },
         {
-          en: "Reduced movement remains on that urgent list right up to birth. It never stops being a reason to call, no matter how close you are.",
-          ar: "وتبقى قلّة الحركة على قائمة الحالات العاجلة حتى الولادة. فهي لا تتوقف أبداً عن كونها سبباً للاتصال، مهما اقترب الموعد.",
+          en: "Reduced movement remains on that urgent list right up to birth. It never stops being a reason to call, no matter how close you are. What comes after the birth is in [the recovery guide](/articles/postpartum/postpartum-recovery), and your husband has [the signs of labour and when to take you in](/father/labour-signs).",
+          ar: "وتبقى قلّة الحركة على قائمة الحالات العاجلة حتى الولادة. فهي لا تتوقف أبداً عن كونها سبباً للاتصال، مهما اقترب الموعد. وما ينتظركِ بعد الولادة في [دليل النفاس](/articles/postpartum/postpartum-recovery)، ولزوجكِ [علامات المخاض ومتى يأخذكِ إلى المستشفى](/father/labour-signs).",
         },
       ],
       cites: ["nhs-labour-signs"],
@@ -1989,6 +1992,7 @@ const month9: GuideMonth = {
       { en: "Your waters break", ar: "نزول ماء الرأس" },
       { en: "Vaginal bleeding", ar: "نزيف مهبلي" },
       { en: "6 or more contractions every 10 minutes", ar: "٦ تقلّصات أو أكثر كل عشر دقائق" },
+      { en: "Before week 37: any regular contractions, period-type pains, or fluid leaking from the vagina. This may be premature labour", ar: "قبل الأسبوع ٣٧: أي تقلّصات منتظمة، أو آلام تشبه الدورة، أو سائل يتسرّب من المهبل. هذه قد تكون ولادة مبكرة" },
       { en: "Regular contractions every 5 minutes or more often", ar: "تقلّصات منتظمة كل خمس دقائق أو أكثر تكراراً" },
       { en: "A severe headache, blurred vision, or sudden swelling", ar: "صداع شديد، أو تشوّش رؤية، أو تورّم مفاجئ" },
     ],
@@ -2030,13 +2034,13 @@ const month9: GuideMonth = {
   cta: {
     headline: { en: "Time them properly, so you can say the number", ar: "احسبيها بدقّة، لتستطيعي قول الرقم" },
     body: {
-      en: "The first question you will be asked is how far apart they are. Nawah's contraction timer records interval and duration to the second, so you have an answer instead of a guess. The hospital bag list and your emergency contacts are one tap away. Arabic and English, free.",
-      ar: "أول سؤال سيُطرح عليكِ هو كم المدة بينها. مؤقّت التقلّصات في نواة يسجّل الفاصل والمدة بالثانية، فتكون لديكِ إجابة لا تخمين. وقائمة حقيبة المستشفى وأرقام الطوارئ على بُعد لمسة واحدة. بالعربية والإنجليزية، مجاناً.",
+      en: "The first question you will be asked is how far apart they are. Nawah's contraction timer records the gap and the length, so you have an answer instead of a guess. The people you would call in an emergency are kept in one place. Arabic and English, free.",
+      ar: "أول سؤال سيُطرح عليكِ هو كم المدة بينها. مؤقّت التقلّصات في نواة يسجّل الفاصل والمدة، فتكون لديكِ إجابة لا تخمين. وأرقام من تتصلين بهم وقت الطوارئ في مكان واحد. بالعربية والإنجليزية، مجاناً.",
     },
-    button: { en: "Get Nawah on Google Play", ar: "حمّلي نواة من جوجل بلاي" },
+    button: { en: "Get Nawah free", ar: "حمّلي نواة مجاناً" },
   },
   citations: [CITE_LABOUR, CITE_FETAL, CITE_MOVEMENTS],
-  updated: "2026-08-21",
+  updated: "2026-12-30",
 };
 
 export const GUIDE_MONTHS: GuideMonth[] = [

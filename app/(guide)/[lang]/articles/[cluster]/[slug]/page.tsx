@@ -307,7 +307,7 @@ export default async function ClusterArticlePage({
             <a
               className="btn btn-primary"
               href={articlesPlayUrl(locale, doc.cluster, doc.slug)}
-              rel="noopener"
+              rel="nofollow noopener"
             >
               {doc.cta.button[locale]}
             </a>

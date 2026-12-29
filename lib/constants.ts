@@ -123,15 +123,29 @@ export function playStoreUrl(utm?: PlayUtm): string {
   return playUrlWithTags(params.toString());
 }
 
+/**
+ * Download buttons on content pages. Until 2026-12-30 they went to Google Play on every device, iPhones included.
+ * `/go/page` (app/go/[platform]/route.ts) picks the store by device and builds the store link with these same tags.
+ * Campaign -> utm_medium; the route accepts nothing that is not in this list.
+ */
+export const PAGE_CAMPAIGNS: Record<string, string> = {
+  pregnancy_guide: "organic_article",
+  father_guide: "organic_article",
+  topic_articles: "organic_article",
+  tools: "organic_tool",
+  names: "organic_names",
+  glossary: "organic_glossary",
+  about: "organic_page",
+};
+
+function pageStoreUrl(campaign: string, content: string): string {
+  return `/go/page?${new URLSearchParams({ c: campaign, t: content })}`;
+}
+
 /** Every guide article shares one campaign so Play Console can report the
  *  articles as a single channel, with `utm_content` naming the month. */
 export function guidePlayUrl(locale: Locale, month: number): string {
-  return playStoreUrl({
-    source: "nawahapp.net",
-    medium: "organic_article",
-    campaign: "pregnancy_guide",
-    content: `${locale}_month_${month}`,
-  });
+  return pageStoreUrl("pregnancy_guide", `${locale}_month_${month}`);
 }
 
 /**
@@ -144,12 +158,7 @@ export function guidePlayUrl(locale: Locale, month: number): string {
  * comparison is impossible if both series report into one campaign bucket.
  */
 export function fatherPlayUrl(locale: Locale, slug: string): string {
-  return playStoreUrl({
-    source: "nawahapp.net",
-    medium: "organic_article",
-    campaign: "father_guide",
-    content: `${locale}_father_${slug}`,
-  });
+  return pageStoreUrl("father_guide", `${locale}_father_${slug}`);
 }
 
 /**
@@ -159,12 +168,7 @@ export function fatherPlayUrl(locale: Locale, slug: string): string {
  * (did it hold a session), so they must not share one bucket.
  */
 export function toolsPlayUrl(locale: Locale, tool: string): string {
-  return playStoreUrl({
-    source: "nawahapp.net",
-    medium: "organic_tool",
-    campaign: "tools",
-    content: `${locale}_${tool}`,
-  });
+  return pageStoreUrl("tools", `${locale}_${tool}`);
 }
 
 /**
@@ -173,12 +177,7 @@ export function toolsPlayUrl(locale: Locale, tool: string): string {
  * readable on its own in Play Console, not mixed with the calculators.
  */
 export function namesPlayUrl(locale: Locale, where: string): string {
-  return playStoreUrl({
-    source: "nawahapp.net",
-    medium: "organic_names",
-    campaign: "names",
-    content: `${locale}_${where}`,
-  });
+  return pageStoreUrl("names", `${locale}_${where}`);
 }
 
 /**
@@ -187,12 +186,15 @@ export function namesPlayUrl(locale: Locale, where: string): string {
  * judged separately in Play Console's Acquisition reports.
  */
 export function articlesPlayUrl(locale: Locale, cluster: string, slug: string): string {
-  return playStoreUrl({
-    source: "nawahapp.net",
-    medium: "organic_article",
-    campaign: "topic_articles",
-    content: `${locale}_${cluster}_${slug}`,
-  });
+  return pageStoreUrl("topic_articles", `${locale}_${cluster}_${slug}`);
+}
+
+/** The one button of the glossary and of the About page. */
+export function glossaryPlayUrl(locale: Locale): string {
+  return pageStoreUrl("glossary", `${locale}_hub`);
+}
+export function aboutPlayUrl(locale: Locale): string {
+  return pageStoreUrl("about", `${locale}_about`);
 }
 
 /**

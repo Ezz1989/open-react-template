@@ -16,6 +16,7 @@ import { calendarLabel, pregnancyMonthLabel } from "@/lib/weeks-months";
 import { weekSize } from "@/lib/week-size";
 import { BYLINE, MEDICAL_DISCLAIMER } from "@/lib/guide-content";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
+import { RichText } from "@/components/guide/RichText";
 import { DueDateCalculator } from "@/components/tools/DueDateCalculator";
 import { WeeksMonthsConverter } from "@/components/tools/WeeksMonthsConverter";
 import { WeightGainCalculator } from "@/components/tools/WeightGainCalculator";
@@ -195,7 +196,7 @@ export default async function ToolPage({
             {doc.faqs.map((f) => (
               <div key={f.q.en}>
                 <h3>{f.q[locale]}</h3>
-                <p>{f.a[locale]}</p>
+                <p><RichText text={f.a[locale]} locale={locale} /></p>
               </div>
             ))}
           </section>
@@ -207,7 +208,7 @@ export default async function ToolPage({
                 ? "في تطبيق نواة أسبوع الحمل، وسجل الوزن، وعداد الركلات، ومؤقت الانقباضات، وقائمة مواعيد مشتركة بين الأم والأب."
                 : "The Nawah app has the pregnancy week, a weight log, a kick counter, a contraction timer and one appointments list for both parents."}
             </p>
-            <a className="btn btn-primary" href={toolsPlayUrl(locale, doc.slug)} rel="noopener">
+            <a className="btn btn-primary" href={toolsPlayUrl(locale, doc.slug)} rel="nofollow noopener">
               {/* Owner-approved download label (2026-11-06): plural, both parents. */}
               {locale === "ar" ? "حمِّلوا تطبيق الحمل" : "Download the pregnancy app"}
             </a>

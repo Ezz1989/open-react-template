@@ -1,6 +1,6 @@
 import { after, NextRequest, NextResponse } from "next/server";
 import { isBot } from "@/lib/bot";
-import { playUrlWithTags } from "@/lib/constants";
+import { PAGE_CAMPAIGNS, playStoreUrl, playUrlWithTags } from "@/lib/constants";
 
 /**
  * Bio links (nawahapp.net/tiktok|instagram|facebook|x, rewritten here in
@@ -49,7 +49,16 @@ const APP_LINKS: Record<string, { ct: string; utm: string; event: string }> = {
     ]),
   ),
 };
-const PLATFORMS = new Set(["tiktok", "instagram", "facebook", "x", ...Object.keys(APP_LINKS)]);
+
+/** /go/page?c=<campaign>&t=<page>: the download button of an article, month, father, tool or name page. */
+function pageLink(req: NextRequest) {
+  const campaign = req.nextUrl.searchParams.get("c") ?? "";
+  const content = req.nextUrl.searchParams.get("t") ?? "";
+  if (!Object.hasOwn(PAGE_CAMPAIGNS, campaign) || !/^[\w-]{1,120}$/.test(content)) return null;
+  return { campaign, content, medium: PAGE_CAMPAIGNS[campaign] };
+}
+
+const PLATFORMS = new Set(["page", "tiktok", "instagram", "facebook", "x", ...Object.keys(APP_LINKS)]);
 const APPLE = /iPhone|iPad|iPod|Macintosh/;
 
 export async function GET(req: NextRequest, { params }: { params: Promise<{ platform: string }> }) {
@@ -60,16 +69,20 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ plat
   const store = APPLE.test(ua) ? "app_store" : "play";
   // Same campaign tags as the old config redirects, so store reports stay continuous.
   const app = APP_LINKS[platform];
+  const page = platform === "page" ? pageLink(req) : null;
+  if (platform === "page" && !page) return new NextResponse("Not found", { status: 404 });
   const destination =
     store === "app_store"
-      ? `https://apps.apple.com/app/apple-store/id6817668758?pt=129537733&ct=${app ? app.ct : `${platform}_bio`}&mt=8`
-      : playUrlWithTags(app ? app.utm : `utm_source=${platform}&utm_medium=organic&utm_campaign=bio_sep26`);
+      ? `https://apps.apple.com/app/apple-store/id6817668758?pt=129537733&ct=${page ? `web_${page.campaign}` : app ? app.ct : `${platform}_bio`}&mt=8`
+      : page
+        ? playStoreUrl({ source: "nawahapp.net", ...page })
+        : playUrlWithTags(app ? app.utm : `utm_source=${platform}&utm_medium=organic&utm_campaign=bio_sep26`);
 
   const key = process.env.NEXT_PUBLIC_POSTHOG_KEY;
   const mode = req.headers.get("sec-fetch-mode");
   const site = req.headers.get("sec-fetch-site");
-  // home_*, tool_due and doctors buttons live only on nawahapp.net pages.
-  const fromOurPage = platform.startsWith("home_") || platform === "tool_due" || platform === "doctors";
+  // page, home_*, tool_due and doctors buttons live only on nawahapp.net pages.
+  const fromOurPage = platform === "page" || platform.startsWith("home_") || platform === "tool_due" || platform === "doctors";
   if (key) {
     after(() =>
       fetch("https://eu.i.posthog.com/i/v0/e/", {
@@ -77,11 +90,12 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ plat
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           api_key: key,
-          event: app ? app.event : "bio_link_click",
+          event: page ? "page_download_click" : app ? app.event : "bio_link_click",
           distinct_id: crypto.randomUUID(),
           properties: {
             platform,
             store,
+            ...(page && { campaign: page.campaign, page: page.content }),
             country: req.headers.get("x-vercel-ip-country"),
             is_bot: isBot({ ua, mode, site }, fromOurPage),
             // Kept so the filter can be audited and re-tuned in PostHog.

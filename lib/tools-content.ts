@@ -49,15 +49,15 @@ export const TOOLS: ToolDef[] = [
       {
         q: { en: "How accurate is the due date?", ar: "ما مدى دقة موعد الولادة المتوقع؟" },
         a: {
-          en: "It is an estimate. Pregnancy normally lasts from 37 to 42 weeks from the first day of the last period, so the birth can come before or after the date.",
-          ar: "هو موعد تقديري. يستمر الحمل عادةً من ٣٧ إلى ٤٢ أسبوعاً من أول يوم في آخر دورة، لذلك قد تأتي الولادة قبل الموعد أو بعده.",
+          en: "It is an estimate. Pregnancy normally lasts from 37 to 42 weeks from the first day of the last period, so the birth can come before or after the date. It helps to know the [signs of labour](/father/labour-signs) early.",
+          ar: "هو موعد تقديري. يستمر الحمل عادةً من ٣٧ إلى ٤٢ أسبوعاً من أول يوم في آخر دورة، لذلك قد تأتي الولادة قبل الموعد أو بعده. ومن المفيد معرفة [علامات المخاض](/father/labour-signs) مبكراً.",
         },
       },
       {
         q: { en: "What if we do not know the date of the last period?", ar: "كيف نحسب الحمل إذا لم نعرف تاريخ آخر دورة؟" },
         a: {
-          en: "The dating scan, an ultrasound at around 10 to 14 weeks, estimates the week and the due date more accurately than the calendar.",
-          ar: "يحدد فحص السونار بين الأسبوعين ١٠ و١٤ تقريباً عمر الحمل وموعد الولادة بدقة أكبر من الحساب بالتاريخ.",
+          en: "The dating scan, an ultrasound at around 10 to 14 weeks, estimates the week and the due date more accurately than the calendar. It falls in [month 3 or 4](/guide/3).",
+          ar: "يحدد فحص السونار بين الأسبوعين ١٠ و١٤ تقريباً عمر الحمل وموعد الولادة بدقة أكبر من الحساب بالتاريخ، وموعده في [الشهر الثالث](/guide/3) أو بداية الرابع.",
         },
       },
       {
@@ -84,7 +84,7 @@ export const TOOLS: ToolDef[] = [
         retrieved: "2026-12-29",
       },
     ],
-    updated: "2026-12-29",
+    updated: "2026-12-30",
   },
   {
     slug: "weeks-months",
@@ -105,15 +105,15 @@ export const TOOLS: ToolDef[] = [
       {
         q: { en: "How many months is 28 weeks pregnant?", ar: "٢٨ أسبوع كم شهر للحامل؟" },
         a: {
-          en: "Week 28 is the last week of month 7: a little over six full calendar months since the last period. Month 8 starts in week 29.",
-          ar: "الأسبوع ٢٨ هو آخر أسابيع الشهر السابع، أي أكثر قليلاً من ستة أشهر ميلادية كاملة منذ آخر دورة. ويبدأ الشهر الثامن من الأسبوع ٢٩.",
+          en: "Week 28 is the last week of month 7: a little over six full calendar months since the last period. [Month 8](/guide/8) starts in week 29.",
+          ar: "الأسبوع ٢٨ هو آخر أسابيع الشهر السابع، أي أكثر قليلاً من ستة أشهر ميلادية كاملة منذ آخر دورة. ويبدأ [الشهر الثامن](/guide/8) من الأسبوع ٢٩.",
         },
       },
       {
         q: { en: "Which week does month 9 start?", ar: "الشهر التاسع يبدأ من أي أسبوع؟" },
         a: {
-          en: "In this chart month 9 starts in week 33 and runs to week 40. Some doctors and apps start it a few weeks later, so go by the week when you talk to your doctor.",
-          ar: "في هذا الجدول يبدأ الشهر التاسع من الأسبوع ٣٣ ويستمر حتى الأسبوع ٤٠. وقد تجعل جداول أخرى بدايته بعد ذلك ببضعة أسابيع، لذلك يبقى رقم الأسبوع هو الأدق عند الحديث مع الطبيب.",
+          en: "In this chart [month 9](/guide/9) starts in week 33 and runs to week 40. Some doctors and apps start it a few weeks later, so go by the week when you talk to your doctor.",
+          ar: "في هذا الجدول يبدأ [الشهر التاسع](/guide/9) من الأسبوع ٣٣ ويستمر حتى الأسبوع ٤٠. وقد تجعل جداول أخرى بدايته بعد ذلك ببضعة أسابيع، لذلك يبقى رقم الأسبوع هو الأدق عند الحديث مع الطبيب.",
         },
       },
       {
@@ -124,7 +124,7 @@ export const TOOLS: ToolDef[] = [
         },
       },
     ],
-    updated: "2026-12-29",
+    updated: "2026-12-30",
   },
   {
     slug: "weight-gain",
@@ -134,49 +134,81 @@ export const TOOLS: ToolDef[] = [
       ar: "حاسبة زيادة الوزن في الحمل حسب كتلة الجسم | نواة",
     },
     description: {
-      en: "How much weight should you gain in pregnancy? Enter your height and pre-pregnancy weight to see the healthy range for your BMI, from CDC guidance.",
-      ar: "كم كيلو تزيد الحامل؟ أدخلوا الطول والوزن قبل الحمل لمعرفة المدى الصحي لزيادة الوزن حسب مؤشر كتلة الجسم، وفق إرشادات CDC الأمريكية.",
+      en: "How much weight should you gain in pregnancy? Enter your height and pre-pregnancy weight to see the healthy range for your BMI, from the US NIH.",
+      ar: "كم كيلو تزيد الحامل؟ أدخلوا الطول والوزن قبل الحمل لمعرفة المدى الصحي لزيادة الوزن حسب مؤشر كتلة الجسم، وفق المعاهد الوطنية للصحة الأمريكية.",
     },
     intro: {
-      en: "How much weight is \"healthy\" to gain depends on your weight before pregnancy, not a single number for everyone. These ranges come from the CDC, based on the Institute of Medicine's 2009 guidelines.",
-      ar: "يعتمد المقدار الصحي لزيادة الوزن على وزن الأم قبل الحمل، ولا يوجد رقم واحد يناسب الجميع. هذه المعدلات صادرة عن مراكز السيطرة على الأمراض الأمريكية (CDC)، استناداً إلى إرشادات معهد الطب الأمريكي لعام ٢٠٠٩.",
+      en: "How much weight is \"healthy\" to gain depends on your weight before pregnancy, not a single number for everyone. These ranges come from the US National Institutes of Health (NIH) and are for a pregnancy with one baby.",
+      ar: "يعتمد المقدار الصحي لزيادة الوزن على وزن الأم قبل الحمل، ولا يوجد رقم واحد يناسب الجميع. هذه المعدلات صادرة عن المعاهد الوطنية للصحة الأمريكية (NIH)، وهي للحمل بجنين واحد.",
     },
     citations: [
       {
-        id: "cdc-weight-gain",
-        org: "CDC",
-        title: {
-          en: "Weight Gain During Pregnancy",
-          ar: "زيادة الوزن أثناء الحمل",
-        },
-        url: "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/index.html",
-        retrieved: "2026-09-15",
+        id: "niddk-weight-gain",
+        org: "NIH (NIDDK)",
+        title: { en: "Health Tips for Pregnant Women", ar: "نصائح صحية للحامل" },
+        url: "https://www.niddk.nih.gov/health-information/weight-management/healthy-eating-physical-activity-for-life/health-tips-for-pregnant-women",
+        retrieved: "2026-12-30",
+      },
+      {
+        id: "medlineplus-weight-gain",
+        org: "MedlinePlus",
+        title: { en: "Managing your weight gain during pregnancy", ar: "التعامل مع زيادة الوزن في الحمل" },
+        url: "https://medlineplus.gov/ency/patientinstructions/000603.htm",
+        retrieved: "2026-12-30",
       },
       {
         id: "nhs-weight-gain",
         org: "NHS",
         title: { en: "Weight gain in pregnancy", ar: "زيادة الوزن في الحمل" },
-        url: "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/weight-gain/",
-        retrieved: "2026-12-29",
+        url: "https://www.nhs.uk/pregnancy/keeping-well/weight-gain/",
+        retrieved: "2026-12-30",
+      },
+      {
+        id: "nhs-pre-eclampsia",
+        org: "NHS",
+        title: { en: "Pre-eclampsia", ar: "تسمم الحمل" },
+        url: "https://www.nhs.uk/conditions/pre-eclampsia/",
+        retrieved: "2026-12-30",
       },
     ],
     faqs: [
       {
         q: { en: "When does most of the weight gain happen?", ar: "متى تحدث معظم زيادة الوزن في الحمل؟" },
         a: {
-          en: "Mostly after week 20. The range above is for the whole pregnancy with one baby; twins have their own range, so ask your doctor.",
-          ar: "غالباً بعد الأسبوع ٢٠. والمدى الذي تعرضه الحاسبة هو للحمل كله وبجنين واحد، أما الحمل بتوأم فله مدى مختلف يحدده الطبيب.",
+          en: "Mostly after week 20. The first three months usually add only 1 to 2 kg.",
+          ar: "غالباً بعد الأسبوع ٢٠. ولا تضيف الأشهر الثلاثة الأولى عادةً إلا كيلو إلى ٢ كيلو.",
+        },
+      },
+      {
+        q: { en: "How much weight should you gain with twins?", ar: "كم كيلو تزيد الحامل بتوأم؟" },
+        a: {
+          en: "More than with one baby. A woman of normal weight usually needs 16.5 to 24.5 kg (37 to 54 lb). Your doctor sets the range that fits you.",
+          ar: "أكثر من الحمل بجنين واحد. تحتاج الحامل ذات الوزن الطبيعي عادةً إلى زيادة من ١٦٫٥ إلى ٢٤٫٥ كيلو، ويحدد الطبيب المدى المناسب لكل حالة.",
+        },
+      },
+      {
+        q: { en: "Should you diet if you gain more than the range?", ar: "هل يناسب الرجيم الحامل إذا زاد وزنها أكثر من المدى؟" },
+        a: {
+          en: "No. Pregnancy is not the time to diet or try to lose weight. Look at food choices and movement with your doctor; our [healthy pregnancy meals](/articles/father_expansion/healthy-pregnancy-meals-father-guide) can help.",
+          ar: "لا. الحمل ليس وقتاً للرجيم أو لمحاولة إنقاص الوزن. الأفضل مراجعة نوع الأكل والحركة مع الطبيب، وفي مقال [أكلات صحية للحامل](/articles/father_expansion/healthy-pregnancy-meals-father-guide) أفكار تساعد.",
+        },
+      },
+      {
+        q: { en: "When is swelling a reason to call the doctor?", ar: "متى يستدعي التورم الاتصال بالطبيب؟" },
+        a: {
+          en: "Call straight away for sudden swelling of the face, hands or feet, a severe headache, vision problems or pain below the ribs. These can be signs of [pre-eclampsia](/glossary#preeclampsia) and do not wait for the next visit.",
+          ar: "يجب الاتصال فوراً عند تورم مفاجئ في الوجه أو اليدين أو القدمين، أو صداع شديد، أو مشكلات في الرؤية، أو ألم أسفل الأضلاع. قد تكون هذه علامات [تسمم الحمل](/glossary#preeclampsia)، ولا تنتظر الموعد القادم.",
         },
       },
     ],
-    updated: "2026-12-29",
+    updated: "2026-12-30",
   },
   {
     slug: "ovulation",
     title: { en: "Ovulation calculator", ar: "حاسبة التبويض" },
     metaTitle: {
-      en: "Ovulation Calculator | Nawah",
-      ar: "حاسبة أيام التبويض | نواة",
+      en: "Ovulation Calculator and Fertile Days | Nawah",
+      ar: "حاسبة التبويض وأيام الخصوبة | نواة",
     },
     description: {
       en: "Ovulation calculator: enter your last period and average cycle length to see your likely ovulation day and your most fertile days.",
@@ -188,11 +220,11 @@ export const TOOLS: ToolDef[] = [
     },
     citations: [
       {
-        id: "omnicalculator-luteal",
-        org: "Omni Calculator",
-        title: { en: "Luteal Phase Calculator", ar: "حاسبة مرحلة الجسم الأصفر" },
-        url: "https://www.omnicalculator.com/health/luteal-phase",
-        retrieved: "2026-09-15",
+        id: "clevelandclinic-luteal",
+        org: "Cleveland Clinic",
+        title: { en: "Luteal Phase", ar: "الطور الأصفري" },
+        url: "https://my.clevelandclinic.org/health/body/24417-luteal-phase",
+        retrieved: "2026-12-30",
       },
       {
         id: "nhs-fertility",
@@ -220,12 +252,12 @@ export const TOOLS: ToolDef[] = [
       {
         q: { en: "Can the calculator help choose a boy or a girl?", ar: "هل تفيد حاسبة التبويض للحمل بولد أو ببنت؟" },
         a: {
-          en: "No. It estimates fertile days only and cannot choose the baby's sex.",
-          ar: "لا. الحاسبة تقدّر أيام الخصوبة فقط، ولا تحدد جنس الجنين.",
+          en: "No. It estimates fertile days only and cannot choose the baby's sex. Read [what science says about guessing the sex](/articles/gender_prediction/baby-gender-prediction-myths).",
+          ar: "لا. الحاسبة تقدّر أيام الخصوبة فقط، ولا تحدد جنس الجنين. وفي مقال [معرفة جنس الجنين](/articles/gender_prediction/baby-gender-prediction-myths) ما يقوله العلم.",
         },
       },
     ],
-    updated: "2026-12-29",
+    updated: "2026-12-30",
   },
   {
     slug: "kick-counter",
@@ -262,15 +294,15 @@ export const TOOLS: ToolDef[] = [
       {
         q: { en: "When should kick counting start?", ar: "متى تبدأ حركة الجنين ومتى يبدأ العد؟" },
         a: {
-          en: "A regular pattern usually shows by the third trimester, around week 28. Counting is most useful from then, at a time of day when the baby is usually active.",
-          ar: "يظهر نمط منتظم للحركة عادةً مع بداية الثلث الثالث، أي نحو الأسبوع ٢٨. عندها يفيد العد أكثر، في وقت من اليوم يكون فيه الجنين نشيطاً عادةً.",
+          en: "A regular pattern usually shows by the third trimester, around week 28. Counting is most useful from then, at a time of day when the baby is usually active. More in [what matters in the baby's movements](/father/baby-movements).",
+          ar: "يظهر نمط منتظم للحركة عادةً مع بداية الثلث الثالث، أي نحو الأسبوع ٢٨. عندها يفيد العد أكثر، في وقت من اليوم يكون فيه الجنين نشيطاً عادةً. والتفاصيل في صفحة [حركة الجنين](/father/baby-movements).",
         },
       },
       {
         q: { en: "What if there are fewer than 10 movements in two hours?", ar: "ماذا نفعل إذا قلّت الحركات عن ١٠ خلال ساعتين؟" },
         a: {
-          en: "Tell the doctor. If the usual pattern has changed or the movements are fewer, call straight away, even in the middle of the night. Do not wait until the next day.",
-          ar: "يجب إبلاغ الطبيب. وإذا تغيّر نمط الحركة المعتاد أو قلّت الحركة، يجب الاتصال فوراً حتى لو كان الوقت منتصف الليل، وعدم الانتظار إلى اليوم التالي.",
+          en: "Call the doctor or the maternity unit straight away, even in the middle of the night. Do the same if the usual pattern has changed, whatever the number. Do not wait until the next day.",
+          ar: "يجب الاتصال بالطبيب أو المستشفى فوراً، حتى لو كان الوقت منتصف الليل. وكذلك إذا تغيّر نمط الحركة المعتاد مهما كان العدد. ولا يصح الانتظار إلى اليوم التالي.",
         },
       },
       {
@@ -281,7 +313,7 @@ export const TOOLS: ToolDef[] = [
         },
       },
     ],
-    updated: "2026-12-29",
+    updated: "2026-12-30",
   },
   {
     slug: "contraction-timer",
@@ -318,15 +350,15 @@ export const TOOLS: ToolDef[] = [
       {
         q: { en: "How do we tell real labour from false labour?", ar: "ما الفرق بين الطلق الحقيقي والطلق الكاذب؟" },
         a: {
-          en: "Real contractions become longer, stronger and more frequent. Braxton Hicks tightenings are usually painless, do not last long and do not build up.",
-          ar: "انقباضات الطلق الحقيقي تطول وتشتد وتتقارب مع الوقت. أما الطلق الكاذب (براكستون هيكس) فيكون عادةً بلا ألم، ولا يستمر طويلاً ولا يشتد.",
+          en: "Real contractions become longer, stronger and more frequent. Braxton Hicks tightenings are usually painless, do not last long and do not build up. All the signs are in [when to take her to hospital](/father/labour-signs).",
+          ar: "انقباضات الطلق الحقيقي تطول وتشتد وتتقارب مع الوقت. أما الطلق الكاذب (براكستون هيكس) فيكون عادةً بلا ألم، ولا يستمر طويلاً ولا يشتد. وكل العلامات في صفحة [علامات المخاض](/father/labour-signs).",
         },
       },
       {
         q: { en: "When should we call the hospital?", ar: "متى يجب الاتصال بالمستشفى؟" },
         a: {
-          en: "When contractions are regular and come every 5 minutes or more often. Call urgently if one lasts longer than 2 minutes or if there are 6 or more in 10 minutes, and also if the waters break, there is bleeding or the baby moves less.",
-          ar: "عندما تصبح الانقباضات منتظمة وتتكرر كل ٥ دقائق أو أقل. ويجب الاتصال بشكل عاجل إذا استمرت انقباضة أكثر من دقيقتين، أو تكررت ٦ مرات أو أكثر خلال ١٠ دقائق، وكذلك عند نزول ماء الرأس أو حدوث نزيف أو قلة حركة الجنين.",
+          en: "When contractions are regular and come every 5 minutes or more often. Call urgently if one lasts longer than 2 minutes or if there are 6 or more in 10 minutes, and also if the waters break, there is bleeding or the baby moves less. Before week 37, call at any sign of labour without waiting for the timer.",
+          ar: "عندما تصبح الانقباضات منتظمة وتتكرر كل ٥ دقائق أو أقل. ويجب الاتصال بشكل عاجل إذا استمرت انقباضة أكثر من دقيقتين، أو تكررت ٦ مرات أو أكثر خلال ١٠ دقائق، وكذلك عند نزول ماء الرأس أو حدوث نزيف أو قلة حركة الجنين. وقبل الأسبوع ٣٧ يجب الاتصال عند أي علامة على المخاض من دون انتظار المؤقت.",
         },
       },
       {
@@ -337,7 +369,7 @@ export const TOOLS: ToolDef[] = [
         },
       },
     ],
-    updated: "2026-12-29",
+    updated: "2026-12-30",
   },
 ];
 

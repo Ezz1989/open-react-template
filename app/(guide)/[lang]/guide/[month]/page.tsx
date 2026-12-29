@@ -320,7 +320,7 @@ export default async function GuideMonthPage({
             <a
               className="btn btn-primary"
               href={guidePlayUrl(locale, doc.month)}
-              rel="noopener"
+              rel="nofollow noopener"
             >
               {doc.cta.button[locale]}
             </a>

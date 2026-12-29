@@ -5,7 +5,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { playStoreUrl, playUrlWithTags } from "../lib/constants.ts";
+import { PAGE_CAMPAIGNS, playStoreUrl, playUrlWithTags } from "../lib/constants.ts";
 
 const APP = new URL("../.next/server/app/", import.meta.url);
 const read = (p) => readFileSync(new URL(p, APP), "utf8");
@@ -27,18 +27,28 @@ test("the app receives exactly the tags Play Console sees", () => {
   }
 });
 
-test("every tagged Play link in the built pages has a matching referrer", () => {
+// Content pages link to /go/page since 2026-12-30 (it picks the store by device); home and FAQ keep one button per store.
+test("every store link in the built pages carries tags the store will receive", () => {
   let n = 0;
+  let pages = 0;
   for (const f of readdirSync(APP, { recursive: true })) {
     if (!f.endsWith(".html")) continue;
-    for (const [, href] of read(f.replaceAll("\\", "/")).matchAll(/href="(https:\/\/play\.google\.com\/[^"]+)"/g)) {
+    const html = read(f.replaceAll("\\", "/"));
+    for (const [, href] of html.matchAll(/href="(\/go\/page[^"]*)"/g)) {
+      const q = new URL(unescape(href), "https://www.nawahapp.net").searchParams;
+      assert.ok(Object.hasOwn(PAGE_CAMPAIGNS, q.get("c")), `${f}: ${href}`);
+      assert.match(q.get("t"), /^[\w-]{1,120}$/, f); // the same check as app/go/[platform]/route.ts
+      pages++;
+    }
+    for (const [, href] of html.matchAll(/href="(https:\/\/play\.google\.com\/[^"]+)"/g)) {
       const url = unescape(href);
       if (!url.includes("utm_")) continue;
       assert.deepEqual(received(url), plain(url), f);
       n++;
     }
   }
-  assert.ok(n > 100, `only ${n} tagged links found`);
+  assert.ok(n >= 4, `only ${n} tagged Play links found`);
+  assert.ok(pages > 100, `only ${pages} /go/page links found`);
 });
 
 test("/play sends the whole referrer in its real Location header", () => {

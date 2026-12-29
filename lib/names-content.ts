@@ -67,7 +67,7 @@ export const NAME_QUOTES: Localized[] = [
 export const NAMES_BOYS = {
   title: { en: "Boy names", ar: "أسماء أولاد" },
   heading: { en: "Boy names and their meanings", ar: "أسماء أولاد ومعانيها" },
-  metaTitle: { en: "Boy Names With Meanings | Nawah", ar: "أسماء أولاد ومعانيها | نواة" },
+  metaTitle: { en: "Boy Names With Meanings | Nawah", ar: "أسماء أولاد ومعانيها: قائمة أسماء مواليد | نواة" },
   description: {
     en: "Boy names with the meaning of each one in plain words, in Arabic and English, to help both parents choose their son's name together.",
     ar: "أسماء أولاد ومعانيها في قائمة واحدة: معنى كل اسم بكلمات بسيطة، بالعربية والإنجليزية، ليختار الأب والأم اسم المولود معاً.",
@@ -77,9 +77,76 @@ export const NAMES_BOYS = {
 export const NAMES_GIRLS = {
   title: { en: "Girl names", ar: "أسماء بنات" },
   heading: { en: "Girl names and their meanings", ar: "أسماء بنات ومعانيها" },
-  metaTitle: { en: "Girl Names With Meanings | Nawah", ar: "أسماء بنات ومعانيها | نواة" },
+  metaTitle: { en: "Girl Names With Meanings | Nawah", ar: "أسماء بنات ومعانيها: قائمة أسماء مواليد | نواة" },
   description: {
     en: "Girl names with the meaning of each one in plain words, in Arabic and English, to help both parents choose their daughter's name together.",
     ar: "أسماء بنات ومعانيها في قائمة واحدة: معنى كل اسم بكلمات بسيطة، بالعربية والإنجليزية، ليختار الأب والأم اسم المولودة معاً.",
   },
 } as const;
+
+/** Under each list (2026-12-30): the pages were a list with almost no text. Deadlines come from the two registration
+ *  articles they link to; matching and the free first match from ../Social Media/APP_FEATURES.md #4. */
+export const NAMES_QA: Record<"hub" | "boys" | "girls", { q: Localized; a: Localized }[]> = {
+  hub: [
+    {
+      q: { en: "How do we choose the baby's name?", ar: "كيف نختار اسم المولود؟" },
+      a: {
+        en: "Start with the meaning. Then say the name aloud with the father's name and the family name, and write it in Arabic and in English. Keep a short list instead of one name, and decide after the birth if you like. This list has {n} names, each with its meaning.",
+        ar: "ابدؤوا بالمعنى، ثم انطقوا الاسم مع اسم الأب واسم العائلة، واكتبوه بالعربية والإنجليزية. وتفيد قائمة قصيرة أكثر من اسم واحد، ويمكن حسم الاختيار بعد الولادة. تضم هذه القائمة {n} اسماً، ومع كل اسم معناه.",
+      },
+    },
+    {
+      q: { en: "When must the name be ready?", ar: "متى يجب أن يكون الاسم جاهزاً؟" },
+      a: {
+        en: "Before you register the birth. The deadline is [15 days in Egypt](/articles/newborn_admin/registering-newborn-in-egypt) and [30 days in Saudi Arabia](/articles/newborn_admin/newborn-registration-saudi-arabia).",
+        ar: "قبل تسجيل المولود. والمهلة [١٥ يوماً في مصر](/articles/newborn_admin/registering-newborn-in-egypt) و[٣٠ يوماً في السعودية](/articles/newborn_admin/newborn-registration-saudi-arabia).",
+      },
+    },
+    {
+      q: { en: "How can both parents agree on one name?", ar: "كيف يتفق الأب والأم على اسم واحد؟" },
+      a: {
+        en: "In the Nawah app each of you goes through the names on your own phone. When you both like the same name, it appears as a match. The first match is free, and the rest open with Nawah Premium.",
+        ar: "في تطبيق نواة يتصفح كل من الأب والأم الأسماء على هاتفه، وعندما يعجب الاثنين الاسم نفسه يظهر تطابق. التطابق الأول مجاني، وتفتح نواة بريميوم الباقي.",
+      },
+    },
+    {
+      q: { en: "What does the word \"popular\" mean on a name?", ar: "ماذا تعني كلمة «شائع» على الاسم؟" },
+      a: {
+        en: "It is our own ranking in the app, not an official count of newborns.",
+        ar: "هو ترتيب نضعه في التطبيق، وليس إحصاءً رسمياً لأسماء المواليد.",
+      },
+    },
+  ],
+  boys: [
+    {
+      q: { en: "How many boy names are on this page?", ar: "كم اسم ولد في هذه القائمة؟" },
+      a: {
+        en: "{n} names, each with its meaning. Tap a name to open its own page. Still undecided? The [full list of baby names](/names) shows boys and girls together.",
+        ar: "{n} اسماً، ومع كل اسم معناه. وبالضغط على الاسم تفتح صفحته. وتعرض [قائمة كل الأسماء](/names) أسماء الأولاد والبنات معاً.",
+      },
+    },
+    {
+      q: { en: "When can we know that the baby is a boy?", ar: "متى نعرف أن المولود ولد؟" },
+      a: {
+        en: "The [20-week scan](/father/scan-20-weeks) can often show it, if you ask and the hospital tells parents. The shape of the bump and food cravings do not: see [the myths about the baby's sex](/articles/gender_prediction/baby-gender-prediction-myths). A short list of girl names too is a safe plan.",
+        ar: "كثيراً ما يظهر جنس الجنين في [سونار الأسبوع العشرين](/father/scan-20-weeks) لمن يسأل عنه. أما شكل البطن والوحم فلا يدلان عليه، كما يشرح مقال [معرفة جنس الجنين](/articles/gender_prediction/baby-gender-prediction-myths). ومن المفيد تجهيز قائمة قصيرة من أسماء البنات أيضاً.",
+      },
+    },
+  ],
+  girls: [
+    {
+      q: { en: "How many girl names are on this page?", ar: "كم اسم بنت في هذه القائمة؟" },
+      a: {
+        en: "{n} names, each with its meaning. Tap a name to open its own page, or go back to [all baby names](/names).",
+        ar: "{n} اسماً، ومع كل اسم معناه. وبالضغط على الاسم تفتح صفحته، ويمكن الرجوع إلى [كل أسماء المواليد](/names).",
+      },
+    },
+    {
+      q: { en: "How do we avoid a spelling mistake in the birth certificate?", ar: "كيف نتجنب الخطأ في كتابة الاسم في شهادة الميلاد؟" },
+      a: {
+        en: "Agree on one spelling in Arabic and in English before you go. Endings such as ة and ه, or ى and ا, change the written name. Then check every letter on the certificate before you leave the office. The papers and steps are in [registering a newborn in Egypt](/articles/newborn_admin/registering-newborn-in-egypt) and [in Saudi Arabia](/articles/newborn_admin/newborn-registration-saudi-arabia).",
+        ar: "اتفقوا على كتابة واحدة بالعربية والإنجليزية قبل الذهاب، فالتاء المربوطة والهاء، أو الألف المقصورة والممدودة، تغيّر الاسم المكتوب. ثم راجعوا كل حرف في الشهادة قبل مغادرة المكتب. والأوراق والخطوات في مقال [تسجيل المولود في مصر](/articles/newborn_admin/registering-newborn-in-egypt) ومقال [تسجيل المولود في السعودية](/articles/newborn_admin/newborn-registration-saudi-arabia).",
+      },
+    },
+  ],
+};

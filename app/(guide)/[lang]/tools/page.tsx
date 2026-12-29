@@ -9,6 +9,7 @@ import {
   shareImage,
 } from "@/lib/constants";
 import { TOOLS } from "@/lib/tools-content";
+import { RichText } from "@/components/guide/RichText";
 import { GuideHeader, GuideFooter } from "@/components/guide/GuideChrome";
 import { notFound } from "next/navigation";
 
@@ -26,10 +27,37 @@ export function generateStaticParams() {
 
 const HUB = {
   title: { en: "Pregnancy tools", ar: "أدوات الحمل" },
-  metaTitle: { en: "Pregnancy Calculators & Tools | Nawah", ar: "حاسبات وأدوات الحمل | نواة" },
+  metaTitle: { en: "Pregnancy Calculators & Tools | Nawah", ar: "حاسبات وأدوات الحمل المجانية | نواة" },
   description: {
-    en: "Due date, weeks-to-months, weight gain, ovulation, kick counter and contraction timer — six free pregnancy calculators.",
+    en: "Six free pregnancy calculators: due date, weeks to months, weight gain, ovulation, kick counter and contraction timer.",
     ar: "ست حاسبات مجانية للحمل: موعد الولادة بالميلادي والهجري، تحويل الأسابيع إلى أشهر، زيادة الوزن، التبويض، عداد ركلات الجنين، ومؤقت الطلق.",
+  },
+} as const;
+
+/** Which tool at which stage. Weeks: the tool pages themselves. */
+const WHEN = {
+  title: { en: "Which tool at which stage?", ar: "أي أداة تناسب كل مرحلة؟" },
+  steps: [
+    {
+      en: "Before pregnancy: the [ovulation calculator](/tools/ovulation) shows the most fertile days.",
+      ar: "قبل الحمل: تعرض [حاسبة التبويض](/tools/ovulation) أيام الخصوبة.",
+    },
+    {
+      en: "After a positive test: the [due date calculator](/tools/due-date), then [weeks to months](/tools/weeks-months) for the family's favourite question, and the [weight gain range](/tools/weight-gain).",
+      ar: "بعد ظهور نتيجة الاختبار: [حاسبة موعد الولادة](/tools/due-date)، ثم [تحويل الأسابيع إلى أشهر](/tools/weeks-months) للإجابة عن سؤال العائلة، و[مدى زيادة الوزن](/tools/weight-gain).",
+    },
+    {
+      en: "From about week 28: the [kick counter](/tools/kick-counter). If the baby moves less than usual, call the doctor straight away and do not start by counting.",
+      ar: "من الأسبوع ٢٨ تقريباً: [عداد الركلات](/tools/kick-counter). وإذا قلّت حركة الجنين عن المعتاد، يجب الاتصال بالطبيب فوراً وعدم البدء بالعد.",
+    },
+    {
+      en: "Near the birth: the [contraction timer](/tools/contraction-timer). Before week 37, call the hospital at any sign of labour.",
+      ar: "عند اقتراب الولادة: [مؤقت الطلق](/tools/contraction-timer). وقبل الأسبوع ٣٧ يجب الاتصال بالمستشفى عند أي علامة على المخاض.",
+    },
+  ],
+  note: {
+    en: "The results are estimates and do not replace your doctor.",
+    ar: "النتائج تقديرية ولا تغني عن الطبيب.",
   },
 } as const;
 
@@ -90,6 +118,16 @@ export default async function ToolsHubPage({
             </li>
           ))}
         </ol>
+
+        <section className="t-when">
+          <h2>{WHEN.title[locale]}</h2>
+          <ul>
+            {WHEN.steps.map((s) => (
+              <li key={s.en}><RichText text={s[locale]} locale={locale} /></li>
+            ))}
+          </ul>
+          <p>{WHEN.note[locale]}</p>
+        </section>
       </main>
 
       <GuideFooter locale={locale} />
@@ -112,6 +150,11 @@ export default async function ToolsHubPage({
           margin-bottom: 8px;
         }
         .t-hub-desc { display: block; font-size: 14px; line-height: 1.6; color: var(--fg-muted); }
+
+        .t-when { margin-top: 48px; padding: 0; max-width: 68ch; }
+        .t-when h2 { font-family: var(--font-display); font-size: 26px; font-weight: 400; margin-bottom: 16px; }
+        .t-when ul { padding-inline-start: 20px; list-style: disc; }
+        .t-when li, .t-when p { font-size: 17px; line-height: 1.8; margin-bottom: 12px; color: var(--fg-muted); }
 
         @media (max-width: 600px) {
           .t-hub-grid { grid-template-columns: 1fr; }

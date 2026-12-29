@@ -188,7 +188,7 @@ export default async function DueCohortPage({
                 ? "تطبيق نواة يحسب أسبوعك الفعلي بالضبط من تاريخك أنتِ، لا من تقدير عام، ويذكّرك بكل موعد."
                 : "The Nawah app calculates your exact week from your own dates, not a general estimate, and reminds you of every appointment."}
             </p>
-            <a className="btn btn-primary" href={toolsPlayUrl(locale, `due_${cohortSlug(cohort)}`)} rel="noopener">
+            <a className="btn btn-primary" href={toolsPlayUrl(locale, `due_${cohortSlug(cohort)}`)} rel="nofollow noopener">
               {/* Owner-approved download label (2026-11-06): plural, both parents. */}
               {locale === "ar" ? "حمِّلوا تطبيق الحمل" : "Get the app"}
             </a>
