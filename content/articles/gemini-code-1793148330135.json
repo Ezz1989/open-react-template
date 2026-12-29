@@ -19,29 +19,29 @@
   "imageQuery": "spinach leaves and broccoli on wooden table",
   "related": [
     "/ar/guide/1",
-    "/ar/guide/2",
-    "/ar/guide/3",
-    "/ar/articles/fasting/fasting-during-pregnancy"
+    "/ar/articles/mother_expansion/heartburn-during-pregnancy-causes-relief",
+    "/ar/articles/father_expansion/healthy-pregnancy-meals-father-guide",
+    "/ar/articles/food_safety/liver-during-pregnancy"
   ],
   "eyebrow": {
-    "ar": "دليل الأم — التغذية والمكملات",
-    "en": "Mother's Guide — Nutrition & Supplements"
+    "ar": "دليل الأم · التغذية والمكملات",
+    "en": "Mother's Guide · Nutrition & Supplements"
   },
   "title": {
-    "ar": "حمض الفوليك للحامل: الفوائد والجرعة اليومية الموصى بها",
-    "en": "Folic acid during pregnancy: Benefits and recommended daily dose"
+    "ar": "حمض الفوليك للحامل: الجرعة اليومية ومتى يؤخذ ومتى يُوقف",
+    "en": "Folic acid during pregnancy: daily dose, when to start and when to stop"
   },
   "metaTitle": {
-    "ar": "حمض الفوليك للحامل: الأهمية والجرعة | نواة",
-    "en": "Folic Acid in Pregnancy: Dose & Benefits | Nawah"
+    "ar": "حمض الفوليك للحامل: الجرعة ومتى يؤخذ ومن تحتاج ٥ ملجم | نواة",
+    "en": "Folic Acid in Pregnancy: Dose, 400 mcg or 5 mg | Nawah"
   },
   "description": {
-    "ar": "تعرّفي على أهمية حمض الفوليك للحامل، والجرعة اليومية الموصى بها ٤٠٠ ميكروجرام أو ٥ ملجم، وموعد البدء به وإيقافه لحماية جنينكِ من عيوب الأنبوب العصبي.",
-    "en": "Learn the importance of folic acid during pregnancy, the daily 400 mcg or 5 mg dose, and when to start and stop taking it to protect your baby."
+    "ar": "جرعة حمض الفوليك للحامل ٤٠٠ ميكروجرام يومياً، قبل الحمل بثلاثة أشهر وحتى الأسبوع ١٢. من تحتاج إلى ٥ ملجم، وهل يؤخذ قبل الأكل، ومتى يُوقف.",
+    "en": "Take 400 mcg of folic acid a day, ideally from 3 months before pregnancy until week 12. Who needs 5 mg, when to take it, and which foods have folate."
   },
   "standfirst": {
-    "ar": "دليلكِ الواضح لمعرفة الجرعة الدقيقة التي يحتاجها جسمكِ من حمض الفوليك، ومتى تبدئين بتناوله ومتى تتوقفين عنه بأمان.",
-    "en": "Your clear guide to knowing the exact dose of folic acid your body needs, and when to safely start and stop taking it."
+    "ar": "جرعة حمض الفوليك للحامل ٤٠٠ ميكروجرام (٠٫٤ ملجم) مرة كل يوم، تبدأ قبل الحمل بثلاثة أشهر إن أمكن أو فور معرفة الحمل، وتستمر حتى نهاية الأسبوع ١٢. وتحتاج بعض النساء إلى ٥ ملجم يومياً بوصفة طبية، مثل المصابات بالسكري أو الثلاسيميا. والاستمرار بعد الأسبوع ١٢ لا يضر الجنين.",
+    "en": "The folic acid dose in pregnancy is 400 micrograms (0.4 mg) once a day, ideally from 3 months before pregnancy or as soon as you find out, until the end of week 12. Some women need 5 mg a day on prescription, for example with diabetes or thalassaemia. Taking it for longer than 12 weeks will not harm the baby."
   },
   "sections": [
     {
@@ -51,99 +51,185 @@
       },
       "body": [
         {
-          "ar": "يُعد حمض الفوليك للحامل الفيتامين الأهم في بداية الحمل، وتنصح هيئة الخدمات الصحية البريطانية (NHS) بتناول ٤٠٠ ميكروجرام منه يومياً قبل الحمل وحتى الأسبوع ١٢. يحمي هذا المكمل طفلكِ من مشاكل خطيرة في نمو الدماغ والعمود الفقري تُعرف بعيوب الأنبوب العصبي مثل فتق الظهر. يبدأ تكوّن هذا الأنبوب في الأسابيع الأولى قبل أن تكتشفي حملكِ في كثير من الأحيان.",
-          "en": "Folic acid is the most important vitamin in early pregnancy, and the UK National Health Service (NHS) recommends taking 400 micrograms daily from before pregnancy until week 12. This supplement protects your baby from serious brain and spine development problems known as neural tube defects, such as spina bifida. This tube forms in the first weeks, often before you even know you are pregnant."
+          "ar": "يُعد حمض الفوليك للحامل من أهم المكملات في بداية الحمل، وتنصح هيئة الخدمات الصحية البريطانية (NHS) بتناول ٤٠٠ ميكروجرام منه يومياً قبل الحمل وحتى الأسبوع ١٢. يقلل هذا المكمل احتمال إصابة الطفل بمشاكل خطيرة في نمو الدماغ والعمود الفقري تُعرف بعيوب الأنبوب العصبي، مثل السنسنة المشقوقة (فتق الظهر). يكتمل انغلاق هذا الأنبوب عادة خلال الشهر الأول من الحمل، لذلك تكون البداية المبكرة مهمة.",
+          "en": "Folic acid is one of the most important supplements in early pregnancy, and the UK National Health Service (NHS) recommends taking 400 micrograms daily from before pregnancy until week 12. This supplement reduces the chance of serious brain and spine problems known as neural tube defects, such as spina bifida. This tube usually closes during the first month of pregnancy, which is why an early start matters."
         },
         {
-          "ar": "حمض الفوليك هو الشكل المصنّع من فيتامين ب٩، الذي يُسمى في الأطعمة الطبيعية باسم الفولات. يحتاج جسمكِ إلى هذا الفيتامين لبناء خلايا جديدة سليمة ودعم انقسامها السريع خلال الأسابيع الأولى من عمر الجنين. عندما تتناولين الحبة اليومية بانتظام، فإنكِ تمنحين طفلكِ الأساس الذي يحتاجه لبناء جهازه العصبي بشكل سليم.",
-          "en": "Folic acid is the synthetic form of vitamin B9, which is called folate in natural foods. Your body needs this vitamin to build healthy new cells and support their rapid division during the first weeks of the fetus's life. When you take your daily pill regularly, you give your baby the foundation needed to build a healthy nervous system."
+          "ar": "حمض الفوليك هو الشكل المصنّع من فيتامين ب٩، الذي يُسمى في الأطعمة الطبيعية باسم الفولات. يحتاج الجسم إلى هذا الفيتامين لبناء خلايا جديدة سليمة ودعم انقسامها السريع خلال الأسابيع الأولى من عمر الجنين. وقد يساعد المكمل أيضاً في الوقاية من مشاكل أخرى مثل الشفة الأرنبية وبعض أمراض القلب، وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
+          "en": "Folic acid is the synthetic form of vitamin B9, which is called folate in natural foods. The body needs this vitamin to build healthy new cells and support their rapid division during the first weeks of the fetus's life. The supplement can also help prevent other problems, such as cleft lip and palate or some heart conditions, according to the NHS."
         },
         {
-          "ar": "تتساءل كثيرات ما فوائد حمض الفوليك للحامل إلى جانب حماية الأعصاب. يساعد الفولات الموجود في غذائكِ والمكملات على تكوين خلايا الدم الحمراء الطبيعية لديكِ ولدى جنينكِ. هذا الدعم المستمر يقلل من شعوركِ بالإرهاق الناتج عن نقص الفيتامينات في الثلث الأول من الحمل.",
-          "en": "Many women wonder about the benefits of folic acid during pregnancy beyond nerve protection. Folate in your diet and supplements helps form normal red blood cells for both you and your baby. This steady support reduces fatigue caused by vitamin deficiency in the first trimester."
+          "ar": "ومن فوائد حمض الفوليك للحامل إلى جانب حماية الأعصاب أن الفولات الموجود في الغذاء والمكملات يساعد على تكوين خلايا الدم الحمراء الطبيعية، وقد يؤدي نقصه إلى نوع من فقر الدم.",
+          "en": "Beyond nerve protection, folate in the diet and supplements helps form normal red blood cells, and a lack of it can lead to a type of anaemia."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "medline-ntd",
+        "nidirect-folic",
+        "nhs-vitamin-b"
       ]
     },
     {
       "heading": {
-        "ar": "حمض الفوليك للحامل في الشهور الأولى والجرعة القياسية",
-        "en": "Folic acid during pregnancy in the first months and the standard dose"
+        "ar": "حمض الفوليك للحامل في الشهور الأولى: الجرعة اليومية",
+        "en": "Folic acid in the first months of pregnancy: the daily dose"
       },
       "body": [
         {
-          "ar": "تبلغ جرعة حمض الفوليك للحامل في الشهور الأولى ٤٠٠ ميكروجرام مرة واحدة كل يوم لأغلب النساء، وذلك وفقاً لهيئة الخدمات الصحية البريطانية (NHS). تعادل هذه الجرعة ٠.٤ ملجم على عبوات الأدوية المتوفرة في الصيدليات. يمكنكِ الحصول عليها كأقراص مستقلة أو ضمن حبوب فيتامينات الحمل الشاملة.",
-          "en": "The dose of folic acid during the first months of pregnancy is 400 micrograms once every day for most women, according to the NHS. This dose equals 0.4 mg on medicine packs available in pharmacies. You can get it as standalone tablets or within comprehensive prenatal vitamin pills."
+          "ar": "تبلغ جرعة حمض الفوليك للحامل في الشهور الأولى ٤٠٠ ميكروجرام مرة واحدة كل يوم لأغلب النساء، وذلك وفقاً لهيئة الخدمات الصحية البريطانية (NHS) ومنظمة الصحة العالمية. تعادل هذه الجرعة ٠٫٤ ملجم على عبوات الأدوية المتوفرة في الصيدليات. ويمكن الحصول عليها كأقراص مستقلة أو ضمن حبوب فيتامينات الحمل.",
+          "en": "The dose of folic acid during the first months of pregnancy is 400 micrograms once every day for most women, according to the NHS and the World Health Organization. This dose equals 0.4 mg on medicine packs available in pharmacies. It comes as standalone tablets or within prenatal vitamin pills."
         },
         {
-          "ar": "تتشتت بعض الأمهات بين أرقام الجرعات المختلفة المكتوبة على العبوات مثل ٤٠٠ ميكروجرام أو ١ ملجم أو ٥ ملجم. القاعدة الطبية بسيطة وتعتمد على تاريخكِ الصحي ونتائج تحاليلكِ الأولية. إذا لم يكن لديكِ أي عامل خطورة خاص، فإن الجرعة الوقائية القياسية تفي بالغرض تماماً.",
-          "en": "Some mothers get confused between the different dose numbers printed on boxes, such as 400 micrograms, 1 mg, or 5 mg. The medical rule is simple and depends on your health history and initial test results. If you have no special risk factors, the standard preventive dose is completely sufficient."
+          "ar": "تتشتت بعض الأمهات بين أرقام الجرعات المختلفة المكتوبة على العبوات مثل ٤٠٠ ميكروجرام أو ١ ملجم أو ٥ ملجم. القاعدة الطبية بسيطة وتعتمد على التاريخ الصحي للأم والأب. إذا لم يكن هناك أي عامل خطورة خاص، فإن الجرعة الوقائية القياسية تفي بالغرض. وتختلف التوصيات قليلاً بين البلدان، فالإرشادات الأمريكية تحدد للحامل ٦٠٠ ميكروجرام يومياً.",
+          "en": "Some mothers get confused between the different dose numbers printed on boxes, such as 400 micrograms, 1 mg, or 5 mg. The medical rule is simple and depends on the health history of the mother and father. Without special risk factors, the standard preventive dose is sufficient. Advice differs a little between countries: US guidance sets 600 micrograms a day in pregnancy."
         },
         {
-          "ar": "عند شرائكِ لفيتامينات متعددة مخصصة للحمل، اقرئي الملصق الخلفي للعبوة بعناية. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يجب التأكد من أن المكمل لا يحتوي على فيتامين أ (الريتينول)، لأن الكميات الكبيرة منه قد تضر بنمو الجنين. اختيار مكمل مخصص للحوامل يضمن لكِ الحصول على الفيتامينات الآمنة فقط.",
-          "en": "When buying multivitamins made for pregnancy, read the back label carefully. According to the NHS, you must make sure the supplement does not contain vitamin A (retinol), because large amounts of it can harm your baby's development. Choosing a supplement specifically made for pregnant women ensures you only get safe vitamins."
+          "ar": "عند شراء فيتامينات متعددة مخصصة للحمل، يجب قراءة الملصق الخلفي للعبوة بعناية. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، لا تتناول الحامل زيت كبد الحوت ولا أي مكمل يحتوي على فيتامين أ (الريتينول)، لأن كثرته قد تضر بنمو الجنين.",
+          "en": "When buying multivitamins made for pregnancy, read the back label carefully. According to the NHS, pregnant women should not take cod liver oil or any supplement containing vitamin A (retinol), because too much of it can harm the baby's development."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "who-folate",
+        "medline-folic"
       ]
     },
     {
       "heading": {
-        "ar": "حمض الفوليك للحامل 5 ملجم ومتى يصفه الطبيب",
-        "en": "Folic acid 5 mg during pregnancy and when a doctor prescribes it"
+        "ar": "حمض الفوليك للحامل ٥ ملجم ومن تحتاج إليه",
+        "en": "Folic acid 5 mg during pregnancy and who needs it"
       },
       "body": [
         {
-          "ar": "يصف الطبيب حمض الفوليك للحامل 5 ملجم يومياً إذا كان هُناك احتمال أعلى لإصابة الجنين بعيوب الأنبوب العصبي، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). هذه الجرعة العالية ليست لكل الحوامل، ولا تُؤخذ إلا بوصفة طبية بعد تقييم حالتكِ الصحية في العيادة. أما بخصوص حمض الفوليك للحامل 5 ملجم كم مرة باليوم، فالجرعة الموصى بها طبياً هي حبة واحدة يومياً حتى نهاية الأسبوع ١٢ من الحمل.",
-          "en": "A doctor prescribes 5 mg of folic acid daily if there is a higher chance of the baby having neural tube defects, according to the NHS. This high dose is not for all pregnant women and is only taken by prescription after evaluating your health at the clinic. As for how many times a day to take 5 mg folic acid, the medically recommended dose is once daily until the end of week 12 of pregnancy."
+          "ar": "يصف الطبيب حمض الفوليك للحامل ٥ ملجم يومياً إذا كان هناك احتمال أعلى لإصابة الجنين بعيوب الأنبوب العصبي، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). هذه الجرعة العالية ليست لكل الحوامل، ولا تُؤخذ إلا بوصفة طبية بعد تقييم الحالة الصحية في العيادة. والجرعة الموصى بها طبياً هي حبة واحدة يومياً عند التخطيط للحمل وحتى نهاية الأسبوع ١٢.",
+          "en": "A doctor prescribes 5 mg of folic acid daily if there is a higher chance of the baby having neural tube defects, according to the NHS. This high dose is not for all pregnant women and is only taken by prescription after a health evaluation at the clinic. The medically recommended dose is once daily when planning a pregnancy and until the end of week 12."
         },
         {
-          "ar": "يحدد الطبيب حاجتكِ لجرعة ٥ ملجم بناءً على عوامل واضحة تتعلق بكِ أو بزوجكِ. راجعي طبيبكِ منذ بداية التخطيط للحمل إذا انطبقت عليكِ إحدى الحالات التالية:",
-          "en": "Your doctor determines your need for the 5 mg dose based on clear factors related to you or your husband. Consult your doctor as soon as you start planning for pregnancy if any of the following apply to you:"
+          "ar": "يحدد الطبيب الحاجة لجرعة ٥ ملجم بناءً على عوامل واضحة تتعلق بالأم أو بالأب. راجعوا الطبيب منذ بداية التخطيط للحمل إذا انطبقت إحدى الحالات التالية، كما تذكرها هيئة الخدمات الصحية البريطانية (NHS) والكلية الملكية البريطانية لأطباء النساء والتوليد (RCOG):",
+          "en": "The doctor determines the need for the 5 mg dose based on clear factors related to the mother or the father. See the doctor as soon as you start planning a pregnancy if any of the following apply, as listed by the NHS and the UK Royal College of Obstetricians and Gynaecologists (RCOG):"
         }
       ],
-      "bullets": [
+      "table": {
+        "head": [
+          {
+            "ar": "الحالة",
+            "en": "Condition"
+          },
+          {
+            "ar": "تفاصيل مهمة",
+            "en": "Important details"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "إصابة الأم أو الأب بعيب في الأنبوب العصبي",
+              "en": "The mother or father has a neural tube defect"
+            },
+            {
+              "ar": "مثل السنسنة المشقوقة (فتق الظهر)",
+              "en": "Such as spina bifida"
+            }
+          ],
+          [
+            {
+              "ar": "وجود قريب للأم أو الأب مصاب بعيب في الأنبوب العصبي",
+              "en": "The mother or father has a relative with a neural tube defect"
+            },
+            {
+              "ar": "يُخبر الطبيب بصلة القرابة ونوع العيب",
+              "en": "Tell the doctor how close the relative is and which defect it is"
+            }
+          ],
+          [
+            {
+              "ar": "حمل سابق أصيب فيه الجنين بعيب في الأنبوب العصبي",
+              "en": "A previous pregnancy affected by a neural tube defect"
+            },
+            {
+              "ar": "٥ ملجم في الإرشادات البريطانية ومنظمة الصحة العالمية، و٤ ملجم في الإرشادات الأمريكية",
+              "en": "5 mg in UK and WHO guidance, 4 mg in US guidance"
+            }
+          ],
+          [
+            {
+              "ar": "إصابة الأم بمرض السكري",
+              "en": "The mother has diabetes"
+            },
+            {
+              "ar": "النوع الأول أو الثاني",
+              "en": "Type 1 or type 2"
+            }
+          ],
+          [
+            {
+              "ar": "فقر الدم المنجلي أو الثلاسيميا لدى الأم",
+              "en": "The mother has sickle cell anaemia or thalassaemia"
+            },
+            {
+              "ar": "توصي الكلية الملكية (RCOG) بالجرعة العالية طوال الحمل",
+              "en": "RCOG recommends the higher dose throughout pregnancy"
+            }
+          ],
+          [
+            {
+              "ar": "تناول أدوية الصرع أو أدوية فيروس نقص المناعة البشرية (HIV)",
+              "en": "Taking medicine for epilepsy or HIV"
+            },
+            {
+              "ar": "لا تُوقف هذه الأدوية قبل استشارة الطبيب المختص",
+              "en": "Do not stop these medicines before talking to the specialist"
+            }
+          ],
+          [
+            {
+              "ar": "مرض السيلياك (حساسية القمح)",
+              "en": "Coeliac disease"
+            },
+            {
+              "ar": "ضمن قائمة الكلية الملكية (RCOG)",
+              "en": "On the RCOG list"
+            }
+          ]
+        ]
+      },
+      "cites": [
+        "src1",
+        "rcog-vitamins",
+        "who-folate",
+        "medline-folic",
+        "nhs-epilepsy"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "الفرق بين جرعة ٤٠٠ ميكروجرام وجرعة ٥ ملجم",
+        "en": "The difference between the 400 mcg and 5 mg doses"
+      },
+      "body": [
         {
-          "ar": "إصابتكِ أنتِ أو والد الطفل بيب من عيوب الأنبوب العصبي مثل فتق الظهر.",
-          "en": "You or the baby's biological father have a neural tube defect such as spina bifida."
-        },
-        {
-          "ar": "وجود تاريخ عائلي لعيوب الأنبوب العصبي لدى أقاربكِ أو أقارب زوجكِ.",
-          "en": "You or your husband have a family history of neural tube defects."
-        },
-        {
-          "ar": "سبق لكِ الحمل بطفل مصاب بعيب في الأنبوب العصبي في تجربة سابقة.",
-          "en": "You had a previous pregnancy affected by a neural tube defect."
-        },
-        {
-          "ar": "إصابتكِ بمرض السكري قبل الحمل أو أثناءه.",
-          "en": "You have diabetes."
-        },
-        {
-          "ar": "تناولكِ لأدوية الصرع أو الأدوية المضادة للفيروسات القهقرية لعلاج فيروس نقص المناعة البشرية.",
-          "en": "You take anti-epilepsy medicine or antiretroviral medicine for HIV."
+          "ar": "الجرعتان من حمض الفوليك نفسه، والفرق في المقدار وفي من تحتاج إليه وطريقة الحصول عليه. ولا تُستبدل جرعة بأخرى دون الرجوع إلى الطبيب.",
+          "en": "Both doses are the same folic acid. They differ in the amount, who needs them and how to get them. Do not swap one for the other without asking the doctor."
         }
       ],
       "table": {
         "head": [
           {
             "ar": "نوع الجرعة",
-            "en": "Dose Type"
+            "en": "Dose type"
           },
           {
             "ar": "المقدار اليومي",
-            "en": "Daily Amount"
+            "en": "Daily amount"
           },
           {
-            "ar": "لمن توصف (وفقاً لـ NHS)",
-            "en": "Who It Is For (per NHS)"
+            "ar": "لمن توصف",
+            "en": "Who it is for"
           },
           {
             "ar": "طريقة الحصول عليها",
-            "en": "How to Get It"
+            "en": "How to get it"
           }
         ],
         "rows": [
@@ -153,7 +239,7 @@
               "en": "Standard preventive dose"
             },
             {
-              "ar": "٤٠٠ ميكروجرام (٠.٤ ملجم) مرة يومياً",
+              "ar": "٤٠٠ ميكروجرام (٠٫٤ ملجم) مرة يومياً",
               "en": "400 micrograms (0.4 mg) once daily"
             },
             {
@@ -175,8 +261,8 @@
               "en": "5 mg once daily"
             },
             {
-              "ar": "حالات السكري، أدوية الصرع، أو وجود تاريخ عائلي أو سابق لعيوب الأنبوب العصبي",
-              "en": "Diabetes, epilepsy medicines, or family/previous history of neural tube defects"
+              "ar": "حالات طبية محددة مثل السكري أو الثلاسيميا أو أدوية الصرع",
+              "en": "Specific conditions such as diabetes, thalassaemia or epilepsy medicines"
             },
             {
               "ar": "بوصفة طبية وتحت إشراف الطبيب",
@@ -191,138 +277,178 @@
     },
     {
       "heading": {
-        "ar": "حمض الفوليك للحامل متى يؤخذ ومتى اوقفه",
-        "en": "When to start taking folic acid during pregnancy and when to stop"
+        "ar": "حمض الفوليك للحامل: متى يؤخذ ومتى يُوقف",
+        "en": "When to start folic acid in pregnancy and when to stop"
       },
       "body": [
         {
-          "ar": "يُؤخذ حمض الفوليك للحامل يومياً قبل حدوث الحمل ويستمر حتى نهاية الأسبوع ١٢ من الحمل، وذلك وفقاً لتوصيات هيئة الخدمات الصحية البريطانية (NHS). إذا كنتِ تتساءلين عن حمض الفوليك للحامل متى يؤخذ في حال لم تتناوليه قبل الحمل، فابدئي به فور معرفتكِ بالخبر. لا تقلقي إذا تأخرتِ بضعة أسابيع قبل اكتشاف الحمل، فالأهم هو الالتزام اليومي منذ لحظة معرفتكِ.",
-          "en": "Folic acid is taken daily before pregnancy occurs and continues until the end of week 12 of pregnancy, according to NHS recommendations. If you are wondering when to take folic acid if you did not take it before getting pregnant, start as soon as you find out. Do not worry if you were a few weeks late before discovering your pregnancy; what matters is daily consistency from the moment you know."
+          "ar": "يُؤخذ حمض الفوليك للحامل يومياً قبل حدوث الحمل، ويُفضل البدء قبله بثلاثة أشهر، ويستمر حتى نهاية الأسبوع ١٢ من الحمل، وذلك وفقاً لتوصيات هيئة الخدمات الصحية البريطانية (NHS). ومن لم تتناوله قبل الحمل تبدأ به فور معرفتها بالخبر، والأهم هو الالتزام اليومي منذ تلك اللحظة.",
+          "en": "Folic acid is taken daily before pregnancy occurs, ideally starting 3 months before, and continues until the end of week 12 of pregnancy, according to NHS recommendations. A woman who did not take it before getting pregnant should start as soon as she finds out; what matters is daily consistency from that moment."
         },
         {
-          "ar": "تتساءل أمهات كثيرات عن حمض الفوليك للحامل متى اوقفه، وهل يجب الاستمرار عليه في حمض الفوليك للحامل في الشهر الرابع أو حمض الفوليك للحامل في الشهر الخامس. من الناحية الوقائية للأنبوب العصبي، تكتمل الفائدة الأساسية بنهاية الأسبوع ١٢، أي مع نهاية الشهر الثالث من الحمل. بعد هذا الموعد، لم يعد جنينكِ بحاجة إلى الجرعة الإضافية لحماية العمود الفقري لأنه قد تشكّل بالفعل.",
-          "en": "Many mothers ask when to stop folic acid, and whether to continue it in the fourth or fifth month of pregnancy. For neural tube prevention, the primary benefit is complete by the end of week 12, which is the end of the third month. After this point, your baby no longer needs the extra dose for spine protection because it has already formed."
+          "ar": "من الناحية الوقائية للأنبوب العصبي، تكتمل الفائدة الأساسية بنهاية الأسبوع ١٢، أي مع نهاية [الشهر الثالث من الحمل](/guide/3). بعد هذا الموعد، لم يعد الجنين بحاجة إلى الجرعة الإضافية لحماية العمود الفقري لأنه قد تشكّل بالفعل. والاستمرار على حمض الفوليك مدة أطول لا يضر الجنين.",
+          "en": "For neural tube prevention, the primary benefit is complete by the end of week 12, which is the end of the [third month of pregnancy](/guide/3). After this point, the baby no longer needs the extra dose for spine protection because it has already formed. Taking folic acid for longer will not harm the baby."
         },
         {
-          "ar": "في كثير من العيادات، يوصي الطبيب بالاستمرار على مكمل يحتوي على الفوليك مع الحديد بعد الشهر الثالث إذا أظهرت تحاليلكِ حاجة لدعم الدم والوقاية من الأنيميا. لذلك لا تتوقفي عن تناول أي مكمل وصفه طبيبكِ في الشهور الوسطى دون الرجوع إليه في زيارتكِ الدورية. طبيبكِ يقرأ صورة دمكِ الكاملة ويحدد ما يحتاجه جسمكِ في كل مرحلة.",
-          "en": "In many clinics, the doctor recommends continuing a supplement containing folic acid with iron after the third month if your tests show a need for blood support and anemia prevention. Therefore, do not stop taking any supplement prescribed by your doctor in the middle months without checking with them at your routine visit. Your doctor reads your complete blood count and determines what your body needs at each stage."
+          "ar": "وقد يوصي الطبيب بالاستمرار على مكمل يحتوي على الفوليك مع الحديد بعد الشهر الثالث لدعم الدم والوقاية من الأنيميا. لذلك لا يُوقف أي مكمل وصفه الطبيب في الشهور الوسطى دون الرجوع إليه في الزيارة الدورية، فهو يقرأ صورة الدم الكاملة ويحدد ما يحتاجه الجسم في كل مرحلة.",
+          "en": "The doctor may recommend continuing a supplement containing folic acid with iron after the third month for blood support and anaemia prevention. Therefore, do not stop taking any supplement prescribed by the doctor in the middle months without checking at the routine visit. The doctor reads the complete blood count and determines what the body needs at each stage."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "who-iron"
       ]
     },
     {
       "heading": {
-        "ar": "متى يؤخذ حمض الفوليك للحامل قبل الاكل أو بعده",
+        "ar": "متى يؤخذ حمض الفوليك للحامل: قبل الأكل أم بعده",
         "en": "When to take folic acid during pregnancy: before or after food"
       },
       "body": [
         {
-          "ar": "يمكنكِ تناول حبة حمض الفوليك للحامل في أي وقت من اليوم سواء قبل الأكل أو بعده، مع كوب من الماء. لا يشترط الأطباء معدة فارغة لامتصاص هذا الفيتامين، لذا اختاري التوقيت الأسهل والأنسب لروتينكِ اليومي. تثبيت موعد محدد كل يوم يساعدكِ على تذكر الجرعة وعدم تفويتها.",
-          "en": "You can take your folic acid tablet at any time of the day, either before or after food, with a glass of water. Doctors do not require an empty stomach to absorb this vitamin, so choose the easiest and most convenient time for your daily routine. Setting a fixed time every day helps you remember the dose and avoid missing it."
+          "ar": "يمكن تناول حبة حمض الفوليك للحامل في أي وقت من اليوم سواء قبل الأكل أو بعده، مع كوب من الماء. لا تشترط إرشادات هيئة الخدمات الصحية البريطانية (NHS) معدة فارغة لهذا الفيتامين، لذا يمكن اختيار التوقيت الأسهل والأنسب للروتين اليومي. تثبيت موعد محدد كل يوم يساعد على تذكر الجرعة وعدم تفويتها.",
+          "en": "A folic acid tablet can be taken at any time of the day, either before or after food, with a glass of water. NHS guidance does not require an empty stomach for this vitamin, so choose the easiest and most convenient time for the daily routine. Setting a fixed time every day helps with remembering the dose and avoiding missing it."
         },
         {
-          "ar": "إذا كنتِ تعانين من غثيان الصباح في الشهور الأولى، فإن أخذ الحبة بعد وجبة خفيفة أو في المساء قبل النوم يريح معدتكِ. لتسهيل الالتزام اليومي دون نسيان، اتبعي هذه الخطوات البسيطة:",
-          "en": "If you experience morning sickness in the first months, taking the pill after a light meal or in the evening before bed is gentler on your stomach. To make daily consistency easier without forgetting, follow these simple steps:"
+          "ar": "إذا كانت الحامل تعاني من غثيان الصباح في الشهور الأولى، فقد يكون أخذ الحبة بعد وجبة خفيفة أو في المساء قبل النوم أريح للمعدة. ويساعد على الالتزام اليومي ربط الحبة بعادة يومية ثابتة مثل وجبة الإفطار أو غسل الأسنان مساءً، ووضع العلبة في مكان واضح بعيداً عن الرطوبة ومتناول الأطفال.",
+          "en": "With morning sickness in the first months, taking the pill after a light meal or in the evening before bed may be gentler on the stomach. To make daily consistency easier, link the pill to a fixed daily habit, such as breakfast or brushing teeth at night, and keep the box in a visible place away from moisture and out of children's reach."
+        },
+        {
+          "ar": "عند نسيان حبة اليوم، تُؤخذ فور تذكرها، ثم الجرعة التالية في موعدها، ولا تُضاعف الجرعة لتعويض ما فات. وإذا كانت الحامل تتناول مضاداً لـ[حموضة المعدة](/articles/mother_expansion/heartburn-during-pregnancy-causes-relief)، فيجب ألا تأخذه خلال ساعتين من حبة حمض الفوليك.",
+          "en": "If today's pill is missed, take it as soon as you remember, then the next dose at the usual time, and do not double the dose to make up for a missed one. A woman who also takes an antacid for [heartburn](/articles/mother_expansion/heartburn-during-pregnancy-causes-relief) should not take it within 2 hours of the folic acid pill."
         }
       ],
-      "bullets": [
-        {
-          "ar": "اربطي أخذ الحبة بعادة يومية ثابتة مثل وجبة الإفطار أو غسل الأسنان مساءً.",
-          "en": "Link taking the pill to a fixed daily habit, such as breakfast or brushing your teeth at night."
-        },
-        {
-          "ar": "ضعي علبة الدواء في مكان واضح أمام عينيكِ بعيداً عن الرطوبة ومتناول الأطفال.",
-          "en": "Keep the medicine box in a visible place in front of you, away from moisture and out of children's reach."
-        },
-        {
-          "ar": "اشربي الحبة مع كوب كامل من الماء العادي بدلاً من الشاي أو القهوة.",
-          "en": "Take the pill with a full glass of plain water instead of tea or coffee."
-        },
-        {
-          "ar": "إذا نسيتِ حبة اليوم، خذيها فور تذكرها، ولا تضاعفي الجرعة في اليوم التالي لتعويض ما فاتكِ.",
-          "en": "If you miss today's pill, take it as soon as you remember, and do not double the dose the next day to make up for a missed one."
-        }
+      "cites": [
+        "nhs-folic-medicine",
+        "nhs-heartburn"
       ]
     },
     {
       "heading": {
-        "ar": "المصادر الغذائية الطبيعية مع مكمل حمض الفوليك للحامل",
-        "en": "Natural food sources alongside the folic acid supplement during pregnancy"
+        "ar": "الأطعمة الغنية بالفولات مع مكمل حمض الفوليك للحامل",
+        "en": "Foods rich in folate alongside the folic acid supplement"
       },
       "body": [
         {
-          "ar": "توصي هيئة الخدمات الصحية البريطانية (NHS) بتناول الأطعمة الغنية بالفولات الطبيعي بجانب حبة حمض الفوليك اليومية، وليس كبديل عنها. من الصعب جداً الحصول على الكمية الكافية لحماية جنينكِ من الطعام وحده مهما كان نظامكِ الغذائي متوازناً. لذلك يظل القرص اليومي ضرورياً طوال الأسابيع ١٢ الأولى.",
-          "en": "The NHS recommends eating foods rich in natural folate alongside your daily folic acid pill, not as a substitute for it. It is very difficult to get the amount needed to protect your baby from food alone, no matter how balanced your diet is. Therefore, the daily tablet remains essential throughout the first 12 weeks."
+          "ar": "توصي هيئة الخدمات الصحية البريطانية (NHS) بتناول الأطعمة الغنية بالفولات الطبيعي بجانب حبة حمض الفوليك اليومية، وليس كبديل عنها. من الصعب الحصول على الكمية الكافية لحماية الجنين من الطعام وحده مهما كان النظام الغذائي متوازناً. لذلك يظل القرص اليومي ضرورياً طوال الأسابيع ١٢ الأولى.",
+          "en": "The NHS recommends eating foods rich in natural folate alongside the daily folic acid pill, not as a substitute for it. It is difficult to get the amount needed to protect the baby from food alone, no matter how balanced the diet is. Therefore, the daily tablet remains necessary throughout the first 12 weeks."
         },
         {
-          "ar": "إضافة الفولات الطبيعي إلى وجباتكِ تدعم صحتكِ العامة وتمد جسمكِ بالألياف والمعادن الأخرى التي يحتاجها الحمل. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكنكِ العثور على الفولات في مجموعة من الأطعمة اليومية المتوفرة في مطبخكِ:",
-          "en": "Adding natural folate to your meals supports your overall health and gives your body fiber and other minerals needed during pregnancy. According to the NHS, you can find folate in a range of everyday foods available in your kitchen:"
+          "ar": "يذوب الفولات في الماء ويضيع جزء منه عند السلق، لذلك يُفضل طهو الخضروات على البخار. ويمكنكم العثور على الفولات في مجموعة من الأطعمة اليومية المتوفرة في المطبخ، وإضافتها إلى [وجبات الحامل الصحية](/articles/father_expansion/healthy-pregnancy-meals-father-guide):",
+          "en": "Folate dissolves in water and some of it is lost when vegetables are boiled, so steaming is better. You can find folate in a range of everyday foods available in the kitchen and add them to [healthy pregnancy meals](/articles/father_expansion/healthy-pregnancy-meals-father-guide):"
         }
       ],
-      "bullets": [
+      "table": {
+        "head": [
+          {
+            "ar": "مجموعة الطعام",
+            "en": "Food group"
+          },
+          {
+            "ar": "أمثلة",
+            "en": "Examples"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "الخضروات الورقية الخضراء",
+              "en": "Green leafy vegetables"
+            },
+            {
+              "ar": "السبانخ والملوخية والجرجير والكرنب، ومعها البروكلي",
+              "en": "Spinach, molokhia, rocket (arugula) and cabbage, plus broccoli"
+            }
+          ],
+          [
+            {
+              "ar": "البقوليات المطهوة جيداً",
+              "en": "Well-cooked legumes"
+            },
+            {
+              "ar": "العدس والفول والحمص والفاصوليا والبازلاء",
+              "en": "Lentils, fava beans, chickpeas, beans and peas"
+            }
+          ],
+          [
+            {
+              "ar": "الفواكه الحمضية",
+              "en": "Citrus fruits"
+            },
+            {
+              "ar": "البرتقال وعصيره",
+              "en": "Oranges and orange juice"
+            }
+          ],
+          [
+            {
+              "ar": "الحبوب",
+              "en": "Grains"
+            },
+            {
+              "ar": "الحبوب الكاملة، وحبوب الإفطار والدقيق المدعّم بحمض الفوليك (يُراجع الملصق)",
+              "en": "Wholegrain foods, and breakfast cereals or flour fortified with folic acid (check the label)"
+            }
+          ]
+        ]
+      },
+      "afterBullets": [
         {
-          "ar": "الخضروات الورقية الخضراء مثل السبانخ والملوخية والجرجير والبروكلي.",
-          "en": "Green leafy vegetables such as spinach, molokhia, arugula, and broccoli."
-        },
-        {
-          "ar": "البقوليات المطهوة جيداً مثل العدس والفول والحمص والفاصوليا.",
-          "en": "Well-cooked legumes such as lentils, fava beans, chickpeas, and beans."
-        },
-        {
-          "ar": "حبوب الإفطار المدعمة بحمض الفوليك.",
-          "en": "Breakfast cereals fortified with folic acid."
-        },
-        {
-          "ar": "الفواكه الطازجة وعلى رأسها البرتقال والحمضيات.",
-          "en": "Fresh fruits, especially oranges and citrus fruits."
+          "ar": "الكبدة غنية بالفيتامينات، لكنها ليست مصدراً مناسباً للحامل لأنها عالية بفيتامين أ، وفي صفحة [الكبدة للحامل](/articles/food_safety/liver-during-pregnancy) التفاصيل.",
+          "en": "Liver is rich in vitamins, but it is not a suitable source in pregnancy because it is high in vitamin A; the page on [liver during pregnancy](/articles/food_safety/liver-during-pregnancy) has the details."
         }
       ],
       "cites": [
-        "src2"
+        "src2",
+        "nidirect-folic",
+        "src1"
       ]
     }
   ],
   "redFlags": {
     "intro": {
-      "ar": "حمض الفوليك آمن للغاية، لكن تواصلي مع طبيبكِ قبل البدء بالجرعة العادية أو لتعديلها في الحالات التالية (وفقاً لهيئة الخدمات الصحية البريطانية NHS):",
-      "en": "Folic acid is very safe, but contact your doctor before starting the standard dose or to adjust it in the following cases (according to the NHS):"
+      "ar": "حمض الفوليك آمن لأغلب الحوامل، لكن يجب التواصل مع الطبيب في الحالات التالية. والحالة الأولى طارئة:",
+      "en": "Folic acid is safe for most pregnant women, but contact the doctor in the following cases. The first one is an emergency:"
     },
     "items": [
       {
-        "ar": "إذا كنتِ مصابة بمرض السكري أو تتناولين أدوية لعلاج الصرع، لأنكِ تحتاجين إلى وصفة طبية بجرعة ٥ ملجم بدلاً من الجرعة العادية.",
-        "en": "If you have diabetes or take anti-epilepsy medicine, because you need a prescription for the 5 mg dose instead of the standard dose."
+        "ar": "تورم في الوجه أو الحلق أو اللسان، أو طفح جلدي بارز مع حكة، أو صعوبة في التنفس بعد تناول القرص: هذه علامات حساسية شديدة نادرة، وتستدعي التوجه إلى الطوارئ فوراً.",
+        "en": "A swollen face, throat or tongue, a raised itchy rash, or difficulty breathing after taking the tablet: these are signs of a rare serious allergic reaction. Go to emergency care immediately."
       },
       {
-        "ar": "إذا كان لديكِ أو لدى زوجكِ تاريخ شخصي أو عائلي للإصابة بعيوب الأنبوب العصبي مثل فتق الظهر.",
-        "en": "If you or your husband have a personal or family history of neural tube defects such as spina bifida."
+        "ar": "تناول عدد من أقراص حمض الفوليك أو الفيتامينات المتعددة أكبر من الموصى به.",
+        "en": "Taking more folic acid or multivitamin tablets than recommended."
       },
       {
-        "ar": "إذا كنتِ تعانين من نقص مشخص في فيتامين ب١٢، ليقوم الطبيب بمراجعة مكملاتكِ ووصف العلاج المناسب لكِ.",
-        "en": "If you have a diagnosed vitamin B12 deficiency, so your doctor can review your supplements and prescribe the right treatment for you."
+        "ar": "إصابة الأم بالسكري أو فقر الدم المنجلي أو الثلاسيميا، أو تناولها أدوية الصرع أو أدوية فيروس نقص المناعة البشرية، لأن هذه الحالات تحتاج إلى وصفة طبية بجرعة ٥ ملجم بدلاً من الجرعة العادية.",
+        "en": "The mother has diabetes, sickle cell anaemia or thalassaemia, or takes medicine for epilepsy or HIV, because these cases need a prescription for the 5 mg dose instead of the standard dose."
       },
       {
-        "ar": "إذا ظهرت لديكِ أعراض حساسية نادرة بعد تناول القرص مثل طفح جلدي أو حكة أو ضيق في التنفس.",
-        "en": "If you develop rare allergic symptoms after taking the tablet, such as a skin rash, itching, or shortness of breath."
+        "ar": "وجود تاريخ شخصي أو عائلي لدى الأم أو الأب للإصابة بعيوب الأنبوب العصبي مثل السنسنة المشقوقة (فتق الظهر).",
+        "en": "The mother or father has a personal or family history of neural tube defects such as spina bifida."
+      },
+      {
+        "ar": "نقص مشخص في فيتامين ب١٢، أو دعامة في شريان القلب، أو إصابة بالسرطان، أو حساسية سابقة من حمض الفوليك، وذلك قبل البدء به.",
+        "en": "Before starting it: a diagnosed vitamin B12 deficiency, a coronary stent, cancer, or a past allergic reaction to folic acid."
       }
     ],
     "cites": [
+      "nhs-folic-medicine",
       "src1"
     ]
   },
   "cta": {
     "headline": {
-      "ar": "لديكِ سؤال عن مكملاتكِ الغذائية في هذا الأسبوع؟",
-      "en": "Have a question about your supplements this week?"
+      "ar": "اكتبوا سؤال الجرعة قبل زيارة الطبيب",
+      "en": "Write down the dose question before the visit"
     },
     "body": {
-      "ar": "اسألي «نوال»، المساعدة الذكية داخل تطبيق نواة، لتجيبكِ بالعربية أو الإنجليزية عن تساؤلاتكِ اليومية حول التغذية والحمل قبل موعد زيارتكِ القادمة للطبيب.",
-      "en": "Ask Nawal, the smart assistant inside the Nawah app, to answer your daily questions about nutrition and pregnancy in Arabic or English before your next doctor's visit."
+      "ar": "في تطبيق نواة قائمة أسئلة للزيارة القادمة، تكتب فيها الأم سؤالها عن الجرعة المناسبة أو المكملات وتضع علامة عليه بعد الإجابة. القائمة خاصة بها على هاتفها، ومواعيد الزيارات مشتركة بين الأم والأب.",
+      "en": "The Nawah app has a list of questions for the next visit, where the mother can note her question about the right dose or supplements and tick it off once answered. The list is private to her phone, while the appointments are shared by both parents."
     },
     "button": {
-      "ar": "حمّلي نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
@@ -332,39 +458,51 @@
         "en": "Is stopping folic acid harmful during the first months of pregnancy?"
       },
       "a": {
-        "ar": "نعم، ترك حمض الفوليك في أول ١٢ أسبوعاً يحرم جنينكِ من الحماية الأساسية ضد عيوب الأنبوب العصبي مثل فتق الظهر، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). إذا نسيتِ أخذ الحبة ليوم أو يومين فلا داعي للذعر، بل عودي لتناول حبتكِ اليومية بانتظام دون مضاعفة الجرعة.",
-        "en": "Yes, stopping folic acid in the first 12 weeks deprives your baby of essential protection against neural tube defects like spina bifida, according to the NHS. If you forget to take the pill for a day or two, there is no need to panic; simply return to taking your daily pill regularly without doubling the dose."
-      }
+        "ar": "نعم، ترك حمض الفوليك في أول ١٢ أسبوعاً يزيد احتمال عيوب الأنبوب العصبي لدى الجنين، مثل السنسنة المشقوقة. ونسيان الحبة ليوم أو يومين لا يستدعي الذعر، بل العودة إلى الحبة اليومية بانتظام دون مضاعفة الجرعة. ومن لم تتناوله إطلاقاً تبدأ به الآن وتخبر الطبيب في أول زيارة.",
+        "en": "Yes, going without folic acid in the first 12 weeks raises the chance of neural tube defects such as spina bifida. Forgetting the pill for a day or two is no reason to panic; simply return to the daily pill without doubling the dose. A woman who has not taken it at all should start now and tell the doctor at the first visit."
+      },
+      "cites": [
+        "src1",
+        "nhs-folic-medicine"
+      ]
     },
     {
       "q": {
-        "ar": "حمض الفوليك للحامل 5 ملجم كم مرة باليوم؟",
+        "ar": "حمض الفوليك للحامل ٥ ملجم كم مرة باليوم؟",
         "en": "How many times a day do I take 5 mg folic acid during pregnancy?"
       },
       "a": {
-        "ar": "تؤخذ جرعة ٥ ملجم من حمض الفوليك مرة واحدة فقط في اليوم، وذلك وفقاً لتوصيات هيئة الخدمات الصحية البريطانية (NHS). لا تأخذي هذه الجرعة العالية إلا إذا وصفها طبيبكِ لوجود سبب طبي مثل السكري أو تاريخ عائلي لعيوب الأنبوب العصبي.",
-        "en": "The 5 mg dose of folic acid is taken only once a day, according to NHS recommendations. Do not take this high dose unless prescribed by your doctor for a medical reason such as diabetes or a family history of neural tube defects."
-      }
+        "ar": "تؤخذ جرعة ٥ ملجم من حمض الفوليك مرة واحدة فقط في اليوم. ولا تؤخذ هذه الجرعة العالية إلا إذا وصفها الطبيب لوجود سبب طبي مثل السكري أو تاريخ عائلي لعيوب الأنبوب العصبي.",
+        "en": "The 5 mg dose of folic acid is taken only once a day. Do not take this high dose unless prescribed by the doctor for a medical reason such as diabetes or a family history of neural tube defects."
+      },
+      "cites": [
+        "rcog-vitamins",
+        "src1"
+      ]
     },
     {
       "q": {
-        "ar": "متى يشرب حمض الفوليك للحامل في رمضان؟",
+        "ar": "متى يُشرب حمض الفوليك للحامل في رمضان؟",
         "en": "When should a pregnant woman take folic acid during Ramadan?"
       },
       "a": {
-        "ar": "إذا سمح لكِ طبيبكِ بالصيام، يمكنكِ تناول حبة حمض الفوليك مرة واحدة يومياً بعد وجبة الإفطار أو مع وجبة السحور مع كوب من الماء. المهم هو تثبيت الموعد كل ليلة لضمان حصول جسمكِ على الجرعة اليومية بانتظام.",
-        "en": "If your doctor clears you to fast, you can take your folic acid pill once daily after Iftar or with Suhoor with a glass of water. What matters is keeping the time consistent each night to ensure your body gets the daily dose regularly."
+        "ar": "إذا سمح الطبيب بالصيام، تؤخذ حبة حمض الفوليك مرة واحدة يومياً بعد وجبة الإفطار أو مع السحور مع كوب من الماء، ويفضل تثبيت الموعد كل ليلة. وفي صفحة [صيام الحامل](/articles/fasting/fasting-during-pregnancy) الحالات التي يجب فيها الإفطار.",
+        "en": "If the doctor clears the mother to fast, the folic acid pill is taken once daily after Iftar or with Suhoor with a glass of water, ideally at the same time each night. The page on [fasting while pregnant](/articles/fasting/fasting-during-pregnancy) lists the cases when she should not fast."
       }
     },
     {
       "q": {
-        "ar": "ما اضرار حمض الفوليك للحامل؟",
-        "en": "What are the side effects or harms of folic acid during pregnancy?"
+        "ar": "ما أضرار حمض الفوليك للحامل؟",
+        "en": "What are the side effects of folic acid during pregnancy?"
       },
       "a": {
-        "ar": "حمض الفوليك بالجرعات الموصى بها طبياً آمن ولا يسبب أضراراً لكِ أو لجنينكِ. قد تشعر قلة من النساء بانزعاج خفيف في المعدة أو غثيان، ويمكن التغلب على ذلك بتناول القرص بعد وجبة خفيفة بدلاً من أخذه على معدة فارغة.",
-        "en": "Folic acid at medically recommended doses is safe and causes no harm to you or your baby. A few women may feel mild stomach upset or nausea, which can be resolved by taking the tablet after a light meal instead of on an empty stomach."
-      }
+        "ar": "لا يضر حمض الفوليك الجنين بالجرعات الموصى بها، لكنه قد يسبب آثاراً جانبية خفيفة لدى بعض النساء، مثل الغثيان والانتفاخ والغازات وفقدان الشهية. ونادراً ما يسبب حساسية شديدة. وإذا استمرت الأعراض المزعجة، يُسأل الطبيب أو الصيدلي قبل إيقافه.",
+        "en": "Folic acid does not harm the baby at recommended doses, but it can cause mild side effects in some women, such as nausea, bloating, wind and loss of appetite. A serious allergic reaction is rare. If side effects are bothersome or do not go away, ask the doctor or pharmacist before stopping it."
+      },
+      "cites": [
+        "nhs-folic-medicine",
+        "src1"
+      ]
     },
     {
       "q": {
@@ -372,29 +510,41 @@
         "en": "Should I continue taking folic acid in the fourth and fifth months of pregnancy?"
       },
       "a": {
-        "ar": "توضح هيئة الخدمات الصحية البريطانية (NHS) أن الحاجة الأساسية لحمض الفوليك لحماية الأنبوب العصبي تنتهي بنهاية الأسبوع ١٢ (نهاية الشهر الثالث). مع ذلك، يصف الكثير من الأطباء في الشهر الرابع والخامس مكملات تجمع بين الحديد وحمض الفوليك للوقاية من فقر الدم، وهو أمر آمن ومفيد إذا أوصى به طبيبكِ.",
-        "en": "The NHS explains that the primary need for folic acid to protect the neural tube ends at week 12 (the end of the third month). However, many doctors in the fourth and fifth months prescribe supplements combining iron and folic acid to prevent anemia, which is safe and helpful if recommended by your doctor."
-      }
+        "ar": "الحاجة الأساسية لحمض الفوليك لحماية الأنبوب العصبي تنتهي بنهاية الأسبوع ١٢ (نهاية الشهر الثالث). مع ذلك، توصي منظمة الصحة العالمية الحوامل بتناول ٣٠ إلى ٦٠ ملجم من الحديد مع ٤٠٠ ميكروجرام من حمض الفوليك يومياً للوقاية من فقر الدم. لذلك قد يصف الطبيب في الشهر الرابع والخامس مكملاً يجمع بينهما.",
+        "en": "The primary need for folic acid to protect the neural tube ends at week 12 (the end of the third month). However, the World Health Organization recommends 30 to 60 mg of iron with 400 micrograms of folic acid daily for pregnant women to prevent anaemia. That is why the doctor may prescribe a supplement combining the two in the fourth and fifth months."
+      },
+      "cites": [
+        "src1",
+        "who-iron"
+      ]
     },
     {
       "q": {
-        "ar": "ما هو بديل حمض الفوليك للحامل إذا كنت لا أتحمل الحبوب؟",
-        "en": "What is the alternative to folic acid during pregnancy if I cannot tolerate pills?"
+        "ar": "ما هو بديل حمض الفوليك للحامل عند صعوبة بلع الحبوب؟",
+        "en": "What is the alternative if folic acid pills are hard to swallow?"
       },
       "a": {
-        "ar": "لا تغني الأطعمة وحدها عن مكمل حمض الفوليك في الشهور الثلاثة الأولى وفقاً لهيئة الخدمات الصحية البريطانية (NHS). إذا كنتِ تواجهين صعوبة في بلع الأقراص أو تزيد من غثيانكِ، اطلبي من طبيبكِ أو الصيدلي تغييره إلى أقراص صغيرة الحجم أو مكمل سائل أو قابل للمضغ بنفس الجرعة.",
-        "en": "Food alone cannot replace the folic acid supplement in the first three months, according to the NHS. If you have trouble swallowing tablets or they worsen your nausea, ask your doctor or pharmacist to switch you to smaller tablets, a liquid supplement, or chewables with the same dose."
-      }
+        "ar": "يتوفر حمض الفوليك على شكل سائل أيضاً، ويمكن سؤال الطبيب أو الصيدلي عنه. لا تغني الأطعمة وحدها عن المكمل في الشهور الثلاثة الأولى. ولا توجد دراسات تثبت أن الميثيل فولات (Methylfolate) يقلل العيوب الخلقية، لذلك لا يُستبدل به حمض الفوليك دون الرجوع إلى الطبيب.",
+        "en": "Folic acid also comes as a liquid, so ask the doctor or pharmacist about it. Food alone cannot replace the supplement in the first three months. There are no formal studies showing that methylfolate reduces the chance of birth defects, so do not switch to it without asking the doctor."
+      },
+      "cites": [
+        "nhs-folic-medicine",
+        "bumps-folic"
+      ]
     },
     {
       "q": {
-        "ar": "هل حمض الفوليك للحامل ١ ملجم كافٍ في الشهور الأولى؟",
-        "en": "Is 1 mg of folic acid enough during the first months of pregnancy?"
+        "ar": "هل حمض الفوليك للحامل ١ ملجم مناسب في الشهور الأولى؟",
+        "en": "Is 1 mg of folic acid suitable during the first months of pregnancy?"
       },
       "a": {
-        "ar": "توصي هيئة الخدمات الصحية البريطانية (NHS) بجرعة ٤٠٠ ميكروجرام (أي ٠.٤ ملجم) يومياً للحمل الطبيعي دون عوامل خطورة. لذلك فإن حبة ١ ملجم المتوفرة في بعض الصيدليات تغطي الاحتياج اليومي المعتاد، بشرط ألا تكوني من الحالات التي تحتاج إلى جرعة ٥ ملجم بوصفة طبية.",
-        "en": "The NHS recommends a dose of 400 micrograms (0.4 mg) daily for a typical pregnancy without risk factors. Therefore, the 1 mg pill available in some pharmacies covers the standard daily requirement, provided you do not have a condition that requires the prescription 5 mg dose."
-      }
+        "ar": "تغطي حبة ١ ملجم الجرعة الموصى بها وتزيد عليها، فالموصى به ٤٠٠ ميكروجرام (٠٫٤ ملجم). وتذكر هيئة الخدمات الصحية البريطانية (NHS) أن ١ ملجم أو أقل يومياً لا يُتوقع أن يسبب ضرراً، بينما قد تخفي الجرعات الأعلى أعراض نقص فيتامين ب١٢. ويُسأل الطبيب أو الصيدلي عن الجرعة الأنسب، خاصة في حالات الجرعة العالية.",
+        "en": "A 1 mg pill covers more than the recommended dose, which is 400 micrograms (0.4 mg). The NHS says 1 mg or less a day is unlikely to cause any harm, while higher doses can mask the symptoms of vitamin B12 deficiency. Ask the doctor or pharmacist which dose is best, especially in the cases that need the high dose."
+      },
+      "cites": [
+        "nhs-vitamin-b",
+        "src1"
+      ]
     }
   ],
   "citations": [
@@ -406,7 +556,7 @@
         "en": "Pregnancy vitamins and supplements - NHS"
       },
       "url": "https://www.nhs.uk/pregnancy/keeping-well/pregnancy-vitamins-and-supplements/",
-      "retrieved": "2026-10-31"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src2",
@@ -416,11 +566,122 @@
         "en": "Vitamins and supplements in pregnancy - Best Start in Life - NHS"
       },
       "url": "https://www.nhs.uk/best-start-in-life/pregnancy/vitamins-and-supplements-in-pregnancy/",
-      "retrieved": "2026-10-31"
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "nhs-folic-medicine",
+      "org": "NHS",
+      "title": {
+        "ar": "دواء حمض الفوليك: الاستخدام والآثار الجانبية",
+        "en": "Folic acid (medicine)"
+      },
+      "url": "https://www.nhs.uk/medicines/folic-acid/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "nhs-vitamin-b",
+      "org": "NHS",
+      "title": {
+        "ar": "فيتامينات ب وحمض الفوليك",
+        "en": "B vitamins and folic acid"
+      },
+      "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "rcog-vitamins",
+      "org": "RCOG",
+      "title": {
+        "ar": "الغذاء الصحي والمكملات في الحمل",
+        "en": "Healthy eating and vitamin supplements in pregnancy"
+      },
+      "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/healthy-eating-and-vitamin-supplements-in-pregnancy/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "who-folate",
+      "org": "WHO",
+      "title": {
+        "ar": "حمض الفوليك قبل الحمل وفي بدايته للوقاية من عيوب الأنبوب العصبي",
+        "en": "Periconceptional folic acid supplementation to prevent neural tube defects"
+      },
+      "url": "https://www.who.int/tools/elena/interventions/folate-periconceptional",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "who-iron",
+      "org": "WHO",
+      "title": {
+        "ar": "الحديد وحمض الفوليك يومياً أثناء الحمل",
+        "en": "Daily iron and folic acid supplementation during pregnancy"
+      },
+      "url": "https://www.who.int/tools/elena/interventions/daily-iron-pregnancy",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "medline-folic",
+      "org": "MedlinePlus",
+      "title": {
+        "ar": "حمض الفوليك في الغذاء",
+        "en": "Folic acid in diet"
+      },
+      "url": "https://medlineplus.gov/ency/article/002408.htm",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "medline-ntd",
+      "org": "MedlinePlus",
+      "title": {
+        "ar": "عيوب الأنبوب العصبي (القيلة النخاعية السحائية)",
+        "en": "Myelomeningocele"
+      },
+      "url": "https://medlineplus.gov/ency/article/001558.htm",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "bumps-folic",
+      "org": "Bumps (UKTIS)",
+      "title": {
+        "ar": "حمض الفوليك في الحمل",
+        "en": "Folic acid"
+      },
+      "url": "https://www.medicinesinpregnancy.org/leaflets-a-z/folic-acid/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "nhs-heartburn",
+      "org": "NHS",
+      "title": {
+        "ar": "عسر الهضم وحرقة المعدة في الحمل",
+        "en": "Indigestion and heartburn in pregnancy"
+      },
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/indigestion-and-heartburn/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "nhs-epilepsy",
+      "org": "NHS",
+      "title": {
+        "ar": "الصرع والحمل",
+        "en": "Epilepsy and pregnancy"
+      },
+      "url": "https://www.nhs.uk/pregnancy/related-conditions/existing-health-conditions/epilepsy/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "nidirect-folic",
+      "org": "nidirect",
+      "title": {
+        "ar": "حمض الفوليك",
+        "en": "Folic acid"
+      },
+      "url": "https://www.nidirect.gov.uk/articles/folic-acid",
+      "retrieved": "2026-12-29"
     }
   ],
   "heroAlt": {
     "ar": "أوراق سبانخ على لوح خشبي بجانب فلفل وطماطم",
     "en": "Spinach leaves on a wooden board beside peppers and tomatoes"
-  }
+  },
+  "updated": "2026-12-29"
 }

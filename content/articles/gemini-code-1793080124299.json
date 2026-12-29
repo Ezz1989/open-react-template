@@ -16,30 +16,30 @@
   ],
   "imageQuery": "hands cutting fresh lemon on wooden kitchen board",
   "related": [
-    "/ar/guide/1",
-    "/ar/guide/5",
-    "/ar/guide/9",
-    "/ar/articles/fasting/fasting-during-pregnancy"
+    "/ar/articles/food_safety/herring-during-pregnancy",
+    "/ar/articles/food_safety/tuna-during-pregnancy",
+    "/ar/articles/food_safety/liver-during-pregnancy",
+    "/ar/articles/father_expansion/healthy-pregnancy-meals-father-guide"
   ],
   "eyebrow": {
-    "ar": "آمنة للحامل؟ — أطعمة",
-    "en": "Safe in pregnancy? — Foods"
+    "ar": "آمنة للحامل؟ · أطعمة",
+    "en": "Safe in pregnancy? · Foods"
   },
   "title": {
-    "ar": "الفسيخ للحامل: هل هو آمن في شهور الحمل؟",
-    "en": "Feseekh during pregnancy: Is it safe across pregnancy months?"
+    "ar": "الفسيخ للحامل: هل هو آمن، وماذا يحدث عند أكله؟",
+    "en": "Feseekh during pregnancy: is it safe, and what if you ate it?"
   },
   "metaTitle": {
-    "ar": "الفسيخ للحامل: هل هو آمن في شهور الحمل؟ | نواة",
-    "en": "Feseekh During Pregnancy: Is It Safe? | Nawah"
+    "ar": "الفسيخ للحامل: هل هو آمن وماذا يحدث عند أكله؟ | نواة",
+    "en": "Feseekh in Pregnancy: Is It Safe? What to Do | Nawah"
   },
   "description": {
-    "ar": "تعرفي على حكم تناول الفسيخ للحامل في جميع شهور الحمل، ولماذا تحذر المصادر الطبية من الأسماك النيئة والمملحة، وما البدائل الآمنة لكِ ولجنينكِ.",
-    "en": "Learn whether feseekh during pregnancy is safe across all months, why medical sources warn against raw cured fish, and what safe alternatives you can eat."
+    "ar": "الفسيخ للحامل غير آمن في كل الشهور بسبب التسمم البوتوليني والليستيريا والملح. أعراض التسمم، وما يجب فعله بعد أكله، وبدائل آمنة لشم النسيم.",
+    "en": "Feseekh in pregnancy is unsafe in every month: botulism, listeria and heavy salt. Learn the poisoning signs, what to do if you ate it, and safe swaps."
   },
   "standfirst": {
-    "ar": "إجابة طبية مباشرة حول تناول الفسيخ والأسماك المملحة في كل ثلث من حملكِ، مع بدائل آمنة ترضي شهيتكِ للموالح.",
-    "en": "A direct medical answer on eating feseekh and salted cured fish in each trimester of your pregnancy, with safe alternatives for your salty cravings."
+    "ar": "لا، الفسيخ للحامل غير آمن في أي شهر من شهور الحمل. هو سمك نيئ مملّح قد يحمل سم البوتولينوم وبكتيريا الليستيريا، وقد حذرت وزارة الصحة المصرية الحوامل منه في أبريل ٢٠٢٦. ومن أكلته ثم شعرت بزغللة أو صعوبة في البلع أو الكلام، فعليها التوجه فوراً إلى أقرب مستشفى.",
+    "en": "No, feseekh is not safe in any month of pregnancy. It is raw salted fish that can carry botulinum toxin and listeria, and Egypt's health ministry warned pregnant women against it in April 2026. Blurred vision or trouble swallowing or speaking after eating it means going to the nearest hospital at once."
   },
   "sections": [
     {
@@ -49,20 +49,86 @@
       },
       "body": [
         {
-          "ar": "إن تناول الفسيخ للحامل غير آمن في جميع شهور الحمل؛ لأنه يُحضَّر من سمك البوري النيئ المُخمَّر في الملح دون طهي بالحرارة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن الأسماك النيئة أو المعالجة بالتمليح والتدخين البارد قد تحتوي على طفيليات وبكتيريا الليستيريا التي تسبب داء الليستريات الخطير على الحمل. لذلك يُنصح بالامتناع التام عن أكله من الشهر الأول وحتى الولادة.",
-          "en": "Eating feseekh during pregnancy is unsafe in all months because it is made from raw mullet fish fermented in salt without heat cooking. According to the UK National Health Service (NHS), raw or cold-cured fish may contain parasites and Listeria bacteria that cause listeriosis, a serious infection in pregnancy. Therefore, avoiding it completely from the first month until birth is advised."
+          "ar": "تناول الفسيخ للحامل غير آمن في جميع شهور الحمل؛ لأنه يُحضَّر من سمك البوري النيئ المُخمَّر في الملح دون طهي بالحرارة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن الأسماك النيئة أو المعالجة بالتمليح والتدخين البارد قد تحتوي على بكتيريا الليستيريا التي تسبب داء الليستريات الخطير على الحمل. وفي أبريل ٢٠٢٦ حذر المتحدث باسم وزارة الصحة المصرية الحوامل من تناول الفسيخ بسبب أضرار الملح الزائد فيه. لذلك يُنصح بالامتناع التام عن أكله من الشهر الأول وحتى الولادة.",
+          "en": "Eating feseekh (also spelled fesikh) during pregnancy is unsafe in all months because it is made from raw mullet fish fermented in salt without heat cooking. According to the UK National Health Service (NHS), raw or cold-cured fish may contain Listeria bacteria that cause listeriosis, a serious infection in pregnancy. In April 2026, the spokesperson of Egypt's Ministry of Health also warned pregnant women against feseekh because of its excess salt. Therefore, avoiding it completely from the first month until birth is advised."
         },
         {
-          "ar": "داء الليستريات هو عدوى بكتيرية تنتقل عبر الطعام الملوث وقد تمر إلى الجنين عبر المشيمة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكن أن تؤدي هذه العدوى إلى الإجهاض أو ولادة جنين ميت أو إصابة المولود بعدوى شديدة بعد الولادة.",
-          "en": "Listeriosis is a bacterial infection transmitted through contaminated food that can pass to the baby through the placenta. According to the NHS, this infection can lead to miscarriage, stillbirth, or severe illness in a newborn baby."
+          "ar": "داء الليستريات هو عدوى بكتيرية تنتقل عبر الطعام الملوث. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكن أن تؤدي هذه العدوى إلى الإجهاض أو ولادة جنين ميت أو إصابة المولود بمرض شديد. وتصيب الحامل أكثر من غيرها من البالغين الأصحاء بنحو ١٠ مرات، وفقاً لإدارة الغذاء والدواء الأمريكية (FDA).",
+          "en": "Listeriosis is a bacterial infection transmitted through contaminated food. According to the NHS, this infection can lead to miscarriage, stillbirth, or severe illness in a newborn baby. Pregnant women are about 10 times more likely to get it than other healthy adults, according to the US Food and Drug Administration (FDA)."
         },
         {
-          "ar": "إلى جانب خطر العدوى البكتيرية والطفيلية، يعتمد تحضير الفسيخ على التعتيق في كميات كبيرة من الملح دون حرارة تقضي على الميكروبات. التمليح وحده لا يقتل البكتيريا أو الطفيليات الموجودة في أنسجة السمك النيئ، بل إن الطهي الكامل بالحرارة العالية هو ما يجعل السمك آمناً للأكل.",
-          "en": "Alongside bacterial and parasitic risks, preparing feseekh relies on curing in large amounts of salt without heat to kill microbes. Salting alone does not kill bacteria or parasites in raw fish tissue; only thorough cooking at high heat makes fish safe to eat."
+          "ar": "إلى جانب ذلك، يعتمد تحضير الفسيخ على التعتيق في كميات كبيرة من الملح دون حرارة تقضي على الميكروبات. والتمليح وحده لا يجعل السمك النيئ آمناً للحامل.",
+          "en": "Alongside this, preparing feseekh relies on curing in large amounts of salt without heat to kill microbes. Salting alone does not make raw fish safe in pregnancy."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "src5",
+        "src6"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "التسمم من الفسيخ: ما هو التسمم البوتوليني؟",
+        "en": "Feseekh poisoning: what is botulism?"
+      },
+      "body": [
+        {
+          "ar": "أخطر ما في الفسيخ هو التسمم البوتوليني، وهو تسمم نادر يشل العضلات وقد يوقف التنفس. يُملَّح الفسيخ دون إزالة أحشائه، فتنمو بكتيريا الكلوستريديوم في أمعاء السمكة وتنتج السم، وفقاً لوزارة الصحة الكندية. وقد لا يتغير طعم السمك الملوث أو رائحته.",
+          "en": "The gravest danger in feseekh is botulism, a rare poisoning that paralyzes muscles and can stop breathing. Feseekh is salted without being gutted, so Clostridium botulinum bacteria can grow in the gut of the fish and produce the toxin, according to Health Canada. Contaminated fish may not look or smell spoiled."
+        },
+        {
+          "ar": "تظهر الأعراض عادة بعد ١٢ إلى ٣٦ ساعة من الأكل، وقد تتأخر حتى ٨ أيام، وفقاً لمنظمة الصحة العالمية (WHO). تبدأ بتعب شديد ودوار، ثم زغللة في العين وجفاف في الفم وصعوبة في البلع والكلام. والعلاج هو مصل مضاد يجب أن يُعطى في أسرع وقت.",
+          "en": "Symptoms usually appear 12 to 36 hours after eating, and can take up to 8 days, according to the World Health Organization (WHO). They start with marked fatigue and vertigo, followed by blurred vision, dry mouth, and trouble swallowing and speaking. The treatment is an antitoxin that must be given as early as possible."
+        },
+        {
+          "ar": "وهذا الخطر حدث فعلاً في مصر. ففي أبريل ١٩٩١ أُدخل ٩١ شخصاً إلى مستشفيات القاهرة بعد تسمم مرتبط بالفسيخ، وتوفي ١٨ منهم. وفي سبتمبر ٢٠١٩ أصيب ٩٢ شخصاً في خمس محافظات في الوجه البحري.",
+          "en": "This has happened in Egypt. In April 1991, 91 people were hospitalized in Cairo in an outbreak linked to feseekh, and 18 of them died. In September 2019, there were 92 cases in five governorates in Lower Egypt."
+        }
+      ],
+      "cites": [
+        "src3",
+        "src7",
+        "src8",
+        "src11",
+        "src12"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "أكلت فسيخ وأنا حامل: ما الذي يجب فعله؟",
+        "en": "I ate feseekh while pregnant: what should I do?"
+      },
+      "body": [
+        {
+          "ar": "لا داعي للذعر، فليس كل فسيخ ملوثاً، ووفقاً لهيئة الخدمات الصحية البريطانية (NHS) لا يُتوقع أن تؤثر كمية صغيرة من طعام ممنوع على الجنين إذا لم تمرض الحامل بعده. لكن يجب التوقف عن أكله ومراقبة الأعراض:",
+          "en": "Do not panic: not all feseekh is contaminated, and according to the NHS, a small amount of a food that should be avoided is unlikely to affect your baby if you did not get ill. But stop eating it and watch for symptoms:"
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "عند ظهور زغللة أو جفاف في الحلق أو صعوبة في البلع أو الكلام أو ضعف في العضلات، يجب التوجه فوراً إلى أقرب مستشفى حكومي. المصل متوفر فيها مجاناً، وخط الطوارئ في مصر هو ١٣٧، وفقاً لوزارة الصحة المصرية.",
+          "en": "With blurred vision, a dry throat, trouble swallowing or speaking, or muscle weakness, go to the nearest government hospital at once. The antitoxin is free there, and Egypt's emergency hotline is 137, according to the Ministry of Health."
+        },
+        {
+          "ar": "تستمر مراقبة أعراض التسمم البوتوليني ٨ أيام على الأقل، لأنها قد تتأخر.",
+          "en": "Keep watching for botulism symptoms for at least 8 days, because they can appear late."
+        },
+        {
+          "ar": "قد تظهر أعراض الليستيريا بعد أيام أو أسابيع، وفقاً لإدارة الغذاء والدواء الأمريكية (FDA). لذلك يُبلَّغ الطبيب بأكل الفسيخ عند ظهور أي حمى أو آلام في الجسم.",
+          "en": "Listeria symptoms can appear after a few days or weeks, according to the FDA. So tell the doctor about the feseekh if a fever or body aches start."
+        },
+        {
+          "ar": "عند ملاحظة أن [حركة الجنين](/father/baby-movements) أقل من المعتاد، يجب الاتصال بالطبيب أو المستشفى فوراً.",
+          "en": "If the [baby's movements](/father/baby-movements) are fewer than usual, call the doctor or hospital immediately."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src3",
+        "src5",
+        "src6",
+        "src9"
       ]
     },
     {
@@ -72,20 +138,12 @@
       },
       "body": [
         {
-          "ar": "يُمنع الفسيخ للحامل في الشهور الأولى منعاً باتاً لحماية الجنين في مرحلة تكوّن أعضائه الأساسية. خلال الثلث الأول من حملكِ، تكون مناعتكِ متغيرة وأكثر عرضة للالتقاط العدوى المنقولة بالغذاء مقارنة بغير الحامل.",
-          "en": "Feseekh during pregnancy in the first months is strictly avoided to protect the fetus while vital organs form. During your first trimester, your immune system changes and becomes more susceptible to foodborne infections compared to when you are not pregnant."
+          "ar": "يُمنع الفسيخ للحامل في الشهور الأولى منعاً باتاً لحماية الجنين في مرحلة تكوّن أعضائه الأساسية. وفي الشهر الأول والشهر الثاني، قد تؤدي الإصابة بداء الليستريات الناتج عن الأسماك غير المطهوة إلى الإجهاض، وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
+          "en": "Feseekh during pregnancy in the first months is strictly avoided to protect the fetus while vital organs form. In the first and second months, contracting listeriosis from uncooked fish can lead to miscarriage, according to the NHS."
         },
         {
-          "ar": "إذا كنتِ تتساءلين عن الفسيخ للحامل في الشهر الأول أو الفسيخ للحامل في الشهر الثاني، فإن الإجابة هي التجنب الكامل. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن الإصابة بداء الليستريات الناتج عن الأسماك غير المطهوة ترفع خطر فقدان الحمل المبكر.",
-          "en": "If you are wondering about feseekh in the first month or feseekh in the second month of pregnancy, the answer is complete avoidance. According to the NHS, contracting listeriosis from uncooked fish raises the risk of early pregnancy loss."
-        },
-        {
-          "ar": "يمتد هذا التحذير ليشمل الفسيخ للحامل في الشهر الثالث أيضاً، حيث تزداد رغبتكِ أحياناً في تناول الأطعمة المالحة والحامضة مع بداية تراجع غثيان الصباح. رغم قوة الشهية للموالح في هذه الفترة، فإن قطعة صغيرة من السمك النيئ المملح قد تحمل البكتيريا نفسها التي تحملها وجبة كاملة.",
+          "ar": "يمتد هذا التحذير ليشمل الفسيخ للحامل في الشهر الثالث أيضاً، حيث تزداد الرغبة أحياناً في تناول الأطعمة المالحة والحامضة مع بداية تراجع غثيان الصباح. رغم قوة الشهية للموالح في هذه الفترة، فإن قطعة صغيرة من السمك النيئ المملح قد تحمل البكتيريا نفسها التي تحملها وجبة كاملة.",
           "en": "This warning extends to feseekh in the third month of pregnancy as well, when cravings for salty and sour foods often grow as morning sickness eases. Despite strong cravings for salty items during this phase, even a small piece of raw salted fish can carry the same bacteria as a full meal."
-        },
-        {
-          "ar": "علاوة على ذلك، فإن القيء والإسهال الناتجين عن التسمم الغذائي في الشهور الأولى يسببان جفافاً سريعاً لكِ. الجفاف في بداية الحمل يزيد من حدة الغثيان والإرهاق ويستدعي تدخلاً طبياً لتعويض السوائل.",
-          "en": "Furthermore, vomiting and diarrhea from food poisoning in the early months cause rapid dehydration for you. Dehydration in early pregnancy worsens nausea and fatigue and requires medical care to replace fluids."
         }
       ],
       "cites": [
@@ -99,20 +157,17 @@
       },
       "body": [
         {
-          "ar": "يظل تناول الفسيخ للحامل في الشهر الرابع والشهر الخامس والشهر السادس غير آمن رغم استقرار الحمل في الثلث الثاني. يعتقد بعض الناس خطأً أن انتهاء الشهور الثلاثة الأولى يعني إمكانية تذوق الأسماك المملحة دون ضرر.",
-          "en": "Eating feseekh in the fourth, fifth, and sixth months of pregnancy remains unsafe despite pregnancy stabilizing in the second trimester. Some people mistakenly believe that finishing the first three months means tasting salted fish is harmless."
+          "ar": "يظل تناول الفسيخ للحامل في الشهر الرابع والشهر الخامس والشهر السادس غير آمن رغم استقرار الحمل في الثلث الثاني. يعتقد بعض الناس خطأً أن انتهاء الشهور الثلاثة الأولى يعني إمكانية تذوق الأسماك المملحة دون ضرر. لكن منع الأسماك النيئة والمملحة يستمر طوال الحمل وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، ولا يتوقف بانتهاء الثلث الأول.",
+          "en": "Eating feseekh in the fourth, fifth, and sixth months of pregnancy remains unsafe despite pregnancy stabilizing in the second trimester. Some people mistakenly believe that finishing the first three months means tasting salted fish is harmless. According to the NHS, the advice against raw and cured fish covers the whole pregnancy and does not stop after the first trimester."
         },
         {
-          "ar": "عند البحث عن الفسيخ للحامل في الشهر الخامس أو الفسيخ للحامل في الشهر السادس، تذكري أن المشيمة تنقل المغذيات إلى جنينكِ وتسمح أيضاً بمرور بعض البكتيريا الضارة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، لا تتوقف خطورة بكتيريا الليستيريا والطفيليات الموجودة في السمك غير المطهو بانتهاء الثلث الأول.",
-          "en": "When looking up feseekh in the fifth month or sixth month of pregnancy, remember that the placenta transfers nutrients to your baby and also allows certain harmful bacteria to cross. According to the NHS, the risk of Listeria and parasites in uncooked fish does not stop after the first trimester ends."
-        },
-        {
-          "ar": "كما أن الملح الكثيف المستخدم في تمليح الفسيخ يدخل جسمكِ بكميات عالية في وجبة واحدة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يُنصح بتقليل الملح في الطعام لأن الإكثار منه يرتبط بارتفاع ضغط الدم، وهو أمر يتابعه طبيبكِ بدقة منذ منتصف الحمل.",
-          "en": "Additionally, the heavy salt used in curing feseekh enters your body in large amounts in a single meal. According to the NHS, cutting down on salt in food is advised because high intake is linked to high blood pressure, which your doctor monitors closely from mid-pregnancy."
+          "ar": "كما أن الملح الكثيف المستخدم في تمليح الفسيخ يدخل الجسم بكميات عالية في وجبة واحدة. تنصح هيئة الخدمات الصحية البريطانية (NHS) البالغين بألا يتجاوزوا ٦ غرامات من الملح يومياً، أي ملعقة شاي، لأن الإكثار منه يرتبط بارتفاع ضغط الدم، وهو أمر يتابعه الطبيب بدقة منذ منتصف الحمل.",
+          "en": "Additionally, the heavy salt used in curing feseekh enters the body in large amounts in a single meal. The NHS advises adults to have no more than 6 g of salt a day, about one teaspoon, because high intake is linked to high blood pressure, which your doctor monitors closely from mid-pregnancy."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "src13"
       ]
     },
     {
@@ -122,16 +177,12 @@
       },
       "body": [
         {
-          "ar": "يشكل الفسيخ للحامل في الشهر السابع والشهر الثامن والشهر التاسع خطراً مزدوجاً يجمع بين العدوى البكتيرية واحتباس السوائل. في الثلث الأخير من حملكِ، يكون جسمكِ أكثر قابلية لتورم القدمين واليدين، وتناول وجبة شديدة الملوحة يزيد هذا التورم وضغط الدم.",
-          "en": "Feseekh in the seventh, eighth, and ninth months of pregnancy poses a dual risk combining bacterial infection and fluid retention. In your third trimester, your body is more prone to swelling in the feet and hands, and eating a heavily salted meal worsens this swelling and blood pressure."
+          "ar": "يشكل الفسيخ للحامل في الشهر السابع والشهر الثامن والشهر التاسع خطراً مزدوجاً يجمع بين العدوى البكتيرية وارتفاع ضغط الدم. فالملح الزائد يرفع الضغط، وارتفاعه في هذه الشهور يحتاج إلى متابعة لأنه قد يكون من علامات تسمم الحمل.",
+          "en": "Feseekh in the seventh, eighth, and ninth months of pregnancy poses a dual risk combining bacterial infection and high blood pressure. Excess salt raises blood pressure, and high pressure in these months needs monitoring because it can be a sign of pre-eclampsia."
         },
         {
-          "ar": "أما بخصوص الفسيخ للحامل في الشهر الثامن أو الفسيخ للحامل في الشهر التاسع، فإن العدوى الغذائية في الأسابيع الأخيرة قد تحفز انقباضات مبكرة أو تنقل العدوى للمولود عند الولادة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن داء الليستريات في أواخر الحمل قد يصيب الجنين بعدوى شديدة تظهر فور ولادته.",
-          "en": "Regarding feseekh in the eighth month or ninth month of pregnancy, a foodborne infection in the final weeks can trigger early contractions or pass infection to the baby at birth. According to the NHS, listeriosis in late pregnancy can cause severe illness in a newborn right after birth."
-        },
-        {
-          "ar": "يوضح الجدول التالي مقارنة بين الفسيخ وأنواع الأسماك الأخرى أثناء حملكِ، وكيف يختلف الحكم الطبي باختلاف طريقة التحضير والطهي:",
-          "en": "The table below compares feseekh with other fish types during your pregnancy, showing how medical guidance differs by preparation and cooking method:"
+          "ar": "وفي الشهر الثامن والشهر التاسع قد تنتقل العدوى إلى المولود. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن داء الليستريات قد يسبب ولادة جنين ميت أو يصيب المولود بمرض شديد. يوضح الجدول التالي مقارنة بين الفسيخ وأنواع الأسماك الأخرى، وكيف يختلف الحكم باختلاف طريقة التحضير والطهي:",
+          "en": "In the eighth and ninth months the infection can also reach the baby. According to the NHS, listeriosis can cause stillbirth or make a newborn very unwell. The table below compares feseekh with other fish types during pregnancy, showing how medical guidance differs by preparation and cooking method:"
         }
       ],
       "table": {
@@ -160,8 +211,8 @@
               "en": "Completely unsafe"
             },
             {
-              "ar": "سمك نيئ مُملَّح دون طهي حراري، قد ينقل الليستيريا والطفيليات (وفقاً لـ NHS)",
-              "en": "Raw salted fish without heat cooking; may carry Listeria and parasites (per NHS)"
+              "ar": "سمك نيئ مُملَّح دون طهي حراري، قد ينقل الليستيريا وسم البوتولينوم",
+              "en": "Raw salted fish without heat cooking; may carry Listeria and botulinum toxin"
             }
           ],
           [
@@ -188,14 +239,19 @@
               "en": "Safe and beneficial"
             },
             {
-              "ar": "الطهي الكامل بالحرارة يقضي على البكتيريا والطفيليات ويوفر البروتين مع تحكمكِ في كمية الملح (وفقاً لـ NHS)",
-              "en": "Thorough heat cooking kills bacteria and parasites and provides protein while you control the salt (per NHS)"
+              "ar": "الطهي الكامل يقضي على البكتيريا والطفيليات، ويمكن التحكم في كمية الملح. والبوري والبلطي من الأسماك منخفضة الزئبق (وفقاً لـ FDA)",
+              "en": "Thorough cooking kills bacteria and parasites, and you control the salt. Mullet and tilapia are both low in mercury (per FDA)"
             }
           ]
         ]
       },
       "cites": [
-        "src1"
+        "src1",
+        "src7",
+        "src10",
+        "src13",
+        "src15",
+        "src16"
       ]
     },
     {
@@ -205,34 +261,38 @@
       },
       "body": [
         {
-          "ar": "لا توجد إضافات منزلية باردة تجعل الفسيخ للحامل آمناً للأكل دون طهي حراري كامل. تنتشر في المواسم والأعياد نصائح شعبية تزعم أن بعض الإضافات تقتل البكتيريا في السمك المملح، وهي معلومات غير صحيحة طبياً.",
-          "en": "No cold household additions make feseekh safe to eat during pregnancy without thorough heat cooking. During holidays, popular tips claim certain toppings kill bacteria in salted fish, which is medically incorrect."
-        },
-        {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن الطريقة الوحيدة للقضاء على بكتيريا الليستيريا في الأسماك المعالجة أو المدخنة هي طهيها بالحرارة حتى يتصاعد البخار الساخن من جميع أجزائها، بينما التجميد يقضي على الطفيليات ولكنه لا يقتل البكتيريا. إليكِ حقيقة الممارسات الشائعة في البيوت:",
-          "en": "According to the NHS, the only way to kill Listeria bacteria in cured or smoked fish is cooking it until steaming hot all the way through, while freezing kills parasites but does not kill bacteria. Here is the truth behind common household practices:"
+          "ar": "لا توجد إضافات منزلية تجعل الفسيخ للحامل آمناً للأكل. تنتشر في المواسم والأعياد نصائح شعبية تزعم أن بعض الإضافات تقتل البكتيريا في السمك المملح، وهي معلومات غير صحيحة طبياً. إليكم حقيقة الممارسات الشائعة في البيوت:",
+          "en": "No household additions make feseekh safe to eat during pregnancy. During holidays, popular tips claim certain toppings kill bacteria in salted fish, which is medically incorrect. Here is the truth behind common household practices:"
         }
       ],
       "bullets": [
         {
-          "ar": "إضافة عصير الليمون أو الخل الكثيف: تمنح نكهة حامضة لكنها لا تقضي على بكتيريا الليستيريا أو الطفيليات داخل لحم السمك النيئ.",
-          "en": "Adding plenty of lemon juice or vinegar: Gives a sour taste but does not kill Listeria bacteria or parasites inside raw fish flesh."
+          "ar": "إضافة عصير الليمون أو الخل: تمنح نكهة حامضة لكنها لا تفكك السم الذي تكوّن في السمك من قبل، فالحموضة لا تتلفه وفقاً لمنظمة الصحة العالمية (WHO).",
+          "en": "Adding plenty of lemon juice or vinegar: Gives a sour taste but does not break down toxin that has already formed in the fish, because acidity does not degrade it, according to the WHO."
         },
         {
-          "ar": "تجميد الفسيخ في الفريزر قبل أكله: التجميد يقتل الطفيليات في السمك النيئ وفقاً لـ NHS، لكنه لا يقضي على بكتيريا الليستيريا التي تنشط مجدداً بعد الذوبان.",
-          "en": "Freezing feseekh before eating: Freezing kills parasites in raw fish per the NHS, but does not destroy Listeria bacteria, which become active again after thawing."
+          "ar": "تجميد الفسيخ في الفريزر قبل أكله: التجميد يقتل الطفيليات في السمك النيئ وفقاً لإدارة الغذاء والدواء الأمريكية (FDA)، لكنه لا يقضي على كل الجراثيم، ولا يجعل الفسيخ آمناً وفقاً لوزارة الصحة الكندية.",
+          "en": "Freezing feseekh before eating: Freezing kills parasites in raw fish per the FDA, but it does not kill all harmful germs, and it does not make feseekh safe, according to Health Canada."
         },
         {
-          "ar": "تغميس الفسيخ في الطحينة أو الزيت: يخفف من حدة الطعم المالح في الفم، لكنه لا يقلل كمية الصوديوم التي يمتصها جسمكِ ولا يمنع التسمم.",
+          "ar": "تغميس الفسيخ في الطحينة أو الزيت: يخفف من حدة الطعم المالح في الفم، لكنه لا يقلل كمية الصوديوم التي يمتصها الجسم ولا يمنع التسمم.",
           "en": "Dipping feseekh in tahini or oil: Softens the salty taste in your mouth, but does not lower the sodium your body absorbs or prevent food poisoning."
         },
         {
-          "ar": "شراء الفسيخ من مصدر معروف أو تحضيره في المنزل: النظافة لا تمنع تكاثر البكتيريا اللاهوائية أو الليستيريا ما دام السمك يُحفظ نيئاً دون طهي حراري.",
-          "en": "Buying feseekh from a known shop or making it at home: Cleanliness does not stop anaerobic bacteria or Listeria from growing as long as the fish remains raw without heat cooking."
+          "ar": "شراء الفسيخ من محل معروف: يقلل الخطر ولا يلغيه. ففي تسمم القاهرة عام ١٩٩١، اشترت كل الأسر التي شملها التحقيق الفسيخ من محل واحد.",
+          "en": "Buying feseekh from a known shop: Lowers the risk but does not remove it. In the 1991 Cairo outbreak, all the families investigated had bought their feseekh from one shop."
+        },
+        {
+          "ar": "تحضيره في المنزل: ليس أكثر أماناً. فقد أصيبت أم وابنتها في أمريكا عام ٢٠١٨ بعد أكل فسيخ أعدته الأم في البيت بطريقتها المعتادة في مصر.",
+          "en": "Making it at home: Not safer. In the United States in 2018, a mother and daughter were poisoned by feseekh the mother had made at home the way she used to in Egypt."
         }
       ],
       "cites": [
-        "src1"
+        "src7",
+        "src8",
+        "src11",
+        "src14",
+        "src15"
       ]
     },
     {
@@ -242,30 +302,26 @@
       },
       "body": [
         {
-          "ar": "تتوفر بدائل مطهوة وآمنة تغنيكِ عن الفسيخ للحامل وتمنحكِ نكهة السمك والليمون في التجمعات العائلية. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يُعد تناول الأسماك المطهوة جيداً جزءاً صحياً من غذاء الحامل لما توفره من عناصر غذائية مهمة لكِ ولجنينكِ.",
-          "en": "Cooked, safe alternatives can replace feseekh during pregnancy and give you the flavor of fish and lemon at family gatherings. According to the NHS, eating thoroughly cooked fish is a healthy part of a pregnancy diet because it provides important nutrients for you and your baby."
-        },
-        {
-          "ar": "لتلبية شهيتكِ للأطباق المالحة والحامضة ومشاركة أسرتكِ مائدة المناسبة دون مخاطرة، يمكنكِ اختيار أحد هذه الأطباق المطهوة بالكامل:",
-          "en": "To satisfy your craving for salty and sour dishes and share the holiday table with your family without risk, you can choose one of these fully cooked options:"
+          "ar": "تتوفر بدائل مطهوة وآمنة تغني عن الفسيخ للحامل وتمنح نكهة السمك والليمون في التجمعات العائلية. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، السمك المطهو آمن أثناء الحمل. يمكنكم اختيار أحد هذه الأطباق المطهوة بالكامل:",
+          "en": "Cooked, safe alternatives can replace feseekh during pregnancy and give you the flavor of fish and lemon at family gatherings. According to the NHS, cooked fish is safe to eat in pregnancy. You can choose one of these fully cooked options:"
         }
       ],
       "bullets": [
         {
-          "ar": "السمك البوري المشوي أو المطهو في الفرن (السنجاري): يُحضَّر من نفس نوع سمك الفسيخ، لكنه يُطهى طهياً كاملاً في الفرن مع الليمون والكمون والخضراوات وملح معتدل.",
+          "ar": "السمك البوري المشوي أو المطهو في الفرن (السنجاري): يُحضَّر من نوع سمك الفسيخ نفسه، لكنه يُطهى طهياً كاملاً في الفرن مع الليمون والكمون والخضراوات وملح معتدل.",
           "en": "Grilled or oven-baked mullet (Singary style): Made from the same fish used for feseekh, but cooked thoroughly in the oven with lemon, cumin, vegetables, and moderate salt."
         },
         {
-          "ar": "التونة المعلبة المصفاة أو السلمون المطهو بالفرن: خيارات مطهوة مسبقاً أو تُطهى في البيت، وتُقدَّم مع عصير الليمون الطازج والبصل الأخضر والطحينة.",
-          "en": "Drained canned tuna or oven-baked salmon: Pre-cooked or home-cooked options served with fresh lemon juice, green onions, and tahini."
+          "ar": "التونة المعلبة المصفاة أو السلمون المطهو بالفرن: تُقدَّم مع عصير الليمون الطازج والبصل الأخضر والطحينة. الكمية المسموحة في الأسبوع في مقال [التونة للحامل](/articles/food_safety/tuna-during-pregnancy).",
+          "en": "Drained canned tuna or oven-baked salmon: Served with fresh lemon juice, green onions, and tahini. The weekly limit is in our article on [tuna in pregnancy](/articles/food_safety/tuna-during-pregnancy)."
         },
         {
-          "ar": "البيض المسلوق جيداً والملون طبيعياً: طبق تقليدي في شم النسيم، وهو آمن ومفيد للحامل بشرط سلقه حتى يتماسك البياض والصفار تماماً وفقاً لإرشادات NHS.",
-          "en": "Hard-boiled eggs dyed naturally: A traditional Sham El-Nessim dish that is safe and nutritious in pregnancy when boiled until both white and yolk are solid, per NHS guidance."
+          "ar": "البيض المسلوق جيداً والملون طبيعياً: طبق تقليدي في شم النسيم، وهو آمن ومفيد للحامل بشرط سلقه حتى يتماسك البياض والصفار تماماً.",
+          "en": "Hard-boiled eggs dyed naturally: A traditional Sham El-Nessim dish that is safe and nutritious in pregnancy when boiled until both white and yolk are solid."
         },
         {
-          "ar": "سلطة الحمص والطحينة مع الخضراوات الورقية المغسولة جيداً: تمنحكِ قواماً غنياً ونكهة الليمون والكمون مع غسل الخس والجرجير والبصل الأخضر بالماء الجاري بعناية.",
-          "en": "Hummus and tahini salad with thoroughly washed leafy greens: Gives you a rich texture and lemon-cumin flavor when lettuce, arugula, and green onions are washed carefully under running water."
+          "ar": "سلطة الحمص والطحينة مع الخضراوات الورقية: تمنح قواماً غنياً ونكهة الليمون والكمون مع غسل الخس والجرجير والبصل الأخضر بالماء الجاري بعناية.",
+          "en": "Hummus and tahini salad with leafy greens: Gives you a rich texture and lemon-cumin flavor when lettuce, arugula, and green onions are washed carefully under running water."
         }
       ],
       "cites": [
@@ -275,58 +331,62 @@
   ],
   "redFlags": {
     "intro": {
-      "ar": "إذا كنتِ قد تناولتِ الفسيخ بالفعل قبل قراءة هذه المعلومات، فلا داعي للذعر، بل راقبي حالتكِ وتواصلي مع طبيبكِ أو توجهي إلى الطوارئ فوراً إذا لاحظتِ أياً من الأعراض التالية (وفقاً لهيئة الخدمات الصحية البريطانية NHS):",
-      "en": "If you have already eaten feseekh before reading this information, do not panic, but monitor how you feel and contact your doctor or go to emergency care immediately if you notice any of the following symptoms (according to the NHS):"
+      "ar": "بعد أكل الفسيخ، يجب التوجه إلى الطوارئ فوراً عند ظهور العلامة الأولى، والاتصال بالطبيب بلا تأخير عند ظهور أي من العلامات الأخرى:",
+      "en": "After eating feseekh, go to emergency care immediately if you notice the first sign below, and contact your doctor without delay for any of the others:"
     },
     "items": [
       {
-        "ar": "ارتفاع في درجة الحرارة أو قشعريرة مع آلام في العضلات تشبه أعراض الإنفلونزا، وهي من علامات عدوى الليستيريا وفقاً لـ NHS.",
+        "ar": "زغللة في الرؤية أو ازدواجيتها، أو تدلي الجفون، أو جفاف الفم، أو صعوبة في البلع أو النطق أو التنفس، أو ضعف في العضلات: هذه أعراض التسمم البوتوليني، وهو حالة تهدد الحياة.",
+        "en": "Blurred or double vision, drooping eyelids, dry mouth, difficulty swallowing, speaking or breathing, or muscle weakness: these are symptoms of botulism, which is life-threatening."
+      },
+      {
+        "ar": "ارتفاع في درجة الحرارة أو قشعريرة مع آلام في العضلات تشبه أعراض الإنفلونزا، وهي من علامات عدوى الليستيريا وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
         "en": "A high temperature or chills with muscle aches similar to flu symptoms, which are signs of listeriosis according to the NHS."
       },
       {
-        "ar": "قيء متكرر أو إسهال يمنعكِ من الاحتفاظ بالسوائل في جسمكِ ويعرضكِ للجفاف.",
+        "ar": "قيء متكرر أو إسهال يمنع الاحتفاظ بالسوائل في الجسم ويسبب الجفاف.",
         "en": "Repeated vomiting or diarrhea that stops you from keeping fluids down and puts you at risk of dehydration."
       },
       {
-        "ar": "زغللة في الرؤية أو ازدواجيتها، أو صعوبة في البلع أو النطق، أو ضعف في العضلات بعد أكل السمك المملح.",
-        "en": "Blurred or double vision, difficulty swallowing or speaking, or muscle weakness after eating salted fish."
+        "ar": "صداع شديد لا يزول، أو تورم مفاجئ في الوجه أو اليدين أو القدمين: قد تكون من علامات تسمم الحمل.",
+        "en": "A severe headache that does not go away, or sudden swelling in the face, hands, or feet: these can be signs of pre-eclampsia."
       },
       {
-        "ar": "صداع شديد ومفاجئ أو تورم ملحوظ ومفاجئ في الوجه أو اليدين أو القدمين بعد تناول وجبة عالية الملوحة.",
-        "en": "A severe sudden headache or noticeable sudden swelling in your face, hands, or feet after eating a high-salt meal."
-      },
-      {
-        "ar": "انخفاض أو تغير في حركة الجنين المعتادة، أو الشعور بمغص وانقباضات في البطن.",
-        "en": "A decrease or change in your baby's usual movements, or feeling abdominal cramps and contractions."
+        "ar": "انخفاض في حركة الجنين المعتادة، أو ألم في البطن. يجب الاتصال فوراً حتى في منتصف الليل.",
+        "en": "A decrease in your baby's usual movements, or stomach pain. Call immediately, even in the middle of the night."
       }
     ],
     "cites": [
-      "src1"
+      "src2",
+      "src3",
+      "src4",
+      "src9",
+      "src10"
     ]
   },
   "cta": {
     "headline": {
-      "ar": "احفظي أسئلتكِ الغذائية لموعدكِ القادم وسجّلي أعراضكِ في نواة",
-      "en": "Save your food questions for your next visit and log your symptoms in Nawah"
+      "ar": "شاشة الطوارئ في تطبيق نواة",
+      "en": "The emergency screen in the Nawah app"
     },
     "body": {
-      "ar": "في تطبيق نواة، يمكنكِ سؤال المساعدة «نوال» بالعربية أو الإنجليزية عن الأطعمة الآمنة في أسبوع حملكِ الحالي، وتسجيل ضغط دمكِ وأي أعراض تلاحظينها في سجل الأعراض والضغط الخاص بكِ لمراجعتها مع طبيبكِ في الموعد القادم.",
-      "en": "In the Nawah app, you can ask Nawal in Arabic or English about safe foods in your current pregnancy week, and log your blood pressure and any symptoms in your private symptom and blood pressure logs to review with your doctor at your next appointment."
+      "ar": "في تطبيق نواة شاشة طوارئ تعرض ٧ علامات تستدعي الذهاب إلى المستشفى فوراً، ويحفظ فيها كل منكم رقمين للاتصال السريع. ويمكنكم سؤال «نوال»، المساعدة الذكية داخل التطبيق، عن أي طعام آخر بالعربية أو الإنجليزية.",
+      "en": "The Nawah app has an emergency screen with 7 signs that mean go to the hospital right away, and each of you can save two contacts to call quickly. You can also ask Nawal, the AI assistant inside the app, about any other food in Arabic or English."
     },
     "button": {
-      "ar": "حمّلي نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
     {
       "q": {
-        "ar": "هل الفسيخ للحامل في الشهر الأول يسبب الإجهاض؟",
-        "en": "Does feseekh during pregnancy in the first month cause miscarriage?"
+        "ar": "هل الفسيخ للحامل يسبب الإجهاض؟",
+        "en": "Does feseekh during pregnancy cause miscarriage?"
       },
       "a": {
         "ar": "نعم، قد يرفع الفسيخ خطر الإجهاض إذا كان ملوثاً ببكتيريا الليستيريا. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن الأسماك النيئة والمعالجة دون طهي قد تنقل داء الليستريات، وهو عدوى يمكن أن تؤدي إلى الإجهاض. لذلك يُمنع تناوله في الشهر الأول وطوال الحمل.",
-        "en": "Yes, feseekh can raise the risk of miscarriage if it is contaminated with Listeria bacteria. According to the NHS, raw and uncured or cold-cured fish can transmit listeriosis, an infection that may lead to miscarriage. Therefore, it should be avoided in the first month and throughout pregnancy."
+        "en": "Yes, feseekh can raise the risk of miscarriage if it is contaminated with Listeria bacteria. According to the NHS, raw or cold-cured fish can transmit listeriosis, an infection that may lead to miscarriage. Therefore, it should be avoided in the first month and throughout pregnancy."
       }
     },
     {
@@ -335,18 +395,8 @@
         "en": "Is eating feseekh during pregnancy in the fourth or fifth month safe?"
       },
       "a": {
-        "ar": "يظل الفسيخ للحامل في الشهر الرابع والفسيخ للحامل في الشهر الخامس غير آمن تماماً. استقرار الحمل في الثلث الثاني لا يمنع انتقال البكتيريا أو الطفيليات من السمك النيئ إلى الجنين، كما أن الملوحة العالية ترفع ضغط الدم.",
-        "en": "Feseekh in the fourth month and fifth month of pregnancy remains completely unsafe. Pregnancy stability in the second trimester does not stop bacteria or parasites in raw fish from reaching the fetus, and the high salt content raises blood pressure."
-      }
-    },
-    {
-      "q": {
-        "ar": "هل مسموح بتناول الفسيخ للحامل في الشهر السابع أو الشهر الثامن؟",
-        "en": "Is feseekh during pregnancy in the seventh or eighth month allowed?"
-      },
-      "a": {
-        "ar": "لا يُسمح بتناول الفسيخ للحامل في الشهر السابع أو الشهر الثامن لما يحمله من خطر العدوى الغذائية وارتفاع ضغط الدم. في الثلث الأخير، تزيد الأملاح الكثيفة من احتباس السوائل وتورم الأطراف، بينما تهدد عدوى الليستيريا سلامة الجنين.",
-        "en": "Eating feseekh in the seventh or eighth month of pregnancy is not advised due to the risks of foodborne infection and high blood pressure. In the third trimester, heavy salt worsens fluid retention and swelling, while Listeria infection threatens the baby's safety."
+        "ar": "يظل الفسيخ للحامل في الشهر الرابع والشهر الخامس غير آمن تماماً. استقرار الحمل في الثلث الثاني لا يمنع خطر الليستيريا والتسمم البوتوليني، كما أن الملوحة العالية ترفع ضغط الدم.",
+        "en": "Feseekh in the fourth month and fifth month of pregnancy remains completely unsafe. Pregnancy stability in the second trimester does not remove the risk of listeria and botulism, and the high salt content raises blood pressure."
       }
     },
     {
@@ -355,18 +405,18 @@
         "en": "Does feseekh during pregnancy in the ninth month help labor or harm the baby?"
       },
       "a": {
-        "ar": "الفسيخ للحامل في الشهر التاسع لا يسهل الولادة بل قد يضر الأم والجنين. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن الإصابة بداء الليستريات في أواخر الحمل قد تسبب عدوى شديدة للمولود عند الولادة، فضلاً عن خطر ارتفاع ضغط الدم قبيل الولادة.",
-        "en": "Feseekh in the ninth month of pregnancy does not help labor and can harm both mother and baby. According to the NHS, contracting listeriosis in late pregnancy can cause severe illness in the newborn at birth, alongside the risk of high blood pressure right before delivery."
+        "ar": "الفسيخ للحامل في الشهر التاسع لا يسهل الولادة بل قد يضر الأم والجنين. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن الإصابة بداء الليستريات قد تجعل المولود مريضاً بشدة، فضلاً عن خطر ارتفاع ضغط الدم قبيل الولادة.",
+        "en": "Feseekh in the ninth month of pregnancy does not help labor and can harm both mother and baby. According to the NHS, listeriosis can make a newborn very unwell, alongside the risk of high blood pressure right before delivery."
       }
     },
     {
       "q": {
-        "ar": "أكلت قطعة صغيرة من الفسيخ وأنا حامل، ماذا أفعل الآن؟",
-        "en": "I ate a small piece of feseekh while pregnant, what should I do now?"
+        "ar": "بعد كم ساعة تظهر أعراض التسمم من الفسيخ؟",
+        "en": "How long after eating feseekh do poisoning symptoms start?"
       },
       "a": {
-        "ar": "اطمئني ولا تقلقي، فأغلب الحالات لا تصاب بالعدوى، لكن اشربي كمية كافية من الماء لتخفيف أثر الملح وراقبي جسمكِ. إذا شعرتِ بحمى، أو قشعريرة، أو آلام في العضلات، أو قيء وإسهال، أو تغير في حركة الجنين، استشيري طبيبكِ فوراً.",
-        "en": "Stay calm, as most cases do not develop an infection, but drink plenty of water to offset the salt and monitor your body. If you develop a fever, chills, muscle aches, vomiting and diarrhea, or a change in baby movements, contact your doctor right away."
+        "ar": "تظهر أعراض التسمم البوتوليني عادة بعد ١٢ إلى ٣٦ ساعة، وقد تبدأ بعد ٤ ساعات أو تتأخر حتى ٨ أيام، وفقاً لمنظمة الصحة العالمية (WHO).",
+        "en": "Botulism symptoms usually start after 12 to 36 hours, but they can begin as early as 4 hours or as late as 8 days, according to the WHO."
       }
     },
     {
@@ -375,8 +425,8 @@
         "en": "Is herring (ringa) a safe alternative to feseekh during pregnancy?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن الأسماك المدخنة أو المعالجة بالملح مثل الرنجة تكون آمنة للحامل فقط إذا طُهيت جيداً بالحرارة حتى يتصاعد البخار الساخن من جميع أجزائها. ومع ذلك، يظل محتواها من الملح مرتفعاً، لذا يُفضل اختيار السمك الطازج المشوي قليل الملح.",
-        "en": "According to the NHS, smoked or cured fish like herring is only safe in pregnancy if cooked thoroughly until steaming hot all the way through. However, its salt content remains high, so choosing fresh grilled fish with low salt is preferable."
+        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن الأسماك المدخنة على البارد أو المعالجة بالملح مثل الرنجة تكون آمنة للحامل فقط إذا طُهيت جيداً بالحرارة حتى يتصاعد البخار الساخن منها. ومع ذلك، يظل محتواها من الملح مرتفعاً. والتفاصيل في مقال [الرنجة للحامل](/articles/food_safety/herring-during-pregnancy).",
+        "en": "According to the NHS, cold-smoked or cured fish like herring is only safe in pregnancy if cooked thoroughly until steaming hot. However, its salt content remains high. Read more in our article on [herring in pregnancy](/articles/food_safety/herring-during-pregnancy)."
       }
     },
     {
@@ -385,8 +435,8 @@
         "en": "Does frying feseekh in oil or baking it make it safe during pregnancy?"
       },
       "a": {
-        "ar": "رغم أن الطهي الكامل بالحرارة العالية يقتل بكتيريا الليستيريا والطفيليات وفقاً لـ NHS، فإن الفسيخ يُحضَّر بطريقة تخمير قد تنتج عنها سموم بكتيرية لا تتلف بالحرارة، كما أن كمية الملح فيه تظل مرتفعة جداً. لذلك، البديل الآمن هو شراء سمك بوري طازج وطهيه في الفرن من البداية.",
-        "en": "Although thorough cooking at high heat kills Listeria bacteria and parasites per the NHS, feseekh is fermented in a way that can produce bacterial toxins that heat does not destroy, and its salt level remains extremely high. Therefore, the safe choice is buying fresh mullet and baking it from scratch."
+        "ar": "لا يُنصح بذلك. الغليان يتلف سم البوتولينوم إذا وصلت الحرارة داخل السمك إلى أكثر من ٨٥ درجة مئوية لمدة ٥ دقائق أو أكثر، وفقاً لمنظمة الصحة العالمية (WHO)، ولا يمكن ضمان ذلك في المقلاة. كما تظل كمية الملح مرتفعة جداً. البديل الآمن هو شراء سمك بوري طازج وطهيه في الفرن من البداية.",
+        "en": "It is not advised. Boiling destroys botulinum toxin when the inside of the food stays above 85°C (185°F) for 5 minutes or longer, according to the WHO, and you cannot be sure of that in a frying pan. The salt level also remains extremely high. The safe choice is buying fresh mullet and baking it from scratch."
       }
     }
   ],
@@ -395,15 +445,166 @@
       "id": "src1",
       "org": "NHS",
       "title": {
-        "ar": "أطعمة يجب تجنبها في الحمل — هيئة الخدمات الصحية البريطانية (NHS)",
-        "en": "Foods to avoid in pregnancy — NHS"
+        "ar": "أطعمة يجب تجنبها في الحمل",
+        "en": "Foods to avoid in pregnancy"
       },
       "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/",
-      "retrieved": "2026-10-27"
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src2",
+      "org": "NHS",
+      "title": {
+        "ar": "التسمم الغذائي",
+        "en": "Food poisoning"
+      },
+      "url": "https://www.nhs.uk/conditions/food-poisoning/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src3",
+      "org": "NHS",
+      "title": {
+        "ar": "التسمم البوتوليني",
+        "en": "Botulism"
+      },
+      "url": "https://www.nhs.uk/conditions/botulism/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src4",
+      "org": "NHS",
+      "title": {
+        "ar": "داء الليستريات",
+        "en": "Listeriosis"
+      },
+      "url": "https://www.nhs.uk/conditions/listeriosis/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src5",
+      "org": "Maspero (Egyptian Ministry of Health)",
+      "title": {
+        "ar": "نصائح وزارة الصحة وتحذيرها من التسمم خلال شم النسيم (١٣ أبريل ٢٠٢٦)",
+        "en": "Egypt's Ministry of Health advice for Sham El-Nessim (13 April 2026)"
+      },
+      "url": "https://www.maspero.eg/radio/2026/04/13/944818/الصحة-توجه-نصائح-وتحذر-من-حالات-التسمم-الغذائي-خلال-احتفالات-شم-النسيم",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src6",
+      "org": "FDA",
+      "title": {
+        "ar": "الليستيريا: سلامة الغذاء للحامل",
+        "en": "Listeria (Food Safety for Moms-to-Be)"
+      },
+      "url": "https://www.fda.gov/food/health-educators/listeria-food-safety-moms-be",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src7",
+      "org": "Health Canada",
+      "title": {
+        "ar": "خطر التسمم البوتوليني من الأسماك المملحة غير المنظفة مثل الفسيخ",
+        "en": "High Risk of Botulism from Ungutted Salted Fish Products, such as Fesikh"
+      },
+      "url": "https://www.healthycanadians.gc.ca/recall-alert-rappel-avis/hc-sc/2014/39091a-eng.php",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src8",
+      "org": "WHO",
+      "title": {
+        "ar": "التسمم البوتوليني: صحيفة وقائع",
+        "en": "Botulism: fact sheet"
+      },
+      "url": "https://www.who.int/news-room/fact-sheets/detail/botulism",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src9",
+      "org": "NHS",
+      "title": {
+        "ar": "حركة الجنين ومتى يجب الاتصال",
+        "en": "Your baby's movements"
+      },
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src10",
+      "org": "NHS",
+      "title": {
+        "ar": "تسمم الحمل: الأعراض",
+        "en": "Pre-eclampsia"
+      },
+      "url": "https://www.nhs.uk/conditions/pre-eclampsia/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src11",
+      "org": "PubMed",
+      "title": {
+        "ar": "تفشي التسمم البوتوليني المرتبط بالفسيخ في القاهرة، ١٩٩١",
+        "en": "A massive outbreak of type E botulism associated with traditional salted fish in Cairo"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8421179/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src12",
+      "org": "Pan African Medical Journal",
+      "title": {
+        "ar": "تفشي التسمم البوتوليني المرتبط بالفسيخ في خمس محافظات، ٢٠١٩",
+        "en": "A large-scale outbreak of botulism in five governorates, Lower Egypt, 2019"
+      },
+      "url": "https://panafrican-med-journal.com/content/series/36/1/17/full",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src13",
+      "org": "NHS",
+      "title": {
+        "ar": "الملح في الغذاء",
+        "en": "Salt in your diet"
+      },
+      "url": "https://www.nhs.uk/live-well/eat-well/food-types/salt-in-your-diet/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src14",
+      "org": "PMC (CDC MMWR)",
+      "title": {
+        "ar": "تسمم بوتوليني بعد أكل الفسيخ، نيوجيرسي ٢٠١٨",
+        "en": "Botulism Type E After Consumption of Salt-Cured Fish, New Jersey, 2018"
+      },
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6837475/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src15",
+      "org": "FDA",
+      "title": {
+        "ar": "اختيار الأسماك وتقديمها بأمان",
+        "en": "Selecting and Serving Fresh and Frozen Seafood Safely"
+      },
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src16",
+      "org": "FDA",
+      "title": {
+        "ar": "نصائح حول أكل السمك للحامل والمرضع والأطفال",
+        "en": "Advice about Eating Fish"
+      },
+      "url": "https://www.fda.gov/food/consumers/advice-about-eating-fish",
+      "retrieved": "2026-12-29"
     }
   ],
   "heroAlt": {
     "ar": "شرائح ليمون على لوح خشبي وسكين تقطعها",
     "en": "Lemon slices on a wooden board being cut with a knife"
-  }
+  },
+  "updated": "2026-12-29"
 }

@@ -1,0 +1,159 @@
+{
+  "cluster": "gender_prediction",
+  "slug": "baby-gender-prediction-myths",
+  "primaryKeyword": "جنس الجنين",
+  "related": [
+    "/ar/father/scan-20-weeks",
+    "/ar/names",
+    "/ar/articles/mother_expansion/heartburn-during-pregnancy-causes-relief",
+    "/ar/tools/due-date"
+  ],
+  "heroAlt": {
+    "ar": "يدان تطويان ملابس أطفال ملوّنة بعناية على طاولة بيضاء",
+    "en": "A pair of hands carefully folding colourful baby clothes on a white table"
+  },
+  "eyebrow": {
+    "ar": "خرافات شائعة",
+    "en": "Common myths"
+  },
+  "title": {
+    "ar": "تحديد جنس الجنين: الطرق الموثوقة والخرافات الشائعة",
+    "en": "Predicting Your Baby's Sex: What's Reliable and What's a Myth"
+  },
+  "metaTitle": {
+    "ar": "تحديد جنس الجنين: الطرق الموثوقة والخرافات الشائعة",
+    "en": "Predicting Your Baby's Sex: What Works, What Is a Myth"
+  },
+  "description": {
+    "ar": "تعرّفي على الطرق الطبية الموثوقة لمعرفة جنس جنينكِ، ولماذا لا تستند طرق شعبية شائعة كشكل البطن ونبض القلب إلى أي أساس علمي.",
+    "en": "Learn the medically reliable ways to find out your baby's sex, and why popular folk methods like belly shape and heart rate have no scientific basis."
+  },
+  "standfirst": {
+    "ar": "تنتشر خرافات كثيرة حول تحديد جنس الجنين، لكن طريقتين فقط تعتمدان على أساس طبي موثوق.",
+    "en": "Plenty of myths circulate about predicting a baby's sex — only two methods actually rest on reliable medical evidence."
+  },
+  "sections": [
+    {
+      "heading": {
+        "ar": "شكل البطن ونبض القلب: هل يكشفان جنس الجنين؟",
+        "en": "Belly shape and heart rate: do they reveal the sex?"
+      },
+      "body": [
+        {
+          "ar": "يعتقد كثيرون أن بروز البطن للأمام يعني ولدًا، وأن اتساعه للعرض يعني بنتًا — وهذا غير صحيح طبيًا. يعتمد شكل بطنكِ على قوة عضلاتكِ ووزنكِ ووضعية الجنين، لا على نوعه.",
+          "en": "Many believe a belly that points forward means a boy, and one that spreads wide means a girl — this isn't medically true. Your belly's shape depends on your muscle tone, weight, and the baby's position, not their sex."
+        },
+        {
+          "ar": "بالمثل، لا علاقة بين سرعة نبض قلب الجنين ونوعه؛ يتغيّر معدل النبض باستمرار حسب نشاطه الحركي في تلك اللحظة، لا حسب كونه ولدًا أو بنتًا.",
+          "en": "Likewise, there's no link between fetal heart rate and sex — heart rate simply changes with how active the baby is at that moment, not with whether it's a boy or a girl."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "ar": "الجدول الصيني وطرق شعبية أخرى",
+        "en": "The Chinese gender chart and other folk methods"
+      },
+      "body": [
+        {
+          "ar": "يعتمد الجدول الصيني على عمركِ وشهر حدوث الحمل ليتوقّع نوع الجنين، وهو مخصص للتسلية فقط ولا يستند إلى أي أساس علمي أو طبي موثوق. الأمر نفسه ينطبق على تفسير الوحام أو ملامح الوجه أو غيرها من العلامات الشعبية — لا رابط طبي مثبت بينها وبين نوع الجنين.",
+          "en": "The Chinese gender chart predicts sex based on your age and the month of conception — it's for entertainment only and has no scientific or medical basis. The same goes for reading cravings, facial changes, or other folk signs: none have a proven medical link to the baby's sex."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "ar": "السونار: الطريقة الأكثر شيوعًا",
+        "en": "Ultrasound: the most common method"
+      },
+      "body": [
+        {
+          "ar": "يمكن لطبيبكِ عادة تحديد جنس الجنين خلال سونار الأسبوع العشرين، الذي يُجرى عادة بين الأسبوعين ١٨ و٢١ من الحمل. الغرض الأساسي من هذا الفحص هو متابعة نمو الجنين وأعضائه؛ تحديد الجنس جزء إضافي منه إن رغبتِ في معرفته.",
+          "en": "Your doctor can usually tell your baby's sex during the 20-week scan, typically done between weeks 18 and 21. The scan's main purpose is checking the baby's growth and organs — sex identification is an extra part of it, if you want to know."
+        }
+      ],
+      "cites": [
+        "nhs-20-week-scan"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "فحص الحمض النووي غير الجراحي (NIPT)",
+        "en": "Non-invasive prenatal testing (NIPT)"
+      },
+      "body": [
+        {
+          "ar": "يمكنكِ أيضًا معرفة جنس الجنين عبر فحص دم غير جراحي متاح من الأسبوع العاشر من الحمل. يحلّل هذا الفحص المادة الوراثية للجنين في دمكِ، ويُستخدم أساسًا لتقييم احتمال بعض الحالات الصبغية، مع تحديد الجنس كجزء من نتائجه.",
+          "en": "You can also learn the baby's sex through a non-invasive blood test available from as early as week 10. It analyses the baby's genetic material in your blood, and while its main purpose is screening for certain chromosomal conditions, sex determination is part of what it reports."
+        }
+      ],
+      "cites": [
+        "medlineplus-cfdna-screening"
+      ]
+    }
+  ],
+  "cta": {
+    "headline": {
+      "ar": "تابعي تطوّر جنينكِ بمعلومات موثوقة",
+      "en": "Follow your baby's development with reliable information"
+    },
+    "body": {
+      "ar": "حمّلي تطبيق نواة لمتابعة حملكِ أسبوعًا بأسبوع، بمعلومات طبية موثوقة تغنيكِ عن الخرافات الشائعة.",
+      "en": "Get the Nawah app to follow your pregnancy week by week, with reliable medical information instead of common myths."
+    },
+    "button": {
+      "ar": "جربي نواة",
+      "en": "Try Nawah"
+    }
+  },
+  "faqs": [
+    {
+      "q": {
+        "ar": "هل تكشف اشتهاءات الحمل عن جنس الجنين؟",
+        "en": "Do pregnancy cravings reveal the baby's sex?"
+      },
+      "a": {
+        "ar": "لا توجد علاقة طبية مثبتة بين نوع الطعام الذي تشتهينه وجنس طفلكِ؛ ترتبط الرغبة الشديدة في الطعام غالبًا بتغيّرات الهرمونات خلال الحمل.",
+        "en": "There's no proven medical link between what you crave and your baby's sex — strong cravings are generally tied to hormonal changes during pregnancy."
+      }
+    },
+    {
+      "q": {
+        "ar": "متى يمكنني معرفة جنس الجنين بشكل مؤكد؟",
+        "en": "When can I know my baby's sex for certain?"
+      },
+      "a": {
+        "ar": "يمكن تحديده بدقة عالية عبر فحص الحمض النووي غير الجراحي من الأسبوع العاشر، أو عبر سونار الأسبوع العشرين بين الأسبوعين ١٨ و٢١.",
+        "en": "It can be identified with high accuracy through non-invasive prenatal testing from week 10, or through the 20-week scan between weeks 18 and 21."
+      },
+      "cites": [
+        "medlineplus-cfdna-screening",
+        "nhs-20-week-scan"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "id": "nhs-20-week-scan",
+      "org": "NHS",
+      "title": {
+        "en": "20-week screening scan",
+        "ar": "سونار الأسبوع العشرين"
+      },
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/20-week-scan/",
+      "retrieved": "2026-09-16"
+    },
+    {
+      "id": "medlineplus-cfdna-screening",
+      "org": "MedlinePlus",
+      "title": {
+        "en": "Prenatal cell-free DNA screening",
+        "ar": "فحص الحمض النووي الجنيني الحر قبل الولادة"
+      },
+      "url": "https://www.medlineplus.gov/lab-tests/prenatal-cell-free-dna-screening/",
+      "retrieved": "2026-09-16"
+    }
+  ],
+  "updated": "2026-09-16",
+  "datePublished": "2026-09-16"
+}

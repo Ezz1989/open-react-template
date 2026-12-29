@@ -16,29 +16,30 @@
   ],
   "imageQuery": "woman hands holding natural hair care brush and wooden bowl on linen table",
   "related": [
-    "/ar/guide/1",
     "/ar/guide/4",
-    "/ar/guide/9"
+    "/ar/articles/mother_expansion/folic-acid-during-pregnancy",
+    "/ar/articles/mother_expansion/flying-during-pregnancy-safe-weeks",
+    "/ar/articles/food_safety/cinnamon-during-pregnancy"
   ],
   "eyebrow": {
     "ar": "دليل الأم · العناية والأمان",
     "en": "Mother's Guide · Care & Safety"
   },
   "title": {
-    "ar": "صبغة الشعر للحامل وشروط استخدامها بأمان خلال شهور الحمل",
-    "en": "Hair dye during pregnancy and how to use it safely throughout pregnancy"
+    "ar": "صبغة الشعر للحامل: هل هي آمنة، ومتى تُستخدم، وما البدائل",
+    "en": "Hair dye during pregnancy: is it safe, when to use it, and the alternatives"
   },
   "metaTitle": {
-    "ar": "صبغة الشعر للحامل وشروط استخدامها بأمان | نواة",
-    "en": "Safe Hair Dye During Pregnancy: Rules & Timing | Nawah"
+    "ar": "صبغة الشعر للحامل: هل هي آمنة ومتى تُستخدم؟ | نواة",
+    "en": "Hair Dye During Pregnancy: Is It Safe & When? | Nawah"
   },
   "description": {
-    "ar": "تعرفي على شروط استخدام صبغة الشعر للحامل بأمان، ومتى تبدئين بعد الثلث الأول، والفرق بين الصبغة الدائمة وخصلات الهايلايت والبدائل النباتية.",
-    "en": "Learn how to use hair dye during pregnancy safely, why waiting past the first trimester helps, and how highlights compare to full-head dyes."
+    "ar": "صبغة الشعر للحامل آمنة حسب أغلب الأبحاث، ويُفضل الانتظار إلى ما بعد الأسبوع ١٢. شروط الاستخدام، والحناء، والصبغة بدون أمونيا، واختبار الحساسية.",
+    "en": "Most research finds hair dye safe in pregnancy, and many wait until after week 12. Safety rules, henna, ammonia-free dye, highlights and allergy tests."
   },
   "standfirst": {
-    "ar": "دليلكِ الطبي الواضح لاستخدام صبغات الشعر الدائمة وشبه الدائمة خلال الحمل مع خطوات تقليل امتصاص المواد الكيميائية عبر فروة الرأس.",
-    "en": "Your straightforward medical guide to using permanent and semi-permanent hair dyes during pregnancy while minimizing chemical absorption through your scalp."
+    "ar": "صبغة الشعر للحامل آمنة حسب أغلب الأبحاث، لأن فروة الرأس لا تمتص منها إلا القليل. ويُفضل الانتظار إلى ما بعد الأسبوع ١٢، مع ارتداء القفازات وتهوية المكان وتجربة الصبغة قبل ٤٨ ساعة. وأقل الخيارات تعرضاً للمواد الكيميائية هي خصلات الهايلايت، والحناء النقية الخالية من الإضافات.",
+    "en": "Most research shows that hair dye is safe in pregnancy, because the scalp absorbs only a little of it. Many women prefer to wait until after week 12, and to wear gloves, air the room and test the dye 48 hours before. The options with the least chemical exposure are highlights and pure henna with no additives."
   },
   "sections": [
     {
@@ -48,43 +49,41 @@
       },
       "body": [
         {
-          "ar": "تُعد صبغة الشعر للحامل آمنة للاستخدام في معظم الحالات عند اتباع خطوات الحماية الأساسية. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن المواد الكيميائية الموجودة في الصبغات الدائمة وشبه الدائمة ليست سامة بدرجة عالية، ويمتص الجلد كمية ضئيلة جداً منها لا يتوقع أن تصل إلى الجنين أو تؤذيه.",
-          "en": "Hair dye during pregnancy is safe to use in most cases when you follow basic protective steps. According to the UK National Health Service (NHS), the chemicals in permanent and semi-permanent hair dyes are not highly toxic, and only a very small amount is absorbed through the skin, which is not expected to reach or harm your baby."
+          "ar": "تُعد صبغة الشعر للحامل آمنة للاستخدام في معظم الحالات عند اتباع خطوات الحماية الأساسية، وهذا ما تظهره أغلب الأبحاث وفقاً لهيئة الخدمات الصحية البريطانية (NHS). فالمواد الكيميائية الموجودة في الصبغات الدائمة وشبه الدائمة قد تسبب ضرراً بجرعات عالية جداً فقط، ولا تمتص فروة الرأس السليمة إلا القليل منها.",
+          "en": "Hair dye during pregnancy is safe to use in most cases when basic protective steps are followed, and this is what most research shows, according to the UK National Health Service (NHS). The chemicals in permanent and semi-permanent hair dyes may cause harm only in very high doses, and a healthy scalp absorbs only a little of them."
         },
         {
-          "ar": "تحتاجين فقط إلى معرفة أن الجرعات الكيميائية التي قد تسبب ضرراً للجنين هي جرعات عالية جداً، وهي أكبر بكثير مما تتعرضين له عند صبغ شعركِ بالطريقة المعتادة في المنزل أو في صالون التجميل.",
-          "en": "You only need to know that the chemical doses capable of harming a fetus are extremely high, far greater than what you are exposed to when coloring your hair normally at home or in a salon."
-        },
-        {
-          "ar": "أعدّ فريق نواة هذا الدليل بالاعتماد على إرشادات هيئة الخدمات الصحية البريطانية دون مراجعة من طبيب، ليمنحكِ المعلومات الموثوقة التي تناقشينها مع طبيبكِ المتابع.",
-          "en": "The Nawah team prepared this guide using UK National Health Service guidelines without clinical review, giving you reliable information to discuss with your maternity doctor."
+          "ar": "الجرعات الكيميائية التي قد تسبب ضرراً للجنين أكبر بكثير مما تتعرض له الحامل عند صبغ الشعر بالطريقة المعتادة في المنزل أو في صالون التجميل. لكن الأبحاث لا تغطي كل أنواع الاستخدام، لذلك يُفضل ألا تتكرر الصبغة على فترات قصيرة، وأن يُسأل الطبيب عند وجود أي قلق.",
+          "en": "The chemical doses that may harm a fetus are far greater than what a pregnant woman is exposed to when coloring hair normally at home or in a salon. Research does not cover every kind of use, though, so it is better not to dye at short intervals, and to ask the doctor about any concern."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "mtb-hair"
       ]
     },
     {
       "heading": {
-        "ar": "متى يمكن استعمال صبغة الشعر للحامل والشهور الأولى",
-        "en": "When hair dye can be used during pregnancy and the first trimester"
+        "ar": "متى يمكن استعمال صبغة الشعر للحامل: الشهور الأولى وما بعدها",
+        "en": "When hair dye can be used during pregnancy: the first months and after"
       },
       "body": [
         {
-          "ar": "يُفضل تأجيل استخدام صبغة الشعر للحامل في الشهور الاولى حتى ينتهي الأسبوع ١٢ من الحمل. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يختار الكثير من الأمهات الانتظار إلى ما بعد الأسابيع ١٢ الأولى كإجراء احترازي، لأن هذه الفترة تشهد التكوين الأساسي لأعضاء الجنين ويكون فيها احتمالات التأثر بأي مواد خارجية أعلى نظرياً.",
-          "en": "It is best to postpone using hair dye during pregnancy in the first months until after week 12 of pregnancy. According to the NHS, many women choose to wait until after the first 12 weeks as a precaution, because this period covers the primary development of the baby's organs when theoretical sensitivity to external substances is higher."
+          "ar": "يُفضل تأجيل استخدام صبغة الشعر للحامل في الشهور الأولى حتى ينتهي الأسبوع ١٢ من الحمل. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، قد تختار الحامل الانتظار إلى ما بعد الأسابيع ١٢ الأولى كإجراء احترازي، لأن احتمال تأثر الجنين بالمواد الكيميائية يصبح أقل بعدها. ويمكنكم معرفة أسبوع الحمل من [حاسبة الحمل](/tools/due-date).",
+          "en": "It is best to postpone using hair dye during pregnancy in the first months until after week 12 of pregnancy. According to the NHS, a pregnant woman might decide to wait until after the first 12 weeks as a precaution, because the risk of chemical substances harming the baby is lower after that. You can find the pregnancy week with the [pregnancy calculator](/tools/due-date)."
         },
         {
-          "ar": "إذا كنتِ قد صبغتِ شعركِ في الشهر الأول أو الثاني أو الثالث قبل أن تعرفي بخبر حملكِ، فلا داعي للقلق. تشير هيئة الخدمات الصحية البريطانية (NHS) إلى أن الامتصاص الجلدي للصبغة ضعيف جداً، ولا يمثل خطراً يستدعي الخوف على سلامة جنينكِ.",
-          "en": "If you dyed your hair in the first, second, or third month before realizing you were pregnant, there is no need to worry. The NHS notes that skin absorption of hair dye is minimal and does not pose a risk that warrants fear for your baby's safety."
+          "ar": "إذا كانت الحامل قد صبغت شعرها في الشهر الأول أو الثاني أو الثالث قبل أن تعرف بخبر الحمل، فلا داعي للقلق. الكمية التي تصل إلى الجسم من الصبغة قليلة جداً، ولا يُتوقع أن يزيد استخدامها حسب التعليمات احتمال العيوب الخلقية زيادة كبيرة، وفقاً لخدمة MotherToBaby الأمريكية.",
+          "en": "If a woman dyed her hair in the first, second, or third month before realizing she was pregnant, there is no need to worry. The amount of dye that reaches the body is very low, and using it as directed is not expected to greatly increase the chance of birth defects, according to the US service MotherToBaby."
         },
         {
-          "ar": "ابتداءً من الشهر الرابع وحتى الشهر التاسع، يمكنكِ صبغ شعركِ براحة أكبر مع الالتزام بشروط التهوية وتقليل وقت بقاء الصبغة على فروة رأسكِ.",
-          "en": "Starting from the fourth month through the ninth month, you can color your hair with greater peace of mind while maintaining good ventilation and limiting how long the dye sits on your scalp."
+          "ar": "ابتداءً من [الشهر الرابع](/guide/4) وحتى الشهر التاسع، يمكن صبغ الشعر مع الالتزام بشروط التهوية وتقليل وقت بقاء الصبغة على فروة الرأس.",
+          "en": "Starting from the [fourth month](/guide/4) through the ninth month, hair can be colored while maintaining good ventilation and limiting how long the dye sits on the scalp."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "mtb-hair"
       ]
     },
     {
@@ -94,57 +93,58 @@
       },
       "body": [
         {
-          "ar": "تعتمد شروط استخدام صبغة الشعر للحامل بأمان على تقليل ملامسة الصبغة لجلد فروة الرأس ومنع استنشاق الأبخرة المتصاعدة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكنكِ خفض تعرض جسمكِ للمواد الكيميائية إلى أدنى حد عبر تطبيق خطوات عملية بسيطة أثناء التلوين.",
-          "en": "Safely using hair dye during pregnancy relies on reducing dye contact with your scalp skin and avoiding inhalation of rising fumes. According to the NHS, you can minimize your body's exposure to chemicals by applying simple practical steps while coloring."
+          "ar": "تعتمد شروط استخدام صبغة الشعر للحامل بأمان على تقليل ملامسة الصبغة لجلد فروة الرأس ومنع استنشاق الأبخرة المتصاعدة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكن خفض التعرض للمواد الكيميائية عبر تطبيق خطوات عملية بسيطة أثناء التلوين.",
+          "en": "Safely using hair dye during pregnancy relies on reducing dye contact with the scalp skin and avoiding inhalation of rising fumes. According to the NHS, exposure to chemicals can be reduced by applying simple practical steps while coloring."
         },
         {
-          "ar": "إذا قررتِ صبغ شعركِ في المنزل أو ذهبتِ إلى مصفف الشعر في الشهر الخامس أو السادس أو الشهور الأخيرة، احرصي على تطبيق القائمة التالية خطوة بخطوة.",
-          "en": "Whether you decide to dye your hair at home or visit a hairdresser in your fifth, sixth, or final months, make sure to follow this step-by-step checklist."
+          "ar": "عند صبغ الشعر في المنزل أو في الصالون، في أي شهر من الحمل، تُطبق القائمة التالية خطوة بخطوة. ويجب إخبار مصفف الشعر بالحمل وطلب اختبار الحساسية منه.",
+          "en": "When dyeing hair at home or at a salon, in any month of pregnancy, follow this step-by-step checklist. Tell the hairdresser about the pregnancy and ask for a patch test."
         }
       ],
       "bullets": [
         {
-          "ar": "ارتدي القفازات المخصصة طوال فترة خلط الصبغة وتوزيعها على الشعر لحماية جلد يديكِ من الامتصاص المباشر.",
-          "en": "Wear protective gloves throughout mixing and applying the dye to shield the skin on your hands from direct absorption."
+          "ar": "ارتداء القفازات المخصصة طوال فترة خلط الصبغة وتوزيعها على الشعر، لأن الجلد يتهيج بسهولة أكبر أثناء الحمل.",
+          "en": "Wear protective gloves throughout mixing and applying the dye, because skin is more easily irritated during pregnancy."
         },
         {
-          "ar": "اتركي الصبغة على شعركِ لأقصر مدة زمنية محددة في نشرة الاستخدام، ولا تتجاوزي الوقت المكتوب أبداً.",
-          "en": "Leave the dye on your hair for the shortest time specified in the instruction leaflet, and never exceed the stated duration."
+          "ar": "ترك الصبغة على الشعر لأقصر مدة زمنية محددة في نشرة الاستخدام، وعدم تجاوز الوقت المكتوب أبداً.",
+          "en": "Leave the dye on the hair for the shortest time specified in the instruction leaflet, and never exceed the stated duration."
         },
         {
-          "ar": "افتحي النوافذ أو شغّلي المروحة لتعملي في غرفة جيدة التهوية، مما يمنع استنشاق روائح وأبخرة الصبغة التي قد تسبب لكِ الغثيان أو الصداع.",
-          "en": "Open windows or turn on a fan to work in a well-ventilated room, preventing inhalation of dye fumes that could trigger nausea or headaches."
+          "ar": "فتح النوافذ أو تشغيل المروحة للعمل في غرفة جيدة التهوية، مما يقلل استنشاق أبخرة الصبغة.",
+          "en": "Open windows or turn on a fan to work in a well-ventilated room, which reduces breathing in dye fumes."
         },
         {
-          "ar": "تجنبي وضع الصبغة مباشرة على فروة الرأس قدر الإمكان، وركّزي التوزيع على خصلات الشعر نفسها.",
-          "en": "Avoid placing dye directly onto your scalp as much as possible, focusing the application on the hair strands themselves."
+          "ar": "تجنب وضع الصبغة مباشرة على فروة الرأس قدر الإمكان، وتأجيل الصبغ إذا كانت الفروة مجروحة أو ملتهبة.",
+          "en": "Avoid placing dye directly onto the scalp as much as possible, and postpone dyeing if the scalp is damaged or irritated."
         },
         {
-          "ar": "اغسلي فروة رأسكِ وشعركِ بالماء الفاتر جيداً فور انتهاء المدة للتخلص من أي بقايا كيميائية عالقة على الجلد.",
-          "en": "Rinse your scalp and hair thoroughly with lukewarm water immediately after the time is up to remove any lingering chemical residue."
+          "ar": "غسل فروة الرأس والشعر بالماء جيداً فور انتهاء المدة ومسح أي بقايا من الصبغة على الجلد.",
+          "en": "Rinse the scalp and hair thoroughly with water immediately after the time is up and wipe away any excess dye on the skin."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "fda-dyes"
       ]
     },
     {
       "heading": {
-        "ar": "صبغة الشعر للحامل بدون أمونيا وخصلات الهايلايت والبدائل",
-        "en": "Ammonia-free hair dye during pregnancy, highlights, and alternatives"
+        "ar": "صبغة الشعر للحامل بدون أمونيا وخصلات الهايلايت",
+        "en": "Ammonia-free hair dye during pregnancy and highlights"
       },
       "body": [
         {
-          "ar": "يُعد تلوين خصلات الشعر (الهايلايت) والصبغات النباتية النقية أكثر الخيارات أماناً لأن الصبغة لا تلامس فروة الرأس مباشرة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن المواد الكيميائية في خصلات الهايلايت يمتصها الشعر نفسه ولا يمتصها الجلد أو مجرى الدم، لأن الصبغة توضع بعيداً عن الجذور وتُغلف برقائق القصدير.",
-          "en": "Highlighting hair strands and using pure vegetable dyes are the safest options because the dye does not touch the scalp directly. According to the NHS, chemicals used in highlights are absorbed only by the hair strands and not by your skin or bloodstream, since the product is applied away from the roots and wrapped in foil."
+          "ar": "يُعد تلوين خصلات الشعر (الهايلايت) من أقل الخيارات تعرضاً للمواد الكيميائية لأن الصبغة لا تلامس فروة الرأس مباشرة. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن المواد الكيميائية في خصلات الهايلايت يمتصها الشعر نفسه ولا تمتصها فروة الرأس أو مجرى الدم.",
+          "en": "Highlighting hair strands is one of the options with the least chemical exposure because the dye does not touch the scalp directly. According to the NHS, chemicals used in highlights are absorbed only by the hair and not by the scalp or bloodstream."
         },
         {
-          "ar": "تفضل أمهات كثيرات البحث عن صبغة الشعر للحامل بدون أمونيا لتجنب الرائحة النفاذة التي تزيد من غثيان الحمل، كما تُعد الصبغات النباتية شبه الدائمة مثل الحناء النقية بديلاً آمناً تماماً بشرط التأكد من خلوها من أي إضافات كيميائية أو معادن ثقيلة (مثل الحناء السوداء التي قد تحتوي على مادة PPD المهيجة).",
-          "en": "Many mothers look for ammonia-free hair dye during pregnancy to avoid strong odors that worsen pregnancy nausea. Semi-permanent pure vegetable dyes like natural henna also serve as a safe alternative, provided you check the ingredients to ensure they contain no added synthetic chemicals or heavy metals."
+          "ar": "تفضل أمهات كثيرات البحث عن صبغة الشعر للحامل بدون أمونيا لتجنب الرائحة النفاذة، فالأمونيا قد تهيج الجلد والأنف والحلق. لكن الرائحة القوية لا تعني أن التعرض للمواد كبير، وغياب الأمونيا لا يعني أن الصبغة خالية من المواد الكيميائية، لذلك تنطبق عليها الشروط نفسها.",
+          "en": "Many mothers look for ammonia-free hair dye during pregnancy to avoid strong odors, as ammonia can irritate the skin, nose and throat. But a strong smell does not mean a high level of exposure, and a dye without ammonia still contains other chemicals, so the same rules apply."
         },
         {
-          "ar": "يوضح الجدول التالي الفرق بين أنواع صبغات الشعر لتختاري منها ما يناسب مرحلة حملكِ الحالية.",
-          "en": "The following table compares different types of hair coloring methods so you can choose what suits your current stage of pregnancy."
+          "ar": "يوضح الجدول التالي الفرق بين أنواع صبغات الشعر لاختيار ما يناسب مرحلة الحمل الحالية.",
+          "en": "The following table compares different types of hair coloring methods to help you choose what suits the current stage of pregnancy."
         }
       ],
       "table": {
@@ -158,8 +158,8 @@
             "en": "Scalp Contact"
           },
           {
-            "ar": "التوصية خلال الحمل (وفقاً لـ NHS)",
-            "en": "Pregnancy Recommendation (per NHS)"
+            "ar": "التوصية خلال الحمل",
+            "en": "Pregnancy recommendation"
           }
         ],
         "rows": [
@@ -174,21 +174,21 @@
             },
             {
               "ar": "الخيار الأقل امتصاصاً لأن المادة لا تصل إلى الجلد أو الدم",
-              "en": "Lowest absorption option as dye does not reach skin or bloodstream"
+              "en": "Lowest absorption option as the dye does not reach the skin or bloodstream"
             }
           ],
           [
             {
               "ar": "الصبغات النباتية النقية (مثل الحناء الطبيعية)",
-              "en": "Pure Vegetable Dyes (e.g., natural henna)"
+              "en": "Pure vegetable dyes (e.g., natural henna)"
             },
             {
-              "ar": "تلامس الفروة بمكونات طبيعية",
-              "en": "Touches scalp with natural ingredients"
+              "ar": "تلامس الفروة بمكونات نباتية",
+              "en": "Touches the scalp with plant ingredients"
             },
             {
-              "ar": "بديل آمن مع التأكد من نقاء المكونات وخلوها من المواد الكيميائية",
-              "en": "Safe alternative when verified pure and free of synthetic chemicals"
+              "ar": "بديل أكثر أماناً من الصبغة الكيميائية بشرط نقاء المكونات وخلوها من الإضافات",
+              "en": "A safer alternative to chemical dye, if it is pure and has no additives"
             }
           ],
           [
@@ -201,37 +201,64 @@
               "en": "Touches the scalp"
             },
             {
-              "ar": "آمنة بامتصاص ضئيل جداً؛ يُفضل تأجيلها لبعد الأسبوع ١٢ مع التهوية والقفازات",
-              "en": "Safe with minimal absorption; best delayed past week 12 with gloves and ventilation"
+              "ar": "آمنة حسب أغلب الأبحاث، ويُفضل تأجيلها لبعد الأسبوع ١٢ مع التهوية والقفازات",
+              "en": "Safe according to most research; best delayed past week 12, with gloves and ventilation"
             }
           ]
         ]
       },
       "cites": [
-        "src1"
+        "src1",
+        "mtb-hair"
       ]
     },
     {
       "heading": {
-        "ar": "ماذا تسبب صبغة الشعر للحامل وكيف تحمين جلدكِ من الحساسية",
-        "en": "What hair dye causes during pregnancy and how to protect your skin from allergy"
+        "ar": "الحناء للحامل: البديل النباتي وشروطه",
+        "en": "Henna during pregnancy: the plant alternative and its conditions"
       },
       "body": [
         {
-          "ar": "تزيد تغيرات الحمل من حساسية جلدكِ تجاه المواد الكيميائية حتى لو كنتِ تستخدمين النوع نفسه قبل الحمل دون مشاكل. الاختبار الجلدي المسبق (Patch test) هو وضع نقطة صغيرة من الصبغة على مساحة محدودة من الجلد لمراقبة أي احمرار أو حكة قبل صبغ الشعر بالكامل.",
-          "en": "Pregnancy changes increase your skin's sensitivity to chemicals even if you used the exact same brand before pregnancy without issues. A patch test means applying a small dab of dye solution to a tiny area of skin to check for redness or itching before coloring your full head."
+          "ar": "الحناء النقية للشعر بديل أكثر أماناً من الصبغة الكيميائية أثناء الحمل، وفقاً لهيئة الخدمات الصحية البريطانية (NHS). تعطي الحناء الطبيعية لوناً بنياً أو برتقالياً أو محمراً، لذلك فإن اللون الأسود يعني وجود إضافات.",
+          "en": "Pure henna for the hair is a safer alternative to chemical dye during pregnancy, according to the NHS. Natural henna gives a brown, orange-brown or reddish-brown color, so a black color means something has been added."
         },
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يجب عليكِ دائماً إجراء اختبار الحساسية على الجلد قبل صبغ شعركِ، حتى إذا كنتِ تستخدمين العلامة التجارية نفسها التي اعتدتِ عليها طوال السنوات الماضية.",
-          "en": "According to the NHS, you must always carry out a skin patch test before dyeing your hair, even if you are using the exact same product brand you have relied on for years."
+          "ar": "يجب تجنب الحناء السوداء على الشعر أو الجلد، لأنها تحتوي غالباً على مادة PPD التي قد تسبب تفاعلات جلدية خطيرة، كما تحذر إدارة الغذاء والدواء الأمريكية (FDA). وقد تزيد الحناء السوداء على الجلد أيضاً احتمال الحساسية من صبغة الشعر لاحقاً.",
+          "en": "Avoid black henna on the hair or skin, because it often contains PPD, which can cause dangerous skin reactions in some people, as the US Food and Drug Administration (FDA) warns. Black henna on the skin can also raise the risk of a reaction to hair dye later."
         },
         {
-          "ar": "توصي هيئة الخدمات الصحية البريطانية (NHS) في إرشادات الحساسية من صبغات الشعر بوضع مسحة صغيرة من محلول الصبغة خلف الأذن أو على الجزء الداخلي من المرفق وتركها تجف، ثم الانتظار لمدة ٤٨ ساعة للتأكد من عدم ظهور أي تهيج جلدي قبل وضع الصبغة على شعركِ.",
-          "en": "In its hair dye allergy guidance, the NHS recommends dabbing a small amount of the dye solution behind your ear or on your inner elbow, letting it dry, and waiting 48 hours to confirm no irritation develops before applying it to your hair."
+          "ar": "وتُستثنى من الحناء الحامل المصابة بأنيميا الفول (نقص إنزيم G6PD)، فقد ربطت مراجعة علمية بين الحناء وتكسر خلايا الدم لدى المصابين بهذا النقص، ويجب سؤال الطبيب أولاً.",
+          "en": "Henna is not for a pregnant woman with G6PD deficiency (favism) unless the doctor agrees: a scientific review linked henna to the breakdown of red blood cells in people with this condition."
+        }
+      ],
+      "cites": [
+        "src1",
+        "fda-henna",
+        "src2",
+        "pubmed-g6pd"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "حساسية صبغة الشعر أثناء الحمل واختبارها قبل ٤٨ ساعة",
+        "en": "Hair dye allergy during pregnancy and the 48-hour test"
+      },
+      "body": [
+        {
+          "ar": "تزيد تغيرات الحمل من حساسية الجلد تجاه المواد الكيميائية حتى مع النوع نفسه الذي كان يُستخدم قبل الحمل دون مشاكل. لذلك توصي هيئة الخدمات الصحية البريطانية (NHS) بتجربة الصبغة دائماً قبل صبغ الشعر، حتى إذا كانت من العلامة التجارية المعتادة.",
+          "en": "Pregnancy changes make skin more easily irritated by chemicals, even with the same brand used before pregnancy without issues. That is why the NHS recommends always testing the dye before coloring the hair, even if it is the usual product."
         },
         {
-          "ar": "إلى جانب حساسية الجلد، قد تلاحظين أن طبيعة شعركِ نفسه قد تغيرت بسبب هرمونات الحمل. تشير هيئة الخدمات الصحية البريطانية (NHS) إلى أن شعر الحامل قد يتفاعل مع الصبغة أو منتجات فرد وتجعيد الشعر بطريقة مختلفة عن المعتاد، فيمتص اللون بدرجة أغمق أو أفتح أو يصبح أكثر جفافاً.",
-          "en": "Alongside skin sensitivity, you may notice that your hair texture itself has shifted due to pregnancy hormones. The NHS notes that pregnant hair can react differently than usual to coloring or perming treatments, absorbing color unevenly or feeling drier."
+          "ar": "وتكون التجربة على خصلة من الشعر قبل استخدام الصبغة بمدة ٤٨ ساعة على الأقل، حسب تعليمات العبوة. أما الاختبار الجلدي (Patch test)، وهو وضع نقطة صغيرة من الصبغة على مساحة محدودة من الجلد، فيُطلب من مصفف الشعر، أو يُجرى بعبوة اختبار خاصة عند الشك في وجود حساسية.",
+          "en": "The test is done on a strand of hair at least 48 hours before the dye is used, following the packet instructions. A patch test, which means applying a small dab of dye to a tiny area of skin, can be requested from the hairdresser, or done with a home kit if an allergy is suspected."
+        },
+        {
+          "ar": "قد تتأخر أعراض الحساسية حتى ٧٢ ساعة. وتحتوي صبغات دائمة كثيرة وبعض الصبغات شبه الدائمة على مادة PPD، وهي مادة معروفة بإثارة الحساسية، لذلك يُفضل تجنبها لدى من سبق لها تفاعل مع الصبغة أو مع الحناء السوداء.",
+          "en": "Allergy symptoms can take up to 72 hours to appear. Many permanent and some semi-permanent dyes contain PPD, which is known to cause allergic reactions, so a woman who has reacted to hair dye or black henna before should avoid it."
+        },
+        {
+          "ar": "إلى جانب حساسية الجلد، قد تتغير طبيعة الشعر نفسه أثناء الحمل. تشير هيئة الخدمات الصحية البريطانية (NHS) إلى أن شعر الحامل قد يتفاعل مع الصبغة بطريقة مختلفة عن المعتاد.",
+          "en": "Alongside skin sensitivity, the hair itself may change during pregnancy. The NHS notes that hair may react differently to coloring than it usually does."
         }
       ],
       "cites": [
@@ -242,56 +269,67 @@
   ],
   "redFlags": {
     "intro": {
-      "ar": "توقفي عن وضع الصبغة فوراً واغسلي شعركِ بالماء الفاتر واطلبي الرعاية الطبية إذا لاحظتِ أياً من علامات التحسس التالية (وفقاً لإرشادات هيئة الخدمات الصحية البريطانية NHS):",
-      "en": "Stop applying the dye immediately, rinse your hair thoroughly with lukewarm water, and seek medical care if you notice any of these allergic reaction signs (per NHS guidance):"
+      "ar": "عند ظهور أي تفاعل، يجب التوقف عن وضع الصبغة فوراً وغسل الشعر والفروة جيداً بشامبو لطيف. والعلامات الثلاث الأولى تستدعي طلب الإسعاف فوراً:",
+      "en": "At any reaction, stop applying the dye immediately and wash the hair and scalp thoroughly with mild shampoo. The first three signs mean calling an ambulance immediately:"
     },
     "items": [
       {
-        "ar": "حكة شديدة أو شعور بالحرقة واللسع في فروة الرأس أو الوجه أو الرقبة أثناء وضع الصبغة أو بعدها.",
-        "en": "Severe itching or a burning, stinging sensation on your scalp, face, or neck during or after application."
+        "ar": "تورم مفاجئ في الشفتين أو الفم أو الحلق أو اللسان، أو صعوبة في البلع.",
+        "en": "Sudden swelling of the lips, mouth, throat or tongue, or struggling to swallow."
       },
       {
-        "ar": "احمرار ملحوظ أو طفح جلدي متورم يظهر حول خط الشعر أو الأذنين أو الجفون.",
-        "en": "Noticeable redness, swelling, or a raised rash appearing along your hairline, ears, or eyelids."
+        "ar": "صعوبة في التنفس أو تنفس سريع جداً أو صفير في الصدر.",
+        "en": "Difficulty breathing, breathing very fast, or wheezing."
       },
       {
-        "ar": "تورم في الوجه أو الشفتين أو صعوبة في التنفس أو البلع، وهي علامات تستدعي التوجه للطوارئ فوراً.",
-        "en": "Swelling of the face or lips, or difficulty breathing or swallowing, which require immediate emergency care."
+        "ar": "شحوب أو ازرقاق في الجلد أو الشفتين أو اللسان، أو دوخة أو ارتباك مفاجئ، أو إغماء.",
+        "en": "Skin, lips or tongue turning pale or blue, sudden dizziness or confusion, or fainting."
       },
       {
-        "ar": "ظهور أي احمرار أو بثور في مكان اختبار الحساسية خلال ٤٨ ساعة من تجربته؛ وفي هذه الحالة لا تستخدمي الصبغة نهائياً.",
-        "en": "Any redness, rash, or blistering at the patch test site within 48 hours of testing; in this case, do not use the dye at all."
+        "ar": "حكة شديدة أو شعور بالحرقة واللسع في فروة الرأس أو الوجه أو الرقبة أثناء وضع الصبغة أو بعدها. ويجب مراجعة الطبيب إذا ازدادت الأعراض سوءاً.",
+        "en": "Severe itching or a burning, stinging sensation on the scalp, face, or neck during or after application. See the doctor if the symptoms get worse."
+      },
+      {
+        "ar": "احمرار ملحوظ أو بثور أو طفح جلدي متورم يظهر حول خط الشعر أو الأذنين أو الجفون.",
+        "en": "Noticeable redness, blisters, or a raised rash appearing along the hairline, ears, or eyelids."
+      },
+      {
+        "ar": "ظهور أي احمرار أو بثور بعد اختبار الحساسية، وفي هذه الحالة لا تُستخدم الصبغة نهائياً.",
+        "en": "Any redness, rash, or blistering after the allergy test; in this case, do not use the dye at all."
       }
     ],
     "cites": [
-      "src1",
       "src2"
     ]
   },
   "cta": {
     "headline": {
-      "ar": "اسألي نوال أو سجلي ملاحظاتكِ لطبيبكِ في نواة",
-      "en": "Ask Nawal or log your symptoms in Nawah"
+      "ar": "أسئلة الحمل اليومية لها إجابة في نواة",
+      "en": "Everyday pregnancy questions, answered in Nawah"
     },
     "body": {
-      "ar": "إذا كنتِ في حيرة حول توقيت صبغ شعركِ حسب أسبوع حملكِ الحالي أو رغبتِ في متابعة تغيرات بشرتكِ وشعركِ، افتحي تطبيق نواة وتحدثي مع «نوال» المساعدة الذكية التي تجيب عن تساؤلات الحمل بالعربية، أو دوني أي تهيج جلدي في «سجل الأعراض» لتراجعيه مع طبيبكِ في الزيارة القادمة.",
-      "en": "If you are unsure about timing your hair dye for your current pregnancy week or want to track skin changes, open the Nawah app to ask Nawal, our Arabic pregnancy assistant, or record any skin irritation in your symptom log to review with your doctor."
+      "ar": "تجيب «نوال»، المساعدة الذكية في تطبيق نواة، عن أسئلة الأم والأب اليومية مثل الصبغة والحناء والعناية بالبشرة. الإجابات معلومات عامة، ولا تغني عن سؤال الطبيب.",
+      "en": "Nawal, the smart assistant in the Nawah app, answers everyday questions from both parents about things like hair dye, henna and skin care. The answers are general information and do not replace asking the doctor."
     },
     "button": {
-      "ar": "حمّلي نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
     {
       "q": {
-        "ar": "هل صبغة الشعر للحامل مضر على الجنين؟",
+        "ar": "هل صبغة الشعر للحامل مضرة للجنين؟",
         "en": "Is hair dye during pregnancy harmful to the baby?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، لا تُعد صبغة الشعر مضرة للجنين عند استخدامها بالطريقة الصحيحة. الكمية التي يمتصها الجلد من المواد الكيميائية الموجودة في الصبغات الدائمة وشبه الدائمة ضئيلة جداً، ولا يُتوقع أن تسبب أي أذى للجنين.",
-        "en": "According to the NHS, hair dye is not harmful to the baby when used properly. The amount of chemicals absorbed through the skin from permanent and semi-permanent dyes is very small and is not expected to cause any harm to the fetus."
-      }
+        "ar": "لا يُتوقع أن تكون صبغة الشعر مضرة للجنين عند استخدامها بالطريقة الصحيحة، لأن الكمية التي تمتصها فروة الرأس السليمة قليلة. أما الاستخدام المتكرر جداً فالإجابة عنه غير محسومة: أشارت دراسة تذكرها خدمة MotherToBaby إلى أن الصبغ كل أسبوع قد يزيد احتمال فقدان الجنين بعد الأسبوع ٢٢، لذلك يُفضل المباعدة بين المرات.",
+        "en": "Hair dye is not expected to harm the baby when used properly, because a healthy scalp absorbs only a small amount. Very frequent use is less certain: one study cited by MotherToBaby suggested that weekly dyeing might increase the chance of stillbirth (loss of the baby after 22 weeks), so it is better to leave longer gaps between sessions."
+      },
+      "cites": [
+        "src1",
+        "mtb-hair"
+      ]
     },
     {
       "q": {
@@ -299,29 +337,70 @@
         "en": "Is hair dye allowed during the first months of pregnancy?"
       },
       "a": {
-        "ar": "تشير هيئة الخدمات الصحية البريطانية (NHS) إلى أن معظم الأمهات يفضلن الانتظار حتى انتهاء الأسابيع ١٢ الأولى من الحمل قبل صبغ الشعر كإجراء وقائي، لأن الثلث الأول هو مرحلة تكوّن أعضاء الجنين. ومع ذلك، إذا صبغتِ شعركِ في الشهر الأول أو الثاني أو الثالث، فاحتمال الضرر يظل منخفضاً جداً.",
-        "en": "The NHS notes that many women prefer to wait until after the first 12 weeks of pregnancy before dyeing their hair as a precaution while the baby's organs are forming. However, if you already dyed your hair in months one, two, or three, the likelihood of harm remains very low."
-      }
+        "ar": "نعم، لا يوجد منع، لكن الأفضل الانتظار حتى انتهاء الأسابيع ١٢ الأولى من الحمل قبل صبغ الشعر كإجراء وقائي. ومع ذلك، إذا صُبغ الشعر في الشهر الأول أو الثاني أو الثالث، فاحتمال الضرر يظل منخفضاً جداً. ومن لا تريد الانتظار يمكنها اختيار الهايلايت.",
+        "en": "Yes, it is not forbidden, but it is better to wait until after the first 12 weeks of pregnancy before dyeing the hair as a precaution. However, if the hair was already dyed in months one, two, or three, the likelihood of harm remains very low. A woman who does not want to wait can choose highlights."
+      },
+      "cites": [
+        "src1",
+        "mtb-hair"
+      ]
     },
     {
       "q": {
-        "ar": "هل صبغة الشعر امنه للحامل في الشهر الرابع والخامس والسادس؟",
-        "en": "Is hair dye safe during pregnancy in the fourth, fifth, and sixth months?"
+        "ar": "هل صبغة الشعر آمنة للحامل في الشهر السابع والثامن والتاسع؟",
+        "en": "Is hair dye safe in the seventh, eighth, and ninth months of pregnancy?"
       },
       "a": {
-        "ar": "نعم، يُعد الثلث الثاني من الحمل (الأشهر الرابع والخامس والسادس) الوقت الأنسب لصبغ الشعر لأن مرحلة التكوين الأساسي لأعضاء الجنين في أول ١٢ أسبوعاً تكون قد اكتملت. احرصي فقط على ارتداء القفازات، وتهوية المكان جيداً، وإجراء اختبار الحساسية قبل ٤٨ ساعة.",
-        "en": "Yes, the second trimester (months four, five, and six) is the ideal window to dye your hair because the primary organ development of the first 12 weeks is complete. Just make sure to wear gloves, ventilate the room well, and perform a 48-hour patch test beforehand."
-      }
+        "ar": "نعم، استخدام صبغة الشعر في الثلث الأخير (الأشهر السابع والثامن والتاسع) ممكن مع التزام شروط الأمان نفسها: القفازات، والتهوية، وأقصر مدة على الشعر، وتجربة الصبغة قبل ٤٨ ساعة. ويُفضل اختيار صالون واسع وجيد التهوية، وأخذ استراحات من الجلوس الطويل.",
+        "en": "Yes, hair dye can be used in the third trimester (months seven, eight, and nine) with the same safety rules: gloves, ventilation, the shortest time on the hair and a test 48 hours before. Choose a spacious, well-ventilated salon and take breaks from sitting for long periods."
+      },
+      "cites": [
+        "src1",
+        "src2"
+      ]
     },
     {
       "q": {
-        "ar": "ما حكم صبغة الشعر للحامل في الشهر السابع والثامن والتاسع طبياً؟",
-        "en": "Is hair dye medically safe in the seventh, eighth, and ninth months of pregnancy?"
+        "ar": "هل بروتين الشعر أو الفرد آمن للحامل؟",
+        "en": "Are protein or straightening hair treatments safe in pregnancy?"
       },
       "a": {
-        "ar": "استخدام صبغة الشعر في الثلث الأخير (الأشهر السابع والثامن والتاسع) آمن طبياً وفق إرشادات هيئة الخدمات الصحية البريطانية (NHS) مع التزام شروط الأمان. انتبهي فقط إلى أن الجلوس لفترات طويلة في صالون التجميل أو استنشاق الروائح القوية في الشهر الثامن والتاسع قد يسبب لكِ الدوار أو ضيق التنفس، لذا اختاري مكاناً واسعاً وجيد التهوية.",
-        "en": "Using hair dye in the third trimester (months seven, eight, and nine) is medically safe per NHS guidelines when safety rules are followed. Keep in mind that sitting for long periods in a salon or breathing strong scents in months eight and nine may make you feel dizzy, so choose a well-ventilated space."
-      }
+        "ar": "يُفضل تأجيل بروتين الشعر والفرد إلى ما بعد الولادة إذا احتوى المنتج على الفورمالديهايد أو كانت مكوناته غير معروفة. تحتوي منتجات تنعيم كثيرة على هذه المادة، وتطلقها غازاً في الهواء عند التسخين، كما توضح إدارة الغذاء والدواء الأمريكية (FDA). ويُسأل الصالون عن المكونات قبل أي جلسة.",
+        "en": "It is better to postpone protein and straightening treatments until after birth if the product contains formaldehyde or its ingredients are unknown. Many smoothing products contain it and release it into the air as a gas when heated, as the US FDA explains. Ask the salon about the ingredients before any session."
+      },
+      "cites": [
+        "fda-smoothing",
+        "mtb-hair"
+      ]
+    },
+    {
+      "q": {
+        "ar": "هل الحناء تضر الحامل في الشهور الأولى؟",
+        "en": "Is henna harmful in the first months of pregnancy?"
+      },
+      "a": {
+        "ar": "الحناء النقية للشعر من البدائل الأكثر أماناً، ولا تذكر هيئة الخدمات الصحية البريطانية (NHS) ضرراً لها في الشهور الأولى. الخطر في الحناء السوداء والمخلوطة بمواد كيميائية، ولدى المصابات بأنيميا الفول. ولا يجوز شرب مغلي الحناء أبداً، فقد سُجل تكسر شديد في الدم بعد شربه لدى فتاة مصابة بهذا النقص.",
+        "en": "Pure henna for the hair is one of the safer alternatives, and the NHS does not mention any harm from it in the first months. The danger is in black henna and henna mixed with chemicals, and for women with G6PD deficiency. Never drink a henna decoction: severe breakdown of red blood cells was reported in a girl with this deficiency after she drank it."
+      },
+      "cites": [
+        "src1",
+        "fda-henna",
+        "pubmed-g6pd",
+        "pubmed-henna-drink"
+      ]
+    },
+    {
+      "q": {
+        "ar": "هل يمكن للحامل صبغ الحواجب أو الرموش؟",
+        "en": "Can a pregnant woman dye her eyebrows or eyelashes?"
+      },
+      "a": {
+        "ar": "لا، لا تُستخدم صبغة الشعر على الحواجب أو الرموش، أثناء الحمل أو في غيره. تحذر إدارة الغذاء والدواء الأمريكية (FDA) من أنها قد تؤذي العينين وقد تسبب العمى.",
+        "en": "No, hair dye should not be used on eyebrows or eyelashes, in pregnancy or at any other time. The US FDA warns that it can hurt the eyes and may even cause blindness."
+      },
+      "cites": [
+        "fda-dyes"
+      ]
     },
     {
       "q": {
@@ -329,19 +408,26 @@
         "en": "Is ammonia-free hair dye during pregnancy better than regular dye?"
       },
       "a": {
-        "ar": "تتميز الصبغات الخالية من الأمونيا بأنها أقل رائحة وألطف على فروة الرأس، مما يقلل من الغثيان وتهيج الجهاز التنفسي أثناء الحمل. لكنها تظل تحتوي على مواد كيميائية ملونة أخرى، لذا تنطبق عليها نفس إرشادات هيئة الخدمات الصحية البريطانية (NHS) من حيث الانتظار لبعد الأسبوع ١٢ وإجراء اختبار الحساسية.",
-        "en": "Ammonia-free dyes have milder scents and are gentler on the scalp, reducing nausea and respiratory irritation during pregnancy. However, they still contain other coloring chemicals, so the same NHS precautions apply: wait past week 12 and always conduct a patch test."
-      }
+        "ar": "تتميز الصبغات الخالية من الأمونيا بأنها أقل رائحة، وقد تكون أقل تهييجاً للأنف والحلق. لكنها تظل تحتوي على مواد كيميائية ملونة أخرى، لذا تنطبق عليها الإرشادات نفسها من حيث الانتظار لبعد الأسبوع ١٢ وإجراء اختبار الحساسية.",
+        "en": "Ammonia-free dyes have milder scents and may irritate the nose and throat less. However, they still contain other coloring chemicals, so the same precautions apply: wait past week 12 and always test the dye first."
+      },
+      "cites": [
+        "mtb-hair",
+        "src1"
+      ]
     },
     {
       "q": {
-        "ar": "هل تؤثر الصبغة على الشعر أثناء الرضاعة الطبيعية بعد الولادة؟",
+        "ar": "هل تؤثر صبغة الشعر على الرضاعة الطبيعية بعد الولادة؟",
         "en": "Does hair dye affect breastfeeding after birth?"
       },
       "a": {
-        "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يُعد استخدام صبغات الشعر آمناً تماماً أثناء فترة الرضاعة الطبيعية. الكمية الضئيلة جداً من المواد الكيميائية التي قد تمتصها فروة الرأس لا تدخل إلى حليب الأم بكميات يمكن أن تضر رضيعكِ.",
-        "en": "According to the NHS, using hair dye is safe while breastfeeding. The tiny amount of chemicals that may be absorbed through your scalp does not pass into breast milk in quantities that could affect your baby."
-      }
+        "ar": "من غير المرجح أن تصل كميات كبيرة من مواد الصبغة إلى حليب الأم عند استخدامها حسب التعليمات على جلد سليم، لأن القليل منها فقط يدخل الدم، وفقاً لخدمة MotherToBaby. وفي صفحة [فترة النفاس](/articles/postpartum/postpartum-recovery) ما يهم الأم في أسابيع التعافي الأولى.",
+        "en": "It is unlikely that large amounts of dye chemicals would get into breast milk when the dye is used as directed on healthy skin, because only small amounts enter the blood, according to MotherToBaby. The page on [postpartum recovery](/articles/postpartum/postpartum-recovery) covers the first weeks after birth."
+      },
+      "cites": [
+        "mtb-hair"
+      ]
     }
   ],
   "citations": [
@@ -353,7 +439,7 @@
         "en": "Is hair dye safe in pregnancy? - Best Start in Life - NHS"
       },
       "url": "https://www.nhs.uk/best-start-in-life/pregnancy/using-hair-dye-in-pregnancy-is-it-safe/",
-      "retrieved": "2026-10-31"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src2",
@@ -363,11 +449,72 @@
         "en": "Hair dye reactions"
       },
       "url": "https://www.nhs.uk/conditions/hair-dye-reactions/",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "mtb-hair",
+      "org": "MotherToBaby",
+      "title": {
+        "ar": "علاجات الشعر في الحمل والرضاعة",
+        "en": "Hair Treatments in Pregnancy"
+      },
+      "url": "https://mothertobaby.org/fact-sheets/hair-treatments-pregnancy/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "fda-dyes",
+      "org": "FDA",
+      "title": {
+        "ar": "صبغات الشعر: السلامة والتحذيرات",
+        "en": "Hair Dyes"
+      },
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "fda-henna",
+      "org": "FDA",
+      "title": {
+        "ar": "الوشم المؤقت والحناء والحناء السوداء",
+        "en": "Temporary Tattoos, Henna/Mehndi, and \"Black Henna\": Fact Sheet"
+      },
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/temporary-tattoos-hennamehndi-and-black-henna-fact-sheet",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "fda-smoothing",
+      "org": "FDA",
+      "title": {
+        "ar": "منتجات تنعيم الشعر التي تطلق الفورمالديهايد عند التسخين",
+        "en": "Hair Smoothing Products That Release Formaldehyde When Heated"
+      },
+      "url": "https://www.fda.gov/cosmetics/cosmetic-products/hair-smoothing-products-release-formaldehyde-when-heated",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "pubmed-g6pd",
+      "org": "PubMed",
+      "title": {
+        "ar": "مراجعة علمية: المكملات العشبية ونقص إنزيم G6PD (٢٠١٦)",
+        "en": "Adverse effects of herbal or dietary supplements in G6PD deficiency: a systematic review (2016)"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27081765/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "pubmed-henna-drink",
+      "org": "PubMed",
+      "title": {
+        "ar": "فقر دم انحلالي بعد شرب مغلي الحناء لدى مصابة بنقص G6PD (٢٠١١)",
+        "en": "Hemolytic anemia after voluntary ingestion of henna decoction by a young girl with G6PD deficiency (2011)"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21870562/",
+      "retrieved": "2026-12-29"
     }
   ],
   "heroAlt": {
     "ar": "يد تُمرَّر عليها فرشاة خشبية بجانب أعواد قطنية في طبق خشبي",
     "en": "A hand being brushed with a wooden brush beside cotton buds in a wooden dish"
-  }
+  },
+  "updated": "2026-12-29"
 }

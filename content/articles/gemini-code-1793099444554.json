@@ -16,30 +16,30 @@
   ],
   "imageQuery": "feet resting on a cushion wearing warm cotton socks sofa",
   "related": [
-    "/ar/guide/7",
+    "/ar/articles/mother_expansion/pregnancy-sleeping-positions",
+    "/ar/articles/mother_expansion/heartburn-during-pregnancy-causes-relief",
     "/ar/guide/8",
-    "/ar/guide/9",
     "/ar/father/labour-signs"
   ],
   "eyebrow": {
-    "ar": "دليل الأم — الأعراض الشائعة",
-    "en": "Mother's Guide — Common Symptoms"
+    "ar": "دليل الأم · الأعراض الشائعة",
+    "en": "Mother's Guide · Common Symptoms"
   },
   "title": {
-    "ar": "أسباب تورم القدمين للحامل وطرق طبيعية لتقليل الانتفاخ في المنزل",
-    "en": "Causes of swollen feet during pregnancy and natural ways to reduce swelling at home"
+    "ar": "أسباب تورم القدمين للحامل وعلاجه في المنزل ومتى يكون خطيراً",
+    "en": "Swollen feet during pregnancy: causes, relief at home and when it is dangerous"
   },
   "metaTitle": {
-    "ar": "أسباب تورم القدمين للحامل وطرق تقليل الانتفاخ | نواة",
-    "en": "Swollen Feet During Pregnancy: Causes & Relief | Nawah"
+    "ar": "أسباب تورم القدمين للحامل وعلاجه ومتى يكون خطيراً | نواة",
+    "en": "Swollen Feet in Pregnancy: Causes & Warning Signs | Nawah"
   },
   "description": {
-    "ar": "تعرفي على أسباب تورم القدمين للحامل ومتى يكون الانتفاخ طبيعياً، مع خطوات يومية بسيطة لتخفيف ثقل الكاحلين وعلامات تستدعي مراجعة طبيبكِ فوراً.",
-    "en": "Learn the causes of swollen feet during pregnancy, when swelling is normal, simple daily steps to ease ankle heaviness, and warning signs for your doctor."
+    "ar": "أسباب تورم القدمين للحامل هي احتباس السوائل وضغط الرحم على أوردة الساقين. متى يبدأ، وكيف يخف في المنزل، ومتى يكون علامة على تسمم الحمل.",
+    "en": "Extra fluid and the womb pressing on leg veins cause swollen feet in pregnancy. When it starts, what eases it, and when it can mean pre-eclampsia."
   },
   "standfirst": {
-    "ar": "دليل واضح يشرح لكِ لماذا يحتفظ جسمكِ بالسوائل خلال الحمل، وكيف تفرقين بين الانتفاخ الطبيعي والعلامات التي تتطلب استشارة طبية.",
-    "en": "A clear guide explaining why your body retains fluid during pregnancy, and how to tell normal swelling apart from signs that need medical advice."
+    "ar": "تورم القدمين للحامل طبيعي في الغالب إذا ظهر تدريجياً وخفّ بعد النوم، وسببه احتباس السوائل وضغط الرحم على أوردة الساقين. أما التورم المفاجئ في الوجه أو اليدين أو القدمين، أو تورم ساق واحدة مع ألم، فيحتاج إلى اتصال فوري بالطبيب، لأنه قد يدل على تسمم الحمل أو جلطة.",
+    "en": "Swollen feet in pregnancy are usually normal when the swelling builds slowly and eases overnight. The cause is extra fluid and the womb pressing on the leg veins. Sudden swelling of the face, hands or feet, or one painful swollen leg, needs an immediate call to the doctor: it can mean pre-eclampsia or a blood clot."
   },
   "sections": [
     {
@@ -49,80 +49,88 @@
       },
       "body": [
         {
-          "ar": "تعود أسباب تورم القدمين للحامل إلى احتفاظ جسمكِ بكميات إضافية من الماء مقارنة بوضعه المعتاد، بالإضافة إلى ضغط الرحم المتنامي على الأوعية الدموية في الحوض. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يتجمع هذا الماء الزائد في أخفض أجزاء الجسم، وخاصة في القدمين والكاحلين، ويزداد وضوحاً في نهاية اليوم. يُعرف هذا الاحتباس طبياً باسم الوذمة (Oedema)، وهو تغير فسيولوجي شائع يمر به جسمكِ لدعم نمو جنينكِ.",
-          "en": "The causes of swollen feet during pregnancy come down to your body holding more water than usual, alongside the growing womb pressing on pelvic blood vessels. According to the UK National Health Service (NHS), this extra water gathers in the lowest parts of the body, especially the feet and ankles, and becomes more noticeable at the end of the day. This fluid retention is medically known as oedema, a common physiological change your body goes through to support your growing baby."
+          "ar": "تعود أسباب تورم القدمين للحامل إلى احتفاظ الجسم بماء أكثر من المعتاد، بالإضافة إلى ضغط الرحم المتنامي على مجرى الدم في الساقين. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يتجمع هذا الماء الزائد في أخفض أجزاء الجسم، ويزداد وضوحاً في نهاية اليوم. يُعرف هذا الاحتباس طبياً باسم الوذمة (Oedema)، وهو شائع في الحمل.",
+          "en": "The causes of swollen feet during pregnancy come down to the body holding more water than usual, alongside the growing womb affecting the blood flow in the legs. According to the UK National Health Service (NHS), this extra water gathers in the lowest parts of the body and becomes more noticeable at the end of the day. This fluid retention is medically known as oedema, and it is common in pregnancy."
         },
         {
-          "ar": "حين يكبر حجم بطنكِ أسبوعاً بعد أسبوع، يضغط وزن الرحم على الأوردة الكبيرة التي تعيد الدم من ساقيكِ إلى القلب. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يؤدي هذا الضغط إلى إبطاء حركة الدورة الدموية في الأطراف السفلية، مما يدفع السوائل إلى التجمع داخل أنسجة القدمين والكاحلين.",
-          "en": "As your bump grows week by week, the weight of the womb presses on the large veins that return blood from your legs to your heart. According to the NHS, this pressure slows down blood circulation in your lower limbs, pushing fluid to pool inside the tissues of your feet and ankles."
+          "ar": "حين يكبر الرحم أسبوعاً بعد أسبوع، يضغط وزنه على الأوردة الكبيرة التي تعيد الدم من الساقين إلى القلب. يؤدي هذا الضغط إلى إبطاء حركة الدورة الدموية في الأطراف السفلية، مما يدفع السوائل إلى التجمع داخل أنسجة القدمين والكاحلين. وتجعل هرمونات الحمل جدران الأوردة أكثر ليونة، فيصعب عليها أداء عملها.",
+          "en": "As the womb grows week by week, its weight presses on the large veins that return blood from the legs to the heart. This pressure slows down blood circulation in the lower limbs, pushing fluid to pool inside the tissues of the feet and ankles. Pregnancy hormones also soften the walls of the veins, which makes it harder for them to work properly."
         },
         {
-          "ar": "تلاحظين غالباً أن حذاءكِ المعتاد يصبح ضيقاً في المساء بينما يكون مريحاً في الصباح. يحدث ذلك لأن الجاذبية تسحب السوائل نحو الأسفل طوال ساعات الوقوف أو الجلوس، ثم يعيد جسمكِ توزيعها عندما تستلقين للنوم ليلاً.",
-          "en": "You will often notice that your usual shoes feel tight in the evening while feeling comfortable in the morning. This happens because gravity pulls fluid downward throughout hours of standing or sitting, and your body redistributes it when you lie down to sleep at night."
+          "ar": "يصبح الحذاء المعتاد غالباً ضيقاً في المساء بينما يكون مريحاً في الصباح. يحدث ذلك لأن السوائل تنزل إلى أسفل الجسم طوال ساعات الوقوف، ثم يخف التورم عادة أثناء النوم ليلاً.",
+          "en": "The usual shoes often feel tight in the evening while feeling comfortable in the morning. This happens because fluid moves down the body throughout hours of standing, and the swelling usually goes down overnight during sleep."
         }
       ],
       "bullets": [
         {
-          "ar": "احتباس السوائل الطبيعي في جسمكِ لتلبية احتياجات الحمل المتزايدة.",
-          "en": "Natural fluid retention in your body to meet the increasing needs of pregnancy."
+          "ar": "احتفاظ الجسم بماء أكثر من المعتاد خلال الحمل.",
+          "en": "The body holding more water than usual during pregnancy."
         },
         {
-          "ar": "ضغط الرحم المتنامي على أوردة الحوض وإبطاء عودة الدم من الساقين.",
-          "en": "Growing womb pressure on pelvic veins slowing blood return from the legs."
+          "ar": "ضغط الرحم المتنامي على الأوردة وإبطاء عودة الدم من الساقين.",
+          "en": "The growing womb pressing on veins and slowing blood return from the legs."
         },
         {
-          "ar": "الوقوف أو الجلوس لفترات طويلة في مكان واحد دون تحريك الكاحلين.",
-          "en": "Standing or sitting for long periods in one place without moving your ankles."
+          "ar": "الوقوف لفترات طويلة في مكان واحد.",
+          "en": "Standing for long periods in one place."
         },
         {
-          "ar": "ارتفاع درجات حرارة الطقس، حيث يزداد الانتفاخ وضوحاً في الأجواء الحارة.",
-          "en": "Warm weather temperatures, as swelling becomes more noticeable in hot climates."
+          "ar": "ارتفاع درجات الحرارة، حيث يزداد الانتفاخ وضوحاً في الأجواء الحارة.",
+          "en": "Warm weather, as swelling becomes more noticeable in the heat."
+        },
+        {
+          "ar": "كثرة الأطعمة المالحة.",
+          "en": "A lot of salty food."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "pbb-swelling",
+        "upmc-swelling"
       ]
     },
     {
       "heading": {
-        "ar": "متى يبدأ تورم القدمين للحامل وكيف يتغير خلال الأشهر",
-        "en": "When swollen feet start in pregnancy and how they change across months"
+        "ar": "أسباب تورم القدمين للحامل في الشهر الثامن والتاسع ومتى يبدأ",
+        "en": "When swollen feet start in pregnancy, and their causes in the eighth and ninth months"
       },
       "body": [
         {
-          "ar": "يظهر الانتفاخ غالباً بشكل تدريجي مع تقدم عمر الحمل وزيادة وزن الجنين، خاصة في الثلث الأخير. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يتفاقم التورم عادة مع تقدم أسابيع الحمل ويزداد في نهاية النهار أو خلال الطقس الحار.",
-          "en": "Swelling usually appears gradually as pregnancy progresses and the baby gains weight, especially in the third trimester. According to the NHS, swelling typically worsens further into the pregnancy and increases at the end of the day or during hot weather."
+          "ar": "يبدأ تورم القدمين للحامل غالباً قرب الشهر الخامس، حين تزداد سوائل الجسم بوضوح، كما يذكر المركز الطبي لجامعة بيتسبرغ (UPMC)، وقد يظهر في أي وقت من الحمل. ويزداد التورم عادة مع تقدم أسابيع الحمل، وفي نهاية النهار، وخلال الطقس الحار.",
+          "en": "Swollen feet most often start around the fifth month of pregnancy, when the body's fluid volume rises sharply, according to the University of Pittsburgh Medical Center (UPMC), though swelling can appear at any time. It usually gets worse further into the pregnancy, at the end of the day and during hot weather."
         },
         {
-          "ar": "إذا لاحظتِ تورم القدمين للحامل في الشهر الرابع أو الشهر الخامس، فإنه يكون في الغالب خفيفاً ومرتبطاً بطول ساعات الوقوف في العمل أو المنزل. في هذه المرحلة المتوسطة من الحمل، يبدأ حجم الدم والسوائل في جسمكِ بالازدياد التدريجي، مما يجعل قدميكِ أكثر حساسية للإجهاد اليومي.",
-          "en": "If you notice swollen feet in the fourth or fifth month of pregnancy, it is mostly mild and linked to long hours of standing at work or home. At this mid-stage of pregnancy, blood and fluid volume in your body begins to rise gradually, making your feet more sensitive to daily strain."
+          "ar": "تورم القدمين للحامل في الشهر الرابع أو الخامس أو السادس يكون في الغالب أخف مما هو عليه قرب الولادة، ويزيد مع طول ساعات الوقوف في العمل أو المنزل.",
+          "en": "In the fourth, fifth or sixth month, swollen feet are mostly milder than they are near the due date, and they get worse with long hours of standing at work or home."
         },
         {
-          "ar": "أما عند البحث عن أسباب تورم القدمين للحامل في الشهر السابع، فإن ثقل الرحم يبدأ بلعب الدور الأكبر. ومع دخولكِ المرحلة الأخيرة، تتشابه أسباب تورم القدمين للحامل في الشهر الثامن وأسباب تورم القدمين للحامل في الشهر التاسع، حيث يصل حجم الجنين إلى أقصاه ويزداد الضغط الميكانيكي على أوردة الحوض بشكل يومي مستمر.",
-          "en": "When looking at the causes of swollen feet in the seventh month, the weight of the womb begins to play the biggest role. As you enter the final stage, the causes in the eighth and ninth months are similar, as the baby reaches full size and mechanical pressure on pelvic veins increases daily."
+          "ar": "في الشهر السابع يبدأ ثقل الرحم بلعب الدور الأكبر. ومع دخول المرحلة الأخيرة، تتشابه أسباب التورم في [الشهر الثامن](/guide/8) والشهر التاسع، حيث يصل حجم الجنين إلى أقصاه ويزداد الضغط على الأوردة بشكل يومي مستمر. أما التورم الذي يزيد فجأة في هذه الشهور فليس جزءاً من هذا التغير الطبيعي، ويستدعي الاتصال بالطبيب فوراً.",
+          "en": "In the seventh month, the weight of the womb begins to play the biggest role. In the final stage, the causes in the [eighth month](/guide/8) and the ninth are similar, as the baby reaches full size and the pressure on the veins increases daily. Swelling that suddenly gets worse in these months is not part of this normal change, and it needs an immediate call to the doctor."
         }
       ],
       "cites": [
-        "src1"
+        "upmc-swelling",
+        "src1",
+        "owh-body"
       ]
     },
     {
       "heading": {
-        "ar": "هل تورم القدمين للحامل طبيعي أم يدل على مشكلة صحية",
-        "en": "Is foot swelling in pregnancy normal or a sign of a health issue"
+        "ar": "تورم القدمين للحامل: متى يكون طبيعياً ومتى يكون خطيراً",
+        "en": "Foot swelling in pregnancy: when it is normal and when it is dangerous"
       },
       "body": [
         {
-          "ar": "يُعد الانتفاخ التدريجي الخفيف في القدمين والكاحلين أمراً طبيعياً وشائعاً جداً ولا يسبب ضرراً لكِ أو لجنينكِ. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن التورم الطبيعي يظهر ببطء ويزداد في المساء، بينما يُعد التورم المفاجئ علامة قد تشير إلى تسمم الحمل (Pre-eclampsia) وتستدعي تقييماً طبياً عاجلاً.",
-          "en": "Mild, gradual swelling in the feet and ankles is normal and very common, causing no harm to you or your baby. According to the NHS, normal swelling builds slowly and increases in the evening, whereas sudden swelling can be a sign of pre-eclampsia and requires urgent medical assessment."
+          "ar": "يُعد الانتفاخ التدريجي الخفيف في القدمين والكاحلين أمراً طبيعياً وشائعاً جداً، ولا يسبب عادة ضرراً للأم أو الجنين. أما التورم المفاجئ فقد يكون علامة على تسمم الحمل (Pre-eclampsia)، ويحتاج إلى فحص طبي عاجل، وفقاً لهيئة الخدمات الصحية البريطانية (NHS).",
+          "en": "Mild, gradual swelling in the feet and ankles is normal and very common, and is not usually harmful to the mother or baby. Sudden swelling can be a sign of pre-eclampsia and needs an urgent medical check, according to the NHS."
         },
         {
-          "ar": "تسمم الحمل هو حالة طبية تحدث خلال النصف الثاني من الحمل أو بعد الولادة، وتتميز بارتفاع ضغط الدم ووجود بروتين في البول. لذلك يقيس طبيبكِ ضغط دمكِ ويطلب تحليل البول في زيارات المتابعة الدورية للاطمئنان على سلامتكِ.",
-          "en": "Pre-eclampsia is a medical condition that occurs during the second half of pregnancy or after birth, characterized by high blood pressure and protein in the urine. That is why your doctor checks your blood pressure and requests a urine test at routine visits to ensure your safety."
+          "ar": "تسمم الحمل هو حالة ترفع ضغط الدم، ويظهر معها غالباً بروتين في البول. وتحدث في أغلب الحالات بعد الأسبوع العشرين، لكنها ممكنة في أي وقت من الحمل، وأحياناً في الأيام أو الأسابيع التي تلي الولادة. ولا تلاحظ الحامل عادة ارتفاع الضغط بنفسها، لذلك يُقاس ضغط الدم ويُفحص البول في زيارات المتابعة الدورية.",
+          "en": "Pre-eclampsia is a condition that causes high blood pressure, usually with protein in the urine. It is most likely from 20 weeks onwards, but it can happen at any point in pregnancy, and sometimes in the days or weeks after birth. The mother is unlikely to notice the high blood pressure herself, which is why blood pressure and urine are checked at routine visits."
         },
         {
-          "ar": "يساعدكِ الجدول التالي على التفرقة السريعة بين الانتفاخ المعتاد الذي يمكنكِ التعامل معه في المنزل، والأعراض التي تعني أن تورم القدمين خطر للحامل ويحتاج إلى فحص فوري.",
-          "en": "The following table helps you quickly tell the difference between typical swelling you can manage at home, and symptoms that mean foot swelling is dangerous and needs immediate checking."
+          "ar": "يساعدكم الجدول التالي على التفرقة السريعة بين الانتفاخ المعتاد الذي يمكن التعامل معه في المنزل، والتورم الذي يحتاج إلى فحص فوري.",
+          "en": "The following table helps you quickly tell the difference between typical swelling you can manage at home and swelling that needs an immediate check."
         }
       ],
       "table": {
@@ -133,11 +141,11 @@
           },
           {
             "ar": "التورم الطبيعي في الحمل",
-            "en": "Normal Pregnancy Swelling"
+            "en": "Normal pregnancy swelling"
           },
           {
-            "ar": "التورم غير الطبيعي (يستدعي الاتصال بالطبيب)",
-            "en": "Abnormal Swelling (Call Your Doctor)"
+            "ar": "التورم الخطير (اتصال فوري بالطبيب)",
+            "en": "Dangerous swelling (call the doctor immediately)"
           }
         ],
         "rows": [
@@ -166,21 +174,7 @@
             },
             {
               "ar": "انتفاخ واضح ومفاجئ في الوجه أو اليدين أو القدمين",
-              "en": "Noticeable sudden swelling in the face, hands, or feet"
-            }
-          ],
-          [
-            {
-              "ar": "تأثير الراحة والنوم",
-              "en": "Effect of rest and sleep"
-            },
-            {
-              "ar": "يخف في الصباح بعد النوم ورفع الساقين",
-              "en": "Eases in the morning after sleep and elevating legs"
-            },
-            {
-              "ar": "لا يزول مع الراحة وقد يبدأ منذ الاستيقاظ",
-              "en": "Does not go away with rest and may be present upon waking"
+              "en": "Noticeable sudden swelling in the face, hands or feet"
             }
           ],
           [
@@ -189,12 +183,26 @@
               "en": "Symmetry between legs"
             },
             {
-              "ar": "متقارب في كلتا القدمين معاً",
-              "en": "Similar in both feet together"
+              "ar": "متقارب في الساقين معاً ودون ألم",
+              "en": "Similar in both legs and painless"
             },
             {
-              "ar": "قد يصيب ساقاً واحدة مع ألم أو احمرار أو سخونة",
-              "en": "May affect one leg with pain, redness, or warmth"
+              "ar": "في ساق واحدة، مع ألم أو احمرار أو سخونة",
+              "en": "In one leg, with pain, redness or warmth"
+            }
+          ],
+          [
+            {
+              "ar": "ضغط الدم",
+              "en": "Blood pressure"
+            },
+            {
+              "ar": "قراءة طبيعية",
+              "en": "Normal reading"
+            },
+            {
+              "ar": "١٤٠/٩٠ ملم زئبق أو أعلى",
+              "en": "140/90 mm Hg or higher"
             }
           ],
           [
@@ -207,14 +215,17 @@
               "en": "Feeling of heaviness and tight shoes at day's end only"
             },
             {
-              "ar": "صداع شديد، زغللة في العين، أو ألم أسفل الضلوع",
-              "en": "Severe headache, vision changes, or pain below the ribs"
+              "ar": "صداع شديد، أو زغللة في العين، أو ألم شديد أسفل الضلوع، أو قيء، أو حموضة لا تهدأ بالدواء",
+              "en": "Severe headache, vision changes, severe pain below the ribs, vomiting, or heartburn that medicine does not ease"
             }
           ]
         ]
       },
       "cites": [
-        "src1"
+        "src1",
+        "nhs-pre-eclampsia",
+        "msd-swelling",
+        "pbb-swelling"
       ]
     },
     {
@@ -224,75 +235,79 @@
       },
       "body": [
         {
-          "ar": "يرتكز علاج تورم القدمين للحامل في الحالات الطبيعية على عادات يومية بسيطة تساعد الأوردة على إعادة السوائل المتجمعة إلى الدورة الدموية. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكنكِ تخفيف الانتفاخ بتجنب الوقوف لفترات طويلة، ورفع قدميكِ كلما أمكن، وشرب كميات وافرة من الماء.",
-          "en": "Treating swollen feet during pregnancy in normal cases relies on simple daily habits that help veins return pooled fluid to circulation. According to the NHS, you can ease swelling by avoiding standing for long periods, resting with your feet up whenever possible, and drinking plenty of water."
+          "ar": "يرتكز علاج تورم القدمين للحامل في الحالات الطبيعية على عادات يومية بسيطة تساعد الأوردة على إعادة السوائل المتجمعة إلى الدورة الدموية. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكن تخفيف الانتفاخ بتجنب الوقوف لفترات طويلة، ورفع القدمين كلما أمكن، والمشي المنتظم خلال النهار.",
+          "en": "Treating swollen feet during pregnancy in normal cases relies on simple daily habits that help veins return pooled fluid to circulation. According to the NHS, swelling can be eased by avoiding standing for long periods, resting with the feet up whenever possible, and taking regular walks during the day."
         },
         {
-          "ar": "قد تظنين أن تقليل شرب الماء يخفف من احتباس السوائل، لكن العكس هو الصحيح تماماً. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن شرب الكثير من الماء يساعد جسمكِ على التخلص من السوائل الزائدة المحتبسة وتصريفها بشكل أفضل.",
-          "en": "You might think drinking less water reduces fluid retention, but the exact opposite is true. According to the NHS, drinking plenty of water helps your body get rid of excess retained water and flush it out more effectively."
+          "ar": "قد يبدو أن تقليل شرب الماء يخفف من احتباس السوائل، لكن النصيحة الطبية عكس ذلك. ينصح مكتب صحة المرأة الأمريكي (OWH) من تعاني تورم الحمل بشرب ٨ إلى ١٠ أكواب من السوائل يومياً، مع تجنب الكافيين والأطعمة المالحة. ويسهل التحكم في الملح عند الطبخ في المنزل، كما في أفكار [وجبات الحامل الصحية](/articles/father_expansion/healthy-pregnancy-meals-father-guide).",
+          "en": "Drinking less water might seem to reduce fluid retention, but the medical advice is the opposite. For pregnancy swelling, the US Office on Women's Health (OWH) suggests eight to 10 glasses of fluids daily, and avoiding caffeine and salty foods. Salt is easier to control in home cooking, as in these [healthy pregnancy meals](/articles/father_expansion/healthy-pregnancy-meals-father-guide)."
         },
         {
-          "ar": "سواء كنتِ تبحثين عن علاج تورم القدمين للحامل في الشهر الثامن أو في أي شهر آخر، فإن تطبيق هذه الخطوات اليومية يمنح ساقيكِ راحة ملموسة في نهاية النهار.",
-          "en": "Whether you are looking for relief for swollen feet in the eighth month or any other month, applying these daily steps gives your legs noticeable relief at the end of the day."
+          "ar": "يفيد أيضاً النوم على الجانب الأيسر، لأنه يبعد الرحم عن الوريد الكبير الذي يعيد الدم إلى القلب، وفي صفحة [وضعيات نوم الحامل](/articles/mother_expansion/pregnancy-sleeping-positions) شرح لكل مرحلة. وتناسب الخطوات التالية الشهر الثامن وأي شهر آخر، لكنها لا تغني عن الاتصال بالطبيب إذا كان التورم مفاجئاً أو في ساق واحدة.",
+          "en": "Lying on the left side also helps, because it moves the womb off the large vein that returns blood to the heart; the page on [pregnancy sleeping positions](/articles/mother_expansion/pregnancy-sleeping-positions) covers every stage. The steps below suit the eighth month and any other month, but they do not replace a call to the doctor if the swelling is sudden or in one leg."
         }
       ],
       "bullets": [
         {
-          "ar": "ارفعي قدميكِ على وسائد مريحة عند الجلوس بحيث تكون في مستوى مقارب لمستوى القلب قدر الإمكان.",
-          "en": "Prop your feet up on comfortable pillows when sitting so they are as close to heart level as possible."
+          "ar": "رفع القدمين على وسائد مريحة عند الجلوس أو الاستلقاء.",
+          "en": "Prop the feet up on comfortable pillows when sitting or lying down."
         },
         {
-          "ar": "تجنبي الوقوف المتواصل لفترات طويلة، وإذا اضطررتِ للوقوف فبدّلي وزنكِ بين القدمين وحرّكي كاحليكِ.",
-          "en": "Avoid standing continuously for long periods, and if you must stand, shift your weight between feet and move your ankles."
+          "ar": "تجنب الوقوف المتواصل لفترات طويلة، وتبديل الوزن بين القدمين وتحريك الكاحلين عند الاضطرار إلى الوقوف.",
+          "en": "Avoid standing continuously for long periods, and if standing is necessary, shift weight between the feet and move the ankles."
         },
         {
-          "ar": "اختاري أحذية مريحة وواسعة ذات نعل منخفض، وتجنبي الأحذية الضيقة أو الأربطة التي تضغط على ظهر القدم.",
-          "en": "Choose comfortable, wide shoes with a low sole, and avoid tight shoes or straps that press on the top of your foot."
+          "ar": "اختيار أحذية مريحة وواسعة، وتجنب الأحذية الضيقة أو الأربطة التي تضغط على ظهر القدم.",
+          "en": "Choose comfortable, wide shoes, and avoid tight shoes or straps that press on the top of the foot."
         },
         {
-          "ar": "اشربي الماء بانتظام طوال اليوم لمساعدة الكليتين والجسم على تصريف السوائل المحتبسة.",
-          "en": "Drink water regularly throughout the day to help your kidneys and body flush out retained fluids."
+          "ar": "شرب الماء بانتظام طوال اليوم لمساعدة الجسم على التخلص من الملح الزائد.",
+          "en": "Drink water regularly throughout the day to help the body flush out extra salt."
         },
         {
-          "ar": "نامي على جانبكِ خلال الليل، فهذا الوضع يخفف ضغط الرحم عن الأوردة الرئيسية في البطن والحوض.",
-          "en": "Sleep on your side at night, as this position relieves womb pressure on the main veins in your abdomen and pelvis."
+          "ar": "النوم على الجانب الأيسر خلال الليل، فهذا الوضع يخفف ضغط الرحم عن الوريد الرئيسي في البطن.",
+          "en": "Sleep on the left side at night, as this position relieves womb pressure on the main vein in the abdomen."
+        },
+        {
+          "ar": "سؤال الطبيب عن الجوارب الضاغطة، وهي تُلبس نهاراً وتُخلع ليلاً.",
+          "en": "Ask the doctor about compression stockings, which are worn by day and taken off at night."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "owh-body",
+        "upmc-swelling",
+        "msd-swelling",
+        "pbb-swelling"
       ]
     },
     {
       "heading": {
-        "ar": "هل المشي يخفف تورم القدمين للحامل وما هي التمارين المناسبة",
-        "en": "Does walking relieve swollen feet in pregnancy and suitable exercises"
+        "ar": "المشي والتمارين المناسبة لتخفيف تورم القدمين للحامل",
+        "en": "Walking and exercises that relieve swollen feet in pregnancy"
       },
       "body": [
         {
-          "ar": "نعم، يساعد المشي المنتظم الخفيف وتمارين القدم البسيطة على تنشيط عضلات الساق وتخفيف الانتفاخ. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن المواظبة على المشي خلال النهار وأداء تمارين القدم يحسنان الدورة الدموية ويقللان من تورم الكاحلين.",
-          "en": "Yes, regular gentle walking and simple foot exercises help activate calf muscles and ease swelling. According to the NHS, trying to walk regularly during the day and doing foot exercises improves blood circulation and reduces ankle swelling."
+          "ar": "يساعد المشي المنتظم وتمارين القدم البسيطة على تخفيف تورم القدمين. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، تحسّن تمارين القدم الدورة الدموية، وتقلل من تورم الكاحلين، وتمنع التقلصات في عضلة الساق.",
+          "en": "Regular walking and simple foot exercises help ease swollen feet. According to the NHS, foot exercises improve blood circulation, reduce swelling in the ankles and prevent cramp in the calf muscles."
         },
         {
-          "ar": "في المقابل، تتساءل بعض الأمهات: هل المشي يسبب تورم القدمين للحامل؟ المشي المعتدل لا يسبب التورم بل يعالجه، لكن المشي المرهق لساعات طويلة دون راحة أو في طقس حار وبحذاء ضيق يؤدي إلى تجمع السوائل بفعل الإجهاد والجاذبية. السر يكمن في الحركة المعتدلة المتبوعة برفع القدمين للراحة.",
-          "en": "On the other hand, some mothers wonder: does walking cause swollen feet in pregnancy? Moderate walking does not cause swelling but treats it; however, exhausting walks for long hours without rest or in hot weather with tight shoes causes fluid pooling due to strain and gravity. The key is moderate movement followed by resting with your feet up."
+          "ar": "هل المشي يسبب تورم القدمين للحامل؟ المشي المعتدل لا يسبب التورم بل يخففه، لكن الوقوف لساعات طويلة دون راحة أو البقاء في طقس حار يؤدي إلى تجمع السوائل. الأفضل هو الحركة المعتدلة بحذاء مريح، ثم رفع القدمين للراحة.",
+          "en": "Does walking cause swollen feet in pregnancy? Moderate walking does not cause swelling but eases it; however, standing for long hours without rest or staying in hot weather causes fluid pooling. Moderate movement in comfortable shoes, followed by resting with the feet up, works best."
         },
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكنكِ ممارسة تمارين القدمين وأنتِ جالسة أو واقفة لتنشيط سريان الدم وتقليل التقلصات العضلية في الساق، وذلك عبر الخطوات المحددة التالية:",
-          "en": "According to the NHS, you can practice foot exercises while sitting or standing to stimulate blood flow and reduce leg cramps, following these specific steps:"
+          "ar": "يمكن أداء تمارين القدمين في وضع الجلوس أو الوقوف، وذلك عبر الخطوات التالية:",
+          "en": "Foot exercises can be done sitting or standing, following these steps:"
         }
       ],
       "bullets": [
         {
-          "ar": "اثني قدمكِ ومدّيها للأعلى والأسفل بقوة لطيفة 30 مرة متتالية.",
-          "en": "Bend and stretch your foot briskly up and down 30 times in a row."
+          "ar": "ثني القدم ومدّها للأعلى والأسفل ٣٠ مرة.",
+          "en": "Bend and stretch the foot up and down 30 times."
         },
         {
-          "ar": "أديري كل قدم في حركة دائرية 8 مرات في اتجاه، ثم 8 مرات في الاتجاه المعاكس.",
+          "ar": "تدوير كل قدم في حركة دائرية ٨ مرات في اتجاه، ثم ٨ مرات في الاتجاه المعاكس.",
           "en": "Rotate each foot in a circle 8 times in one direction, then 8 times in the other direction."
-        },
-        {
-          "ar": "كرري هذه الحركات في القدم الأخرى كلما جلستِ لفترة طويلة في العمل أو المنزل.",
-          "en": "Repeat these movements on the other foot whenever you sit for a long period at work or home."
         }
       ],
       "cites": [
@@ -302,17 +317,17 @@
   ],
   "redFlags": {
     "intro": {
-      "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يجب عليكِ الاتصال بطبيبكِ أو التوجه إلى الطوارئ فوراً إذا لاحظتِ أياً من العلامات التالية، لأنها قد تشير إلى تسمم الحمل أو جلطة وريدية:",
-      "en": "According to the NHS, you must contact your doctor or go to emergency care immediately if you notice any of the following signs, as they may point to pre-eclampsia or a blood clot:"
+      "ar": "يجب الاتصال بالطبيب أو التوجه إلى الطوارئ فوراً عند ظهور أي من العلامات التالية، أثناء الحمل أو في الأسابيع الأولى بعد الولادة، لأنها قد تشير إلى تسمم الحمل أو جلطة وريدية:",
+      "en": "Contact the doctor or go to emergency care immediately if any of these signs appear, during pregnancy or in the first weeks after birth, as they may point to pre-eclampsia or a blood clot:"
     },
     "items": [
       {
-        "ar": "زيادة مفاجئة في التورم في وجهكِ أو يديكِ أو قدميكِ.",
-        "en": "A sudden increase in swelling in your face, hands, or feet."
+        "ar": "زيادة مفاجئة في تورم الوجه أو اليدين أو القدمين.",
+        "en": "A sudden increase in swelling in the face, hands or feet."
       },
       {
-        "ar": "صداع شديد جداً لا يستجيب للراحة.",
-        "en": "A very severe headache that does not ease with rest."
+        "ar": "صداع شديد لا يزول بالمسكنات البسيطة.",
+        "en": "A severe headache that does not go away with simple painkillers."
       },
       {
         "ar": "مشاكل في الرؤية مثل زغللة العين أو رؤية أضواء وامضة.",
@@ -320,65 +335,73 @@
       },
       {
         "ar": "ألم شديد أسفل الضلوع مباشرة.",
-        "en": "Severe pain just below your ribs."
+        "en": "Severe pain just below the ribs."
       },
       {
-        "ar": "قيء وشعور عام بالإعياء مع انتفاخ الجسم.",
-        "en": "Vomiting and feeling generally unwell alongside body swelling."
+        "ar": "حموضة لا تزول بعد تناول أدوية الحموضة.",
+        "en": "Heartburn that does not go away with heartburn medicine."
       },
       {
-        "ar": "تورم أو ألم أو احمرار في ساق واحدة فقط، خاصة في عضلة السمانة.",
-        "en": "Swelling, pain, or redness in one leg only, especially in the calf."
+        "ar": "غثيان وقيء، أو شعور شديد بالإعياء.",
+        "en": "Feeling sick and vomiting, or feeling very unwell."
+      },
+      {
+        "ar": "تورم أو ألم أو احمرار أو سخونة في ساق واحدة، خاصة في عضلة السمانة أو الفخذ.",
+        "en": "Swelling, pain, redness or warmth in one leg, especially in the calf or thigh."
+      },
+      {
+        "ar": "ضيق في التنفس أو ألم في الصدر مع تورم الساق أو ألمها، وهي حالة طارئة تستدعي طلب الإسعاف فوراً.",
+        "en": "Shortness of breath or chest pain together with a swollen or painful leg. This is an emergency: call an ambulance immediately."
       }
     ],
     "cites": [
-      "src1"
+      "src1",
+      "nhs-pre-eclampsia",
+      "nhs-dvt"
     ]
   },
   "cta": {
     "headline": {
-      "ar": "تابعي أعراضكِ اليومية في مكان واحد",
-      "en": "Track your daily symptoms in one place"
+      "ar": "سجّلوا قياسات ضغط الدم في مكان واحد",
+      "en": "Keep blood pressure readings in one place"
     },
     "body": {
-      "ar": "يساعدكِ سجل الأعراض والمزاج في تطبيق نواة على تدوين أوقات ظهور التورم وأي أعراض مصاحبة يومياً، لتراجعيها بوضوح مع طبيبكِ في زيارتكِ القادمة. صمم فريق نواة هذا السجل ليكون خاصاً بكِ وحدكِ على هاتفكِ.",
-      "en": "The symptom and mood log in the Nawah app helps you note when swelling appears alongside any daily symptoms, so you can review them clearly with your doctor at your next visit. The Nawah team designed this log to stay private to you on your phone."
+      "ar": "يوضح سجل ضغط الدم في تطبيق نواة هل كل قراءة طبيعية أو مرتفعة أو شديدة الارتفاع، ويعرض نصيحة عند القراءة الشديدة. السجل خاص بالأم على هاتفها، وتبقى الأرقام جاهزة لزيارة الطبيب القادمة.",
+      "en": "The blood pressure log in the Nawah app shows whether each reading is normal, elevated, high or severe, with advice for a severe one. The log is private to the mother on her phone, and the numbers are ready for the next doctor's visit."
     },
     "button": {
-      "ar": "حمّلي نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
-    {
-      "q": {
-        "ar": "هل تورم القدمين للحامل طبيعي؟",
-        "en": "Is swollen feet during pregnancy normal?"
-      },
-      "a": {
-        "ar": "نعم، وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يُعد التورم التدريجي في الكاحلين والقدمين طبيعياً تماماً خلال الحمل بسبب احتفاظ الجسم بسوائل إضافية. يكون هذا الانتفاخ أكثر وضوحاً في المساء ويخف بعد الراحة، ولا يضر بجنينكِ.",
-        "en": "Yes, according to the NHS, gradual swelling in the ankles and feet is completely normal during pregnancy because the body holds extra fluid. This puffiness is more noticeable in the evening, eases after rest, and does not harm your baby."
-      }
-    },
     {
       "q": {
         "ar": "متى يكون تورم القدمين للحامل خطراً؟",
         "en": "When is foot swelling in pregnancy dangerous?"
       },
       "a": {
-        "ar": "يكون تورم القدمين خطر للحامل إذا ظهر بشكل مفاجئ وسريع، أو شمل الوجه واليدين، أو صاحبه صداع شديد وزغللة في الرؤية وألم أسفل الضلوع. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، قد تدل هذه الأعراض على تسمم الحمل وتستدعي مراجعة الطبيب فوراً.",
-        "en": "Foot swelling in pregnancy is dangerous if it appears suddenly and rapidly, affects the face and hands, or comes with a severe headache, blurred vision, and pain below the ribs. According to the NHS, these symptoms can indicate pre-eclampsia and require immediate medical attention."
-      }
+        "ar": "يكون تورم القدمين خطراً على الحامل إذا ظهر بشكل مفاجئ وسريع، أو شمل الوجه واليدين، أو صاحبه صداع شديد وزغللة في الرؤية وألم أسفل الضلوع. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، قد تدل هذه الأعراض على تسمم الحمل وتستدعي الاتصال بالطبيب فوراً.",
+        "en": "Foot swelling in pregnancy is dangerous if it appears suddenly and rapidly, affects the face and hands, or comes with a severe headache, blurred vision, and pain below the ribs. According to the NHS, these symptoms can indicate pre-eclampsia and require an immediate call to the doctor."
+      },
+      "cites": [
+        "src1",
+        "nhs-pre-eclampsia"
+      ]
     },
     {
       "q": {
-        "ar": "ما سبب تورم القدمين للحامل في الشهر الثامن والتاسع؟",
-        "en": "What causes swollen feet in the eighth and ninth months of pregnancy?"
+        "ar": "ما سبب تورم قدم واحدة فقط عند الحامل؟",
+        "en": "Why is only one foot swollen in pregnancy?"
       },
       "a": {
-        "ar": "في الشهرين الثامن والتاسع يصل حجم الرحم إلى أقصاه، مما يزيد الضغط على الأوردة الكبيرة في الحوض ويبطئ عودة الدم من الساقين إلى القلب. يتجمع السائل الزائد في أنسجة القدمين بفعل الجاذبية، خاصة مع الوقوف أو في الجو الحار.",
-        "en": "In the eighth and ninth months, the womb reaches its largest size, increasing pressure on the large pelvic veins and slowing blood return from the legs to the heart. Extra fluid pools in foot tissues due to gravity, especially when standing or in hot weather."
-      }
+        "ar": "تورم قدم أو ساق واحدة أكثر من الأخرى قد يكون علامة على جلطة في الوريد، خاصة مع ألم أو احمرار أو سخونة، ويستدعي الاتصال بالطبيب فوراً. يزيد الحمل من احتمال الجلطات، وكذلك الرحلات التي تتجاوز ٤ ساعات، وفي صفحة [السفر بالطائرة للحامل](/articles/mother_expansion/flying-during-pregnancy-safe-weeks) خطوات الوقاية.",
+        "en": "One foot or leg that is more swollen than the other can be a sign of a blood clot in a vein, especially with pain, redness or warmth, and needs an immediate call to the doctor. Pregnancy raises the chance of clots, and so do journeys of more than 4 hours; see the prevention steps on [flying during pregnancy](/articles/mother_expansion/flying-during-pregnancy-safe-weeks)."
+      },
+      "cites": [
+        "pbb-swelling",
+        "nhs-dvt"
+      ]
     },
     {
       "q": {
@@ -386,19 +409,54 @@
         "en": "Is foot swelling in the second or third month of pregnancy common?"
       },
       "a": {
-        "ar": "التورم الواضح في الأشهر الأولى أقل شيوعاً مقارنة بالثلث الأخير من الحمل، لكنه قد يحدث بشكل خفيف نتيجة الوقوف الطويل أو حرارة الطقس. إذا لاحظتِ تورماً مفاجئاً أو مؤلماً في بداية الحمل، استشيري طبيبكِ للاطمئنان على ضغط الدم والدورة الدموية.",
-        "en": "Noticeable swelling in the early months is less common compared to the third trimester, though mild puffiness can happen from long standing or warm weather. If you notice sudden or painful swelling early in pregnancy, consult your doctor to check your blood pressure and circulation."
-      }
+        "ar": "التورم الواضح في الأشهر الأولى أقل شيوعاً مقارنة بالثلث الأخير من الحمل، لكنه قد يحدث بشكل خفيف نتيجة الوقوف الطويل أو حرارة الطقس. ويستدعي أي تورم مفاجئ أو مؤلم في بداية الحمل الاتصال بالطبيب فوراً.",
+        "en": "Noticeable swelling in the early months is less common compared to the third trimester, though mild puffiness can happen from long standing or warm weather. Any sudden or painful swelling early in pregnancy needs an immediate call to the doctor."
+      },
+      "cites": [
+        "upmc-swelling",
+        "src1"
+      ]
     },
     {
       "q": {
-        "ar": "هل المشي يخفف تورم القدمين للحامل؟",
-        "en": "Does walking relieve swollen feet during pregnancy?"
+        "ar": "هل تورم القدمين للحامل في الشهر التاسع من علامات الولادة؟",
+        "en": "Are swollen feet in the ninth month a sign of labour?"
       },
       "a": {
-        "ar": "نعم، تنصح هيئة الخدمات الصحية البريطانية (NHS) بالمواظبة على المشي المنتظم خلال النهار لأن حركة عضلات الساق تنشط الدورة الدموية وتساعد على تصريف السوائل. احرصي على ارتداء حذاء مريح ورفع قدميكِ للراحة بعد انتهاء المشي.",
-        "en": "Yes, the NHS recommends regular walking during the day because calf muscle movement stimulates circulation and helps drain fluid. Make sure to wear comfortable shoes and elevate your feet to rest after finishing your walk."
-      }
+        "ar": "لا، لا تذكر هيئة الخدمات الصحية البريطانية (NHS) تورم القدمين بين علامات بدء الولادة. العلامات هي الانقباضات، ونزول السدادة المخاطية، ونزول ماء الجنين، وألم الظهر، كما في صفحة [علامات المخاض](/father/labour-signs). أما التورم المفاجئ في الشهر التاسع فيستدعي الاتصال بالطبيب فوراً.",
+        "en": "No, the NHS does not list swollen feet among the signs that labour has begun. The signs are contractions, a show, waters breaking and backache, as on the [signs of labour](/father/labour-signs) page. Sudden swelling in the ninth month needs an immediate call to the doctor."
+      },
+      "cites": [
+        "nhs-labour",
+        "src1"
+      ]
+    },
+    {
+      "q": {
+        "ar": "متى يزول تورم القدمين بعد الولادة؟",
+        "en": "When do swollen feet go away after birth?"
+      },
+      "a": {
+        "ar": "يزول التورم الطبيعي عادة بعد الولادة بوقت قصير. لكن تسمم الحمل قد يظهر في الأيام أو الأسابيع التي تلي الولادة، لذلك يستدعي التورم المفاجئ أو الصداع الشديد في هذه الفترة رعاية طبية عاجلة.",
+        "en": "Normal swelling usually goes away soon after birth. Pre-eclampsia can still develop in the days or weeks after the baby is born, so sudden swelling or a severe headache in this period needs urgent medical care."
+      },
+      "cites": [
+        "pbb-swelling",
+        "nhs-pre-eclampsia"
+      ]
+    },
+    {
+      "q": {
+        "ar": "هل الملح يزيد تورم القدمين للحامل؟",
+        "en": "Does salt make swollen feet worse in pregnancy?"
+      },
+      "a": {
+        "ar": "نعم، قد تزيد الأطعمة شديدة الملوحة التورم. ينصح المركز الطبي لجامعة بيتسبرغ (UPMC) بالحد من التسالي المالحة والوجبات السريعة والشوربات المعلبة.",
+        "en": "Yes, very salty foods can make swelling worse. UPMC advises limiting packaged snacks, fast food and canned soups."
+      },
+      "cites": [
+        "upmc-swelling"
+      ]
     },
     {
       "q": {
@@ -406,9 +464,14 @@
         "en": "Does eating eggs cause swollen feet during pregnancy?"
       },
       "a": {
-        "ar": "لا، تناول البيض المطهو جيداً لا يسبب تورم القدمين للحامل، بل هو مصدر غذائي مفيد للبروتين خلال الحمل. يحدث التورم بسبب احتباس السوائل الطبيعي وضغط الرحم على الأوعية الدموية، وليس بسبب تناول البيض. وإذا ظهر بروتين في تحليل البول عند الطبيب، فهذا يرتبط بوظائف الكلى وضغط الدم وليس بكمية البيض في طعامكِ.",
-        "en": "No, eating well-cooked eggs does not cause swollen feet during pregnancy; rather, they are a healthy source of protein. Swelling happens due to natural fluid retention and womb pressure on blood vessels, not from eating eggs. If protein appears in your clinic urine test, that relates to kidney function and blood pressure, not the eggs in your diet."
-      }
+        "ar": "لا، يحدث التورم بسبب احتباس السوائل الطبيعي وضغط الرحم على الأوعية الدموية، ولا يُذكر البيض بين أسبابه. والبيض المطهو جيداً مصدر مفيد للبروتين خلال الحمل. وإذا ظهر بروتين في تحليل البول، فهذا أمر يقيّمه الطبيب، لأنه مع ارتفاع ضغط الدم من العلامات المبكرة لتسمم الحمل.",
+        "en": "No. Swelling happens due to natural fluid retention and womb pressure on blood vessels, and eggs are not listed among its causes. Well-cooked eggs are a healthy source of protein in pregnancy. If protein appears in a urine test, the doctor needs to assess it, because together with high blood pressure it is an early sign of pre-eclampsia."
+      },
+      "cites": [
+        "src1",
+        "nhs-diet",
+        "nhs-pre-eclampsia"
+      ]
     },
     {
       "q": {
@@ -416,9 +479,13 @@
         "en": "How can I treat swollen feet during pregnancy while at work?"
       },
       "a": {
-        "ar": "تجنبي الجلوس أو الوقوف في الوضعية نفسها لساعات طويلة، وضعي مسنداً صغيراً تحت مكتبكِ لرفع قدميكِ قليلاً أثناء الجلوس. وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، يمكنكِ أيضاً ثني ومد قدميكِ ٣٠ مرة وتدويرهما ٨ مرات في كل اتجاه مع شرب الماء بانتظام.",
-        "en": "Avoid sitting or standing in the same position for long hours, and place a small footstool under your desk to elevate your feet slightly while sitting. According to the NHS, you can also bend and stretch your feet 30 times and rotate them 8 times each way while drinking water regularly."
-      }
+        "ar": "يخف التورم أثناء العمل بتجنب الوقوف أو الجلوس في الوضعية نفسها لساعات طويلة، والحركة كل ساعة تقريباً. ويمكن وضع مسند صغير تحت المكتب لرفع القدمين قليلاً، وثني القدمين ومدّهما ٣٠ مرة، ثم تدويرهما ٨ مرات في كل اتجاه.",
+        "en": "Swelling at work eases by avoiding the same standing or sitting position for long hours and moving about every hour or so. A small footstool under the desk raises the feet slightly, and the foot exercises can be done while sitting: bend and stretch 30 times, then rotate 8 times each way."
+      },
+      "cites": [
+        "src1",
+        "nhs-dvt"
+      ]
     }
   ],
   "citations": [
@@ -429,12 +496,93 @@
         "ar": "تورم الكاحلين والقدمين والأصابع في الحمل",
         "en": "Swollen ankles, feet and fingers in pregnancy"
       },
-      "url": "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/swollen-ankles-feet-and-fingers/",
-      "retrieved": "2026-10-27"
+      "url": "https://www.nhs.uk/pregnancy/common-symptoms/swollen-ankles-feet-and-fingers/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "nhs-pre-eclampsia",
+      "org": "NHS",
+      "title": {
+        "ar": "تسمم الحمل: الأعراض ومتى تُطلب المساعدة",
+        "en": "Pre-eclampsia"
+      },
+      "url": "https://www.nhs.uk/conditions/pre-eclampsia/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "nhs-dvt",
+      "org": "NHS",
+      "title": {
+        "ar": "جلطة الأوردة العميقة",
+        "en": "DVT (deep vein thrombosis)"
+      },
+      "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "pbb-swelling",
+      "org": "Pregnancy, Birth and Baby",
+      "title": {
+        "ar": "التورم أثناء الحمل (خدمة صحية أسترالية)",
+        "en": "Swelling during pregnancy (Australian health service)"
+      },
+      "url": "https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/swelling-during-pregnancy",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "msd-swelling",
+      "org": "MSD Manual",
+      "title": {
+        "ar": "التورم في أواخر الحمل",
+        "en": "Swelling During Late Pregnancy"
+      },
+      "url": "https://www.msdmanuals.com/home/women-s-health-issues/symptoms-during-pregnancy/swelling-during-late-pregnancy",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "owh-body",
+      "org": "Office on Women's Health (US)",
+      "title": {
+        "ar": "تغيرات الجسم والمتاعب الشائعة في الحمل",
+        "en": "Body changes and discomforts"
+      },
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/body-changes-and-discomforts",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "upmc-swelling",
+      "org": "UPMC",
+      "title": {
+        "ar": "هل التورم أثناء الحمل طبيعي؟",
+        "en": "Is Swelling During Pregnancy Normal?"
+      },
+      "url": "https://www.upmc.com/healthbeat/pregnancy-childbirth/is-swelling-during-pregnancy-normal",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "nhs-labour",
+      "org": "NHS",
+      "title": {
+        "ar": "علامات بدء الولادة",
+        "en": "Signs that labour has begun"
+      },
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "nhs-diet",
+      "org": "NHS",
+      "title": {
+        "ar": "النظام الغذائي الصحي في الحمل",
+        "en": "Have a healthy diet in pregnancy"
+      },
+      "url": "https://www.nhs.uk/pregnancy/keeping-well/have-a-healthy-diet/",
+      "retrieved": "2026-12-29"
     }
   ],
   "heroAlt": {
     "ar": "قدمان ترتديان جوربين رماديين على ملاءات سرير",
     "en": "Feet in grey ribbed socks resting on bed sheets"
-  }
+  },
+  "updated": "2026-12-29"
 }

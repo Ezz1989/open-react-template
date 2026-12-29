@@ -18,8 +18,9 @@
   ],
   "imageQuery": "whole fresh pineapple on a wooden kitchen table",
   "related": [
-    "/ar/guide/1",
-    "/ar/guide/9",
+    "/ar/articles/food_safety/dates-during-pregnancy",
+    "/ar/articles/food_safety/cinnamon-during-pregnancy",
+    "/ar/articles/mother_expansion/heartburn-during-pregnancy-causes-relief",
     "/ar/father/labour-signs"
   ],
   "eyebrow": {
@@ -35,59 +36,63 @@
     "en": "Pineapple in pregnancy: is it safe in every month? | Nawah"
   },
   "description": {
-    "ar": "تعرفي إن كان الأناناس للحامل آمناً في الشهور الأولى والشهر التاسع، وحقيقة تسببه في الإجهاض أو الطلق المبكر، مع الكمية المسموحة يومياً وفوائده لكِ ولجنينكِ.",
-    "en": "Find out if pineapple in pregnancy is safe in the first trimester and ninth month, the truth about miscarriage and early labor myths, daily amounts, and benefits."
+    "ar": "الأناناس للحامل آمن بكميات معتدلة في كل الشهور ولا يسبب الإجهاض. الكمية المناسبة في اليوم، وحقيقة تحفيز الطلق في الشهر التاسع، والعصير والمعلب.",
+    "en": "Pineapple in pregnancy is safe in normal portions and is not a cause of miscarriage. See how much to eat, the facts about labor, and juice or canned fruit."
   },
   "standfirst": {
-    "ar": "إجابتكِ المباشرة والموثقة طبياً حول أمان تناول الأناناس الطازج أو المعلب وعصيره طوال أسابيع حملكِ، من الشهر الأول وحتى انتظار المخاض في الشهر التاسع.",
-    "en": "Your direct, medically sourced answer on the safety of eating fresh or canned pineapple and drinking its juice throughout pregnancy, from the first month to the ninth."
+    "ar": "نعم، الأناناس للحامل آمن بكميات الطعام المعتادة في جميع شهور الحمل، ولا دليل على أنه يسبب الإجهاض. تكفي شريحة كبيرة أو كوب من القطع في اليوم ضمن فواكه متنوعة، لأن الإكثار منه يزيد الحموضة. وما يجب تجنبه هو أقراص البروميلين المركزة، لا الفاكهة.",
+    "en": "Yes, pineapple in pregnancy is safe in normal food amounts in every month, and there is no evidence that it causes miscarriage. One large slice or a cup of chunks a day is enough, alongside other fruit, because too much can bring on heartburn. The thing to avoid is concentrated bromelain tablets, not the fruit."
   },
   "sections": [
     {
       "heading": {
-        "ar": "الأناناس للحامل بين الأمان الطبي والشائعات المتداولة",
-        "en": "Pineapple in pregnancy between medical safety and common myths"
+        "ar": "الأناناس للحامل: هل هو آمن أم مضر؟",
+        "en": "Pineapple in pregnancy: safe or harmful?"
       },
       "body": [
         {
-          "ar": "يُعد الأناناس للحامل فاكهة آمنة وصحية عند تناولها بكميات غذائية معتدلة خلال جميع مراحل الحمل. وفقاً لموقع هيلث لاين الطبي (Healthline)، لا يوجد أي دليل علمي يثبت أن تناول الأناناس يسبب الإجهاض المبكر أو يحفز المخاض قبل موعده. يمكنكِ الاستمتاع بحصص طبيعية من الأناناس الطازج أو المعلب أو عصيره دون قلق على سلامة جنينكِ.",
-          "en": "Pineapple in pregnancy is a safe and healthy fruit when eaten in moderate food amounts throughout all stages of pregnancy. According to Healthline, there is no scientific evidence proving that eating pineapple causes early miscarriage or triggers premature labor. You can enjoy normal servings of fresh pineapple, canned pineapple, or pineapple juice without worrying about your baby's safety."
+          "ar": "يُعد الأناناس للحامل فاكهة آمنة وصحية عند تناولها بكميات غذائية معتدلة خلال جميع مراحل الحمل. وفقاً لموقع هيلث لاين الطبي (Healthline)، لا يوجد أي دليل علمي على أن الأناناس خطر أثناء الحمل، والحديث عن الإجهاض المبكر بسببه خرافة. ويشمل ذلك الحصص المعتادة من الأناناس الطازج أو المعلب أو عصيره.",
+          "en": "Pineapple in pregnancy is a safe and healthy fruit when eaten in moderate food amounts throughout all stages of pregnancy. According to Healthline, there is no scientific evidence that pineapple is dangerous during pregnancy, and the talk of early miscarriage is a myth. That covers normal servings of fresh pineapple, canned pineapple, or pineapple juice."
         },
         {
-          "ar": "يرجع الخوف الشائع من الأناناس إلى احتوائه على مادة البروميلين، وهي إنزيم طبيعي يعمل على تفكيك البروتينات في الجسم. وفقاً لموقع هيلث لاين الطبي (Healthline)، يُنصح بتجنب أقراص البروميلين المركزة أثناء الحمل لأنها قد تؤدي إلى نزيف غير طبيعي، لكن هذا التحذير يخص المكملات الدوائية وليس الفاكهة الطازجة.",
-          "en": "The common fear around pineapple comes from its content of bromelain, which is a natural enzyme that breaks down proteins in the body. According to Healthline, bromelain tablets are not recommended during pregnancy because they can lead to abnormal bleeding, but this warning applies to concentrated supplements rather than fresh fruit."
+          "ar": "يرجع الخوف الشائع من الأناناس إلى احتوائه على مادة البروميلين، وهي إنزيم طبيعي يعمل على تفكيك البروتينات. وفقاً لموقع هيلث لاين الطبي (Healthline)، يُنصح بتجنب أقراص البروميلين المركزة أثناء الحمل لأنها قد تؤدي إلى نزيف غير طبيعي، لكن هذا التحذير يخص المكملات وليس الفاكهة. ويذكر المركز الوطني الأمريكي للصحة التكميلية والتكاملية (NCCIH) أن المعروف عن سلامة هذه المكملات في الحمل قليل.",
+          "en": "The common fear around pineapple comes from its content of bromelain, which is a natural enzyme that breaks down proteins. According to Healthline, bromelain tablets are not recommended during pregnancy because they can lead to abnormal bleeding, but this warning applies to supplements rather than the fruit. The US National Center for Complementary and Integrative Health (NCCIH) says little is known about whether these supplements are safe in pregnancy."
         },
         {
-          "ar": "يتركز إنزيم البروميلين في قلب ثمرة الأناناس القاسي وساقها، بينما يحتوي اللب الطري الذي تأكلينه على كمية ضئيلة جداً منه. هذه النسبة البسيطة الموجودة في الحصة اليومية المعتادة تتفكك في معدتكِ ولا تؤثر على عنق الرحم أو استقرار حملكِ.",
-          "en": "The bromelain enzyme is concentrated in the tough core and stem of the pineapple, while the soft flesh you eat contains very little of it. This tiny amount found in a normal daily serving breaks down in your stomach and does not affect your cervix or the stability of your pregnancy."
+          "ar": "يتركز إنزيم البروميلين في قلب ثمرة الأناناس القاسي وساقها، بينما يحتوي اللب الطري الذي نأكله على كمية ضئيلة جداً منه. ومن غير المرجح أن تؤثر الكمية الموجودة في حصة واحدة على الحمل.",
+          "en": "The bromelain enzyme is concentrated in the tough core and stem of the pineapple, while the soft flesh we eat contains very little of it. The amount in a single serving is not likely to affect the pregnancy."
         }
       ],
       "cites": [
-        "src1"
+        "src1",
+        "src3"
       ]
     },
     {
       "heading": {
         "ar": "الأناناس للحامل بالشهور الأولى وحقيقة خطر الإجهاض",
-        "en": "Pineapple in pregnancy in the first months and the truth about miscarriage risk"
+        "en": "Pineapple in the first months of pregnancy and the truth about miscarriage"
       },
       "body": [
         {
-          "ar": "لا يسبب الأناناس للحامل بالشهور الأولى أي إجهاض عند تناوله كجزء من نظامكِ الغذائي المعتدل. تسمع كثير من الأمهات تحذيرات شعبية تمنع الاقتراب من الفواكه الاستوائية فور ظهور اختبار الحمل الإيجابي، غير أن هذه المخاوف مجرد حكايات متناقلة لا يدعمها الطب.",
-          "en": "Pineapple in the first months of pregnancy does not cause miscarriage when eaten as part of your moderate diet. Many mothers hear folk warnings against tropical fruits as soon as a pregnancy test turns positive, yet these fears are purely anecdotal stories unsupported by medicine."
+          "ar": "لا يسبب الأناناس للحامل بالشهور الأولى الإجهاض عند تناوله كجزء من نظام غذائي معتدل. تسمع كثير من الأمهات تحذيرات شعبية من الفواكه الاستوائية فور ظهور اختبار الحمل الإيجابي، غير أنها حكايات متناقلة لا يدعمها دليل طبي.",
+          "en": "Pineapple in the first months of pregnancy does not cause miscarriage when eaten as part of a moderate diet. Many mothers hear folk warnings against tropical fruits as soon as a pregnancy test turns positive, yet these are anecdotal stories without medical evidence behind them."
         },
         {
-          "ar": "سواء كنتِ تبحثين عن أمان الأناناس للحامل في الشهر الثاني أو الأناناس للحامل في الشهر الثالث، فإن الحكم الطبي واحد في كل أسابيع الثلث الأول. ثمرة الأناناس المقشرة والمغسولة جيداً تمنح جسمكِ سوائل طبيعية وفيتامينات مهمة دون أن تسبب انقباضات في الرحم.",
-          "en": "Whether you are looking into the safety of pineapple in the second month of pregnancy or pineapple in the third month of pregnancy, the medical ruling is the same across all first-trimester weeks. Well-washed, peeled pineapple gives your body natural fluids and important vitamins without causing uterine contractions."
+          "ar": "تنصح بعض المواقع العربية بمنع الأناناس في الثلث الأول. والمعروف أن مستخلص الأناناس حفّز انقباض شرائح من عضلة الرحم داخل المختبر، في دراسة من سنغافورة نُشرت عام ٢٠١٦. وهذا يختلف عن أكل الفاكهة، إذ لم يظهر هذا الأثر في الحيوانات إلا بوضع البروميلين مباشرة على الرحم، وفقاً لموقع WebMD. لذلك فالحكم واحد في الشهر الأول والشهر الثاني والشهر الثالث: مسموح بكمية معتدلة.",
+          "en": "Some Arabic websites advise no pineapple at all in the first trimester. What is known is that a pineapple extract made strips of uterine muscle contract in the lab, in a study from Singapore published in 2016. That is not the same as eating the fruit: in animals, bromelain only caused contractions when it was applied directly to the uterus, according to WebMD. So the answer is the same in the first, second and third months: pineapple is allowed in moderate amounts."
         },
         {
-          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن القاعدة الأساسية لسلامة الفواكه في بداية الحمل هي غسلها جيداً بالماء الجاري قبل تقطيعها. يساعد غسل القشرة الخارجية قبل التقشير على إزالة أي أتربة أو بكتيريا عالقة، مما يمنع انتقال طفيلي التوكسوبلازما، وهو طفيلي دقيق قد يوجد في التربة ويضر بالجنين إذا انتقل إلى الطعام.",
-          "en": "According to the UK National Health Service (NHS), the fundamental rule for fruit safety in early pregnancy is washing all fruit thoroughly under running water before cutting. Washing the outer skin before peeling removes clinging soil or bacteria, preventing the transfer of toxoplasmosis, a tiny parasite found in soil that can harm the baby if transferred to food."
+          "ar": "وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، فإن القاعدة الأساسية لسلامة الفواكه في الحمل هي غسلها جيداً لإزالة آثار التربة. يساعد غسل القشرة الخارجية تحت الماء الجاري قبل التقشير على منع انتقال البكتيريا إلى اللب، ومنع طفيلي التوكسوبلازما الذي قد يوجد على الفواكه غير المغسولة ويضر بالجنين، وفقاً لإدارة الغذاء والدواء الأمريكية (FDA).",
+          "en": "According to the UK National Health Service (NHS), the basic rule for fruit safety in pregnancy is washing it thoroughly to remove any soil. Washing the outer skin under running water before peeling keeps bacteria from reaching the flesh. It also removes toxoplasma, a parasite that can be found on unwashed fruit and can harm the baby, according to the US Food and Drug Administration (FDA)."
         }
       ],
       "cites": [
         "src1",
-        "src2"
+        "src2",
+        "src4",
+        "src5",
+        "src6"
       ]
     },
     {
@@ -97,16 +102,12 @@
       },
       "body": [
         {
-          "ar": "يمثل تناول الأناناس للحامل في الشهر الرابع بداية مرحلة مريحة يمكنكِ فيها الاستفادة من العناصر الغذائية للفاكهة مع انحسار غثيان الصباح. مع دخولكِ الثلث الثاني من الحمل، يزداد احتياج جسمكِ إلى الفيتامينات والمعادن لدعم نمو عظام جنينكِ وأنسجته الحيوية.",
-          "en": "Eating pineapple in the fourth month of pregnancy marks the start of a comfortable phase where you can benefit from the fruit's nutrients as morning sickness fades. As you enter the second trimester, your body's need for vitamins and minerals grows to support your baby's developing bones and vital tissues."
+          "ar": "يظل تناول الأناناس للحامل في الشهر الرابع والشهر الخامس والشهر السادس والشهر السابع آمناً بالكمية المعتدلة نفسها. وفقاً لموقع هيلث لاين الطبي (Healthline)، يرتفع الاحتياج اليومي الموصى به من الفواكه والخضروات في الثلثين الثاني والثالث من الحمل ليصل إلى ٥ أكواب يومياً، وقد يصل إلى ٦٫٥ أكواب حسب الطول والوزن ومستوى النشاط البدني. والأناناس واحد من الفواكه التي تساعد على تغطية هذه الحصة.",
+          "en": "Eating pineapple stays safe in the fourth, fifth, sixth and seventh months of pregnancy, in the same moderate amounts. According to Healthline, the recommended daily intake of fruits and vegetables rises in the second and third trimesters to 5 cups a day, and may reach up to 6.5 cups depending on height, weight, and activity level. Pineapple is one of the fruits that help you meet this amount."
         },
         {
-          "ar": "وفقاً لموقع هيلث لاين الطبي (Healthline)، يرتفع الاحتياج اليومي الموصى به من الفواكه والخضروات في الثلثين الثاني والثالث من الحمل ليصل إلى ٥ أكواب يومياً، وقد يصل إلى ٦.٥ أكواب حسب طولكِ ووزنكِ ومستوى نشاطكِ البدني. لذلك فإن إدراج الاناناس للحامل في الشهر السادس ضمن وجباتكِ الخفيفة يساعدكِ على تغطية هذه الحصة اليومية بطريقة لذيذة ومرطبة.",
-          "en": "According to Healthline, the recommended daily intake of fruits and vegetables rises in the second and third trimesters to 5 cups a day, and may reach up to 6.5 cups depending on your height, weight, and activity level. Including pineapple in the sixth month of pregnancy among your snacks helps you meet this daily serving in a delicious, hydrating way."
-        },
-        {
-          "ar": "عند وصولكِ إلى الأناناس للحامل في الشهر الثامن، يكبر حجم الرحم ويضغط على المعدة، مما يجعل الحموضة أكثر تكراراً بعد الوجبات. تحتوي ثمرة الأناناس على أحماض طبيعية قد تزيد من شعوركِ بالارتجاع المريئي، وهو عودة حمض المعدة إلى المريء مسبباً حرقاناً في الصدر. في هذه الأسابيع المتقدمة، تناولي قطعاً صغيرة بعد وجبة متوازنة وتجنبي أكل الأناناس على معدة فارغة أو قبل النوم مباشرة.",
-          "en": "When you reach pineapple in the eighth month of pregnancy, the growing uterus presses against your stomach, making heartburn more frequent after meals. Pineapple contains natural acids that may increase acid reflux, which is the backward flow of stomach acid into the esophagus causing a burning sensation in the chest. In these later weeks, eat small pieces after a balanced meal and avoid eating pineapple on an empty stomach or right before sleep."
+          "ar": "في الشهر الثامن، يكبر حجم الرحم ويضغط على المعدة، مما يجعل الحموضة أكثر تكراراً بعد الوجبات. تحتوي ثمرة الأناناس على أحماض طبيعية قد تزيد من الشعور بالارتجاع المريئي، وهو عودة حمض المعدة إلى المريء مسبباً حرقاناً في الصدر. في هذه الأسابيع المتقدمة، يُفضل تناول قطع صغيرة بعد وجبة متوازنة وتجنب أكل الأناناس قبل النوم مباشرة. وفي مقال [حموضة المعدة للحامل](/articles/mother_expansion/heartburn-during-pregnancy-causes-relief) طرق تخفيفها.",
+          "en": "In the eighth month, the growing uterus presses against the stomach, making heartburn more frequent after meals. Pineapple contains natural acids that may increase acid reflux, which is the backward flow of stomach acid into the esophagus causing a burning sensation in the chest. In these later weeks, eat small pieces after a balanced meal and avoid eating pineapple right before sleep. Our article on [heartburn in pregnancy](/articles/mother_expansion/heartburn-during-pregnancy-causes-relief) explains how to ease it."
         }
       ],
       "cites": [
@@ -115,17 +116,21 @@
     },
     {
       "heading": {
-        "ar": "الأناناس للحامل في الشهر التاسع وعلاقته بتحفيز الطلق",
-        "en": "Pineapple in the ninth month of pregnancy and its relation to inducing labor"
+        "ar": "الأناناس للحامل في الشهر التاسع: هل يحفز الطلق؟",
+        "en": "Pineapple in the ninth month of pregnancy: does it induce labor?"
       },
       "body": [
         {
-          "ar": "لا يؤدي تناول الأناناس للحامل في الشهر التاسع إلى بدء الطلق أو تسريع الولادة كما يُشاع في المنتديات النسائية وتجارب الأمهات. تنتشر بين الحوامل نصائح بتناول ثمرة أناناس كاملة عند دخول الأسبوع ٣٧ لفتح عنق الرحم، لكن موقع هيلث لاين الطبي (Healthline) يؤكد عدم وجود أدلة علمية تثبت قدرة الأناناس على تحفيز المخاض.",
-          "en": "Eating pineapple in the ninth month of pregnancy does not start contractions or speed up birth as commonly claimed in women's forums and mothers' stories. Advice circulates among pregnant women to eat a whole pineapple upon reaching week 37 to ripen the cervix, but Healthline confirms there is a lack of scientific evidence proving pineapple can induce labor."
+          "ar": "لم يثبت أن تناول الأناناس للحامل في الشهر التاسع يبدأ الطلق كما يُشاع في المنتديات النسائية وتجارب الأمهات. تنتشر بين الحوامل نصائح بتناول ثمرة أناناس كاملة لفتح عنق الرحم، لكن موقع هيلث لاين الطبي (Healthline) يصفها بأنها حكاية قديمة لا تقرب موعد الولادة.",
+          "en": "Eating pineapple in the ninth month of pregnancy has not been proven to start labor, whatever women's forums and mothers' stories claim. Advice circulates among pregnant women to eat a whole pineapple to open the cervix, but Healthline calls it an old tale and says the fruit will not bring the baby any sooner."
         },
         {
-          "ar": "إذا كنتِ تتساءلين مافائدة الاناناس للحامل في الشهر التاسع، فالإجابة تكمن في ترطيب جسمكِ وإمدادكِ بالطاقة الخفيفة وفيتامين سي قبل موعد الولادة، وليس في تعجيل الطلق. الإفراط في أكل كميات كبيرة من الأناناس أملاً في الولادة السريعة لن يقرب موعد لقائكِ بطفلكِ، بل قد يصيبكِ باضطراب في المعدة وحموضة مزعجة أنتِ في غنى عنها قبل المخاض.",
-          "en": "If you are wondering what the benefit of pineapple is in the ninth month of pregnancy, the answer lies in hydrating your body and giving you light energy and vitamin C before birth, not in rushing contractions. Overeating large amounts of pineapple hoping for a quick delivery will not bring your baby any sooner, and may instead give you an upset stomach and uncomfortable heartburn right before labor."
+          "ar": "نُشرت في أبريل ٢٠٢٦ دراسة من نيجيريا شملت ٢٤٠٠ امرأة، وربطت بين أكل الأناناس بانتظام في الثلث الأخير وولادة أقصر بنحو ١٫٧ ساعة في المتوسط. لكنها اعتمدت على السجلات وعلى ما تذكرته النساء بعد الولادة، فهي تُظهر ارتباطاً ولا تثبت أن الأناناس هو السبب. والسؤال ما زال يحتاج إلى تجارب أدق، ولا يصلح الأناناس وسيلة لتحفيز الولادة.",
+          "en": "A study from Nigeria published in April 2026 covered 2,400 women and linked regular pineapple in the third trimester with a labor that was about 1.7 hours shorter on average. It relied on records and on what women remembered after birth, so it shows a link and does not prove that pineapple was the cause. The question still needs better trials, and pineapple is not a way to induce labor."
+        },
+        {
+          "ar": "الإفراط في أكل الأناناس أملاً في ولادة سريعة قد يصيب الحامل باضطراب في المعدة وحموضة مزعجة قبل المخاض. كما قد يسبب الإكثار من البروميلين إسهالاً أو مغصاً يشبه بداية الطلق، وفقاً لموقع WebMD. والأفضل معرفة [علامات المخاض الحقيقية](/father/labour-signs) واستشارة الطبيب قبل تجربة أي وسيلة لتحفيز الولادة.",
+          "en": "Overeating pineapple in the hope of a quick delivery may give the mother an upset stomach and uncomfortable heartburn right before labor. Too much bromelain can also cause diarrhea or cramping that feels like the start of labor, according to WebMD. It is better to know the real [signs of labor](/father/labour-signs) and to ask the doctor before trying anything to bring labor on."
         }
       ],
       "table": {
@@ -139,8 +144,8 @@
             "en": "Safety in pregnancy"
           },
           {
-            "ar": "ملاحظات غذائية لكِ",
-            "en": "Nutritional notes for you"
+            "ar": "ملاحظات غذائية",
+            "en": "Nutritional notes"
           }
         ],
         "rows": [
@@ -174,16 +179,16 @@
           ],
           [
             {
-              "ar": "عصير أو ماء الاناناس للحامل",
-              "en": "Pineapple juice or pineapple water"
+              "ar": "عصير الأناناس",
+              "en": "Pineapple juice"
             },
             {
-              "ar": "آمن إذا كان مبستراً أو محضراً بالمنزل",
-              "en": "Safe if pasteurized or homemade"
+              "ar": "آمن إذا كان مبستراً",
+              "en": "Safe if pasteurized"
             },
             {
-              "ar": "يرطب الجسم، لكنه أقل في الألياف وأعلى في السكر مقارنة بالثمرة الكاملة",
-              "en": "Hydrates the body, though lower in fiber and higher in sugar than whole fruit"
+              "ar": "كوب صغير (١٥٠ مل) في اليوم على الأكثر من كل العصائر، لأنه أقل في الألياف وأعلى في السكر من الثمرة الكاملة",
+              "en": "One small glass (150 ml) a day at most from all juices, as it is lower in fiber and higher in sugar than whole fruit"
             }
           ],
           [
@@ -196,123 +201,132 @@
               "en": "Unsafe; avoid in pregnancy"
             },
             {
-              "ar": "تركيز الإنزيم العالي في الأقراص قد يفكك البروتينات ويسبب نزيفاً غير طبيعي",
-              "en": "High enzyme concentration in pills can break down proteins and cause abnormal bleeding"
+              "ar": "تركيز الإنزيم العالي في الأقراص قد يسبب نزيفاً غير طبيعي",
+              "en": "High enzyme concentration in pills can cause abnormal bleeding"
             }
           ]
         ]
       },
       "cites": [
-        "src1"
+        "src1",
+        "src3",
+        "src4",
+        "src6",
+        "src7",
+        "src8"
       ]
     },
     {
       "heading": {
-        "ar": "مافائدة الاناناس للحامل والقيمة الغذائية في الكوب الواحد",
-        "en": "Benefits of pineapple in pregnancy and nutritional value in a single cup"
+        "ar": "ما فائدة الأناناس للحامل؟ القيمة الغذائية في كوب واحد",
+        "en": "Benefits of pineapple in pregnancy: what one cup gives you"
       },
       "body": [
         {
-          "ar": "تتلخص إجابة سؤال مافائدة الاناناس للحامل في كونه مصدراً غنياً بالفيتامينات والمعادن الضرورية لنمو جنينكِ ودعم مناعتكِ. وفقاً لموقع هيلث لاين الطبي (Healthline)، فإن كوباً واحداً من الأناناس يغطي قرابة ١٠٠٪ من الاحتياج اليومي الموصى به للمرأة الحامل من فيتامين سي.",
-          "en": "The answer to what the benefits of pineapple in pregnancy are lies in its rich supply of vitamins and minerals needed for your baby's growth and your immune support. According to Healthline, a single cup of pineapple provides nearly 100% of a pregnant woman's recommended daily intake of vitamin C."
+          "ar": "أهم ما في الأناناس للحامل هو فيتامين سي. وفقاً لموقع هيلث لاين الطبي (Healthline)، فإن كوباً واحداً من الأناناس يغطي قرابة ١٠٠٪ من الاحتياج اليومي الموصى به للمرأة الحامل من فيتامين سي.",
+          "en": "The main benefit of pineapple in pregnancy is vitamin C. According to Healthline, a single cup of pineapple provides nearly 100% of a pregnant woman's recommended daily intake of vitamin C."
         },
         {
-          "ar": "إلى جانب فيتامين سي الذي يعزز امتصاص الحديد من طعامكِ، يحتوي الأناناس على مجموعة من العناصر الحيوية التي يحتاجها جسمكِ يومياً. وفقاً لموقع هيلث لاين الطبي (Healthline)، يزودكِ الأناناس بالعناصر الغذائية التالية:",
-          "en": "Alongside vitamin C, which boosts iron absorption from your food, pineapple contains a group of vital nutrients your body needs daily. According to Healthline, pineapple provides you with the following nutrients:"
+          "ar": "إلى جانب فيتامين سي الذي يعزز امتصاص الحديد من الطعام، يحتوي الأناناس على عناصر أخرى مهمة لنمو الجنين وصحة الحامل، وفقاً لموقع هيلث لاين الطبي (Healthline):",
+          "en": "Alongside vitamin C, which boosts iron absorption from food, pineapple contains other nutrients that matter for the baby's development and the mother's health, according to Healthline:"
         }
       ],
       "bullets": [
         {
-          "ar": "حمض الفوليك (الفولات): عنصر أساسي يدعم نمو الجهاز العصبي للجنين ويحميه من التشوهات الخلقية مثل فتق الظهر.",
-          "en": "Folate (folic acid): an essential nutrient that supports your baby's nervous system development and helps protect against neural tube defects such as spina bifida."
+          "ar": "الفولات: وهو الشكل الطبيعي لحمض الفوليك. لا يغني ما في الأناناس عن الأقراص التي يصفها الطبيب، وتفاصيل الجرعة في مقال [حمض الفوليك للحامل](/articles/mother_expansion/folic-acid-during-pregnancy).",
+          "en": "Folate, the natural form of folic acid. The amount in pineapple does not replace the tablets your doctor recommends; the dose is explained in our article on [folic acid in pregnancy](/articles/mother_expansion/folic-acid-during-pregnancy)."
         },
         {
-          "ar": "الحديد والنحاس: معادن تدعم تكوين خلايا الدم الحمراء وتساعد على وقايتكِ من فقر الدم أثناء الحمل.",
-          "en": "Iron and copper: minerals that support red blood cell formation and help protect you against anemia during pregnancy."
+          "ar": "الحديد والنحاس: معادن تدعم تكوين خلايا الدم الحمراء.",
+          "en": "Iron and copper: minerals that support red blood cell formation."
         },
         {
-          "ar": "المغنيسيوم والمنغنيز: معادن تساهم في بناء عظام الجنين وغضاريفه وتدعم صحة عظامكِ.",
-          "en": "Magnesium and manganese: minerals that contribute to building your baby's bones and cartilage while supporting your own bone health."
+          "ar": "المغنيسيوم والمنغنيز: معادن تساهم في صحة العظام.",
+          "en": "Magnesium and manganese: minerals that contribute to bone health."
         },
         {
-          "ar": "فيتامين ب٦ (البيريدوكسين): فيتامين يساعد في تطور دماغ الجنين ووظائفه العصبية، ويساهم في تخفيف غثيان الحمل.",
-          "en": "Vitamin B6 (pyridoxine): a vitamin that aids fetal brain and nervous system development and helps ease pregnancy nausea."
-        }
-      ],
-      "cites": [
-        "src1"
-      ]
-    },
-    {
-      "heading": {
-        "ar": "هل الاناناس للحامل مضر عند الإفراط في تناوله",
-        "en": "Is pineapple harmful in pregnancy when eaten in excess"
-      },
-      "body": [
-        {
-          "ar": "لا يُعتبر الأناناس خطراً على حياة الجنين، لكن الإجابة عن سؤال هل الاناناس للحامل مضر ترتبط بالأعراض الهضمية المزعجة التي تظهر عند تناوله بكميات كبيرة. وفقاً لموقع هيلث لاين الطبي (Healthline)، فإن أكل كميات مفرطة من الأناناس قد يسبب لكِ حرقة المعدة أو الارتجاع الحمضي، خاصة إذا كانت معدتكِ حساسة خلال الحمل.",
-          "en": "Pineapple is not dangerous to your baby's life, so the answer to whether pineapple is harmful in pregnancy relates to uncomfortable digestive symptoms when eaten in large amounts. According to Healthline, eating excessive amounts of pineapple can cause heartburn or acid reflux, especially if you have a sensitive stomach during pregnancy."
-        },
-        {
-          "ar": "قد تعاني بعض النساء أيضاً من حساسية تجاه الأناناس، وتزداد احتمالية هذه الحساسية إذا كنتِ تعانين أصلاً من حساسية تجاه حبوب اللقاح أو مادة اللاتكس (المطاط الطبيعي). تظهر أعراض الحساسية عادة خلال دقائق معدودة من تناول الفاكهة، وتستدعي التوقف فوراً عن أكلها.",
-          "en": "Some women may also experience an allergic reaction to pineapple, and this likelihood increases if you are already allergic to pollen or latex. Allergy symptoms usually appear within minutes of eating the fruit and require stopping consumption immediately."
-        },
-        {
-          "ar": "كذلك يجب الانتباه إلى محتوى السكر الطبيعي في الفاكهة، لا سيما عند شرب عصير الأناناس المركز أو تناول الشرائح المعلبة في شراب سكري ثقيل. إذا كنتِ مصابة بسكري الحمل، استشيري طبيبكِ حول الحصة المناسبة لكِ لتجنب الارتفاع السريع في سكر الدم.",
-          "en": "You should also watch the natural sugar content in the fruit, especially when drinking concentrated pineapple juice or eating slices canned in heavy syrup. If you have gestational diabetes, ask your doctor about the right portion size for you to avoid rapid spikes in blood sugar."
-        }
-      ],
-      "cites": [
-        "src1"
-      ]
-    },
-    {
-      "heading": {
-        "ar": "ماء الاناناس للحامل وطرق تقديم الفاكهة بأمان في يومكِ",
-        "en": "Pineapple water in pregnancy and safe ways to serve the fruit in your day"
-      },
-      "body": [
-        {
-          "ar": "يُعد ماء الاناناس للحامل، وهو الماء المنقوع فيه قطع الأناناس الطازجة أو عصيره المخفف، مشروباً آمناً يساعدكِ على ترطيب جسمكِ إذا كنتِ تجدين صعوبة في شرب الماء العادي. لا يمتلك هذا المشروب قدرة سحرية على فتح الرحم، لكنه يمنحكِ نكهة منعشة تقلل من شعوركِ بالعطش والإرهاق.",
-          "en": "Pineapple water in pregnancy, which is water infused with fresh pineapple chunks or diluted pineapple juice, is a safe drink that helps keep you hydrated if you find plain water difficult to drink. This drink has no magical ability to dilate the cervix, but it gives you a refreshing flavor that reduces thirst and fatigue."
-        },
-        {
-          "ar": "لإضافة الأناناس إلى جدولكِ الغذائي بطريقة صحية ومعتدلة دون التسبب في حموضة المعدة، يقترح موقع هيلث لاين الطبي (Healthline) وهيئة الخدمات الصحية البريطانية (NHS) اتباع الخطوات والأفكار التالية:",
-          "en": "To add pineapple to your meal plan in a healthy, moderate way without triggering heartburn, Healthline and the NHS suggest following these steps and ideas:"
-        }
-      ],
-      "bullets": [
-        {
-          "ar": "اغسلي ثمرة الأناناس كاملة تحت الماء الجاري قبل تقشيرها وتقطيعها بسكين نظيف لمنع انتقال أي ملوثات من القشرة إلى اللب.",
-          "en": "Wash the whole pineapple under running water before peeling and cutting it with a clean knife to prevent transferring any contaminants from the skin to the flesh."
-        },
-        {
-          "ar": "أضيفي مكعبات الأناناس الطازجة إلى كوب الزبادي المبستر في وجبة الإفطار لتهدئة المعدة والحصول على الكالسيوم والبروتين معاً.",
-          "en": "Add fresh pineapple cubes to a cup of pasteurized yogurt at breakfast to soothe your stomach and get calcium and protein together."
-        },
-        {
-          "ar": "اخلطي قطع الأناناس المجمدة في الخلاط مع الحليب المبستر أو الماء لتحضير عصير سموذي بارد يخفف من حرارة الصيف والغثيان.",
-          "en": "Blend frozen pineapple chunks with pasteurized milk or water to make a cold smoothie that eases summer heat and nausea."
-        },
-        {
-          "ar": "اشوي شرائح الأناناس الطازجة على الشواية كتحلية صحية دافئة، أو أضيفيها إلى أطباق الخضروات والدجاج المطهو جيداً.",
-          "en": "Grill fresh pineapple slices for a warm, healthy dessert, or add them to stir-fries with vegetables and thoroughly cooked chicken."
-        },
-        {
-          "ar": "تخلصي من القلب الصلب في وسط الثمرة إذا كانت معدتكِ حساسة، واكتفي بتناول اللب الطري بكمية تقارب كوباً واحداً في اليوم.",
-          "en": "Discard the tough core in the center of the fruit if you have a sensitive stomach, and stick to eating the soft flesh in an amount of about one cup per day."
+          "ar": "فيتامين ب٦ (البيريدوكسين): فيتامين مهم لنمو الجنين.",
+          "en": "Vitamin B6 (pyridoxine): a vitamin that matters for the baby's development."
         }
       ],
       "cites": [
         "src1",
-        "src2"
+        "src9"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "أضرار الأناناس للحامل عند الإفراط في تناوله",
+        "en": "Side effects of pineapple in pregnancy when eaten in excess"
+      },
+      "body": [
+        {
+          "ar": "لا يُعتبر الأناناس خطراً على حياة الجنين، لكن الإجابة عن سؤال «هل الأناناس مضر للحامل؟» ترتبط بالأعراض الهضمية التي تظهر عند تناوله بكميات كبيرة. وفقاً لموقع هيلث لاين الطبي (Healthline)، فإن أكل كميات مفرطة من الأناناس قد يسبب حرقة المعدة أو الارتجاع الحمضي، خاصة إذا كانت المعدة حساسة خلال الحمل.",
+          "en": "Pineapple is not dangerous to the baby's life, so the answer to whether pineapple is harmful in pregnancy relates to digestive symptoms when eaten in large amounts. According to Healthline, eating excessive amounts of pineapple can cause heartburn or acid reflux, especially with a sensitive stomach during pregnancy."
+        },
+        {
+          "ar": "قد تعاني بعض النساء أيضاً من حساسية تجاه الأناناس، وتزداد احتمالية هذه الحساسية عند وجود حساسية من حبوب اللقاح أو مادة اللاتكس (المطاط الطبيعي). ولمن لديها حساسية من اللاتكس، الأفضل تجنب الأناناس تماماً أثناء الحمل، وفقاً لموقع WebMD.",
+          "en": "Some women may also have an allergic reaction to pineapple, and this is more likely with an allergy to pollen or latex. Anyone allergic to latex may want to skip pineapple completely during pregnancy, according to WebMD."
+        },
+        {
+          "ar": "كذلك يجب الانتباه إلى السكر عند شرب عصير الأناناس أو تناول الشرائح المعلبة في شراب سكري ثقيل. ومع سكري الحمل، تنصح هيئة الخدمات الصحية البريطانية (NHS) بتجنب المشروبات السكرية والانتباه إلى أن العصائر قد تكون عالية السكر، ويحدد الطبيب أو أخصائي التغذية الحصة المناسبة من الفاكهة.",
+          "en": "Sugar also needs attention, especially when drinking pineapple juice or eating slices canned in heavy syrup. With gestational diabetes, the NHS advises avoiding sugary drinks and notes that fruit juices can be high in sugar too. Ask the doctor or dietitian about the right portion of fruit."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src4",
+        "src10"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "كمية الأناناس المسموحة للحامل وماء الأناناس والعصير",
+        "en": "How much pineapple in pregnancy, plus pineapple water and juice"
+      },
+      "body": [
+        {
+          "ar": "لا تضع الهيئات الصحية حداً خاصاً للأناناس في الحمل. الحصة الواحدة من الفاكهة ٨٠ غراماً، أي شريحة كبيرة من الأناناس، وفقاً لهيئة الخدمات الصحية البريطانية (NHS)، والمطلوب ٥ حصص متنوعة من الفواكه والخضروات يومياً. لذلك يكفي من الأناناس شريحة إلى كوب من القطع في اليوم مع فواكه أخرى.",
+          "en": "Health authorities set no special limit for pineapple in pregnancy. One portion of fruit is 80 g, which is one large slice of pineapple, according to the NHS, and the goal is 5 varied portions of fruit and vegetables a day. So one slice to one cup of chunks a day is enough, next to other fruit."
+        },
+        {
+          "ar": "أما ماء الأناناس، وهو الماء المنقوع فيه قطع الأناناس الطازجة، فمشروب آمن يساعد على الترطيب إذا كان شرب الماء العادي صعباً. ولا يفتح هذا المشروب الرحم. أما العصير فتنصح إدارة الغذاء والدواء الأمريكية (FDA) الحامل بشرب المبستر منه فقط، لأن البكتيريا قد تنتقل من القشرة إلى العصير الطازج. وتساعد هذه الخطوات على تقديم الأناناس بأمان:",
+          "en": "Pineapple water, which is water infused with fresh pineapple chunks, is a safe drink that helps with hydration when plain water is hard to drink. It does not open the cervix. As for juice, the FDA advises pregnant women to drink only pasteurized juice, because bacteria can pass from the skin into fresh-squeezed juice. These steps help you serve pineapple safely:"
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "غسل ثمرة الأناناس كاملة تحت الماء الجاري قبل تقشيرها وتقطيعها بسكين نظيف لمنع انتقال أي ملوثات من القشرة إلى اللب.",
+          "en": "Wash the whole pineapple under running water before peeling and cutting it with a clean knife to prevent transferring any contaminants from the skin to the flesh."
+        },
+        {
+          "ar": "إضافة مكعبات الأناناس الطازجة إلى كوب الزبادي المبستر في وجبة الإفطار للحصول على الكالسيوم والبروتين معاً.",
+          "en": "Add fresh pineapple cubes to a cup of pasteurized yogurt at breakfast to get calcium and protein together."
+        },
+        {
+          "ar": "خلط قطع الأناناس المجمدة مع الحليب المبستر أو الماء لتحضير مشروب بارد.",
+          "en": "Blend frozen pineapple chunks with pasteurized milk or water to make a cold smoothie."
+        },
+        {
+          "ar": "شواء شرائح الأناناس الطازجة كتحلية دافئة، أو إضافتها إلى أطباق الخضروات والدجاج المطهو جيداً.",
+          "en": "Grill fresh pineapple slices for a warm dessert, or add them to stir-fries with vegetables and thoroughly cooked chicken."
+        },
+        {
+          "ar": "اختيار المعلب في عصيره الطبيعي بدلاً من الشراب السكري.",
+          "en": "Choose pineapple canned in its own juice rather than syrup."
+        }
+      ],
+      "cites": [
+        "src2",
+        "src5",
+        "src7"
       ]
     }
   ],
   "redFlags": {
     "intro": {
-      "ar": "توقفي عن تناول الأناناس وتواصلي مع طبيبكِ فوراً إذا لاحظتِ أياً من الأعراض التحسسية أو الهضمية التالية بعد أكله (وفقاً لموقع Healthline):",
-      "en": "Stop eating pineapple and contact your doctor immediately if you notice any of the following allergic or digestive symptoms after eating it (according to Healthline):"
+      "ar": "قد تعاني الحامل من حساسية تجاه الأناناس، خاصة عند وجود حساسية من اللاتكس أو حبوب اللقاح. عند ظهور أي من هذه الأعراض بعد أكله، يجب التوقف عنه والاتصال بالطبيب فوراً، وفقاً لموقع Healthline:",
+      "en": "Pineapple can cause an allergic reaction, especially in someone allergic to latex or pollen. If any of these symptoms appear after eating it, stop and contact your doctor immediately (according to Healthline):"
     },
     "items": [
       {
@@ -324,81 +338,82 @@
         "en": "Sudden skin rash, redness, or hives appearing on your body."
       },
       {
-        "ar": "ضيق في التنفس أو صفير في الصدر يشبه نوبات الربو، أو احتقان وسيلان حاد في الأنف.",
-        "en": "Shortness of breath, asthma-like wheezing in the chest, or sudden nasal congestion and runny nose."
+        "ar": "ضيق في التنفس أو صفير في الصدر يشبه نوبات الربو، أو احتقان وسيلان حاد في الأنف. ضيق التنفس حالة طارئة تستدعي الإسعاف.",
+        "en": "Shortness of breath, asthma-like wheezing in the chest, or sudden nasal congestion and runny nose. Trouble breathing is an emergency: call an ambulance."
       },
       {
-        "ar": "حموضة شديدة مستمرة أو ألم في المعدة لا يهدأ بعد تناول الفواكه الحمضية.",
-        "en": "Severe, persistent heartburn or stomach pain that does not settle after eating acidic fruits."
+        "ar": "حموضة شديدة مستمرة أو ألم في المعدة لا يهدأ.",
+        "en": "Severe, persistent heartburn or stomach pain that does not settle."
       }
     ],
     "cites": [
-      "src1"
+      "src1",
+      "src4"
     ]
   },
   "cta": {
     "headline": {
-      "ar": "احفظي إجابات طعامكِ وأعراضكِ في مكان واحد",
-      "en": "Keep your food answers and symptom logs in one place"
+      "ar": "مؤقت الطلق في تطبيق نواة",
+      "en": "The contraction timer in the Nawah app"
     },
     "body": {
-      "ar": "إذا سبب لكِ الأناناس حموضة في المعدة أو خطرت ببالكِ فاكهة أخرى تريدين التأكد من أمانها قبل أكلها، افتحي تطبيق نواة واسألي المساعدة الذكية «نوال» بالعربية أو الإنجليزية في أي وقت، وسجّلي الحموضة في سجل الأعراض الخاص بكِ لتراجعيها في موعدكِ القادم مع الطبيب. (ملاحظة: أعدّ فريق نواة هذا المقال استناداً إلى مراجع طبية موثوقة، ولم يكتبه أو يراجعه طبيب).",
-      "en": "If pineapple gives you heartburn or another food crosses your mind before a meal, open the Nawah app to ask Nawal, your assistant in Arabic and English, and log heartburn in your private symptom log to review at your next doctor appointment. (Note: The Nawah team prepared this article from medical sources; no clinician wrote or reviewed this page.)"
+      "ar": "في حساب الأم مؤقت للطلق يحسب مدة كل انقباضة والفاصل بينها، وينبه عندما تتقارب. ويمكنكم سؤال «نوال»، المساعدة الذكية داخل التطبيق، عن أي فاكهة أو طعام بالعربية أو الإنجليزية.",
+      "en": "The mother's account has a contraction timer that records how long each contraction lasts and how far apart they are, and warns when they get close. You can also ask Nawal, the AI assistant inside the app, about any fruit or food in Arabic or English."
     },
     "button": {
-      "ar": "حمّلي نواة",
-      "en": "Get Nawah"
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
     }
   },
   "faqs": [
     {
       "q": {
-        "ar": "هل الاناناس للحامل يسبب الإجهاض في بداية الحمل؟",
-        "en": "Does pineapple in pregnancy cause miscarriage in early pregnancy?"
+        "ar": "هل الأناناس يسبب الإجهاض في بداية الحمل؟",
+        "en": "Does pineapple cause miscarriage in early pregnancy?"
       },
       "a": {
-        "ar": "لا، تناول الأناناس بكميات غذائية معتادة لا يسبب الإجهاض في بداية الحمل. وفقاً لموقع هيلث لاين الطبي (Healthline)، فإن كمية إنزيم البروميلين الموجودة في لب الأناناس الذي نأكله ضئيلة جداً ولا تؤثر على ثبات الحمل أو سلامة الجنين.",
-        "en": "No, eating pineapple in normal food amounts does not cause miscarriage in early pregnancy. According to Healthline, the amount of bromelain enzyme found in the pineapple flesh we eat is very small and does not affect pregnancy stability or fetal safety."
+        "ar": "لا، لا دليل على أن تناول الأناناس بكميات غذائية معتادة يسبب الإجهاض في بداية الحمل. وفقاً لموقع هيلث لاين الطبي (Healthline)، فإن كمية إنزيم البروميلين الموجودة في لب الأناناس الذي نأكله ضئيلة جداً، ومن غير المرجح أن تؤثر على الحمل.",
+        "en": "No, there is no evidence that eating pineapple in normal food amounts causes miscarriage in early pregnancy. According to Healthline, the amount of bromelain in the pineapple flesh we eat is very small and is not likely to affect the pregnancy."
       }
     },
     {
       "q": {
-        "ar": "ماذا عن الأناناس للحامل في الشهور الأولى مع غثيان الصباح؟",
-        "en": "What about pineapple in the first months of pregnancy with morning sickness?"
+        "ar": "هل الأناناس مناسب للحامل مع غثيان الصباح؟",
+        "en": "Is pineapple a good choice with morning sickness?"
       },
       "a": {
-        "ar": "يُعد الأناناس للحامل في الشهور الأولى خياراً منعشاً يمد جسمكِ بالسوائل وفيتامين ب٦ الذي يساهم في تخفيف الغثيان. إذا كانت معدتكِ حساسة للأحماض في الصباح، تناولي بضع قطع صغيرة بعد وجبة خفيفة بدلاً من أكله على معدة فارغة.",
-        "en": "Pineapple in the first months of pregnancy is a refreshing option that supplies your body with fluids and vitamin B6, which helps ease nausea. If your stomach is sensitive to acids in the morning, eat a few small pieces after a light meal rather than on an empty stomach."
+        "ar": "نعم إذا تقبلته المعدة، فهو بارد وغني بالماء. وإذا كانت المعدة حساسة للأحماض في الصباح، فالأفضل بضع قطع صغيرة بعد وجبة خفيفة بدلاً من أكله على معدة فارغة.",
+        "en": "Yes, if your stomach accepts it, because it is cool and full of water. If your stomach is sensitive to acids in the morning, eat a few small pieces after a light meal rather than on an empty stomach."
       }
     },
     {
       "q": {
-        "ar": "هل الأناناس للحامل في الشهر الخامس والأناناس للحامل في الشهر السابع آمن؟",
+        "ar": "هل الأناناس للحامل في الشهر الخامس والشهر السابع آمن؟",
         "en": "Is pineapple in the fifth month and seventh month of pregnancy safe?"
       },
       "a": {
-        "ar": "نعم، تناول الأناناس للحامل في الشهر الخامس وكذلك الأناناس للحامل في الشهر السابع آمن تماماً ويساعدكِ على الوصول إلى حصتكِ اليومية من الفواكه البالغة ٥ أكواب من الفواكه والخضروات في الثلثين الثاني والثالث وفقاً لموقع هيلث لاين (Healthline). يمنحكِ الأناناس في هذه الشهور فيتامين سي الذي يعزز امتصاص الحديد ويقوي مناعتكِ.",
-        "en": "Yes, eating pineapple in the fifth month as well as the seventh month of pregnancy is completely safe and helps you reach the recommended 5 cups of fruits and vegetables daily in the second and third trimesters, according to Healthline. Pineapple in these months gives you vitamin C, which boosts iron absorption and supports your immunity."
+        "ar": "نعم، تناول الأناناس للحامل في الشهر الخامس وكذلك في الشهر السابع آمن، ويُحسب من ٥ أكواب من الفواكه والخضروات يُنصح بها يومياً في الثلثين الثاني والثالث وفقاً لموقع هيلث لاين (Healthline).",
+        "en": "Yes, eating pineapple in the fifth month as well as the seventh month of pregnancy is safe, and it counts toward the 5 cups of fruits and vegetables recommended daily in the second and third trimesters, according to Healthline."
       }
     },
     {
       "q": {
-        "ar": "ما حقيقة تجارب الاناناس للحامل في الشهر التاسع عالم حواء لفتح الرحم؟",
-        "en": "What is the truth behind forum stories about pineapple in the ninth month of pregnancy to dilate the cervix?"
+        "ar": "ما حقيقة تجارب الأناناس للحامل في الشهر التاسع على عالم حواء؟",
+        "en": "What is the truth behind forum stories about pineapple in the ninth month of pregnancy?"
       },
       "a": {
-        "ar": "تنتشر تحت عنوان الاناناس للحامل في الشهر التاسع عالم حواء قصص لأمهات ربطن بين أكل الأناناس وبدء الولادة، لكنها مجرد مصادفات زمنية لا يدعمها العلم. يؤكد موقع هيلث لاين الطبي (Healthline) أنه لا يوجد دليل علمي يثبت أن أكل الأناناس يلين عنق الرحم أو يبدأ الطلق.",
-        "en": "Many forum stories link eating pineapple in the ninth month of pregnancy with going into labor, but these are coincidences unsupported by science. Healthline confirms there is no scientific evidence proving that eating pineapple softens the cervix or starts contractions."
+        "ar": "هي قصص لأمهات ربطن بين أكل الأناناس وبدء الولادة، ولا تثبت أنه السبب، فالولادة متوقعة في هذه الأسابيع أصلاً. ولا توجد حتى الآن تجربة دقيقة تثبت أن أكل الأناناس يلين عنق الرحم أو يبدأ الطلق.",
+        "en": "They are stories from mothers who link eating pineapple with going into labor. They do not prove it was the cause, since birth is expected in these weeks anyway. No careful trial has yet shown that eating pineapple softens the cervix or starts contractions."
       }
     },
     {
       "q": {
-        "ar": "كم كمية الأناناس المسموحة للحامل في اليوم؟",
-        "en": "How much pineapple can a pregnant woman eat per day?"
+        "ar": "هل قلب الأناناس مضر للحامل؟",
+        "en": "Is the pineapple core harmful in pregnancy?"
       },
       "a": {
-        "ar": "الحصة المعتدلة الموصى بها هي كوب واحد من قطع الأناناس الطازج يومياً كجزء من حصص الفواكه المتنوعة. وفقاً لموقع هيلث لاين الطبي (Healthline)، يوفر هذا الكوب الواحد قرابة ١٠٠٪ من احتياجكِ اليومي من فيتامين سي دون أن يرهق معدتكِ بالأحماض الزائدة.",
-        "en": "A moderate serving is one cup of fresh pineapple chunks per day as part of a varied fruit intake. According to Healthline, this single cup provides nearly 100% of your daily vitamin C requirement without overwhelming your stomach with excess acid."
+        "ar": "لا يوجد تحذير طبي من أكل قطعة من القلب، لكن البروميلين يتركز فيه وهو أقسى على المعدة. لذلك يُفضل الاكتفاء باللب الطري.",
+        "en": "There is no medical warning against eating a piece of the core, but that is where bromelain is concentrated, and it is tougher on the stomach. The soft flesh is the better choice."
       }
     },
     {
@@ -407,8 +422,18 @@
         "en": "Are canned pineapple and pineapple juice safe during pregnancy?"
       },
       "a": {
-        "ar": "نعم، يؤكد موقع هيلث لاين الطبي (Healthline) أنه يمكنكِ تناول الحصص المعتادة من الأناناس المعلب أو عصير الأناناس بأمان أثناء الحمل. احرصي فقط على اختيار العصير المبستر والأنواع المعلبة في عصيرها الطبيعي بدلاً من الشراب السكري الكثيف لتجنب زيادة السعرات الحرارية.",
-        "en": "Yes, Healthline confirms that you can safely enjoy normal servings of canned pineapple or pineapple juice during pregnancy. Simply choose pasteurized juice and pineapple canned in its own natural juice rather than heavy sugary syrup to avoid excess calories."
+        "ar": "نعم، يؤكد موقع هيلث لاين الطبي (Healthline) أن الحصص المعتادة من الأناناس المعلب أو عصير الأناناس آمنة أثناء الحمل. ويُفضل العصير المبستر، والأنواع المعلبة في عصيرها الطبيعي بدلاً من الشراب السكري الكثيف.",
+        "en": "Yes, Healthline confirms that normal servings of canned pineapple or pineapple juice are safe during pregnancy. Choose pasteurized juice and pineapple canned in its own natural juice rather than heavy sugary syrup."
+      }
+    },
+    {
+      "q": {
+        "ar": "متى تمتنع الحامل عن الأناناس؟",
+        "en": "When should a pregnant woman avoid pineapple?"
+      },
+      "a": {
+        "ar": "عند وجود حساسية من الأناناس أو اللاتكس، أو إذا كان يزيد الحموضة بشدة. ومع سكري الحمل يُسأل الطبيب عن الحصة المناسبة، ويُتجنب العصير المحلى.",
+        "en": "With an allergy to pineapple or latex, or if it makes heartburn much worse. With gestational diabetes, ask the doctor about the right portion and avoid sweetened juice."
       }
     }
   ],
@@ -421,7 +446,7 @@
         "en": "Pineapple and Pregnancy: Is It Safe to Eat?"
       },
       "url": "https://www.healthline.com/health/pregnancy/pineapple",
-      "retrieved": "2026-10-27"
+      "retrieved": "2026-12-29"
     },
     {
       "id": "src2",
@@ -431,11 +456,92 @@
         "en": "Foods to avoid in pregnancy"
       },
       "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/",
-      "retrieved": "2026-10-27"
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src3",
+      "org": "NCCIH",
+      "title": {
+        "ar": "البروميلين: الفائدة والسلامة",
+        "en": "Bromelain: Usefulness and Safety"
+      },
+      "url": "https://www.nccih.nih.gov/health/bromelain",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src4",
+      "org": "WebMD",
+      "title": {
+        "ar": "الأناناس أثناء الحمل: الولادة والفوائد",
+        "en": "Pineapple During Pregnancy: For Labor, Other Benefits, More"
+      },
+      "url": "https://www.webmd.com/baby/does-pineapple-induce-labor",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src5",
+      "org": "FDA",
+      "title": {
+        "ar": "الفواكه والخضروات والعصائر: سلامة الغذاء للحامل",
+        "en": "Fruits, Veggies and Juices (Food Safety for Moms-to-Be)"
+      },
+      "url": "https://www.fda.gov/food/people-risk-foodborne-illness/fruits-veggies-and-juices-food-safety-moms-be",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src6",
+      "org": "PubMed",
+      "title": {
+        "ar": "أثر مستخلصات الأناناس في عضلة الرحم (دراسة مخبرية، ٢٠١٦)",
+        "en": "Investigation of uterotonic properties of Ananas comosus extracts (2016)"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27426506/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src7",
+      "org": "NHS",
+      "title": {
+        "ar": "حصص الفاكهة والخضار اليومية",
+        "en": "5 A Day portion sizes"
+      },
+      "url": "https://www.nhs.uk/live-well/eat-well/5-a-day/portion-sizes/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src8",
+      "org": "PubMed",
+      "title": {
+        "ar": "أكل الأناناس ونضج عنق الرحم ونتائج الولادة: دراسة من نيجيريا (٢٠٢٦)",
+        "en": "The impact of pineapple consumption on cervical ripening and labor outcomes: Nigeria (2026)"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41995499/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src9",
+      "org": "NHS",
+      "title": {
+        "ar": "فقر الدم الناتج عن نقص الحديد",
+        "en": "Iron deficiency anaemia"
+      },
+      "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "id": "src10",
+      "org": "NHS",
+      "title": {
+        "ar": "علاج سكري الحمل والنظام الغذائي",
+        "en": "Gestational diabetes: treatment"
+      },
+      "url": "https://www.nhs.uk/conditions/gestational-diabetes/treatment/",
+      "retrieved": "2026-12-29"
     }
   ],
   "heroAlt": {
     "ar": "ثمار أناناس كاملة ومقطوعة على طاولة بيضاء مع سكين",
     "en": "Whole and halved pineapples on a white table with a knife"
-  }
+  },
+  "updated": "2026-12-29"
 }

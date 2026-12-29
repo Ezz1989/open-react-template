@@ -1,0 +1,158 @@
+{
+  "cluster": "csection",
+  "slug": "c-section-vs-vaginal-birth",
+  "primaryKeyword": "قيصري",
+  "related": [
+    "/ar/articles/postpartum/postpartum-recovery",
+    "/ar/articles/birth_cost/birth-cost-in-egypt",
+    "/ar/articles/birth_cost/saudi-arabia-birth-cost-2026",
+    "/ar/father/labour-signs"
+  ],
+  "heroAlt": {
+    "ar": "غرفة مستشفى قديمة هادئة بأسرّة فارغة وإضاءة خافتة",
+    "en": "A dim, quiet vintage hospital room with empty beds"
+  },
+  "eyebrow": {
+    "ar": "قرار الولادة",
+    "en": "The birth decision"
+  },
+  "title": {
+    "ar": "قيصري أم طبيعي: الفروق الطبية ومسار التعافي",
+    "en": "C-Section or Vaginal Birth: The Medical Differences and Recovery Path"
+  },
+  "metaTitle": {
+    "ar": "قيصري أم طبيعي: الفروق الطبية ومسار التعافي",
+    "en": "C-Section or Vaginal Birth: Differences and Recovery | Nawah"
+  },
+  "description": {
+    "ar": "مقارنة طبية محايدة بين الولادة القيصرية والطبيعية: الأسباب الطبية لكل خيار، مسار التعافي، والمخاطر التي يناقشها معكِ طبيبكِ.",
+    "en": "C-section and vaginal birth compared: the medical reasons for each, how recovery differs, and the risks your doctor will discuss with you."
+  },
+  "standfirst": {
+    "ar": "لا يوجد خيار \"أفضل\" بإطلاق — يوجد خيار يناسب وضعكِ الصحي. إليكِ الفروق الطبية الفعلية بين الطريقتين، من الأسباب إلى التعافي.",
+    "en": "There's no absolute \"better\" option — only the one that fits your specific health situation. Here are the real medical differences between the two, from reasons to recovery."
+  },
+  "sections": [
+    {
+      "heading": {
+        "ar": "أسباب اللجوء إلى الولادة القيصرية",
+        "en": "Reasons for a c-section"
+      },
+      "body": [
+        {
+          "ar": "يُتّخذ قرار الولادة بناءً على سلامتكِ وسلامة طفلكِ، وقد تتغيّر خطتكِ الأصلية لأسباب طبية تستدعي التدخل. من الحالات التي قد تستدعي قيصرية: أن يكون الجنين في وضعية مقعدية لم يتمكّن الطبيب من تدويرها، أو أن تكون المشيمة منخفضة وتغطي عنق الرحم (المشيمة المنزاحة)، أو أن يمرّ الجنين بضائقة أثناء المخاض، أو أن يكون الحمل بتوأم أو أكثر، أو أن يكون حجم الجنين كبيرًا بما يصعّب الولادة الطبيعية.",
+          "en": "The decision is made around your safety and your baby's, and your original plan can change for medical reasons that call for intervention. Situations that can call for a c-section include: the baby in a breech position that couldn't be turned, a low-lying placenta covering the cervix (placenta praevia), the baby going into distress during labour, carrying twins or more, or the baby being too large for a straightforward vaginal delivery."
+        }
+      ],
+      "cites": [
+        "medlineplus-cesarean-delivery"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "مسار التعافي: قيصري مقابل طبيعي",
+        "en": "Recovery: c-section vs vaginal birth"
+      },
+      "body": [
+        {
+          "ar": "يختلف مسار التعافي بوضوح بين الطريقتين. بعد الولادة القيصرية، يستغرق بقاؤكِ في المستشفى عادة يومًا أو يومين، وقد تحتاجين إلى التمهّل في أسابيعكِ الأولى — القيادة والتمارين الرياضية والعلاقة الزوجية غالبًا لا تُستأنف قبل نحو ستة أسابيع. تعافي الولادة القيصرية يأخذ وقتًا أطول عمومًا من تعافي الولادة الطبيعية، لأنها جراحة كبرى في البطن.",
+          "en": "Recovery clearly differs between the two. After a c-section, your hospital stay is usually one or two days, and you'll likely need to take it easy in the first weeks — driving, exercise, and sex are generally not resumed before around six weeks. Recovering from a c-section generally takes longer than recovering from a vaginal birth, since it's major abdominal surgery."
+        },
+        {
+          "ar": "يبقى قرار قيصري أم طبيعي دائمًا قرارًا يُحسم بالتشاور مع طبيبكِ المتابع، بناءً على وضعكِ الصحي الدقيق — لا وفق تفضيل عام لطريقة على أخرى.",
+          "en": "Whether you have a c-section or a vaginal birth is always decided together with the doctor following your specific case — not by a general preference for one method over the other."
+        }
+      ],
+      "cites": [
+        "nhs-caesarean-recovery"
+      ]
+    }
+  ],
+  "redFlags": {
+    "intro": {
+      "ar": "اتصلي بطبيبكِ فورًا إذا لاحظتِ أيًا مما يلي بعد الولادة:",
+      "en": "Contact your doctor right away if you notice any of the following after birth:"
+    },
+    "items": [
+      {
+        "ar": "حمّى أو قشعريرة مع ألم أو احمرار حول جرح القيصرية.",
+        "en": "Fever or chills with pain or redness around the c-section wound."
+      },
+      {
+        "ar": "نزيف مفاجئ أو غزير، خصوصًا مع شعوركِ بالدوار.",
+        "en": "Sudden or heavy bleeding, especially if you feel dizzy."
+      },
+      {
+        "ar": "ضيق في التنفس أو ألم في الصدر.",
+        "en": "Shortness of breath or chest pain."
+      },
+      {
+        "ar": "ألم أو تورّم أو احمرار في ربلة الساق.",
+        "en": "Pain, swelling, or redness in your calf."
+      }
+    ],
+    "cites": [
+      "medlineplus-cesarean-delivery"
+    ]
+  },
+  "cta": {
+    "headline": {
+      "ar": "جهّزي أسئلتكِ لطبيبكِ مع نواة",
+      "en": "Get your questions ready for your doctor with Nawah"
+    },
+    "body": {
+      "ar": "تابعي تطوّر حملكِ أسبوعًا بأسبوع في نواة، ودوّني أسئلتكِ عن قرار الولادة لمناقشتها في زيارتكِ القادمة.",
+      "en": "Track your pregnancy week by week in Nawah, and jot down your questions about the birth decision to bring to your next visit."
+    },
+    "button": {
+      "ar": "جربي نواة",
+      "en": "Try Nawah"
+    }
+  },
+  "faqs": [
+    {
+      "q": {
+        "ar": "هل يمكنني طلب ولادة قيصرية دون سبب طبي؟",
+        "en": "Can I request a c-section without a medical reason?"
+      },
+      "a": {
+        "ar": "ناقشي أسباب رغبتكِ مع طبيبكِ. يفضّل الأطباء عمومًا تجنّب الجراحة الكبرى دون حاجة طبية واضحة، نظرًا لمخاطرها ومسار تعافيها الأطول.",
+        "en": "Talk through your reasons with your doctor. Doctors generally prefer to avoid major surgery without a clear medical need, given its risks and longer recovery path."
+      }
+    },
+    {
+      "q": {
+        "ar": "هل يمكنني الولادة الطبيعية بعد قيصرية سابقة؟",
+        "en": "Can I have a vaginal birth after a previous c-section?"
+      },
+      "a": {
+        "ar": "هذا ممكن للكثير من النساء، وتعتمد الإمكانية على سبب الجراحة السابقة ونوع الشق الجراحي في رحمكِ — ناقشي الأمر مع طبيبكِ المتابع مبكرًا في حملكِ.",
+        "en": "This is possible for many women, and depends on the reason for the earlier surgery and the type of incision in your uterus — discuss it with the doctor following your case, early in your pregnancy."
+      }
+    }
+  ],
+  "citations": [
+    {
+      "id": "medlineplus-cesarean-delivery",
+      "org": "MedlinePlus",
+      "title": {
+        "en": "Cesarean delivery",
+        "ar": "الولادة القيصرية"
+      },
+      "url": "https://medlineplus.gov/cesareandelivery.html",
+      "retrieved": "2026-09-16"
+    },
+    {
+      "id": "nhs-caesarean-recovery",
+      "org": "NHS",
+      "title": {
+        "en": "Caesarean section — recovery",
+        "ar": "الولادة القيصرية — التعافي"
+      },
+      "url": "https://www.nhs.uk/conditions/caesarean-section/recovery/",
+      "retrieved": "2026-09-16"
+    }
+  ],
+  "updated": "2026-09-16",
+  "datePublished": "2026-09-16"
+}

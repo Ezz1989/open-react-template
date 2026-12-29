@@ -1,0 +1,176 @@
+{
+  "cluster": "postpartum",
+  "slug": "postpartum-recovery",
+  "primaryKeyword": "النفاس",
+  "related": [
+    "/ar/articles/csection/c-section-vs-vaginal-birth",
+    "/ar/articles/newborn_admin/registering-newborn-in-egypt",
+    "/ar/articles/father_expansion/burping-baby-after-feeding",
+    "/ar/father/her-mood"
+  ],
+  "heroAlt": {
+    "ar": "لقطة مقرّبة لملاءات بيضاء متجعّدة على سرير، بإضاءة طبيعية هادئة",
+    "en": "A close-up of crumpled white bedsheets in soft, natural light"
+  },
+  "eyebrow": {
+    "ar": "الأربعين",
+    "en": "The forty days"
+  },
+  "title": {
+    "ar": "الأربعين (فترة النفاس): دليلكِ لأسابيع التعافي",
+    "en": "The Forty Days: Your Guide to Postpartum Recovery"
+  },
+  "metaTitle": {
+    "ar": "الأربعين (فترة النفاس): دليلكِ لأسابيع التعافي",
+    "en": "The Forty Days: Your Guide to Postpartum Recovery"
+  },
+  "description": {
+    "ar": "دليل لتعافيكِ الجسدي والنفسي بعد الولادة: النزيف، العناية بالعجان والثدي، والفرق بين كآبة الأمومة واكتئاب ما بعد الولادة.",
+    "en": "Recovery in the forty days after birth: bleeding, stitches and breast care, and how the baby blues differ from postpartum depression."
+  },
+  "standfirst": {
+    "ar": "جسدكِ يحتاج أسابيع ليتعافى، ومشاعركِ تستحق الانتباه بقدر جسدكِ. إليكِ ما هو متوقع، وما الذي يستدعي الاتصال بطبيبكِ فورًا.",
+    "en": "Your body needs weeks to recover, and your feelings deserve as much attention as your body does. Here's what's expected, and what means calling your doctor right away."
+  },
+  "sections": [
+    {
+      "heading": {
+        "ar": "النزيف بعد الولادة",
+        "en": "Bleeding after birth"
+      },
+      "body": [
+        {
+          "ar": "يبدأ جسمكِ بالتعافي فور الولادة. ستلاحظين نزول دم يشبه الدورة الشهرية الغزيرة، يستمر متقطعًا حتى نحو ستة أسابيع. يتغيّر لون الدم تدريجيًا من الأحمر الداكن إلى البني، ثم يقل حتى يتوقف.",
+          "en": "Your body starts recovering right after birth. You'll notice bleeding like a heavy period, continuing on and off for up to around six weeks. The blood gradually shifts from dark red to brown, then lightens and tapers off until it stops."
+        },
+        {
+          "ar": "خلال هذه الفترة قد تشعرين أيضًا بألم في منطقة العجان إذا خضعتِ لخياطة — اغسليها يوميًا للمساعدة على منع الالتهاب. وستشعرين بامتلاء وثقل في ثدييكِ حين يبدأ إنتاج الحليب الفعلي في الأيام الأولى.",
+          "en": "During this time you may also feel pain around the perineum if you had stitches — bathe them daily to help prevent infection. Your breasts will feel full and tender once your milk properly comes in during the first few days."
+        }
+      ],
+      "cites": [
+        "medlineplus-postpartum-care"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "كآبة الأمومة واكتئاب ما بعد الولادة",
+        "en": "Baby blues and postpartum depression"
+      },
+      "body": [
+        {
+          "ar": "من الشائع أن تشعري بالحزن أو القلق أو التهيّج لبضعة أيام بعد الولادة — وهو ما يُعرف بكآبة الأمومة، ويزول عادة خلال أسبوعين دون علاج.",
+          "en": "It's common to feel low, anxious, or irritable for a few days after birth — this is the baby blues, and it usually passes within two weeks without treatment."
+        },
+        {
+          "ar": "أما إذا استمرت هذه المشاعر أكثر من ذلك، أو ازدادت سوءًا، أو صار من الصعب عليكِ تدبّر يومكِ، فهذا يشير إلى اكتئاب ما بعد الولادة — حالة مختلفة تمامًا، وقابلة للعلاج، تحتاج مساعدة مختصة. لا تحمّلي نفسكِ فوق طاقتها انتظارًا لأن يزول الأمر وحده.",
+          "en": "If these feelings last longer than that, get worse, or make it hard to cope day to day, that points to postpartum depression — a different, treatable condition that needs professional help. Don't push yourself to wait it out alone."
+        }
+      ],
+      "cites": [
+        "medlineplus-postpartum-care"
+      ]
+    }
+  ],
+  "redFlags": {
+    "intro": {
+      "ar": "اتصلي بطبيبكِ أو القابلة فورًا إذا لاحظتِ أيًا مما يلي:",
+      "en": "Contact your doctor or midwife right away if you notice any of the following:"
+    },
+    "items": [
+      {
+        "ar": "نزيف مفاجئ أو غزير، خصوصًا مع شعوركِ بالدوار.",
+        "en": "Sudden or heavy bleeding, especially if you feel dizzy."
+      },
+      {
+        "ar": "حمّى أو قشعريرة أو ألم في البطن، خصوصًا مع إفرازات مهبلية كريهة الرائحة.",
+        "en": "Fever, chills, or tummy pain — especially with foul-smelling vaginal discharge."
+      },
+      {
+        "ar": "صداع شديد أو مستمر.",
+        "en": "A severe or ongoing headache."
+      },
+      {
+        "ar": "ضيق في التنفس أو ألم في الصدر.",
+        "en": "Shortness of breath or chest pain."
+      },
+      {
+        "ar": "ألم أو احمرار أو تورّم في ربلة الساق.",
+        "en": "Pain, redness, or swelling in your calf."
+      },
+      {
+        "ar": "أفكار عن إيذاء نفسكِ أو طفلكِ.",
+        "en": "Thoughts of harming yourself or your baby."
+      }
+    ],
+    "cites": [
+      "nhs-cuh-postnatal-symptoms"
+    ]
+  },
+  "cta": {
+    "headline": {
+      "ar": "تابعي أسابيعكِ بعد الولادة مع نواة",
+      "en": "Track your weeks after birth with Nawah"
+    },
+    "body": {
+      "ar": "سجّلي أعراضكِ ومزاجكِ يوميًا عبر أداة تتبع الأعراض في نواة، لتلاحظي أي تغيّر يستحق مشاركته مع طبيبكِ.",
+      "en": "Log your symptoms and mood day by day with Nawah's symptom tracker, so you notice any change worth raising with your doctor."
+    },
+    "button": {
+      "ar": "جربي نواة",
+      "en": "Try Nawah"
+    }
+  },
+  "faqs": [
+    {
+      "q": {
+        "ar": "متى يجب أن أقلق من النزيف بعد الولادة؟",
+        "en": "When should I worry about postpartum bleeding?"
+      },
+      "a": {
+        "ar": "إذا كان النزيف مفاجئًا وغزيرًا خصوصًا مع دوار، أو صاحبته حمّى أو رائحة كريهة، فاتصلي بطبيبكِ فورًا. النزيف الخفيف المتناقص تدريجيًا على مدى أسابيع أمر متوقع.",
+        "en": "If the bleeding is sudden and heavy — especially with dizziness — or comes with fever or a bad smell, call your doctor right away. Light bleeding that gradually tapers off over several weeks is expected."
+      },
+      "cites": [
+        "nhs-cuh-postnatal-symptoms"
+      ]
+    },
+    {
+      "q": {
+        "ar": "هل كآبة الأمومة نفس اكتئاب ما بعد الولادة؟",
+        "en": "Is the baby blues the same as postpartum depression?"
+      },
+      "a": {
+        "ar": "لا. كآبة الأمومة أخف وتزول عادة خلال أسبوعين دون علاج. أما اكتئاب ما بعد الولادة فهو أطول وأشد وطأة، ويحتاج إلى مساعدة طبية مختصة.",
+        "en": "No. The baby blues are milder and usually pass within two weeks without treatment. Postpartum depression lasts longer and hits harder, and needs professional medical help."
+      },
+      "cites": [
+        "medlineplus-postpartum-care"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "id": "medlineplus-postpartum-care",
+      "org": "MedlinePlus",
+      "title": {
+        "en": "Postpartum care",
+        "ar": "الرعاية بعد الولادة"
+      },
+      "url": "https://medlineplus.gov/postpartumcare.html",
+      "retrieved": "2026-09-16"
+    },
+    {
+      "id": "nhs-cuh-postnatal-symptoms",
+      "org": "NHS (Cambridge University Hospitals)",
+      "title": {
+        "en": "Postnatal signs and symptoms and who to call",
+        "ar": "الأعراض بعد الولادة ومتى تتصلين"
+      },
+      "url": "https://www.cuh.nhs.uk/rosie-hospital/maternity/after-birth/signs-and-symptoms-and-who-to-call/",
+      "retrieved": "2026-09-16"
+    }
+  ],
+  "updated": "2026-09-16",
+  "datePublished": "2026-09-16"
+}

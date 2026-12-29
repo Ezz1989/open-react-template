@@ -1,0 +1,211 @@
+{
+  "cluster": "fasting",
+  "slug": "fasting-during-pregnancy",
+  "primaryKeyword": "صيام الحامل",
+  "related": [
+    "/ar/articles/food_safety/dates-during-pregnancy",
+    "/ar/articles/mother_expansion/folic-acid-during-pregnancy",
+    "/ar/articles/mother_expansion/constipation-during-pregnancy-treatment",
+    "/ar/tools/kick-counter"
+  ],
+  "heroAlt": {
+    "ar": "إبريق ماء صافٍ بجانب طبق من اللوز، على خلفية داكنة هادئة",
+    "en": "A clear glass pitcher of water beside a bowl of almonds on a calm dark background"
+  },
+  "eyebrow": {
+    "ar": "صحة الحامل",
+    "en": "Pregnancy health"
+  },
+  "title": {
+    "ar": "صيام الحامل: الدليل الطبي الشامل لسلامتكِ",
+    "en": "Fasting While Pregnant: A Complete Medical Guide to Your Safety"
+  },
+  "metaTitle": {
+    "ar": "صيام الحامل: الدليل الطبي الشامل لسلامتكِ",
+    "en": "Fasting While Pregnant: Is It Safe? | Nawah"
+  },
+  "description": {
+    "ar": "دليل طبي حول صيام الحامل: تأثيره على الترطيب وسكر الدم، والحالات التي توصي الأبحاث فيها بتجنبه، والعلامات التي تستدعي كسر الصيام فورًا.",
+    "en": "Fasting while pregnant: what it does to hydration and blood sugar, who should avoid it, and the warning signs that mean breaking the fast right away."
+  },
+  "standfirst": {
+    "ar": "تعرفي على تأثير الصيام على سكر الدم والترطيب، واكتشفي العلامات التي تستدعي كسر الصيام فورًا للحفاظ على سلامتكِ وسلامة طفلكِ.",
+    "en": "Learn how fasting affects blood sugar and hydration during pregnancy, and the warning signs that mean you should break your fast right away to protect yourself and your baby."
+  },
+  "sections": [
+    {
+      "heading": {
+        "ar": "الموقف الطبي من صيام الحامل",
+        "en": "The medical picture on fasting during pregnancy"
+      },
+      "body": [
+        {
+          "ar": "نطرح هنا الصورة الطبية حول صيام الحامل. أما مسألة الوجوب الديني أو الإعفاء من الصيام فهي سؤال يوجه لمرجعيتكِ الدينية الخاصة، وليس لهذا المقال. لا يقدم هذا المقال أي فتاوى دينية.",
+          "en": "This article covers the medical picture only. Whether you are religiously required or exempted from fasting is a question for your own religious authority, not for this article. Nothing here is a religious ruling."
+        },
+        {
+          "ar": "من الناحية الطبية، تختلف التوصيات باختلاف حالتكِ الصحية الفردية ووجود أي أمراض مزمنة مثل السكري. راقبي حركة طفلكِ وتغييرات جسمكِ يوميًا، واستشيري طبيبكِ لتقييم وضعكِ الخاص قبل اتخاذ القرار.",
+          "en": "Medically, the guidance depends on your individual health and whether you have a chronic condition such as diabetes. Track your baby's movement and your own body's changes daily, and ask your doctor to assess your specific case before you decide."
+        }
+      ]
+    },
+    {
+      "heading": {
+        "ar": "تأثير صيام الحامل على الترطيب وسكر الدم",
+        "en": "How fasting affects hydration and blood sugar during pregnancy"
+      },
+      "body": [
+        {
+          "ar": "يؤثر الانقطاع عن الطعام والشراب لساعات طويلة على جسمكِ. الجفاف يسبب أعراضًا مثل الدوار والشعور بالتعب، وفي حالاته الشديدة قد يصل إلى تسارع في ضربات القلب أو التنفس. لذلك يجب عليكِ شرب كميات وفيرة من الماء بين الإفطار والسحور.",
+          "en": "Going without food or water for long hours affects your body. Dehydration causes symptoms like dizziness and fatigue, and in severe cases can progress to a rapid heartbeat or rapid breathing. Drink plenty of water between iftar and suhoor."
+        },
+        {
+          "ar": "أما خطر انخفاض سكر الدم أثناء الصيام فهو موثق بشكل خاص لدى الحوامل المصابات بسكري الحمل أو السكري من النوع الأول، حيث رصدت الأبحاث زيادة في نوبات هبوط السكر خلال الساعات الأخيرة من الصيام لدى هذه الفئة تحديدًا.",
+          "en": "The risk of low blood sugar during a fast is specifically documented in pregnant women with gestational diabetes or type 1 diabetes — research found an increase in hypoglycemia episodes in the last hours of fasting in this group specifically."
+        }
+      ],
+      "cites": [
+        "medlineplus-dehydration",
+        "pmc-ramadan-diabetes-pregnancy"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "احتياج الحامل من السعرات في الثلث الأخير",
+        "en": "A pregnant woman's calorie needs in the third trimester"
+      },
+      "body": [
+        {
+          "ar": "يحتاج جسمكِ في الثلث الأخير من الحمل طاقة أكبر لدعم نمو طفلكِ السريع. تشير مصادر طبية موثوقة إلى أن الحامل تحتاج في هذه المرحلة إلى نحو ٢٤٠٠ سعرة حرارية يوميًا للحفاظ على نمو صحي، وهو ما يجعل الصيام لساعات طويلة أكثر إرهاقًا وتحديًا لكِ في هذا الثلث تحديدًا.",
+          "en": "Your body needs more energy in the third trimester to support your baby's rapid growth. Reliable medical sources put a pregnant woman's needs at around 2,400 calories a day at this stage, which is what makes long fasting hours more exhausting specifically in this trimester."
+        }
+      ],
+      "cites": [
+        "medlineplus-nutrition-third-trimester"
+      ]
+    },
+    {
+      "heading": {
+        "ar": "الحالات الطبية التي تستدعي الحذر من صيام الحامل",
+        "en": "Medical conditions that call for caution around fasting in pregnancy"
+      },
+      "body": [
+        {
+          "ar": "التوصية الطبية الموثقة الأوضح تخص الحوامل المصابات بسكري الحمل أو السكري من النوع الأول: الأبحاث الطبية تنصح هذه الفئة تحديدًا بعدم الصيام، لارتفاع خطر هبوط السكر الحاد أثناء ساعات الصيام الأخيرة.",
+          "en": "The clearest documented medical recommendation concerns women with gestational or type 1 diabetes: research specifically advises this group against fasting, because of the elevated risk of severe hypoglycemia in the last hours of the fast."
+        },
+        {
+          "ar": "بالنسبة لأي حالة صحية أخرى، سواء فقر دم أو قيء مستمر أو أي مرض مزمن يستدعي دواءً منتظمًا نهارًا، فالقرار يعود لطبيبكِ المتابع لحالتكِ.",
+          "en": "For any other condition — anemia, persistent vomiting, or any chronic illness that needs regular daytime medication — the decision belongs to the doctor following your specific case."
+        }
+      ],
+      "cites": [
+        "pmc-ramadan-diabetes-pregnancy"
+      ]
+    }
+  ],
+  "redFlags": {
+    "intro": {
+      "ar": "اتصلي بطبيبكِ فورًا إذا شعرتِ بأي مما يلي أثناء الصيام:",
+      "en": "Contact your doctor immediately during a fast if you notice any of the following:"
+    },
+    "items": [
+      {
+        "ar": "الشعور بالعطش الشديد، أو ملاحظة تحول لون البول للداكن جدًا.",
+        "en": "Severe thirst, or urine that has turned very dark."
+      },
+      {
+        "ar": "الشعور بالدوار المستمر، أو الضعف، أو نوبات الصداع الشديدة.",
+        "en": "Persistent dizziness, weakness, or severe headache episodes."
+      },
+      {
+        "ar": "ملاحظة نقص ملحوظ أو تغير في حركة طفلكِ المعتادة.",
+        "en": "A noticeable drop or change in your baby's usual movement."
+      },
+      {
+        "ar": "الشعور بالإعياء المفاجئ أو التعب الشديد خلال ساعات النهار.",
+        "en": "Sudden faintness or severe fatigue during daylight hours."
+      }
+    ]
+  },
+  "cta": {
+    "headline": {
+      "ar": "تابعي جسمكِ أثناء الصيام مع نواة",
+      "en": "Track your body through a fast with Nawah"
+    },
+    "body": {
+      "ar": "تابعي كميات الماء التي تشربينها بين الإفطار والسحور وسجلي أي أعراض جديدة تشعرين بها باستخدام أداة تتبع الأعراض في تطبيق نواة.",
+      "en": "Track how much water you drink between iftar and suhoor, and log any new symptom you notice, using the symptom tracker in the Nawah app."
+    },
+    "button": {
+      "ar": "جربي نواة",
+      "en": "Try Nawah"
+    }
+  },
+  "faqs": [
+    {
+      "q": {
+        "ar": "هل يؤثر صيام الحامل على وزن الجنين؟",
+        "en": "Does fasting while pregnant affect the baby's weight?"
+      },
+      "a": {
+        "ar": "لا توجد أدلة قوية من مصادر موثوقة تثبت أن الصيام في حمل صحي غير مصاب بالسكري يقلل وزن الطفل بشكل مباشر، لكن من الضروري مراقبة حركة الجنين يوميًا واستشارة الطبيب.",
+        "en": "There is no strong evidence from reliable sources that fasting in a healthy, non-diabetic pregnancy directly reduces a baby's weight, but daily fetal-movement monitoring and a doctor's advice remain essential."
+      }
+    },
+    {
+      "q": {
+        "ar": "كيف أتجنب الجفاف أثناء صيام الحامل؟",
+        "en": "How do I avoid dehydration while fasting during pregnancy?"
+      },
+      "a": {
+        "ar": "اشربي كميات وفيرة من الماء بين الإفطار والسحور، وانتبهي لعلامات الجفاف المبكرة مثل الدوار والتعب وتغير لون البول.",
+        "en": "Drink plenty of water between iftar and suhoor, and watch for early dehydration signs like dizziness, fatigue, and darker urine."
+      }
+    },
+    {
+      "q": {
+        "ar": "هل يمكن لمصابة سكري الحمل الصيام؟",
+        "en": "Can a woman with gestational diabetes fast?"
+      },
+      "a": {
+        "ar": "التوصية الطبية الموثقة هي عدم الصيام لمصابات سكري الحمل أو السكري من النوع الأول، لارتفاع خطر هبوط السكر الحاد، وخاصة في الساعات الأخيرة من اليوم. استشيري طبيبكِ المتابع لحالتكِ قبل أي قرار.",
+        "en": "The documented medical recommendation is against fasting for women with gestational or type 1 diabetes, given the elevated risk of severe hypoglycemia, especially in the day's final hours. Consult the doctor following your case before deciding."
+      }
+    }
+  ],
+  "citations": [
+    {
+      "id": "medlineplus-dehydration",
+      "org": "MedlinePlus",
+      "title": {
+        "en": "Dehydration",
+        "ar": "الجفاف"
+      },
+      "url": "https://medlineplus.gov/dehydration.html",
+      "retrieved": "2026-09-15"
+    },
+    {
+      "id": "medlineplus-nutrition-third-trimester",
+      "org": "MedlinePlus",
+      "title": {
+        "en": "Eating right during pregnancy",
+        "ar": "التغذية السليمة أثناء الحمل"
+      },
+      "url": "https://medlineplus.gov/ency/patientinstructions/000584.htm",
+      "retrieved": "2026-09-15"
+    },
+    {
+      "id": "pmc-ramadan-diabetes-pregnancy",
+      "org": "PMC / NCBI",
+      "title": {
+        "en": "Ramadan Fasting and Maternal and Fetal Outcomes in Pregnant Women with Diabetes Mellitus: Literature Review",
+        "ar": "صيام رمضان والنتائج على الأم والجنين لدى الحوامل المصابات بداء السكري: مراجعة أدبية"
+      },
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9263982/",
+      "retrieved": "2026-09-15"
+    }
+  ],
+  "updated": "2026-09-15",
+  "datePublished": "2026-09-16"
+}

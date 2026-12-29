@@ -270,7 +270,7 @@ for (const f of files) {
     related: a.related ?? [],
     // `updated` in the source file = the day its text last really changed; the first publish day never moves.
     updated: a.updated ?? prev.find((p) => p.slug === a.slug)?.updated ?? TODAY,
-    datePublished: prev.find((p) => p.slug === a.slug)?.datePublished ?? TODAY,
+    datePublished: a.datePublished ?? prev.find((p) => p.slug === a.slug)?.datePublished ?? TODAY,
   });
 }
 
