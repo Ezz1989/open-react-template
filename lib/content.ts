@@ -272,7 +272,7 @@ export const content = {
     privacy: {
       "eyebrow": "Legal",
       "title": "Privacy Policy",
-      "updated": "Last updated 16 November 2026",
+      "updated": "Last updated 31 December 2026",
       "intro": "Nawah holds some of the most private information there is: how a pregnancy is going, how you feel about it, what you write down at 3am. This page says plainly what we store, why, who else can see it, and how to get rid of it.",
       "sections": [
         {
@@ -285,7 +285,7 @@ export const content = {
           "heading": "What we collect",
           "body": [
             "Account details: your email address, display name, and whether you signed up as a mother or a father. If you sign in with Google or Apple, we receive your email and name from them, nothing else. If you use Apple's Hide My Email, we receive a private relay address created by Apple instead of your real email. We also record which version of the Terms of Use you accepted, and when.",
-            "Pregnancy and health information you enter: last menstrual period, due date, week-by-week logs, symptoms, moods, kick counts, contraction timings, vitals, appointments, questions you save for your next doctor visit, baby names, hospital bag and budget lists, and journal entries.",
+            "Pregnancy and health information you enter: last menstrual period, due date, whether you are expecting one baby or two, week-by-week logs, symptoms, moods, kick counts, contraction timings, vitals, appointments, questions you save for your next doctor visit, baby names, hospital bag and budget lists, and journal entries.",
             "Nudges: the ready-made cards you and your partner send each other, who sent them and when.",
             "Your phone's time zone (for example Asia/Riyadh), so that reminders such as the partner-invite reminder arrive at a sensible hour where you are.",
             "Messages you send to Nawal, the in-app assistant. They are passed to an AI provider to generate a reply; we do not store the conversation. If you tap Report this reply, that reply and the question you asked are saved so we can review them.",
@@ -733,7 +733,7 @@ export const content = {
     privacy: {
       "eyebrow": "قانوني",
       "title": "سياسة الخصوصية",
-      "updated": "آخر تحديث ١٦ نوفمبر ٢٠٢٦",
+      "updated": "آخر تحديث ٣١ ديسمبر ٢٠٢٦",
       "intro": "نواة يحتفظ بأكثر المعلومات خصوصية: كيف يسير الحمل، وشعورك تجاهه، وما يُكتَب في الساعة ٣ فجرًا. هذه الصفحة تقول بوضوح ما الذي نخزّنه، ولماذا، ومن غيرنا يستطيع رؤيته، وكيف يمكن التخلّص منه.",
       "sections": [
         {
@@ -746,7 +746,7 @@ export const content = {
           "heading": "ما الذي نجمعه",
           "body": [
             "بيانات الحساب: بريدك الإلكتروني، والاسم الظاهر، وما إذا كان التسجيل كأم أو كأب. عند تسجيل الدخول عبر Google أو Apple، نستلم منهما بريدك واسمك فقط، ولا شيء غير ذلك. وعند استخدام ميزة إخفاء البريد الإلكتروني من Apple، نستلم عنوانًا بديلًا خاصًا تُنشئه Apple بدل بريدك الحقيقي. كما نسجّل أي نسخة من «شروط الاستخدام» تمت الموافقة عليها، ومتى.",
-            "معلومات الحمل والصحة التي تُدخَل: تاريخ آخر دورة، وموعد الولادة المتوقع، والسجلات الأسبوعية، والأعراض، والحالة المزاجية، وعدّ الركلات، وتوقيت الانقباضات، والمؤشرات الحيوية، والمواعيد، والأسئلة المحفوظة لزيارة الطبيب القادمة، وأسماء الطفل، وقائمتا حقيبة المستشفى والميزانية، والمدوّنات اليومية.",
+            "معلومات الحمل والصحة التي تُدخَل: تاريخ آخر دورة، وموعد الولادة المتوقع، والحمل بطفل واحد أو بتوأم، والسجلات الأسبوعية، والأعراض، والحالة المزاجية، وعدّ الركلات، وتوقيت الانقباضات، والمؤشرات الحيوية، والمواعيد، والأسئلة المحفوظة لزيارة الطبيب القادمة، وأسماء الطفل، وقائمتا حقيبة المستشفى والميزانية، والمدوّنات اليومية.",
             "التنبيهات اللطيفة: البطاقات الجاهزة المتبادلة بينك وبين شريكك، ومن أرسلها ومتى.",
             "المنطقة الزمنية: المنطقة الزمنية لهاتفكم (مثل Asia/Riyadh)، لتصل التذكيرات، كتذكير دعوة الشريك، في وقت مناسب حسب توقيتكم.",
             "الرسائل المرسلة منك إلى نوال، المساعِدة داخل التطبيق. تُمرَّر إلى مزوّد ذكاء اصطناعي ليُنشئ الرد، ولا نخزّن المحادثة. وعند الضغط على «الإبلاغ عن هذا الرد»، يُحفَظ ذلك الرد والسؤال المطروح لنتمكّن من مراجعتهما.",
