@@ -1572,10 +1572,1642 @@
     "related": [
       "/ar/father/scan-20-weeks",
       "/ar/names",
-      "/ar/tools/due-date"
+      "/ar/tools/due-date",
+      "/ar/articles/birth_cost/pregnancy-scan-cost-in-egypt"
     ],
     "updated": "2026-12-30",
     "datePublished": "2026-09-16"
+  },
+  {
+    "cluster": "birth_cost",
+    "slug": "birth-cost-in-kuwait",
+    "published": true,
+    "hero": {
+      "src": "/articles/birth-cost-in-kuwait-hero.jpg",
+      "photographer": "Tatiana Syrikova",
+      "photographerUrl": "https://www.pexels.com/@tatianasyrikova",
+      "pexelsUrl": "https://www.pexels.com/photo/vintage-children-shoes-on-cozy-plaid-near-decor-elements-on-parquet-3932941/",
+      "width": 4864,
+      "height": 3243,
+      "alt": {
+        "ar": "حذاء طفل بني من الجلد على بطانية صوفية بجانب لعبة خشبية على شكل دب",
+        "en": "Small brown leather baby shoes on a wool blanket next to a wooden bear toy"
+      }
+    },
+    "eyebrow": {
+      "ar": "تكلفة الولادة",
+      "en": "Birth cost"
+    },
+    "title": {
+      "ar": "أسعار الولادة في الكويت في المستشفيات الحكومية والخاصة",
+      "en": "Birth costs in Kuwait in government and private hospitals"
+    },
+    "metaTitle": {
+      "ar": "أسعار الولادة في الكويت: الحكومي والخاص | نواة",
+      "en": "Birth costs in Kuwait: government and private | Nawah"
+    },
+    "description": {
+      "ar": "أسعار الولادة في الكويت: ١٠٠ دينار للطبيعية و١٥٠ للقيصرية في الحكومي للمقيمات المسجلات في الضمان، ومن ٤٥٢ ديناراً في الخاص، مع جدول المستشفيات.",
+      "en": "Birth costs in Kuwait: 100 KD normal and 150 KD caesarean in government hospitals for insured expats, and from 452 KD in private ones, with a hospital table."
+    },
+    "standfirst": {
+      "ar": "تدفع المقيمة المسجلة في الضمان الصحي ١٠٠ دينار للولادة الطبيعية و١٥٠ ديناراً للقيصرية في المستشفى الحكومي، بحسب تقارير عام ٢٠١٩. وفي المستشفيات الخاصة وجدنا أسعاراً من ٤٥٢ ديناراً للطبيعية ومن ٦٩٢ ديناراً للقيصرية. آخر مراجعة للأسعار: ديسمبر ٢٠٢٦.",
+      "en": "A resident registered in the state health insurance pays 100 KD for a normal birth and 150 KD for a caesarean in a government hospital, according to reports from 2019. In private hospitals we found prices from 452 KD for a normal birth and 692 KD for a caesarean. Prices last checked in December 2026."
+    },
+    "sections": [
+      {
+        "body": [
+          {
+            "ar": "تبدأ أسعار الولادة في الكويت من ١٠٠ دينار في المستشفى الحكومي للمقيمات المسجلات في الضمان الصحي، ومن ٤٥٢ ديناراً في المستشفيات الخاصة. وتبلغ القيصرية ١٥٠ ديناراً في الحكومي، وتصل في مستشفى رويال حياة إلى ٤٬٤٥٠ ديناراً. الأرقام الحكومية من تقارير صحفية عام ٢٠١٩، والخاصة من أدلة أسعار عام ٢٠٢٦.",
+            "en": "Birth costs in Kuwait start at 100 KD in a government hospital for residents registered in the state health insurance, and at 452 KD in private hospitals. A caesarean is 150 KD in a government hospital and reaches 4,450 KD at Royale Hayat. The government figures come from 2019 press reports, the private ones from 2026 price guides."
+          },
+          {
+            "ar": "لم نجد مصدراً منشوراً يذكر رسوم الولادة للمواطنات الكويتيات، لذلك لا نورد رقماً عنها. ويُشترط على الزائرات تأمين صحي من شركة خاصة معتمدة، بحسب صحيفة كويت تايمز.",
+            "en": "We found no published source for the fee Kuwaiti citizens pay, so we give no figure for it. Visitors must hold health insurance from an approved private company, according to Kuwait Times."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src3",
+          "src4",
+          "src5",
+          "src6"
+        ],
+        "heading": {
+          "ar": "أسعار الولادة في الكويت باختصار",
+          "en": "Birth costs in Kuwait at a glance"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "رسوم الولادة الطبيعية لغير الكويتيات المسجلات في الضمان الصحي ١٠٠ دينار، والقيصرية ١٥٠ ديناراً. نشرت ذلك صحيفة غلف ديلي نيوز في ٩ أكتوبر ٢٠١٩ نقلاً عن قرار لوزير الصحة. وكان رسم الولادة الطبيعية قبل القرار ٥٠ ديناراً.",
+            "en": "Non-Kuwaiti women registered in the health insurance system pay 100 KD for a normal birth and 150 KD for a caesarean. Gulf Daily News reported this on 9 October 2019 from a decision by the health minister. The normal birth fee was 50 KD before that decision."
+          },
+          {
+            "ar": "يختلف تقريران في رسم الإقامة. فغلف ديلي نيوز تذكر أن الإقامة لغير الكويتيات أصبحت ١٠٠ دينار لليوم، وتايمز كويت تقول إن هذا المبلغ للغرفة الخاصة. لذلك اسألوا المستشفى الحكومي قبل الولادة عن تكلفة السرير في الجناح العادي.",
+            "en": "Two reports differ on the cost of the stay. Gulf Daily News says the stay for non-Kuwaiti women rose to 100 KD a day, while The Times Kuwait says that amount is for a private room. Ask the government hospital before the birth what a bed in an ordinary ward costs."
+          },
+          {
+            "ar": "هذه أرقام عام ٢٠١٩، ولم نجد قائمة رسمية أحدث منها. اسألوا مكتب المحاسبة في المستشفى التابع لمنطقتكم عن الرسوم الحالية.",
+            "en": "These are figures from 2019, and we found no newer official list. Ask the billing office of the hospital that serves your area for the current fees."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src2"
+        ],
+        "heading": {
+          "ar": "أسعار الولادة في مستشفيات الكويت الحكومية",
+          "en": "Delivery fees in Kuwait's government hospitals"
+        },
+        "table": {
+          "head": [
+            {
+              "ar": "الخدمة",
+              "en": "Service"
+            },
+            {
+              "ar": "الرسوم",
+              "en": "Fee"
+            },
+            {
+              "ar": "الفئة المشمولة",
+              "en": "Who it applies to"
+            },
+            {
+              "ar": "تاريخ المصدر",
+              "en": "Source date"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "الولادة الطبيعية",
+                "en": "Normal delivery"
+              },
+              {
+                "ar": "١٠٠ دينار (كانت ٥٠)",
+                "en": "100 KD (was 50)"
+              },
+              {
+                "ar": "غير الكويتيات بالضمان الصحي",
+                "en": "Non-Kuwaiti women with state insurance"
+              },
+              {
+                "ar": "٩ أكتوبر ٢٠١٩ (غلف ديلي نيوز وتايمز كويت)",
+                "en": "9 October 2019 (GDN & The Times Kuwait)"
+              }
+            ],
+            [
+              {
+                "ar": "الولادة القيصرية",
+                "en": "Caesarean delivery"
+              },
+              {
+                "ar": "١٥٠ ديناراً",
+                "en": "150 KD"
+              },
+              {
+                "ar": "غير الكويتيات بالضمان الصحي",
+                "en": "Non-Kuwaiti women with state insurance"
+              },
+              {
+                "ar": "٩ أكتوبر ٢٠١٩ (غلف ديلي نيوز وتايمز كويت)",
+                "en": "9 October 2019 (GDN & The Times Kuwait)"
+              }
+            ],
+            [
+              {
+                "ar": "الإقامة اليومية بعد الولادة",
+                "en": "Daily stay after birth"
+              },
+              {
+                "ar": "١٠٠ دينار لليوم",
+                "en": "100 KD per day"
+              },
+              {
+                "ar": "غير الكويتيات (لكل الغرف في تقرير، وللغرفة الخاصة في الآخر)",
+                "en": "Non-Kuwaiti women (every room in one report, a private room in the other)"
+              },
+              {
+                "ar": "٩ أكتوبر ٢٠١٩ (التقريران يختلفان)",
+                "en": "9 October 2019 (the two reports differ)"
+              }
+            ],
+            [
+              {
+                "ar": "الولادة للمواطنات الكويتيات",
+                "en": "Delivery for Kuwaiti citizens"
+              },
+              {
+                "ar": "لم نجد رقماً منشوراً",
+                "en": "We found no published figure"
+              },
+              {
+                "ar": "المواطنات الكويتيات",
+                "en": "Kuwaiti citizens"
+              },
+              {
+                "ar": "لا يوجد مصدر",
+                "en": "No source"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "أصبح رسم الضمان الصحي الحكومي ١٠٠ دينار في السنة لمعظم أنواع الإقامة منذ ٢٣ ديسمبر ٢٠٢٥، بحسب صحيفة كويت تايمز. ويُدفع المبلغ نفسه عن كل فرد من المعالين في الأسرة، ومنهم الزوجة والأطفال.",
+            "en": "The state health insurance fee is 100 KD a year for almost all residence types since 23 December 2025, according to Kuwait Times. The same amount is due for each dependant in the family, including the wife and children."
+          },
+          {
+            "ar": "هذا الرسم منفصل عن رسم الولادة نفسه، فاكتبوه بنداً وحده في ميزانية السنة.",
+            "en": "This fee is separate from the delivery fee itself, so write it as its own line in the year's budget."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "الرسم الحالي: ١٠٠ دينار في السنة لمعظم الإقامات، ومنها إقامة المعالين.",
+            "en": "Fee today: 100 KD a year for almost all residence types, dependants included."
+          },
+          {
+            "ar": "الرسم السابق: ٥٠ ديناراً للعامل، و٤٠ للزوجة أو الزوج، و٣٠ للطفل دون ١٨ سنة.",
+            "en": "Fee before: 50 KD for a worker, 40 for a spouse, 30 for a child under 18."
+          },
+          {
+            "ar": "القادمون بتأشيرة دخول لاستخراج الإقامة: ٥ دنانير في الشهر.",
+            "en": "People arriving on an entry visa to get residency: 5 KD a month."
+          },
+          {
+            "ar": "من الفئات المعفاة: أزواج الكويتيات وزوجات الكويتيين.",
+            "en": "Among those exempt: the husbands and wives of Kuwaiti citizens."
+          }
+        ],
+        "cites": [
+          "src3"
+        ],
+        "heading": {
+          "ar": "رسوم الضمان الصحي السنوية للمقيمين",
+          "en": "The yearly state health insurance fee for residents"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "تبدأ أسعار الولادة الخاصة التي وجدناها من ٤٥٢ ديناراً للطبيعية في مستشفى الهادي، ويصل متوسط الجناح الفاخر إلى ٥٬٠٠٠ دينار للقيصرية. هذه أرقام أدلة ومواقع أسعار، وليست قوائم صادرة عن المستشفيات. وتغيّرها درجة الغرفة وعدد الأيام، وهل الطبيب زائر أم من المستشفى.",
+            "en": "The private prices we found start at 452 KD for a normal birth at Hadi Hospital, and the average for a luxury suite reaches 5,000 KD for a caesarean. These come from guides and price sites, not from lists issued by the hospitals. The room, the number of days, and whether the doctor is visiting or on staff all change them."
+          },
+          {
+            "ar": "في مستشفى الهادي تذكر صفحة كويت سيرفيسز، المحدّثة في ٩ أكتوبر ٢٠٢٦، الغرفة الخاصة بـ٢٠ ديناراً لليلة والغرفة الملكية بـ٤٠ ديناراً. وفي رويال حياة يختلف السعر بحسب الطبيب، كما في الجدول.",
+            "en": "At Hadi Hospital, the Kuwait Services page updated on 9 October 2026 lists a private room at 20 KD a night and a royal room at 40 KD. At Royale Hayat the price depends on the doctor, as the table shows."
+          },
+          {
+            "ar": "لم تذكر الأدلة التي راجعناها أسعاراً لمستشفيات السلام ودار الشفاء وسدرة والكويت الدولي، فاطلبوا منها عرض سعر مكتوباً. ولمعرفة الفرق الطبي بين الولادتين اقرأوا [القيصرية أم الطبيعية](/articles/csection/c-section-vs-vaginal-birth).",
+            "en": "The guides we checked gave no prices for Al-Salam, Dar Al-Shifa, Sidra and Kuwait International hospitals, so ask them for a written quote. For the medical difference between the two births, read [caesarean or vaginal birth](/articles/csection/c-section-vs-vaginal-birth)."
+          }
+        ],
+        "cites": [
+          "src4",
+          "src5",
+          "src6"
+        ],
+        "heading": {
+          "ar": "أسعار الولادة في مستشفيات الكويت الخاصة",
+          "en": "Birth costs in Kuwait's private hospitals"
+        },
+        "table": {
+          "head": [
+            {
+              "ar": "المستشفى أو الفئة",
+              "en": "Hospital or tier"
+            },
+            {
+              "ar": "الولادة الطبيعية",
+              "en": "Normal delivery"
+            },
+            {
+              "ar": "الولادة القيصرية",
+              "en": "Caesarean delivery"
+            },
+            {
+              "ar": "تاريخ المصدر",
+              "en": "Source date"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "مستشفى الهادي",
+                "en": "Hadi Hospital"
+              },
+              {
+                "ar": "٤٥٢ ديناراً",
+                "en": "452 KD"
+              },
+              {
+                "ar": "٦٩٢ ديناراً للأولى، ٧٦٢ للثانية",
+                "en": "692 KD first, 762 KD second"
+              },
+              {
+                "ar": "٩ أكتوبر ٢٠٢٦ (كويت سيرفيسز)",
+                "en": "9 October 2026 (Kuwait Services)"
+              }
+            ],
+            [
+              {
+                "ar": "مستشفى طيبة",
+                "en": "Taiba Hospital"
+              },
+              {
+                "ar": "٦٩٠ إلى ١٬٢٥٠ ديناراً",
+                "en": "690 to 1,250 KD"
+              },
+              {
+                "ar": "١٬٠٥٠ إلى ١٬٨٥٠ ديناراً",
+                "en": "1,050 to 1,850 KD"
+              },
+              {
+                "ar": "يونيو ٢٠٢٦ (كويت كوست)",
+                "en": "June 2026 (KuwaitCost)"
+              }
+            ],
+            [
+              {
+                "ar": "مستشفى المواساة الجديد",
+                "en": "New Mowasat Hospital"
+              },
+              {
+                "ar": "غير مذكور في المصدر",
+                "en": "Not given in the source"
+              },
+              {
+                "ar": "نحو ١٬٤٩٣ ديناراً",
+                "en": "About 1,493 KD"
+              },
+              {
+                "ar": "يونيو ٢٠٢٦ (كويت كوست)",
+                "en": "June 2026 (KuwaitCost)"
+              }
+            ],
+            [
+              {
+                "ar": "مستشفى الياسمين",
+                "en": "Al-Yasmin Hospital"
+              },
+              {
+                "ar": "غير مذكور في المصدر",
+                "en": "Not given in the source"
+              },
+              {
+                "ar": "نحو ٣٬٠٠٠ دينار",
+                "en": "About 3,000 KD"
+              },
+              {
+                "ar": "يونيو ٢٠٢٦ (كويت كوست)",
+                "en": "June 2026 (KuwaitCost)"
+              }
+            ],
+            [
+              {
+                "ar": "مستشفى السيف",
+                "en": "Al-Seef Hospital"
+              },
+              {
+                "ar": "غير مذكور في المصدر",
+                "en": "Not given in the source"
+              },
+              {
+                "ar": "تصل إلى ٤٬٢٤٠ ديناراً",
+                "en": "Up to 4,240 KD"
+              },
+              {
+                "ar": "يونيو ٢٠٢٦ (كويت كوست)",
+                "en": "June 2026 (KuwaitCost)"
+              }
+            ],
+            [
+              {
+                "ar": "رويال حياة (طبيب زائر)",
+                "en": "Royale Hayat (visiting doctor)"
+              },
+              {
+                "ar": "٧٠٠ إلى ٢٬٧٥٠ ديناراً",
+                "en": "700 to 2,750 KD"
+              },
+              {
+                "ar": "١٬١٥٠ إلى ٤٬١٠٠ دينار",
+                "en": "1,150 to 4,100 KD"
+              },
+              {
+                "ar": "يونيو ٢٠٢٦ (كويت كوست)",
+                "en": "June 2026 (KuwaitCost)"
+              }
+            ],
+            [
+              {
+                "ar": "رويال حياة (طبيب المستشفى)",
+                "en": "Royale Hayat (hospital doctor)"
+              },
+              {
+                "ar": "٩٥٠ إلى ٣٬٠٠٠ دينار",
+                "en": "950 to 3,000 KD"
+              },
+              {
+                "ar": "١٬٥٠٠ إلى ٤٬٤٥٠ ديناراً",
+                "en": "1,500 to 4,450 KD"
+              },
+              {
+                "ar": "يونيو ٢٠٢٦ (كويت كوست)",
+                "en": "June 2026 (KuwaitCost)"
+              }
+            ],
+            [
+              {
+                "ar": "متوسط السوق: أرخص غرفة خاصة",
+                "en": "Market average: cheapest private room"
+              },
+              {
+                "ar": "٦٢٥ ديناراً",
+                "en": "625 KD"
+              },
+              {
+                "ar": "١٬١٠٠ دينار",
+                "en": "1,100 KD"
+              },
+              {
+                "ar": "١٨ ديسمبر ٢٠٢٦ («عالم الأسعار»)",
+                "en": "18 Dec 2026 (PricesWorld)"
+              }
+            ],
+            [
+              {
+                "ar": "متوسط السوق: غرفة خاصة متوسطة",
+                "en": "Market average: middle private room"
+              },
+              {
+                "ar": "١٬٤٠٠ دينار (يومان)",
+                "en": "1,400 KD (2 days)"
+              },
+              {
+                "ar": "٢٬٣٠٠ دينار (٣ أيام)",
+                "en": "2,300 KD (3 days)"
+              },
+              {
+                "ar": "١٨ ديسمبر ٢٠٢٦ («عالم الأسعار»)",
+                "en": "18 Dec 2026 (PricesWorld)"
+              }
+            ],
+            [
+              {
+                "ar": "متوسط السوق: جناح فاخر",
+                "en": "Market average: luxury suite"
+              },
+              {
+                "ar": "٣٬٥٠٠ دينار",
+                "en": "3,500 KD"
+              },
+              {
+                "ar": "٥٬٠٠٠ دينار",
+                "en": "5,000 KD"
+              },
+              {
+                "ar": "١٨ ديسمبر ٢٠٢٦ («عالم الأسعار»)",
+                "en": "18 Dec 2026 (PricesWorld)"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "إبرة الظهر خارج سعر الباقة عادةً، وتكلفتها نحو ١٥٠ ديناراً بحسب موقع «عالم الأسعار» في ديسمبر ٢٠٢٦. ويذكر دليل كويت كوست أيضاً أنها تُحسب إضافة في الغالب.",
+            "en": "An epidural is usually outside the package price and costs about 150 KD, according to PricesWorld in December 2026. The KuwaitCost guide also says it is usually an extra."
+          },
+          {
+            "ar": "وبحسب «عالم الأسعار» كذلك، لا تشمل الباقات في الغالب العناية المركزة للمولود ونقل الدم والفحوصات الخاصة للمولود. اطلبوا قائمة الاستثناءات مكتوبة قبل توقيع أوراق الدخول.",
+            "en": "PricesWorld also says packages often leave out newborn intensive care, blood transfusion and special newborn tests. Ask for the list of exclusions in writing before you sign the admission papers."
+          }
+        ],
+        "cites": [
+          "src4",
+          "src6"
+        ],
+        "heading": {
+          "ar": "إبرة الظهر وما لا تشمله باقة الولادة",
+          "en": "Epidural and what the package leaves out"
+        },
+        "table": {
+          "head": [
+            {
+              "ar": "البند أو الخدمة",
+              "en": "Item or service"
+            },
+            {
+              "ar": "التكلفة أو الحالة المذكورة",
+              "en": "Reported cost or status"
+            },
+            {
+              "ar": "المصدر وتاريخه",
+              "en": "Source and date"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "إبرة الظهر",
+                "en": "Epidural"
+              },
+              {
+                "ar": "نحو ١٥٠ ديناراً (عادةً خارج الباقة)",
+                "en": "About 150 KD (usually extra)"
+              },
+              {
+                "ar": "«عالم الأسعار» (١٨ ديسمبر ٢٠٢٦) وكويت كوست (يونيو ٢٠٢٦)",
+                "en": "PricesWorld (18 Dec 2026) and KuwaitCost (June 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "غرفة الملاحظة (لليلة)",
+                "en": "Observation room (per night)"
+              },
+              {
+                "ar": "١٢٠ ديناراً",
+                "en": "120 KD"
+              },
+              {
+                "ar": "«عالم الأسعار» (١٨ ديسمبر ٢٠٢٦)",
+                "en": "PricesWorld (18 Dec 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "القيصرية المتكررة",
+                "en": "Repeat caesarean"
+              },
+              {
+                "ar": "تضيف ١٠٠ إلى ١٥٠ ديناراً",
+                "en": "Adds 100 to 150 KD"
+              },
+              {
+                "ar": "«عالم الأسعار» (١٨ ديسمبر ٢٠٢٦)",
+                "en": "PricesWorld (18 Dec 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "العناية المركزة لحديثي الولادة",
+                "en": "Newborn intensive care"
+              },
+              {
+                "ar": "غالباً غير مشمولة في الباقة",
+                "en": "Often not included in package"
+              },
+              {
+                "ar": "«عالم الأسعار» (١٨ ديسمبر ٢٠٢٦)",
+                "en": "PricesWorld (18 Dec 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "نقل الدم",
+                "en": "Blood transfusion"
+              },
+              {
+                "ar": "غالباً غير مشمول في الباقة",
+                "en": "Often not included in package"
+              },
+              {
+                "ar": "«عالم الأسعار» (١٨ ديسمبر ٢٠٢٦)",
+                "en": "PricesWorld (18 Dec 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "فحوصات حديثي الولادة الخاصة",
+                "en": "Special newborn tests"
+              },
+              {
+                "ar": "غالباً غير مشمولة في الباقة",
+                "en": "Often not included in package"
+              },
+              {
+                "ar": "«عالم الأسعار» (١٨ ديسمبر ٢٠٢٦)",
+                "en": "PricesWorld (18 Dec 2026)"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "يُشترط على حاملي تأشيرات الزيارة تأمين صحي من شركات خاصة محلية معتمدة، بحسب صحيفة كويت تايمز في ديسمبر ٢٠٢٥. ولم نجد في مصادرنا رسماً حكومياً لولادة الزائرات. أما رسوم ١٠٠ و١٥٠ ديناراً فتخص المسجلات في الضمان الصحي.",
+            "en": "People on visit visas must hold health insurance from approved local private companies, Kuwait Times reported in December 2025. Our sources give no government delivery fee for visitors. The 100 and 150 KD fees are for women registered in the state health insurance."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "اسألوا شركة التأمين كتابةً: هل تغطي الوثيقة الحمل والولادة أم الطوارئ وحدها؟",
+            "en": "Ask the insurer in writing whether the policy covers pregnancy and birth or emergencies alone."
+          },
+          {
+            "ar": "اسألوا المستشفى عن المبلغ المطلوب عند الدخول لما لا يغطيه التأمين.",
+            "en": "Ask the hospital what it wants paid on admission for anything the insurance does not cover."
+          }
+        ],
+        "cites": [
+          "src3"
+        ],
+        "heading": {
+          "ar": "الولادة في الكويت بتأشيرة زيارة",
+          "en": "Giving birth in Kuwait on a visit visa"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "اطلبوا عرض سعر مكتوباً من المستشفى، فالأرقام المنشورة في الأدلة للمقارنة فقط. ويمكن للأب تسجيل كل سعر تسمعونه في [ميزانية الطفل](/father/baby-budget)، ثم تجهيز [حقيبة المستشفى](/father/hospital-bag).",
+            "en": "Ask the hospital for a written quote, because the published figures are only for comparison. The father can record each price you are told in the [baby budget](/father/baby-budget), then prepare the [hospital bag](/father/hospital-bag)."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "في المستشفى الحكومي: كم تكلفة السرير في الجناح العادي لليوم؟",
+            "en": "At a government hospital: what does a bed in an ordinary ward cost per day?"
+          },
+          {
+            "ar": "في المستشفى الخاص: كم ليلة تشمل الباقة، وما درجة الغرفة؟",
+            "en": "At a private hospital: how many nights does the package include, and in which room?"
+          },
+          {
+            "ar": "هل يشمل السعر أتعاب الطبيب إذا كان زائراً؟",
+            "en": "Does the price include the doctor's fee if the doctor is visiting?"
+          },
+          {
+            "ar": "هل إبرة الظهر ضمن السعر، وكم تكلفتها إن لم تكن؟",
+            "en": "Is the epidural in the price, and what does it cost if not?"
+          },
+          {
+            "ar": "كم يزيد السعر إذا تحولت الولادة الطبيعية إلى قيصرية؟",
+            "en": "How much does the price rise if a normal birth becomes a caesarean?"
+          },
+          {
+            "ar": "كم تكلفة اليوم في العناية المركزة إذا احتاجها المولود؟",
+            "en": "What does a day in intensive care cost if the newborn needs it?"
+          }
+        ],
+        "cites": [
+          "src2",
+          "src4",
+          "src6"
+        ],
+        "heading": {
+          "ar": "ستة أسئلة قبل حجز باقة الولادة",
+          "en": "Six questions before you book a birth package"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "راجعنا ستة مصادر في ديسمبر ٢٠٢٦: ثلاثة تقارير صحفية عن الرسوم الحكومية والضمان الصحي، وثلاثة أدلة أسعار للمستشفيات الخاصة. كتبنا مع كل رقم مصدره وتاريخه، ولم نقدّر رقماً ناقصاً ولم نجمع أرقاماً من مصادر مختلفة.",
+            "en": "We checked six sources in December 2026: three press reports on government fees and health insurance, and three price guides for private hospitals. Each figure stands with its source and date. We did not estimate missing figures or add up figures from different sources."
+          },
+          {
+            "ar": "أعدّ هذه الصفحة فريق محتوى تطبيق نواة، ولم يكتبها أو يراجعها طبيب. أكّدوا السعر مع المستشفى، والقرار الطبي مع الطبيب المتابع.",
+            "en": "The Nawah content team prepared this page. No doctor wrote or reviewed it. Confirm the price with the hospital and any medical decision with your own doctor."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src2",
+          "src3",
+          "src4",
+          "src5",
+          "src6"
+        ],
+        "heading": {
+          "ar": "كيف جمعنا هذه الأسعار؟",
+          "en": "How we collected these prices"
+        }
+      }
+    ],
+    "redFlags": {
+      "intro": {
+        "ar": "السعر ليس سبباً أبداً للانتظار: النزيف الشديد أو نزول الماء قبل الأسبوع ٣٧ أو الصداع الشديد مع زغللة البصر أو قلة حركة الجنين يعني التوجه إلى أقرب مستشفى فوراً.",
+        "en": "Price is never a reason to wait: heavy bleeding, water breaking before week 37, severe headache with blurred vision, or the baby moving less means going to the nearest hospital now."
+      },
+      "items": [
+        {
+          "ar": "نزيف شديد أثناء الحمل.",
+          "en": "Heavy bleeding during pregnancy."
+        },
+        {
+          "ar": "نزول الماء قبل الأسبوع ٣٧ من الحمل.",
+          "en": "Water breaking before week 37 of pregnancy."
+        },
+        {
+          "ar": "صداع شديد مصحوب بزغللة في البصر.",
+          "en": "Severe headache with blurred vision."
+        },
+        {
+          "ar": "قلة حركة الجنين عن المعتاد.",
+          "en": "The baby moving less than usual."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "q": {
+          "ar": "كم رسوم الولادة في المستشفيات الحكومية في الكويت للمقيمين؟",
+          "en": "How much is a birth in a government hospital in Kuwait for residents?"
+        },
+        "a": {
+          "ar": "الولادة الطبيعية ١٠٠ دينار والقيصرية ١٥٠ ديناراً لغير الكويتيات المسجلات في الضمان الصحي، بحسب تقارير صحفية نُشرت في ٩ أكتوبر ٢٠١٩. لم نجد قائمة رسمية أحدث، فأكّدوا الرسم مع المستشفى.",
+          "en": "A normal birth is 100 KD and a caesarean 150 KD for non-Kuwaiti women registered in the health insurance, according to press reports of 9 October 2019. We found no newer official list, so confirm the fee with the hospital."
+        },
+        "cites": [
+          "src1",
+          "src2"
+        ]
+      },
+      {
+        "q": {
+          "ar": "كم سعر الولادة في مستشفى المواساة في الكويت؟",
+          "en": "How much is a birth at New Mowasat Hospital in Kuwait?"
+        },
+        "a": {
+          "ar": "يذكر دليل كويت كوست، يونيو ٢٠٢٦، أن القيصرية في مستشفى المواساة الجديد نحو ١٬٤٩٣ ديناراً. ولا يذكر سعراً للولادة الطبيعية.",
+          "en": "The KuwaitCost guide of June 2026 gives about 1,493 KD for a caesarean at New Mowasat Hospital. It gives no price for a normal birth."
+        },
+        "cites": [
+          "src4"
+        ]
+      },
+      {
+        "q": {
+          "ar": "كم سعر الولادة في مستشفى الهادي؟",
+          "en": "How much is a birth at Hadi Hospital?"
+        },
+        "a": {
+          "ar": "الطبيعية ٤٥٢ ديناراً، والقيصرية الأولى ٦٩٢ ديناراً، والثانية ٧٦٢ ديناراً، بحسب صفحة كويت سيرفيسز المحدّثة في ٩ أكتوبر ٢٠٢٦. والغرفة الخاصة ٢٠ ديناراً لليلة.",
+          "en": "A normal birth is 452 KD, a first caesarean 692 KD and a second 762 KD, according to the Kuwait Services page updated on 9 October 2026. A private room is 20 KD a night."
+        },
+        "cites": [
+          "src5"
+        ]
+      },
+      {
+        "q": {
+          "ar": "كم سعر الولادة في مستشفى رويال حياة؟",
+          "en": "How much is a birth at Royale Hayat Hospital?"
+        },
+        "a": {
+          "ar": "مع طبيب المستشفى من ٩٥٠ إلى ٣٬٠٠٠ دينار للطبيعية ومن ١٬٥٠٠ إلى ٤٬٤٥٠ ديناراً للقيصرية، بحسب دليل كويت كوست في يونيو ٢٠٢٦. ومع طبيب زائر من ٧٠٠ إلى ٢٬٧٥٠ ديناراً للطبيعية ومن ١٬١٥٠ إلى ٤٬١٠٠ دينار للقيصرية.",
+          "en": "With the hospital's own doctor, 950 to 3,000 KD for a normal birth and 1,500 to 4,450 KD for a caesarean, according to the KuwaitCost guide of June 2026. With a visiting doctor, 700 to 2,750 KD for a normal birth and 1,150 to 4,100 KD for a caesarean."
+        },
+        "cites": [
+          "src4"
+        ]
+      },
+      {
+        "q": {
+          "ar": "هل إبرة الظهر ضمن سعر الولادة في الكويت؟",
+          "en": "Is an epidural included in the birth price in Kuwait?"
+        },
+        "a": {
+          "ar": "في الغالب لا. يذكر موقع «عالم الأسعار» في ١٨ ديسمبر ٢٠٢٦ أن تكلفتها نحو ١٥٠ ديناراً خارج الباقة. اسألوا المستشفى قبل الحجز، لأن الباقات تختلف.",
+          "en": "Usually not. PricesWorld put it at about 150 KD outside the package on 18 December 2026. Ask the hospital before you book, because packages differ."
+        },
+        "cites": [
+          "src4",
+          "src6"
+        ]
+      },
+      {
+        "q": {
+          "ar": "كم رسم الضمان الصحي للزوجة والطفل في الكويت؟",
+          "en": "How much is the health insurance fee for a wife and child in Kuwait?"
+        },
+        "a": {
+          "ar": "١٠٠ دينار في السنة عن الزوجة و١٠٠ دينار عن الطفل منذ ٢٣ ديسمبر ٢٠٢٥، بحسب صحيفة كويت تايمز. وكان الرسم ٤٠ ديناراً للزوجة و٣٠ ديناراً للطفل دون ١٨ سنة.",
+          "en": "100 KD a year for each of them since 23 December 2025, according to Kuwait Times. Before that it was 40 KD for a spouse and 30 KD for a child under 18."
+        },
+        "cites": [
+          "src3"
+        ]
+      }
+    ],
+    "cta": {
+      "body": {
+        "ar": "تضم قائمة ميزانية الطفل في حساب الأب فقط على تطبيق نواة قالباً جاهزاً لبنود الولادة والتخدير وأول زيارة لطبيب الأطفال والفحوصات. يدوّن الأب الأسعار التي أخبركم بها المستشفى للمقارنة بين المتوقع والفعلي وما أُنفق والمتبقي بعملته. لا يعرض التطبيق أسعاراً ولا يجري أي حجوزات.",
+        "en": "The Baby Budget list in the father's account only on Nawah provides a ready template for delivery, anaesthesia, the first paediatrician visit, check-ups, and more. The father enters the prices the hospital gave you to compare estimated against actual, spent so far, and remaining amounts in his currency. The app gives no prices and books nothing."
+      },
+      "button": {
+        "ar": "حمِّلوا تطبيق الحمل",
+        "en": "Download the pregnancy app"
+      },
+      "headline": {
+        "ar": "رتّبوا أرقام الولادة في قائمة ميزانية الطفل",
+        "en": "Organise your birth figures in the Baby Budget list"
+      }
+    },
+    "citations": [
+      {
+        "id": "src1",
+        "org": "Gulf Daily News",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "الكويت تضاعف رسوم الولادة للوافدات في المستشفيات",
+          "en": "Kuwait doubles fees for expat women delivering at the hospital"
+        },
+        "url": "https://www.gdnonline.com/Details/622194/Kuwait-doubles-fees-for-expat-women-delivering-at-the-hospital"
+      },
+      {
+        "id": "src2",
+        "org": "The Times Kuwait",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "الوافدون يدفعون رسوماً أعلى لخدمات الأمومة",
+          "en": "Expats to pay more for maternity services"
+        },
+        "url": "https://timeskuwait.com/news/expats-to-pay-more-for-maternity-services"
+      },
+      {
+        "id": "src3",
+        "org": "Kuwait Times",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "رفع رسوم الضمان الصحي إلى ١٠٠ دينار كويتي",
+          "en": "Health insurance hiked to KD 100"
+        },
+        "url": "https://kuwaittimes.com/article/37466/kuwait/other-news/health-insurance-hiked-to-kd-100/"
+      },
+      {
+        "id": "src4",
+        "org": "KuwaitCost",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "دليل الرعاية الصحية للمقيمين في الكويت ٢٠٢٦",
+          "en": "The 2026 Healthcare Guide for Expats in Kuwait"
+        },
+        "url": "https://www.kuwaitcost.com/blog/healthcare-guide-kuwait-2026"
+      },
+      {
+        "id": "src5",
+        "org": "Kuwait Services",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "أسعار الولادة في مستشفى الهادي",
+          "en": "Delivery prices at Hadi Hospital"
+        },
+        "url": "https://kuwaitservices.org/9611/أسعار-الولاده-في-مستشفى-الهادي/"
+      },
+      {
+        "id": "src6",
+        "org": "PricesWorld",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "أسعار الولادة في الكويت",
+          "en": "Delivery prices in Kuwait"
+        },
+        "url": "https://pricesworld.net/اسعار-الولادة-في-الكويت"
+      }
+    ],
+    "keywords": [
+      "أسعار الولادة في الكويت",
+      "أسعار الولادة في مستشفيات الكويت",
+      "أسعار الولادة في مستشفيات الكويت الحكومية",
+      "أسعار الولادة في مستشفى المواساة الكويت",
+      "أسعار الولادة في مستشفى الهادي",
+      "رسوم الولادة للمقيمين في الكويت"
+    ],
+    "related": [
+      "/ar/articles/birth_cost/birth-cost-in-qatar",
+      "/ar/articles/birth_cost/birth-cost-in-uae",
+      "/ar/father/baby-budget",
+      "/ar/father/labour-signs"
+    ],
+    "updated": "2026-12-31",
+    "datePublished": "2026-12-30"
+  },
+  {
+    "cluster": "birth_cost",
+    "slug": "birth-cost-in-qatar",
+    "published": true,
+    "hero": {
+      "src": "/articles/birth-cost-in-qatar-hero.jpg",
+      "photographer": "Pavel Danilyuk",
+      "photographerUrl": "https://www.pexels.com/@pavel-danilyuk",
+      "pexelsUrl": "https://www.pexels.com/photo/a-person-holding-a-baby-clothing-7055886/",
+      "width": 5607,
+      "height": 3743,
+      "alt": {
+        "ar": "يدا امرأة ترتبان ملابس مولود وردية وبيضاء معلقة على سلم خشبي",
+        "en": "A woman's hands sorting pink and white newborn clothes hung on a wooden ladder"
+      }
+    },
+    "eyebrow": {
+      "ar": "تكلفة الولادة",
+      "en": "Birth cost"
+    },
+    "title": {
+      "ar": "تكاليف الولادة في قطر في المستشفيات الحكومية والخاصة",
+      "en": "Birth costs in Qatar in government and private hospitals"
+    },
+    "metaTitle": {
+      "ar": "تكاليف الولادة في قطر: الحكومية والخاصة | نواة",
+      "en": "Birth costs in Qatar: government and private | Nawah"
+    },
+    "description": {
+      "ar": "تكاليف الولادة في قطر: من ٢٠٠ إلى ٣٠٠ ريال للطبيعية في الحكومي بالبطاقة الصحية بحسب دليل منشور، ومن ١١٬٩٩٩ ريالاً في المستشفيات الخاصة.",
+      "en": "Birth costs in Qatar: about 200 to 300 QAR for a normal birth in a government hospital with a health card, and from 11,999 QAR in private hospitals."
+    },
+    "standfirst": {
+      "ar": "الولادة الطبيعية في مستشفى حكومي في قطر من ٢٠٠ إلى ٣٠٠ ريال لمن يحمل بطاقة صحية، والقيصرية من ٦٠٠ إلى ٨٠٠ ريال، بحسب دليل Doha Guides. وفي المستشفيات الخاصة تبدأ الباقات من ١١٬٩٩٩ ريالاً للطبيعية و١٧٬٦٠٠ ريال للقيصرية. آخر مراجعة للأسعار: ديسمبر ٢٠٢٦.",
+      "en": "A normal birth in a government hospital in Qatar costs about 200 to 300 QAR with a health card, and a caesarean about 600 to 800 QAR, according to the Doha Guides website. In private hospitals, packages start at 11,999 QAR for a normal birth and 17,600 QAR for a caesarean. Prices last checked in December 2026."
+    },
+    "sections": [
+      {
+        "body": [
+          {
+            "ar": "تكاليف الولادة في قطر أقل بكثير في المستشفيات الحكومية لمن يحمل بطاقة صحية. فالعلاج مجاني للمواطنين بحسب وزارة الصحة العامة، ويدفع المقيمون بضع مئات من الريالات بحسب دليل Doha Guides ودليل شركة قطر للتأمين. وفي المستشفيات الخاصة تبدأ الباقات من ١١٬٩٩٩ ريالاً في مستشفى أستر، وتصل القيصرية في مستشفى ذا فيو إلى ٣٦٬٠٠٠ ريال.",
+            "en": "Birth costs in Qatar are far lower in government hospitals for anyone with a health card. Care is free for citizens according to the Ministry of Public Health, and residents pay a few hundred riyals according to Doha Guides and a Qatar Insurance Company guide. In private hospitals, packages start at 11,999 QAR at Aster Hospital, and a caesarean at The View Hospital reaches 36,000 QAR."
+          },
+          {
+            "ar": "وتُحسب إبرة الظهر وترقية الغرفة والعناية المركزة للمولود وحدها في كثير من الأحيان. تجدون في الجداول التالية كل رقم مع مصدره وتاريخه.",
+            "en": "An epidural, a room upgrade and newborn intensive care are often charged on their own. The tables below give each figure with its source and date."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src4",
+          "src6",
+          "src7",
+          "src8",
+          "src9"
+        ],
+        "heading": {
+          "ar": "تكاليف الولادة في قطر باختصار",
+          "en": "Birth costs in Qatar at a glance"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "مع البطاقة الصحية تكلف الولادة الطبيعية في مستشفى حكومي من ٢٠٠ إلى ٣٠٠ ريال في المتوسط، والقيصرية نحو ٦٠٠ إلى ٨٠٠ ريال، بحسب دليل Doha Guides في ١٣ نوفمبر ٢٠٢٥. وقد يزيد المبلغ عند المضاعفات أو إذا احتاج المولود إلى رعاية إضافية. ويذكر دليل شركة قطر للتأمين في ٢١ سبتمبر ٢٠٢٦ أيضاً بضع مئات من الريالات في المجموع.",
+            "en": "With a health card, a normal birth in a government hospital costs 200 to 300 QAR on average and a caesarean around 600 to 800 QAR, according to Doha Guides on 13 November 2025. The amount can rise with complications or if the newborn needs extra care. The Qatar Insurance Company guide of 21 September 2026 also speaks of a few hundred riyals in total."
+          },
+          {
+            "ar": "هذه أرقام أدلة منشورة، ولم نجد قائمة أسعار رسمية للولادة في مستشفيات مؤسسة حمد الطبية. لذلك أكّدوا المبلغ مع المستشفى.",
+            "en": "These figures come from published guides. We found no official price list for births at Hamad Medical Corporation hospitals, so confirm the amount with the hospital."
+          },
+          {
+            "ar": "وأعلنت وزارة الصحة العامة في ٤ أكتوبر ٢٠٢٣ رسوماً جديدة للعلاج تبدأ بالزوار. وقالت إنها لن تُفرض على المقيمين قبل أن يشملهم التأمين الصحي الإلزامي.",
+            "en": "On 4 October 2023 the Ministry of Public Health announced new treatment fees that begin with visitors. It said they will not be imposed on residents until residents are covered by the mandatory health insurance."
+          },
+          {
+            "ar": "رسم البطاقة الصحية ١٠٠ ريال للمقيمين بحسب مؤسسة حمد الطبية. ويذكر دليل QatarAlive، الذي راجعناه في ديسمبر ٢٠٢٦، أن الهوية القطرية السارية تعمل بدل البطاقة في المستشفيات الحكومية منذ أبريل ٢٠٢٦، وأن رسم التجديد ما زال ١٠٠ ريال.",
+            "en": "The health card costs residents 100 QAR, according to Hamad Medical Corporation. The QatarAlive guide, which we read in December 2026, says a valid Qatar ID has worked in place of the card at government hospitals since April 2026, and that renewal still costs 100 QAR."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "تأكدوا من سريان الهوية أو البطاقة الصحية قبل أول موعد لمتابعة الحمل.",
+            "en": "Check that the ID or health card is valid before the first pregnancy appointment."
+          },
+          {
+            "ar": "اسألوا مكتب المحاسبة في المستشفى عن رسوم الولادة والإقامة لحالتكم.",
+            "en": "Ask the hospital's billing office what the birth and the stay cost in your case."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src2",
+          "src3",
+          "src4",
+          "src9"
+        ],
+        "heading": {
+          "ar": "تكاليف الولادة في مستشفى حمد للمقيمين",
+          "en": "Birth costs at Hamad hospitals for residents"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "العلاج في المرافق الحكومية مجاني للمواطنين القطريين والفئات المعفاة، بحسب بيان وزارة الصحة العامة في ٤ أكتوبر ٢٠٢٣. ورسم البطاقة الصحية ٥٠ ريالاً للقطريين ومواطني دول مجلس التعاون.",
+            "en": "Care in government facilities is free for Qatari citizens and exempt groups, according to the Ministry of Public Health statement of 4 October 2023. The health card costs 50 QAR for Qataris and GCC citizens."
+          },
+          {
+            "ar": "وتُطبق الرسوم الجديدة على الزوار. يغطي تأمين الزوار الطوارئ والإصابات بحسب البيان نفسه، ويمكن شراء باقات إضافية. اسألوا شركة التأمين كتابةً هل تدخل الولادة في التغطية.",
+            "en": "The new fees do apply to visitors. Visitor insurance covers emergencies and trauma according to the same statement, and extra packages can be bought. Ask the insurer in writing whether birth is covered."
+          },
+          {
+            "ar": "ومن دون بطاقة صحية يختلف دليلان. يذكر Doha Guides نحو ١٬٠٠٠ ريال للولادة الطبيعية في مستشفى حمد و٥٬٤٠٠ ريال للقيصرية، مع ٤٠٠ ريال لليوم في غرفة مشتركة. ويذكر QatarHowQA في يناير ٢٠٢٦ من ٥٬٠٠٠ إلى ١٥٬٠٠٠ ريال، من دون مصدر رسمي. اسألوا المستشفى عن المبلغ قبل موعد الولادة.",
+            "en": "Without a health card, two guides differ. Doha Guides gives about 1,000 QAR for a normal birth at Hamad Hospital and 5,400 QAR for a caesarean, plus 400 QAR a day for a shared room. QatarHowQA gave 5,000 to 15,000 QAR in January 2026 and names no official source. Ask the hospital for the amount before the due date."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src2",
+          "src3",
+          "src4",
+          "src5",
+          "src9"
+        ],
+        "heading": {
+          "ar": "المواطنون والزوار ومن ليست لديهم بطاقة صحية",
+          "en": "Citizens, visitors and people without a health card"
+        },
+        "table": {
+          "head": [
+            {
+              "ar": "الفئة",
+              "en": "Who"
+            },
+            {
+              "ar": "ما هو معروف عن التكلفة",
+              "en": "What is known"
+            },
+            {
+              "ar": "المصدر والتاريخ",
+              "en": "Source date"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "المواطنون القطريون والفئات المعفاة",
+                "en": "Qatari citizens and exempt groups"
+              },
+              {
+                "ar": "العلاج مجاني في حمد ومراكز الرعاية الأولية؛ ورسوم البطاقة الصحية ٥٠ ريالاً",
+                "en": "Free of charge at Hamad and primary care centres; health card fee 50 QAR"
+              },
+              {
+                "ar": "وزارة الصحة (٤ أكتوبر ٢٠٢٣) وحمد (مراجعة ديسمبر ٢٠٢٦)",
+                "en": "MoPH (4 October 2023) and Hamad (reviewed December 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "مواطنو دول مجلس التعاون الخليجي",
+                "en": "GCC citizens"
+              },
+              {
+                "ar": "رسوم البطاقة الصحية ٥٠ ريالاً وفق صفحة حمد الرسمية",
+                "en": "Health card fee 50 QAR per Hamad official page"
+              },
+              {
+                "ar": "مؤسسة حمد الطبية (مراجعة ديسمبر ٢٠٢٦)",
+                "en": "Hamad Medical Corporation (reviewed December 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "المقيمون ببطاقة أو هوية سارية",
+                "en": "Residents with valid card or QID"
+              },
+              {
+                "ar": "الطبيعية ٢٠٠ إلى ٣٠٠ ريال، والقيصرية نحو ٦٠٠ إلى ٨٠٠ ريال؛ وتجديد البطاقة ١٠٠ ريال",
+                "en": "Normal birth 200 to 300 QAR, caesarean around 600 to 800 QAR; card renewal 100 QAR"
+              },
+              {
+                "ar": "Doha Guides (نوفمبر ٢٠٢٥)، QatarAlive (أكتوبر ٢٠٢٦)",
+                "en": "Doha Guides (November 2025), QatarAlive (October 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "الزوار",
+                "en": "Visitors"
+              },
+              {
+                "ar": "تُطبق رسوم العلاج الجديدة؛ وتأمين الزوار يغطي الطوارئ والإصابات، ويمكن شراء باقات إضافية",
+                "en": "New treatment fees apply; visitor insurance covers emergencies and trauma, and extra packages can be bought"
+              },
+              {
+                "ar": "وزارة الصحة العامة (٤ أكتوبر ٢٠٢٣)",
+                "en": "Ministry of Public Health (4 October 2023)"
+              }
+            ],
+            [
+              {
+                "ar": "غير الحاملين لبطاقة صحية سارية",
+                "en": "People without a valid health card"
+              },
+              {
+                "ar": "نحو ١٬٠٠٠ ريال للطبيعية و٥٬٤٠٠ ريال للقيصرية في دليل، ومن ٥٬٠٠٠ إلى ١٥٬٠٠٠ ريال في دليل آخر",
+                "en": "About 1,000 QAR normal and 5,400 QAR caesarean in one guide, 5,000 to 15,000 QAR in another"
+              },
+              {
+                "ar": "Doha Guides (نوفمبر ٢٠٢٥)، QatarHowQA (يناير ٢٠٢٦)",
+                "en": "Doha Guides (November 2025), QatarHowQA (January 2026)"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "أقل سعر معلن وجدناه في المستشفيات الخاصة في مستشفى أستر: ١١٬٩٩٩ ريالاً للولادة الطبيعية مع إقامة يومين، و١٧٬٦٠٠ ريال للقيصرية مع إقامة ثلاثة أيام. وتقول صفحة المستشفى إن السعر لفترة محدودة.",
+            "en": "The lowest published private price we found is at Aster Hospital: 11,999 QAR for a normal birth with a two-day stay, and 17,600 QAR for a caesarean with a three-day stay. The hospital's page says the price is for a limited time."
+          },
+          {
+            "ar": "تشمل كل باقة في أستر حتى ١٥ زيارة للطبيب أثناء الحمل، والسونار اللازم طبياً، و١٥ فحص دم أساسياً، وفحص المولود وتطعيماته. وفي مستشفى ذا فيو ٢١٬٩٠٠ ريال للطبيعية و٣٦٬٠٠٠ ريال للقيصرية للأم والمولود، بحسب دليل Alea Care بأسعار ديسمبر ٢٠٢٦.",
+            "en": "Each Aster package includes up to 15 doctor visits in pregnancy, the ultrasounds that are medically needed, 15 basic blood tests, and newborn screening and vaccines. The View Hospital charges 21,900 QAR for a normal birth and 36,000 QAR for a caesarean, mother and baby, according to Alea Care's guide with December 2026 prices."
+          },
+          {
+            "ar": "وفي سدرة للطب يختلف دليلان. شركة قطر للتأمين تذكر نحو ١٩٬٦٠٠ ريال للطبيعية ونحو ٣٣٬٧٠٠ ريال أو أكثر للقيصرية أو عند المضاعفات. ودليل Alea Care يذكر من ١٥٬٠٠٠ إلى ٢٥٬٠٠٠ ريال للطبيعية ومن ٢٨٬٠٠٠ إلى ٤٥٬٠٠٠ ريال للقيصرية. وتقول شركة قطر للتأمين إن سدرة مجانية للمواطنين القطريين.",
+            "en": "For Sidra Medicine two guides differ. Qatar Insurance Company gives about 19,600 QAR for a normal birth and about 33,700 QAR or more for a caesarean or complications. Alea Care gives 15,000 to 25,000 QAR for a normal birth and 28,000 to 45,000 QAR for a caesarean. Qatar Insurance Company says Sidra is free for Qatari citizens."
+          },
+          {
+            "ar": "لمعرفة الفرق الطبي بين الولادتين اقرأوا [القيصرية أم الطبيعية](/articles/csection/c-section-vs-vaginal-birth).",
+            "en": "For the medical difference between the two births, read [caesarean or vaginal birth](/articles/csection/c-section-vs-vaginal-birth)."
+          }
+        ],
+        "cites": [
+          "src4",
+          "src6",
+          "src7"
+        ],
+        "heading": {
+          "ar": "أسعار الولادة في مستشفيات قطر الخاصة",
+          "en": "Birth prices in Qatar's private hospitals"
+        },
+        "table": {
+          "head": [
+            {
+              "ar": "المستشفى",
+              "en": "Hospital"
+            },
+            {
+              "ar": "الولادة الطبيعية",
+              "en": "Normal birth"
+            },
+            {
+              "ar": "الولادة القيصرية",
+              "en": "Caesarean"
+            },
+            {
+              "ar": "ما تشمله الباقة",
+              "en": "What is included"
+            },
+            {
+              "ar": "المصدر والتاريخ",
+              "en": "Source date"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "مستشفى أستر",
+                "en": "Aster Hospital"
+              },
+              {
+                "ar": "١١٬٩٩٩ ريالاً",
+                "en": "11,999 QAR"
+              },
+              {
+                "ar": "١٧٬٦٠٠ ريال",
+                "en": "17,600 QAR"
+              },
+              {
+                "ar": "إقامة يومين للطبيعية و٣ أيام للقيصرية، حتى ١٥ زيارة حمل، السونار اللازم طبياً، ١٥ فحص دم أساسياً، فحص المولود وتطعيماته (لفترة محدودة)",
+                "en": "2-day stay for normal and 3-day stay for caesarean, up to 15 doctor visits, medically needed ultrasounds, 15 basic blood tests, newborn screening and vaccines (limited time)"
+              },
+              {
+                "ar": "صفحة أستر الرسمية (مراجعة ديسمبر ٢٠٢٦)",
+                "en": "Hospital page (reviewed December 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "مستشفى ذا فيو",
+                "en": "The View Hospital"
+              },
+              {
+                "ar": "٢١٬٩٠٠ ريال",
+                "en": "21,900 QAR"
+              },
+              {
+                "ar": "٣٦٬٠٠٠ ريال",
+                "en": "36,000 QAR"
+              },
+              {
+                "ar": "الأم والمولود",
+                "en": "Mother and baby"
+              },
+              {
+                "ar": "Alea Care (ديسمبر ٢٠٢٦)",
+                "en": "Alea Care (December 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "سدرة للطب",
+                "en": "Sidra Medicine"
+              },
+              {
+                "ar": "نحو ١٩٬٦٠٠ ريال، أو من ١٥٬٠٠٠ إلى ٢٥٬٠٠٠ في الدليل الثاني",
+                "en": "About 19,600 QAR, or 15,000 to 25,000 in the second guide"
+              },
+              {
+                "ar": "نحو ٣٣٬٧٠٠ ريال أو أكثر، أو من ٢٨٬٠٠٠ إلى ٤٥٬٠٠٠ في الدليل الثاني",
+                "en": "About 33,700 QAR or more, or 28,000 to 45,000 in the second guide"
+              },
+              {
+                "ar": "غير مذكور",
+                "en": "Not given"
+              },
+              {
+                "ar": "شركة قطر للتأمين (٢١ سبتمبر ٢٠٢٦) ثم Alea Care (٢٠٢٦)",
+                "en": "QIC (21 September 2026), then Alea Care (2026)"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "يقدّر موقع Qaremap في يونيو ٢٠٢٦ تكلفة إبرة الظهر في قطر بين ١٬٥٠٠ و٣٬٥٠٠ ريال، واليوم في العناية المركزة للمولود بين ٢٬٠٠٠ و٥٬٠٠٠ ريال أو أكثر. هذه تقديرات للسوق وليست أسعار مستشفى بعينه.",
+            "en": "Qaremap estimated in June 2026 that an epidural in Qatar costs 1,500 to 3,500 QAR, and a day in newborn intensive care 2,000 to 5,000 QAR or more. These are market estimates, not the prices of one hospital."
+          },
+          {
+            "ar": "اسألوا المستشفى أي هذه البنود داخل الباقة، ولا تضيفوا التقديرات إلى سعرها قبل الجواب.",
+            "en": "Ask the hospital which of these items are inside the package, and do not add the estimates to its price before you have the answer."
+          }
+        ],
+        "cites": [
+          "src8"
+        ],
+        "heading": {
+          "ar": "إبرة الظهر والغرفة الخاصة والعناية المركزة للمولود",
+          "en": "Epidural, private room and newborn intensive care"
+        },
+        "table": {
+          "head": [
+            {
+              "ar": "البند الإضافي",
+              "en": "Extra item"
+            },
+            {
+              "ar": "النطاق التقديري",
+              "en": "Estimated range"
+            },
+            {
+              "ar": "المصدر والتاريخ",
+              "en": "Source and date"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "إبرة الظهر",
+                "en": "Epidural"
+              },
+              {
+                "ar": "١٬٥٠٠ إلى ٣٬٥٠٠ ريال",
+                "en": "1,500 to 3,500 QAR"
+              },
+              {
+                "ar": "Qaremap: تقديرات سوقية (يونيو ٢٠٢٦)",
+                "en": "Qaremap: market estimates (June 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "ترقية إلى غرفة خاصة",
+                "en": "Private room upgrade"
+              },
+              {
+                "ar": "١٬٠٠٠ إلى ٣٬٠٠٠ ريال لليلة",
+                "en": "1,000 to 3,000 QAR per night"
+              },
+              {
+                "ar": "Qaremap: تقديرات سوقية (يونيو ٢٠٢٦)",
+                "en": "Qaremap: market estimates (June 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "العناية المركزة لحديثي الولادة",
+                "en": "Newborn intensive care"
+              },
+              {
+                "ar": "٢٬٠٠٠ إلى ٥٬٠٠٠ ريال أو أكثر يومياً",
+                "en": "2,000 to 5,000 QAR or more per day"
+              },
+              {
+                "ar": "Qaremap: تقديرات سوقية (يونيو ٢٠٢٦)",
+                "en": "Qaremap: market estimates (June 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "زيارة الطبيب المنفردة",
+                "en": "Doctor visit"
+              },
+              {
+                "ar": "٢٠٠ إلى ٥٠٠ ريال",
+                "en": "200 to 500 QAR"
+              },
+              {
+                "ar": "Qaremap: تقديرات سوقية (يونيو ٢٠٢٦)",
+                "en": "Qaremap: market estimates (June 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "السونار التفصيلي",
+                "en": "Detailed ultrasound scan"
+              },
+              {
+                "ar": "٤٠٠ إلى ٩٠٠ ريال",
+                "en": "400 to 900 QAR"
+              },
+              {
+                "ar": "Qaremap: تقديرات سوقية (يونيو ٢٠٢٦)",
+                "en": "Qaremap: market estimates (June 2026)"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "كثير من وثائق التأمين الخاص في قطر لا تغطي الولادة إلا بعد فترة انتظار من ١٠ إلى ١٢ شهراً، بحسب Qaremap في يونيو ٢٠٢٦. لذلك راجعوا الوثيقة قبل الحمل إن أمكن.",
+            "en": "Many private policies in Qatar cover birth only after a waiting period of 10 to 12 months, according to Qaremap in June 2026. Check the policy before pregnancy if you can."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "متى بدأت الوثيقة، ومتى تنتهي فترة الانتظار؟",
+            "en": "When did the policy start, and when does the waiting period end?"
+          },
+          {
+            "ar": "ما الحد الأعلى لتغطية الولادة، وهل يشمل القيصرية والعناية المركزة للمولود؟",
+            "en": "What is the limit for maternity, and does it include a caesarean and newborn intensive care?"
+          },
+          {
+            "ar": "أي مستشفيات داخل الشبكة، وكم تدفعون أنتم من الفاتورة؟",
+            "en": "Which hospitals are in the network, and what share of the bill do you pay?"
+          }
+        ],
+        "cites": [
+          "src8"
+        ],
+        "heading": {
+          "ar": "التأمين الصحي للولادة في قطر وفترة الانتظار",
+          "en": "Maternity insurance in Qatar and the waiting period"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "اطلبوا عرض السعر مكتوباً، لأن محتوى الباقات يختلف بين مستشفى وآخر. ويمكن للأب تسجيل كل سعر في [ميزانية الطفل](/father/baby-budget)، ثم تجهيز [حقيبة المستشفى](/father/hospital-bag).",
+            "en": "Ask for the quote in writing, because packages differ from one hospital to the next. The father can record each price in the [baby budget](/father/baby-budget), then prepare the [hospital bag](/father/hospital-bag)."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "هل يبقى السعر نفسه حتى موعد الولادة؟",
+            "en": "Does the price stay the same until the due date?"
+          },
+          {
+            "ar": "كم ليلة تشمل الباقة، وما درجة الغرفة؟",
+            "en": "How many nights does the package include, and in which room?"
+          },
+          {
+            "ar": "هل تشمل إبرة الظهر وأتعاب طبيب التخدير وطبيب الأطفال؟",
+            "en": "Does it include the epidural, the anaesthetist and the paediatrician?"
+          },
+          {
+            "ar": "كم زيارة وتحليل وسونار تشمل قبل الولادة؟",
+            "en": "How many visits, blood tests and scans before the birth are included?"
+          },
+          {
+            "ar": "كم يزيد السعر إذا تحولت الولادة الطبيعية إلى قيصرية؟",
+            "en": "How much does the price rise if a normal birth becomes a caesarean?"
+          },
+          {
+            "ar": "كم تكلفة اليوم في العناية المركزة إذا احتاجها المولود؟",
+            "en": "What does a day in intensive care cost if the newborn needs it?"
+          }
+        ],
+        "cites": [
+          "src4",
+          "src6",
+          "src8"
+        ],
+        "heading": {
+          "ar": "ستة أسئلة قبل حجز باقة الولادة",
+          "en": "Six questions before you book a birth package"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "راجعنا تسعة مصادر في ديسمبر ٢٠٢٦: بيان وزارة الصحة العامة، وصفحة البطاقة الصحية لمؤسسة حمد الطبية، وصفحة مستشفى أستر، وستة أدلة منشورة. كتبنا مع كل رقم مصدره وتاريخه، ولم نقدّر رقماً ناقصاً ولم نجمع أرقاماً من مصادر مختلفة.",
+            "en": "We checked nine sources in December 2026: the Ministry of Public Health statement, Hamad Medical Corporation's health card page, Aster Hospital's page, and six published guides. Each figure stands with its source and date. We did not estimate missing figures or add up figures from different sources."
+          },
+          {
+            "ar": "أعدّ هذه الصفحة فريق محتوى تطبيق نواة، ولم يكتبها أو يراجعها طبيب. أكّدوا السعر مع المستشفى، والقرار الطبي مع الطبيب المتابع.",
+            "en": "The Nawah content team prepared this page. No doctor wrote or reviewed it. Confirm the price with the hospital and any medical decision with your own doctor."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src2",
+          "src3",
+          "src4",
+          "src5",
+          "src6",
+          "src7",
+          "src8",
+          "src9"
+        ],
+        "heading": {
+          "ar": "كيف جمعنا هذه الأسعار؟",
+          "en": "How we collected these prices"
+        }
+      }
+    ],
+    "redFlags": {
+      "intro": {
+        "ar": "السعر ليس سبباً للتأخير أبداً: النزيف الشديد، أو نزول ماء الرأس قبل الأسبوع ٣٧، أو الصداع الشديد مع تشوّش الرؤية، أو قلّة حركة الجنين تعني التوجّه إلى أقرب مستشفى فوراً.",
+        "en": "Price is never a reason to wait: heavy bleeding, water breaking before week 37, severe headache with blurred vision, or the baby moving less means going to the nearest hospital now."
+      },
+      "items": [
+        {
+          "ar": "نزيف مهبلي شديد في أي مرحلة من مراحل الحمل.",
+          "en": "Heavy vaginal bleeding at any stage of pregnancy."
+        },
+        {
+          "ar": "نزول ماء الرأس قبل إتمام الأسبوع ٣٧ من الحمل.",
+          "en": "Water breaking before completing week 37 of pregnancy."
+        },
+        {
+          "ar": "صداع شديد مصحوب بتشوّش أو زغللة في الرؤية.",
+          "en": "Severe headache accompanied by blurred vision."
+        },
+        {
+          "ar": "انخفاض حركة الجنين عن معدله المعتاد.",
+          "en": "The baby moving less than usual."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "q": {
+          "ar": "كم تكلفة الولادة في مستشفى حمد للمقيمين؟",
+          "en": "How much is a birth at a Hamad hospital for residents?"
+        },
+        "a": {
+          "ar": "مع البطاقة الصحية من ٢٠٠ إلى ٣٠٠ ريال للطبيعية ونحو ٦٠٠ إلى ٨٠٠ ريال للقيصرية، بحسب دليل Doha Guides في نوفمبر ٢٠٢٥. لم نجد قائمة رسمية، فاسألوا مكتب المحاسبة في المستشفى قبل الولادة.",
+          "en": "With a health card, 200 to 300 QAR for a normal birth and around 600 to 800 QAR for a caesarean, according to Doha Guides in November 2025. We found no official list, so ask the hospital's billing office before the birth."
+        },
+        "cites": [
+          "src9"
+        ]
+      },
+      {
+        "q": {
+          "ar": "كم تكلفة الولادة في قطر بدون بطاقة صحية؟",
+          "en": "How much is a birth in Qatar without a health card?"
+        },
+        "a": {
+          "ar": "يذكر دليل Doha Guides نحو ١٬٠٠٠ ريال للطبيعية و٥٬٤٠٠ ريال للقيصرية في مستشفى حمد، مع ٤٠٠ ريال لليوم. ويذكر دليل QatarHowQA من ٥٬٠٠٠ إلى ١٥٬٠٠٠ ريال. لا توجد قائمة رسمية بين مصادرنا، فأكّدوا الرقم مع المستشفى.",
+          "en": "Doha Guides gives about 1,000 QAR for a normal birth and 5,400 QAR for a caesarean at Hamad Hospital, plus 400 QAR a day. QatarHowQA gives 5,000 to 15,000 QAR. None of our sources is an official list, so confirm the figure with the hospital."
+        },
+        "cites": [
+          "src5",
+          "src9"
+        ]
+      },
+      {
+        "q": {
+          "ar": "كم سعر الولادة في مستشفى سدرة؟",
+          "en": "How much is a birth at Sidra Medicine?"
+        },
+        "a": {
+          "ar": "نحو ١٩٬٦٠٠ ريال للطبيعية ونحو ٣٣٬٧٠٠ ريال أو أكثر للقيصرية، بحسب شركة قطر للتأمين في سبتمبر ٢٠٢٦. ويذكر دليل Alea Care نطاقاً أوسع يصل إلى ٤٥٬٠٠٠ ريال للقيصرية.",
+          "en": "About 19,600 QAR for a normal birth and about 33,700 QAR or more for a caesarean, according to Qatar Insurance Company in September 2026. Alea Care's guide gives a wider range that reaches 45,000 QAR for a caesarean."
+        },
+        "cites": [
+          "src4",
+          "src7"
+        ]
+      },
+      {
+        "q": {
+          "ar": "كم سعر الولادة في مستشفى أستر قطر؟",
+          "en": "How much is a birth at Aster Hospital Qatar?"
+        },
+        "a": {
+          "ar": "١١٬٩٩٩ ريالاً للطبيعية مع إقامة يومين، و١٧٬٦٠٠ ريال للقيصرية مع إقامة ثلاثة أيام، بحسب صفحة المستشفى التي راجعناها في ديسمبر ٢٠٢٦. السعر لفترة محدودة.",
+          "en": "11,999 QAR for a normal birth with a two-day stay, and 17,600 QAR for a caesarean with a three-day stay, according to the hospital's page as we read it in December 2026. The price is for a limited time."
+        },
+        "cites": [
+          "src6"
+        ]
+      },
+      {
+        "q": {
+          "ar": "كم سعر الولادة في مستشفى ذا فيو قطر؟",
+          "en": "How much is a birth at The View Hospital Qatar?"
+        },
+        "a": {
+          "ar": "٢١٬٩٠٠ ريال للولادة الطبيعية و٣٦٬٠٠٠ ريال للقيصرية، للأم والمولود، بحسب دليل Alea Care بأسعار ديسمبر ٢٠٢٦. اطلبوا من المستشفى قائمة مكتوبة بما تشمله الباقة.",
+          "en": "21,900 QAR for a normal birth and 36,000 QAR for a caesarean, mother and baby, according to Alea Care's guide with December 2026 prices. Ask the hospital for a written list of what the package includes."
+        },
+        "cites": [
+          "src7"
+        ]
+      },
+      {
+        "q": {
+          "ar": "متى يغطي التأمين الخاص الولادة في قطر؟",
+          "en": "When does private insurance cover birth in Qatar?"
+        },
+        "a": {
+          "ar": "غالباً بعد فترة انتظار من ١٠ إلى ١٢ شهراً من بدء الوثيقة، بحسب Qaremap في يونيو ٢٠٢٦. تختلف الوثائق، فاسألوا شركتكم عن التاريخ وعن الحد الأعلى للتغطية.",
+          "en": "Often after a waiting period of 10 to 12 months from the start of the policy, according to Qaremap in June 2026. Policies differ, so ask your insurer for the date and the coverage limit."
+        },
+        "cites": [
+          "src8"
+        ]
+      }
+    ],
+    "cta": {
+      "body": {
+        "ar": "في حساب الأب على تطبيق نواة قائمة جاهزة لميزانية الطفل: الولادة والتخدير وأول زيارة لطبيب الأطفال والفحوصات. يكتب الأب السعر الذي أخبركم به المستشفى، ويرى المتوقع والفعلي والمتبقي بعملته. لا يعرض التطبيق أسعاراً ولا يحجز مواعيد.",
+        "en": "The father's account in the Nawah app has a ready baby budget list: delivery, anaesthesia, the first paediatrician visit and check-ups. The father writes in the price the hospital gave you and sees expected, actual and remaining amounts in his currency. The app shows no prices and books nothing."
+      },
+      "button": {
+        "ar": "حمِّلوا تطبيق الحمل",
+        "en": "Download the pregnancy app"
+      },
+      "headline": {
+        "ar": "رتّبوا أرقام الولادة في ميزانية الطفل",
+        "en": "Keep your birth figures in the baby budget"
+      }
+    },
+    "citations": [
+      {
+        "id": "src1",
+        "org": "Ministry of Public Health / Qatar News Agency (QNA)",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "وزارة الصحة العامة تعلن آلية تطبيق الرسوم (٤ أكتوبر ٢٠٢٣)",
+          "en": "MoPH Announces Mechanism of Applying Fees (4 October 2023)"
+        },
+        "url": "https://www.qna.org.qa/en/News-Area/News/2023-10/04/0069-moph-announces-mechanism-of-applying-fees,-charges-for-medical-treatment-services-at-phcc,-hmc"
+      },
+      {
+        "id": "src2",
+        "org": "Hamad Medical Corporation",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "البطاقة الصحية: مؤسسة حمد الطبية",
+          "en": "Health Card, Hamad Medical Corporation"
+        },
+        "url": "https://hamad.qa/EN/Hospitals-and-services/Heart%20Hospital/Patients%20and%20Visitors/General_information/Pages/Health-Card.aspx"
+      },
+      {
+        "id": "src3",
+        "org": "QatarAlive",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "دليل البطاقة الصحية في حمد قطر ٢٠٢٦ (أكتوبر ٢٠٢٦)",
+          "en": "Hamad Health Card Qatar 2026 (October 2026)"
+        },
+        "url": "https://qataralive.com/qid-instead-of-health-card-in-qatar-guide/"
+      },
+      {
+        "id": "src4",
+        "org": "Qatar Insurance Company (QIC)",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "مستشفيات الولادة في قطر (٢١ سبتمبر ٢٠٢٦)",
+          "en": "Maternity hospitals in Qatar (21 September 2026)"
+        },
+        "url": "https://qic.online/en/blog/healthcare/maternity-hospitals-qatar"
+      },
+      {
+        "id": "src5",
+        "org": "QatarHowQA",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "الحمل والولادة في قطر (يناير ٢٠٢٦)",
+          "en": "Pregnancy and Baby Delivery In Qatar (January 2026)"
+        },
+        "url": "https://qatarhowqa.com/baby-delivery-in-qatar/"
+      },
+      {
+        "id": "src6",
+        "org": "Aster Hospital Qatar",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "باقة أستر نيرتشر: مستشفى أستر قطر",
+          "en": "Aster Nurture"
+        },
+        "url": "https://www.aster.qa/aster-nurture/"
+      },
+      {
+        "id": "src7",
+        "org": "Alea Care",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "الولادة في قطر: التكاليف والعيادات والتأمين (ديسمبر ٢٠٢٦)",
+          "en": "Giving Birth in Qatar: costs, clinics and insurance (December 2026)"
+        },
+        "url": "https://alea.care/blog/(2026)-giving-birth-in-qatar-costs-clinics-and-insurance-coverage"
+      },
+      {
+        "id": "src8",
+        "org": "Qaremap",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "كم تبلغ تكلفة الولادة في قطر؟ (يونيو ٢٠٢٦)",
+          "en": "How Much Does It Cost to Give Birth in Qatar? (June 2026)"
+        },
+        "url": "https://qaremap.com/blog/cost-giving-birth-qatar/"
+      },
+      {
+        "id": "src9",
+        "org": "Doha Guides",
+        "title": {
+          "ar": "الحمل والولادة في قطر: دليل كامل (١٣ نوفمبر ٢٠٢٥)",
+          "en": "Pregnancy and Baby Delivery In Qatar: Full Guide (13 November 2025)"
+        },
+        "url": "https://www.dohaguides.com/baby-delivery-in-qatar",
+        "retrieved": "2026-12-31"
+      }
+    ],
+    "keywords": [
+      "تكاليف الولادة في قطر",
+      "تكاليف الولادة في مستشفى حمد قطر",
+      "تكلفة الولادة في قطر",
+      "أسعار الولادة في المستشفيات الخاصة في قطر",
+      "التأمين الصحي للولادة في قطر",
+      "أسعار الولادة في مستشفى سدرة"
+    ],
+    "related": [
+      "/ar/articles/birth_cost/birth-cost-in-kuwait",
+      "/ar/articles/birth_cost/birth-cost-in-uae",
+      "/ar/father/baby-budget",
+      "/ar/father/labour-signs"
+    ],
+    "updated": "2026-12-31",
+    "datePublished": "2026-12-30"
   },
   {
     "cluster": "birth_cost",
@@ -2552,7 +4184,9 @@
       "/ar/father/baby-budget",
       "/ar/articles/birth_cost/saudi-arabia-birth-cost-2026",
       "/ar/articles/csection/c-section-vs-vaginal-birth",
-      "/ar/father/hospital-bag"
+      "/ar/father/hospital-bag",
+      "/ar/articles/birth_cost/birth-cost-in-kuwait",
+      "/ar/articles/birth_cost/birth-cost-in-qatar"
     ],
     "updated": "2026-12-29",
     "datePublished": "2026-12-17"
@@ -5520,7 +7154,9 @@
       "/ar/articles/birth_cost/saudi-health-insurance-childbirth",
       "/ar/articles/newborn_admin/newborn-registration-saudi-arabia",
       "/ar/father/baby-budget",
-      "/ar/articles/csection/c-section-vs-vaginal-birth"
+      "/ar/articles/csection/c-section-vs-vaginal-birth",
+      "/ar/articles/birth_cost/birth-cost-in-kuwait",
+      "/ar/articles/birth_cost/birth-cost-in-qatar"
     ],
     "updated": "2026-12-29",
     "datePublished": "2026-10-05"
@@ -6160,7 +7796,8 @@
       "/ar/father/baby-budget",
       "/ar/articles/csection/c-section-vs-vaginal-birth",
       "/ar/articles/newborn_admin/registering-newborn-in-egypt",
-      "/ar/articles/newborn_admin/maternity-leave-in-egypt"
+      "/ar/articles/newborn_admin/maternity-leave-in-egypt",
+      "/ar/articles/birth_cost/pregnancy-scan-cost-in-egypt"
     ],
     "updated": "2026-12-29",
     "datePublished": "2026-10-05"
@@ -22385,7 +24022,8 @@
       "/ar/articles/newborn_admin/registering-newborn-in-egypt",
       "/ar/articles/birth_cost/birth-cost-in-egypt",
       "/ar/articles/postpartum/postpartum-recovery",
-      "/ar/father/baby-budget"
+      "/ar/father/baby-budget",
+      "/ar/articles/birth_cost/pregnancy-scan-cost-in-egypt"
     ],
     "updated": "2026-12-29",
     "datePublished": "2026-12-17"
@@ -23792,6 +25430,971 @@
     "datePublished": "2026-09-16"
   },
   {
+    "cluster": "birth_cost",
+    "slug": "pregnancy-scan-cost-in-egypt",
+    "published": true,
+    "hero": {
+      "src": "/articles/pregnancy-scan-cost-in-egypt-hero.jpg",
+      "photographer": "Pavel Danilyuk",
+      "photographerUrl": "https://www.pexels.com/@pavel-danilyuk",
+      "pexelsUrl": "https://www.pexels.com/photo/a-woman-holding-an-ultrasound-image-7055905/",
+      "width": 5607,
+      "height": 3743,
+      "alt": {
+        "ar": "يدا امرأة تمسكان شريطاً من ثلاث صور سونار للجنين",
+        "en": "A woman's hands holding a strip of three pregnancy scan pictures"
+      }
+    },
+    "eyebrow": {
+      "ar": "تكلفة الولادة والمتابعة في مصر",
+      "en": "Birth and antenatal care costs in Egypt"
+    },
+    "title": {
+      "ar": "سعر السونار للحامل وتحاليل الحمل في مصر: الأسعار المعلنة وما تقدمه الدولة مجاناً",
+      "en": "Pregnancy ultrasound and lab test prices in Egypt, and what the state offers free"
+    },
+    "metaTitle": {
+      "ar": "سعر السونار للحامل وتحاليل الحمل في مصر | نواة",
+      "en": "Pregnancy ultrasound and test costs in Egypt | Nawah"
+    },
+    "description": {
+      "ar": "سعر السونار للحامل في مصر: ٣٥٠ جنيهاً للعادي في طنطا و٦٠٠ للدوبلر في الدقي، مع أسعار التحاليل وكشف الطبيب وما تقدمه الدولة مجاناً.",
+      "en": "Pregnancy ultrasound in Egypt: 350 EGP for a normal scan in Tanta, 600 EGP for Doppler in Dokki, with lab test prices, visit fees and free state checks."
+    },
+    "standfirst": {
+      "ar": "وجدنا سعر السونار العادي للحامل في مصر بـ٣٥٠ جنيهاً في مركز بطنطا، والدوبلر بـ٦٠٠ جنيه في الدقي، والدوبلر رباعي الأبعاد للتوأم بـ١٬٦٠٠ جنيه في الشيخ زايد. وتقدم الدولة كشفاً وتحاليل مجانية للحامل في وحدات الرعاية الأولية. آخر مراجعة للأسعار: ديسمبر ٢٠٢٦.",
+      "en": "We found a normal pregnancy ultrasound in Egypt at 350 EGP in Tanta, a Doppler scan at 600 EGP in Dokki, and a 4D Doppler scan for twins at 1,600 EGP in Sheikh Zayed. The state gives pregnant women a free examination and blood tests at primary health units. Prices last checked in December 2026."
+    },
+    "sections": [
+      {
+        "body": [
+          {
+            "ar": "يبلغ سعر السونار للحامل ٣٥٠ جنيهاً للسونار العادي بمركز الأندلس في طنطا عبر منصة «استشاري». وفي عروض عيادات الخمائل بالشيخ زايد المنشورة على موقع «عالم الأسعار» بتاريخ ١٨ ديسمبر ٢٠٢٦ يصل دوبلر التوأم إلى ١٬٦٠٠ جنيه. آخر مراجعة للأسعار: ديسمبر ٢٠٢٦.",
+            "en": "A standard pregnancy ultrasound costs 350 EGP at Al Andalus centre in Tanta through Esteshary. In offers at Al Khamayl clinics in Sheikh Zayed reported by pricesworld on 18 December 2026, a twins scan with 4D Doppler reaches 1,600 EGP. Last price review: December 2026."
+          },
+          {
+            "ar": "هذه أمثلة من أماكن مسماة أو متوسطات من مواقع أسعار، وليست سعراً موحداً في مصر. وتوضح منصة «استشاري» أن أسعارها تشمل الخصم وأن كل معمل يحدّث أسعاره بنفسه. لا نجمع هذه الأرقام في تكلفة إجمالية، لأن كل فحص له جهة وتوقيت.",
+            "en": "These are examples from named places or averages from price sites, not one price for all of Egypt. Esteshary says its prices include the discount and that each lab updates its own. We do not add them up into a total, because each check has its own provider and timing."
+          },
+          {
+            "ar": "تحدد عيادات بي كير في الدقي سعر أشعة الدوبلر للحامل بمبلغ ٦٠٠ جنيه وفق تحديث سبتمبر ٢٠٢٦. ويذكر موقع «دليل الأسعار» بتاريخ ٢٣ نوفمبر ٢٠٢٦ نطاقاً بين ٥٠٠ و١٬٥٠٠ جنيه لأشعة 4D بمفردها دون تسمية مصدر. أما السونار التفصيلي فلم يُعثر له على سعر منشور في مصر، ويوضح الجدول التالي كل مثال بتفاصيله.",
+            "en": "B.Care Clinics in Dokki lists a pregnancy Doppler scan at 600 EGP, updated in September 2026. Pricedalil gives a range of 500 to 1,500 EGP for a 4D scan alone on 23 November 2026 without naming a source. No published price was found in Egypt for the detailed anomaly scan, and the table below lists each example with its details."
+          }
+        ],
+        "cites": [
+          "src2",
+          "src3",
+          "src4",
+          "src5"
+        ],
+        "heading": {
+          "ar": "سعر السونار للحامل في مصر وأمثلة الأسعار المعلنة",
+          "en": "Pregnancy ultrasound prices in Egypt and published examples"
+        },
+        "table": {
+          "head": [
+            {
+              "ar": "نوع السونار",
+              "en": "Scan type"
+            },
+            {
+              "ar": "مثال السعر",
+              "en": "Example price"
+            },
+            {
+              "ar": "المكان والمصدر والتاريخ",
+              "en": "Place, source, and date"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "سونار حمل عادي",
+                "en": "Pregnancy ultrasound"
+              },
+              {
+                "ar": "٣٥٠ جنيهاً بالخصم",
+                "en": "350 EGP (discounted)"
+              },
+              {
+                "ar": "مركز الأندلس بطنطا عبر منصة «استشاري» (تحديث المعمل، ديسمبر ٢٠٢٦)",
+                "en": "Al Andalus in Tanta via Esteshary (self-updated, Dec 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "أشعة الدوبلر للحامل",
+                "en": "Pregnancy Doppler scan"
+              },
+              {
+                "ar": "٦٠٠ جنيه",
+                "en": "600 EGP"
+              },
+              {
+                "ar": "عيادات بي كير بالدقي (تحديث سبتمبر ٢٠٢٦)",
+                "en": "B.Care Clinics in Dokki (updated Sep 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "سونار مع دوبلر ثنائي الأبعاد",
+                "en": "Scan with 2D Doppler"
+              },
+              {
+                "ar": "١٬٢٠٠ بدلاً من ٢٬٢٠٠ جنيه",
+                "en": "1,200 instead of 2,200 EGP"
+              },
+              {
+                "ar": "عيادات الخمائل بالشيخ زايد عبر pricesworld (١٨ ديسمبر ٢٠٢٦)",
+                "en": "Al Khamayl in Sheikh Zayed via pricesworld (18 Dec 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "سونار مع دوبلر رباعي الأبعاد",
+                "en": "Scan with 4D Doppler"
+              },
+              {
+                "ar": "١٬٤٠٠ بدلاً من ٢٬٤٠٠ جنيه",
+                "en": "1,400 instead of 2,400 EGP"
+              },
+              {
+                "ar": "عيادات الخمائل بالشيخ زايد عبر pricesworld (١٨ ديسمبر ٢٠٢٦)",
+                "en": "Al Khamayl in Sheikh Zayed via pricesworld (18 Dec 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "توأم مع دوبلر رباعي الأبعاد",
+                "en": "Twins with 4D Doppler"
+              },
+              {
+                "ar": "١٬٦٠٠ بدلاً من ٢٬٥٠٠ جنيه",
+                "en": "1,600 instead of 2,500 EGP"
+              },
+              {
+                "ar": "عيادات الخمائل بالشيخ زايد عبر pricesworld (١٨ ديسمبر ٢٠٢٦)",
+                "en": "Al Khamayl in Sheikh Zayed via pricesworld (18 Dec 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "أشعة 4D بمفردها",
+                "en": "4D scan alone"
+              },
+              {
+                "ar": "٥٠٠ إلى ١٬٥٠٠ جنيه",
+                "en": "500 to 1,500 EGP"
+              },
+              {
+                "ar": "موقع Pricedalil دون مصدر (٢٣ نوفمبر ٢٠٢٦)",
+                "en": "Pricedalil without named source (23 Nov 2026)"
+              }
+            ],
+            [
+              {
+                "ar": "السونار التفصيلي",
+                "en": "Detailed (anomaly) scan"
+              },
+              {
+                "ar": "لم نجد سعراً منشوراً",
+                "en": "We found no published price"
+              },
+              {
+                "ar": "اسألوا المركز بالاسم قبل الحجز (ديسمبر ٢٠٢٦)",
+                "en": "Ask the centre by name before booking (Dec 2026)"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "صرح عضو بمجلس نقابة الأطباء في مصر يوم ٢٦ مايو ٢٠٢٦ بأن كشف الأخصائي لا يقل عن ٥٠٠ جنيه، وأن كشف الاستشاري يبدأ من ١٬٠٠٠ جنيه. ويمثل هذا الرقم تصريحاً للعضو نقله موقع إيجيبت تليجراف، وليس لائحة أسعار رسمية معتمدة. وتنخفض رسوم الكشف بصورة واضحة في المستشفيات الحكومية ومبادرات الأمانة الطبية.",
+            "en": "A council member of Egypt's Doctors Syndicate stated on 26 May 2026 that a specialist visit should not be less than 500 EGP and a consultant visit starts from 1,000 EGP. As reported by Egypt Telegraph, this is the member's statement rather than an official price list. Consultation fees drop sharply in public hospitals and Medical Amanah initiatives."
+          },
+          {
+            "ar": "ويتغير سعر الزيارة في العيادة الخاصة إذا أجرى الطبيب السونار أثناء الكشف. فبحسب التصريح نفسه، يضيف السونار العادي نحو ٣٠٠ جنيه، ويضيف جهاز الإيكو أو 4D ما لا يقل عن ٥٠٠ جنيه.",
+            "en": "The price of a private visit changes when the doctor does a scan during it. According to the same statement, a normal ultrasound adds about 300 EGP, and an Echo or 4D device adds at least 500 EGP."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "كشف الأخصائي بالعيادات الخاصة: لا يقل عن ٥٠٠ جنيه حسب تصريح عضو مجلس نقابة الأطباء في ٢٦ مايو ٢٠٢٦.",
+            "en": "Specialist visit in private clinics: not less than 500 EGP according to the Doctors Syndicate council member on 26 May 2026."
+          },
+          {
+            "ar": "كشف الاستشاري بالعيادات الخاصة: يبدأ من ١٬٠٠٠ جنيه وفق التصريح النقابي نفسه، وهو ليس تسعيرة رسمية.",
+            "en": "Consultant visit in private clinics: starts from 1,000 EGP per the same statement, which is not an official tariff."
+          },
+          {
+            "ar": "كشف الاستشاري بالمستشفيات العامة والمركزية: تبلغ تكلفته نحو ١٠ جنيهات وفق التصريح المنشور في إيجيبت تليجراف.",
+            "en": "Consultant visit in public and central hospitals: costs about 10 EGP according to the statement in Egypt Telegraph."
+          },
+          {
+            "ar": "كشف مبادرات الأمانة الطبية: يصل متوسطه إلى ٥٠ جنيهاً للزيارة.",
+            "en": "Medical Amanah initiatives: the visit averages 50 EGP."
+          },
+          {
+            "ar": "خدمات الطوارئ بالمستشفيات العامة: مجانية وفق تصريح عضو مجلس نقابة الأطباء.",
+            "en": "Emergency services in public hospitals: free, according to the Doctors Syndicate council member."
+          }
+        ],
+        "cites": [
+          "src1"
+        ],
+        "heading": {
+          "ar": "بكم سعر السونار للحامل مع كشف الطبيب الخاص والحكومي",
+          "en": "Pregnancy scan and doctor visit costs in private and public clinics"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "في الأمثلة التي وجدناها، سعر السونار 4d للحامل والدوبلر أعلى من السونار العادي. فالعادي بـ٣٥٠ جنيهاً في طنطا، والدوبلر بـ٦٠٠ جنيه في الدقي. وتصل عروض الشيخ زايد للدوبلر مع 4D إلى ١٬٤٠٠ جنيه لجنين واحد و١٬٦٠٠ جنيه للتوأم.",
+            "en": "In the examples we found, 4D and Doppler scans cost more than a normal ultrasound. The normal scan is 350 EGP in Tanta and Doppler is 600 EGP in Dokki. Offers in Sheikh Zayed for Doppler with 4D reach 1,400 EGP for one baby and 1,600 EGP for twins."
+          },
+          {
+            "ar": "السونار العادي فحص بالموجات فوق الصوتية لمتابعة الحمل وتقدير عمره في المراحل المبكرة. وتعرض هيئة الخدمات الصحية البريطانية (NHS) السونار الأول بين الأسبوعين ١١ و١٤ لتحديد عمر الحمل. أما في مصر فيذكر عضو نقابة الأطباء أن السونار العادي يزيد الكشف بنحو ٣٠٠ جنيه.",
+            "en": "A normal ultrasound checks the pregnancy and dates it in early stages. The UK National Health Service (NHS) offers the first scan at 11 to 14 weeks to date the pregnancy. In Egypt, the Doctors Syndicate council member notes that a normal ultrasound adds about 300 EGP to a clinic visit."
+          },
+          {
+            "ar": "يضيف جهاز الإيكو أو 4D إلى سعر الكشف ٥٠٠ جنيه على الأقل، بحسب عضو نقابة الأطباء. أما أشعة 4D وحدها فيذكر لها موقع «دليل الأسعار» نطاقاً من ٥٠٠ إلى ١٬٥٠٠ جنيه من دون تسمية مصدر. اسألوا الطبيب أولاً هل تحتاج الحامل إلى هذا النوع أم يكفي السونار العادي.",
+            "en": "An Echo or 4D device adds at least 500 EGP to a visit, according to the syndicate member. For a 4D scan alone, Pricedalil gives a range of 500 to 1,500 EGP without naming a source. Ask the doctor first whether this type is needed or a normal ultrasound is enough."
+          },
+          {
+            "ar": "السونار التفصيلي هو فحص الأسبوع العشرين، وتعرضه هيئة الخدمات الصحية البريطانية (NHS) بين الأسبوعين ١٨ و٢١. يبحث الفحص عن ١١ حالة، منها تشقق العمود الفقري المفتوح والشفة الأرنبية ومشكلات القلب الخطيرة. وتشرح صفحة [سونار الأسبوع العشرين](/father/scan-20-weeks) ما يحدث فيه. لم نجد له سعراً منشوراً في مصر، فاسألوا المركز عنه بهذا الاسم.",
+            "en": "The detailed scan is the 20-week scan, which the UK National Health Service (NHS) offers between 18 and 21 weeks. It looks for 11 conditions, including open spina bifida, cleft lip and serious heart problems. Our page on the [20-week scan](/father/scan-20-weeks) explains what happens. We found no published price for it in Egypt, so ask the centre for it by name."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src3",
+          "src4",
+          "src5",
+          "src14",
+          "src15"
+        ],
+        "heading": {
+          "ar": "سعر السونار 4d للحامل والفرق بين السونار العادي والدوبلر والتفصيلي",
+          "en": "4D pregnancy scan price and differences between normal, Doppler, and detailed scans"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "تختلف أسعار تحاليل الحمل في مصر بين متوسطات سلاسل المعامل الكبرى وأسعار المعامل الفردية بعد الخصم. فقد نشر موقع «عالم الأسعار» بتاريخ ١٨ ديسمبر ٢٠٢٦ متوسطات للتحاليل في المعامل الكبرى دون تسمية مصدر لتلك الأرقام. وفي المقابل تعرض منصة «استشاري» أسعاراً بعد الخصم عبر معامل محددة يحدّث كل منها أسعاره بنفسه.",
+            "en": "Pregnancy lab test prices in Egypt differ between large lab chain averages and discounted individual labs. On 18 December 2026, pricesworld published average prices at large lab chains without naming a source. By contrast, Esteshary shows discounted prices across listed labs, where each lab updates its own pricing."
+          },
+          {
+            "ar": "تختلف الأسعار كثيراً بين معمل وآخر، لذلك قارنوا أكثر من معمل قبل التحليل. فصورة الدم الكاملة على منصة «استشاري» بين ١٠٠ و٢٨٠ جنيهاً في ٢٠ معملاً، ومتوسطها ١٤٠ جنيهاً على «عالم الأسعار». أما تحليل التهاب الكبد بي (HBsAg) فبين ٨٥ و٧٥٠ جنيهاً في ١٢ معملاً.",
+            "en": "Prices vary widely between labs, so compare more than one before the test. A CBC costs 100 to 280 EGP across 20 labs on Esteshary, against an average of 140 EGP on pricesworld. The hepatitis B test (HBsAg) runs from 85 to 750 EGP across 12 labs."
+          }
+        ],
+        "cites": [
+          "src2",
+          "src6",
+          "src7",
+          "src8",
+          "src9",
+          "src10"
+        ],
+        "heading": {
+          "ar": "أسعار تحاليل الحمل الأساسية في المعامل المصرية",
+          "en": "Basic pregnancy lab test prices in Egyptian laboratories"
+        },
+        "table": {
+          "head": [
+            {
+              "ar": "التحليل",
+              "en": "Lab test"
+            },
+            {
+              "ar": "متوسط معامل كبرى دون مصدر (pricesworld، ١٨ ديسمبر ٢٠٢٦)",
+              "en": "Large chain average, no source named (pricesworld, 18 Dec 2026)"
+            },
+            {
+              "ar": "النطاق بعد الخصم (منصة «استشاري»)",
+              "en": "Discounted range (Esteshary)"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "صورة الدم الكاملة (CBC)",
+                "en": "Complete blood count (CBC)"
+              },
+              {
+                "ar": "١٤٠ جنيهاً",
+                "en": "140 EGP"
+              },
+              {
+                "ar": "١٠٠ إلى ٢٨٠ جنيهاً (٢٠ معملاً)",
+                "en": "100 to 280 EGP (20 labs)"
+              }
+            ],
+            [
+              {
+                "ar": "تحليل البول الكامل",
+                "en": "Complete urine analysis"
+              },
+              {
+                "ar": "٨٠ جنيهاً",
+                "en": "80 EGP"
+              },
+              {
+                "ar": "من ٣٥ جنيهاً (١٨ معملاً)",
+                "en": "From 35 EGP (18 labs)"
+              }
+            ],
+            [
+              {
+                "ar": "فصيلة الدم وRh",
+                "en": "Blood group with Rh"
+              },
+              {
+                "ar": "٩٠ جنيهاً",
+                "en": "90 EGP"
+              },
+              {
+                "ar": "لم نجمع له رقماً",
+                "en": "No figure collected"
+              }
+            ],
+            [
+              {
+                "ar": "سكر الصائم",
+                "en": "Fasting blood sugar"
+              },
+              {
+                "ar": "٧٠ جنيهاً",
+                "en": "70 EGP"
+              },
+              {
+                "ar": "لم نجمع له رقماً",
+                "en": "No figure collected"
+              }
+            ],
+            [
+              {
+                "ar": "الحمل الرقمي (β-hCG)",
+                "en": "Pregnancy blood test (β-hCG)"
+              },
+              {
+                "ar": "١٢٠ جنيهاً",
+                "en": "120 EGP"
+              },
+              {
+                "ar": "لم نجمع له رقماً",
+                "en": "No figure collected"
+              }
+            ],
+            [
+              {
+                "ar": "مخزون الحديد (الفيريتين)",
+                "en": "Iron store (ferritin)"
+              },
+              {
+                "ar": "٢٦٠ جنيهاً",
+                "en": "260 EGP"
+              },
+              {
+                "ar": "لم نجمع له رقماً",
+                "en": "No figure collected"
+              }
+            ],
+            [
+              {
+                "ar": "فيتامين د",
+                "en": "Vitamin D"
+              },
+              {
+                "ar": "٨٥٠ جنيهاً",
+                "en": "850 EGP"
+              },
+              {
+                "ar": "لم نجمع له رقماً",
+                "en": "No figure collected"
+              }
+            ],
+            [
+              {
+                "ar": "الغدة الدرقية (TSH)",
+                "en": "Thyroid (TSH)"
+              },
+              {
+                "ar": "١٤٠ جنيهاً",
+                "en": "140 EGP"
+              },
+              {
+                "ar": "لم نجمع له رقماً",
+                "en": "No figure collected"
+              }
+            ],
+            [
+              {
+                "ar": "التهاب الكبد بي (HBsAg)",
+                "en": "Hepatitis B (HBsAg)"
+              },
+              {
+                "ar": "غير مذكور",
+                "en": "Not given"
+              },
+              {
+                "ar": "٨٥ إلى ٧٥٠ جنيهاً (١٢ معملاً)",
+                "en": "85 to 750 EGP (12 labs)"
+              }
+            ],
+            [
+              {
+                "ar": "التوكسوبلازما (IgG وIgM معاً)",
+                "en": "Toxoplasma (IgG and IgM together)"
+              },
+              {
+                "ar": "غير مذكور",
+                "en": "Not given"
+              },
+              {
+                "ar": "٣٠٠ جنيه (معمل واحد)",
+                "en": "300 EGP (1 lab)"
+              }
+            ],
+            [
+              {
+                "ar": "الحصبة الألمانية (IgG وIgM معاً)",
+                "en": "Rubella (IgG and IgM together)"
+              },
+              {
+                "ar": "غير مذكور",
+                "en": "Not given"
+              },
+              {
+                "ar": "٣٠٠ جنيه (معمل واحد)",
+                "en": "300 EGP (1 lab)"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "توفر المبادرة الرئاسية للعناية بصحة الأم والجنين كشفاً طبياً وتحاليل وتطعيمات مجانية في جميع محافظات مصر. وبحسب تقرير لموقع بانكر نيوز بتاريخ ٢٥ يوليو ٢٠٢٦، تغطي المبادرة الفحص الطبي الشامل وقياس الطول والوزن وضغط الدم. وأوضح تقرير البوابة نيوز بتاريخ ٢٩ نوفمبر ٢٠٢٥ وجود الخدمة في كل وحدات الرعاية الأولية ومراكز الأمومة والطفولة.",
+            "en": "Egypt's Presidential Initiative for the Health of Mother and Baby provides free medical check-ups, tests, and vaccines across all governorates. According to Banker News on 25 July 2026, the initiative covers a full examination plus height, weight, and blood pressure checks. Al-Bawaba News reported on 29 November 2025 that services run in all primary health care units and mother-and-child centres."
+          },
+          {
+            "ar": "تجرى كل فحوصات المبادرة في سرية تامة ولا تتم إلا بعد موافقة السيدة الحامل. وتفحص تحاليل الدم والبول الأنيميا والالتهابات والأمراض المنتقلة: التهاب الكبد بي وفيروس نقص المناعة البشري والزهري. كما تحدد المبادرة حاجة الأم لحقنة Anti-D بعد الولادة، وتصرف لها الفيتامينات وتطعيم التيتانوس.",
+            "en": "All initiative tests are confidential and require the pregnant woman's consent. Blood and urine tests screen for anaemia, infections, and transmissible diseases: hepatitis B, HIV, and syphilis. The service also checks whether the mother needs an Anti-D injection after birth and provides vitamins and the tetanus vaccine."
+          },
+          {
+            "ar": "للسؤال عن أقرب وحدة صحية اتصلوا بالخط الساخن ١٠٥ أو ١٥٣٣٥. ولا يذكر التقريران السونار ضمن خدمات المبادرة، لذلك اسألوا الوحدة الصحية مباشرة هل السونار متاح فيها.",
+            "en": "To ask about the nearest unit, call hotline 105 or 15335. Neither report mentions ultrasound among the free services, so ask the health unit directly whether it is available there."
+          }
+        ],
+        "cites": [
+          "src11",
+          "src12"
+        ],
+        "heading": {
+          "ar": "التحاليل والفحوصات المجانية للحامل في مبادرة الدولة",
+          "en": "Free pregnancy tests and check-ups under the state initiative"
+        },
+        "table": {
+          "head": [
+            {
+              "ar": "الفحص أو الخدمة",
+              "en": "Check or service"
+            },
+            {
+              "ar": "المتاح مجاناً من الدولة",
+              "en": "Free from the state"
+            },
+            {
+              "ar": "ما يجب السؤال عنه",
+              "en": "What to ask about"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ar": "الكشف والقياسات الحيوية",
+                "en": "Full exam and vitals"
+              },
+              {
+                "ar": "كشف شامل وطول ووزن وضغط الدم بالوحدات والمراكز",
+                "en": "Full exam, height, weight, and blood pressure at units and centres"
+              },
+              {
+                "ar": "مواعيد استقبال الحوامل بالوحدة",
+                "en": "Clinic hours for antenatal visits at your unit"
+              }
+            ],
+            [
+              {
+                "ar": "تحاليل الدم والبول",
+                "en": "Blood and urine tests"
+              },
+              {
+                "ar": "تحاليل الأنيميا والالتهابات والتهاب الكبد بي وفيروس نقص المناعة البشري والزهري، وتقييم الحاجة إلى حقنة Anti-D",
+                "en": "Tests for anaemia, infections, hepatitis B, HIV and syphilis, and the Anti-D check"
+              },
+              {
+                "ar": "التحاليل غير المذكورة مثل فيتامين د والفيريتين والتوكسوبلازما والغدة الدرقية",
+                "en": "Tests not mentioned, such as vitamin D, ferritin, Toxoplasma, or thyroid"
+              }
+            ],
+            [
+              {
+                "ar": "التطعيم والفيتامينات",
+                "en": "Vaccine and vitamins"
+              },
+              {
+                "ar": "تطعيم التيتانوس والفيتامينات",
+                "en": "Tetanus vaccine and vitamins"
+              },
+              {
+                "ar": "مواعيد الجرعات التالية بالوحدة",
+                "en": "Schedule for follow-up doses at the unit"
+              }
+            ],
+            [
+              {
+                "ar": "السونار للحامل",
+                "en": "Pregnancy ultrasound"
+              },
+              {
+                "ar": "السونار غير مذكور في تقارير المبادرة",
+                "en": "Ultrasound is not mentioned in initiative reports"
+              },
+              {
+                "ar": "هل يتوفر جهاز سونار بالوحدة وهل يشمل التفصيلي",
+                "en": "Whether an ultrasound machine is available at the unit and whether detailed scans are offered"
+              }
+            ]
+          ]
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "توصي منظمة الصحة العالمية (WHO) بثماني زيارات للرعاية الصحية في الحمل، وبفحص سونار واحد قبل الأسبوع ٢٤. وتعرض هيئة الخدمات الصحية البريطانية (NHS) فحصين. تساعدكم هذه المواعيد على سؤال الطبيب عن سبب أي فحص إضافي قبل دفع ثمنه، والقرار للطبيب المتابع بحسب حالة الحامل.",
+            "en": "The World Health Organization (WHO) recommends eight health care contacts in pregnancy and one ultrasound before week 24. The NHS offers two scans. This schedule helps you ask the doctor why an extra check is needed before you pay for it. The decision belongs to the doctor who follows the pregnancy."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "وفق منظمة الصحة العالمية (WHO): ثماني زيارات، أولها خلال ١٢ أسبوعاً، ثم الأسابيع ٢٠ و٢٦ و٣٠ و٣٤ و٣٦ و٣٨ و٤٠.",
+            "en": "According to WHO: eight contacts starting within the first 12 weeks, then at 20, 26, 30, 34, 36, 38, and 40 weeks."
+          },
+          {
+            "ar": "السونار الأساسي وفق منظمة الصحة العالمية (WHO): يُوصى بفحص سونار واحد قبل الأسبوع ٢٤ من الحمل.",
+            "en": "WHO ultrasound recommendation: one ultrasound scan before week 24 of pregnancy."
+          },
+          {
+            "ar": "سونار NHS الروتيني: فحصان بين الأسبوعين ١١ و١٤ لتحديد عمر الحمل، ثم بين ١٨ و٢١ أسبوعاً.",
+            "en": "NHS routine scans: two scans offered at 11 to 14 weeks for dating and at 18 to 21 weeks."
+          },
+          {
+            "ar": "فحص الأسبوع العشرين وفق NHS: يتحقق من ١١ حالة منها تشقق العمود الفقري المفتوح والشفة الأرنبية ومشكلات القلب الخطيرة.",
+            "en": "NHS 20-week scan: checks for 11 conditions such as open spina bifida, cleft lip, and serious heart problems."
+          },
+          {
+            "ar": "تحاليل NHS الروتينية: فصيلة الدم أول زيارة، والحديد وفصيلة الدم بالأسبوع ٢٨، والبول بمعظم الزيارات. ويُعرض اختبار السكر بين الأسبوعين ٢٤ و٢٨ عند ارتفاع خطر سكري الحمل.",
+            "en": "NHS routine checks: blood group at the first appointment, iron and blood group at 28 weeks, and urine at most visits. A sugar test is offered between 24 and 28 weeks when gestational diabetes risk is higher."
+          }
+        ],
+        "cites": [
+          "src13",
+          "src14",
+          "src15",
+          "src16"
+        ],
+        "heading": {
+          "ar": "عدد الزيارات وفحوصات السونار المطلوبة وفق منظمة الصحة العالمية وNHS",
+          "en": "Recommended antenatal visits and scans according to WHO and NHS"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "خمسة أسئلة قبل الحجز تمنع المفاجآت عند الدفع. اسألوا الاستقبال عن السعر النهائي، ثم قارنوه بما تقدمه وحدة الرعاية الصحية القريبة مجاناً. ويمكن للأب تسجيل الأسعار في [ميزانية الطفل](/father/baby-budget).",
+            "en": "Five questions before booking prevent surprises when you pay. Ask reception for the final price, then compare it with what your nearby health unit offers free. The father can record the prices in the [baby budget](/father/baby-budget)."
+          }
+        ],
+        "bullets": [
+          {
+            "ar": "هل السونار مشمول في سعر الكشف أم يُحسب منفصلاً؟ تشير تصريحات عضو نقابة الأطباء لزيادة نحو ٣٠٠ جنيه للسونار العادي و٥٠٠ على الأقل للإيكو أو 4D.",
+            "en": "Is the scan included in the visit fee or billed separately? The Doctors Syndicate council member noted about 300 EGP extra for a normal scan and at least 500 EGP for Echo or 4D."
+          },
+          {
+            "ar": "ما نوع السونار المقصود تحديداً في الحجز؟ تأكدوا هل هو عادي أم دوبلر أم 4D أم السونار التفصيلي بالاسم.",
+            "en": "Which exact scan is being booked? Confirm whether it is normal, Doppler, 4D, or the detailed anomaly scan by name."
+          },
+          {
+            "ar": "هل السعر المعلن لجنين واحد أم لتوأم؟ تظهر عروض الشيخ زايد فرقاً بين ١٬٤٠٠ جنيه لجنين و١٬٦٠٠ للتوأم مع الدوبلر رباعي الأبعاد.",
+            "en": "Does the quote cover one baby or twins? Sheikh Zayed offers show 1,400 EGP for one baby versus 1,600 EGP for twins with 4D Doppler."
+          },
+          {
+            "ar": "هل يشمل السعر تقريراً مطبوعاً وصوراً للفحص أم توجد رسوم إضافية عند الاستلام؟",
+            "en": "Does the price include a printed report and scan images, or are there extra printing fees?"
+          },
+          {
+            "ar": "هل الخصم المعلن حقيقي ومحدّث وقت الحجز؟ تنص منصة «استشاري» على أن كل معمل يحدّث أسعاره بنفسه.",
+            "en": "Is the advertised discount real and current? Esteshary states that each lab updates its own prices."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src2",
+          "src4"
+        ],
+        "heading": {
+          "ar": "أسئلة مهمة قبل حجز السونار أو التحاليل",
+          "en": "Questions to ask before booking a scan or lab test"
+        }
+      },
+      {
+        "body": [
+          {
+            "ar": "جمعنا أسعار السونار والكشف والتحاليل من صفحات منشورة فتحناها في ديسمبر ٢٠٢٦، ولم نقدّر أي رقم. قد يغيّر المركز أو المعمل سعره في أي وقت، فتأكدوا منه قبل الحجز.",
+            "en": "We took the scan, visit and lab prices from published pages that we opened in December 2026, and estimated none of them. A centre or lab can change its price at any time, so confirm it before booking."
+          },
+          {
+            "ar": "اعتمد الجمع على تصريح عضو نقابة الأطباء المنشور في إيجيبت تليجراف يوم ٢٦ مايو ٢٠٢٦. كما شمل أسعار عيادات بي كير المحدثة في سبتمبر ٢٠٢٦ وقوائم منصة «استشاري». وأُخذت المتوسطات والعروض من «عالم الأسعار» و«دليل الأسعار» مع توضيح القوائم التي لا تذكر مصدراً.",
+            "en": "Data collection relied on the Doctors Syndicate council member's statement published in Egypt Telegraph on 26 May 2026. It also included B.Care Clinics prices updated in September 2026 and Esteshary lab listings. Averages and clinic offers came from pricesworld and Pricedalil, noting plainly where no source was named."
+          },
+          {
+            "ar": "أعدّ هذه الصفحة فريق نواة من المصادر المنشورة، ولم يكتبها أو يراجعها طبيب. ولأسعار الولادة نفسها راجعوا صفحة [تكلفة الولادة في مصر](/articles/birth_cost/birth-cost-in-egypt).",
+            "en": "The Nawah team prepared this page from published sources, and no clinician wrote or reviewed it. For the price of the birth itself, see our page on the [cost of childbirth in Egypt](/articles/birth_cost/birth-cost-in-egypt)."
+          }
+        ],
+        "cites": [
+          "src1",
+          "src2",
+          "src3",
+          "src4",
+          "src5",
+          "src6"
+        ],
+        "heading": {
+          "ar": "طريقة جمع بيانات سعر السونار للحامل ومراجعة الأسعار",
+          "en": "How pregnancy scan prices were collected and reviewed"
+        }
+      }
+    ],
+    "redFlags": {
+      "cites": [
+        "src1"
+      ],
+      "intro": {
+        "ar": "التكلفة ليست سبباً للانتظار إطلاقاً: عند ظهور أي من العلامات التالية، توجهوا فوراً إلى قسم الطوارئ في أقرب مستشفى، وخدمات الطوارئ في المستشفيات الحكومية مجانية وفق تصريح عضو مجلس نقابة الأطباء.",
+        "en": "Cost is never a reason to wait: if any of the signs below appear, go to the nearest hospital emergency department now; public hospital emergency services are free according to the Doctors Syndicate council member."
+      },
+      "items": [
+        {
+          "ar": "نزيف مهبلي أثناء الحمل.",
+          "en": "Vaginal bleeding during pregnancy."
+        },
+        {
+          "ar": "ألم شديد في البطن أو الحوض.",
+          "en": "Severe pain in the abdomen or pelvis."
+        },
+        {
+          "ar": "صداع شديد مصحوب بزغللة أو تشوش في الرؤية.",
+          "en": "Severe headache with blurred vision."
+        },
+        {
+          "ar": "نزول ماء الجنين أو السائل المحيط بالجنين.",
+          "en": "Water breaking or fluid leakage."
+        },
+        {
+          "ar": "قلة حركة الجنين عن المعتاد.",
+          "en": "The baby moving less than usual."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "q": {
+          "ar": "بكم سعر السونار للحامل مع كشف الطبيب؟",
+          "en": "How much is a pregnancy scan together with the doctor's visit?"
+        },
+        "a": {
+          "ar": "لا توجد لائحة أسعار رسمية للعيادات الخاصة. قال عضو بمجلس نقابة الأطباء في ٢٦ مايو ٢٠٢٦ إن كشف الأخصائي لا يقل عن ٥٠٠ جنيه، وكشف الاستشاري يبدأ من ١٬٠٠٠ جنيه، ويضيف السونار العادي نحو ٣٠٠ جنيه. اسألوا العيادة قبل الموعد هل السونار ضمن سعر الكشف أم يُحسب وحده.",
+          "en": "Private clinics have no official price list. A Doctors Syndicate council member said on 26 May 2026 that a specialist's visit is not less than 500 EGP, a consultant's starts from 1,000 EGP, and a normal ultrasound adds about 300 EGP. Ask the clinic before the appointment whether the scan is part of the visit price or billed separately."
+        },
+        "cites": [
+          "src1"
+        ]
+      },
+      {
+        "a": {
+          "ar": "لم يُعثر على سعر منشور للسونار التفصيلي في مصر خلال مراجعة ديسمبر ٢٠٢٦، بخلاف أمثلة السونار العادي بـ٣٥٠ جنيهاً في طنطا والدوبلر بـ٦٠٠ جنيه في الدقي. وتوضح هيئة الخدمات الصحية البريطانية (NHS) أن فحص الأسبوع العشرين يُجرى بين الأسبوعين ١٨ و٢١ للبحث عن ١١ حالة، لذا اطلبوا الفحص بالاسم من المركز لمعرفة السعر الدقيق قبل الحجز.",
+          "en": "No published price was found in Egypt for the detailed anomaly scan during the December 2026 review, unlike examples such as 350 EGP for a standard ultrasound in Tanta or 600 EGP for Doppler in Dokki. The NHS explains that the 20-week scan takes place at 18 to 21 weeks to check for 11 conditions, so ask the centre for this scan by name to get its exact fee before booking."
+        },
+        "q": {
+          "ar": "كم يبلغ سعر السونار التفصيلي للحامل في مصر؟",
+          "en": "How much does a detailed pregnancy scan cost in Egypt?"
+        },
+        "cites": [
+          "src15"
+        ]
+      },
+      {
+        "a": {
+          "ar": "تؤكد تقارير المبادرة الرئاسية للعناية بصحة الأم والجنين الصادرة في نوفمبر ٢٠٢٥ ويوليو ٢٠٢٦ مجانية الكشف الطبي والقياسات وتطعيم التيتانوس والفيتامينات وتحاليل الأنيميا والالتهابات والأمراض المنتقلة، لكنها لا تذكر السونار. يمكنكم الاتصال بالخطين الساخنين ١٠٥ و١٥٣٣٥ أو سؤال الوحدة الصحية مباشرة عما إذا كان السونار متوفراً فيها.",
+          "en": "Reports on the Presidential Initiative for the Health of Mother and Baby from November 2025 and July 2026 confirm free medical exams, vitals, tetanus vaccination, vitamins, and blood and urine tests for anaemia, infections, and transmissible diseases, though they do not mention ultrasound. You can call hotlines 105 and 15335 or ask the primary health unit directly whether ultrasound is available there."
+        },
+        "q": {
+          "ar": "هل تشمل مبادرة وزارة الصحة المجانية إجراء السونار للحامل؟",
+          "en": "Does the Health Ministry free initiative include pregnancy ultrasound scans?"
+        },
+        "cites": [
+          "src11",
+          "src12"
+        ]
+      },
+      {
+        "a": {
+          "ar": "لا تشرح المصادر التي راجعناها السبب بالتفصيل، لكن عضو مجلس نقابة الأطباء يربط الزيادة بالجهاز المستخدم. يضيف السونار العادي نحو ٣٠٠ جنيه إلى الكشف، ويضيف الإيكو أو 4D ما لا يقل عن ٥٠٠ جنيه. وفي الأمثلة المنشورة الدوبلر بـ٦٠٠ جنيه في الدقي، وعروض الشيخ زايد بين ١٬٢٠٠ و١٬٦٠٠ جنيه.",
+          "en": "The sources we read do not explain it in detail, but the Doctors Syndicate member links the increase to the device. A normal ultrasound adds about 300 EGP to a visit, and an Echo or 4D device at least 500 EGP. In the published examples Doppler costs 600 EGP in Dokki, and the Sheikh Zayed offers run from 1,200 to 1,600 EGP."
+        },
+        "q": {
+          "ar": "لماذا يرتفع سعر السونار 4D والدوبلر مقارنة بالسونار العادي؟",
+          "en": "Why do 4D and Doppler scans cost more than a normal ultrasound?"
+        },
+        "cites": [
+          "src1",
+          "src3",
+          "src4"
+        ]
+      },
+      {
+        "a": {
+          "ar": "تختلف الأسعار بين معمل وآخر تبعاً للخصومات وتحديث كل معمل لقائمته بنفسه على منصات الحجز. فعلى منصة «استشاري» تتراوح صورة الدم الكاملة بين ١٠٠ و٢٨٠ جنيهاً عبر ٢٠ معملاً، ويبدأ البول الكامل من ٣٥ جنيهاً في ١٨ معملاً، ويتراوح تحليل HBsAg بين ٨٥ و٧٥٠ جنيهاً عبر ١٢ معملاً، بينما ينشر «عالم الأسعار» متوسطات سلاسل كبرى دون تسمية مصدر.",
+          "en": "Prices differ from one lab to another due to discounts and each lab updating its own listings on booking sites. On Esteshary, CBC ranges from 100 to 280 EGP across 20 labs, complete urine starts from 35 EGP in 18 labs, and HBsAg ranges from 85 to 750 EGP across 12 labs, while pricesworld gives large-chain averages without naming a source."
+        },
+        "q": {
+          "ar": "لماذا تتفاوت أسعار تحاليل الحمل بين معمل وآخر في مصر؟",
+          "en": "Why do pregnancy lab test prices vary across laboratories in Egypt?"
+        },
+        "cites": [
+          "src6",
+          "src7",
+          "src8",
+          "src9"
+        ]
+      },
+      {
+        "a": {
+          "ar": "توصي منظمة الصحة العالمية بثماني زيارات للرعاية الصحية تبدأ في أول ١٢ أسبوعاً، وبفحص سونار واحد قبل الأسبوع ٢٤. كما تعرض هيئة الخدمات الصحية البريطانية (NHS) فحصين بالسونار بين الأسبوعين ١١ و١٤ وبين ١٨ و٢١، مع تحاليل للدم والبول في مواعيد محددة. وقد يطلب الطبيب أكثر من ذلك بحسب حالة الحامل.",
+          "en": "WHO recommends eight antenatal contacts starting within the first 12 weeks and one ultrasound before week 24. The NHS offers two ultrasound scans at 11 to 14 weeks and 18 to 21 weeks, with blood and urine tests at set times. The doctor may ask for more, depending on the pregnancy."
+        },
+        "q": {
+          "ar": "كم سوناراً وزيارة طبية تحتاج الحامل طوال فترة الحمل؟",
+          "en": "How many ultrasound scans and visits are needed during pregnancy?"
+        },
+        "cites": [
+          "src13",
+          "src14"
+        ]
+      }
+    ],
+    "cta": {
+      "body": {
+        "ar": "في قائمة الميزانية بحساب الأب داخل نواة، يكتب الأب الأسعار التي تسمعونها من العيادات والمعامل بعملته، ويقارن المتوقع بما دُفع ويرى المتبقي. التطبيق لا يعرض أسعاراً ولا يحجز مواعيد عند المراكز.",
+        "en": "In the budget list of the father's account, he writes down the prices clinics and labs give you, in his currency, compares the estimate with what was paid and sees what is left. The app shows no prices and makes no bookings with centres."
+      },
+      "button": {
+        "ar": "حمِّلوا تطبيق الحمل",
+        "en": "Download the pregnancy app"
+      },
+      "headline": {
+        "ar": "سجّلوا أسعار السونار والتحاليل في ميزانية المولود",
+        "en": "Track scan and lab quotes in Baby Budget"
+      }
+    },
+    "citations": [
+      {
+        "id": "src1",
+        "org": "Egypt Telegraph",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "عضو بـ«الأطباء»: كشف الأخصائي لا يقل عن 500 جنيه",
+          "en": "Doctors Syndicate member: specialist visit is not less than 500 EGP"
+        },
+        "url": "https://www.egypttelegraph.com/article/247784"
+      },
+      {
+        "id": "src2",
+        "org": "Esteshary",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "سونار حمل: مقارنة الأسعار",
+          "en": "Pregnancy ultrasound: price comparison"
+        },
+        "url": "https://esteshary.app/labs/test/pregnancy-ultrasound/"
+      },
+      {
+        "id": "src3",
+        "org": "B.Care Clinics",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "سعر أشعة الدوبلر للحامل",
+          "en": "Pregnancy Doppler scan price"
+        },
+        "url": "https://bcareclinics.com/سعر-أشعة-الدوبلر-للحامل/"
+      },
+      {
+        "id": "src4",
+        "org": "pricesworld",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "اسعار اشعة الدوبلر في مصر",
+          "en": "Doppler scan prices in Egypt"
+        },
+        "url": "https://www.pricesworld.net/اسعار-اشعة-الدوبلر"
+      },
+      {
+        "id": "src5",
+        "org": "Pricedalil",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "سعر أشعة 4D للجنين",
+          "en": "4D fetal scan price"
+        },
+        "url": "https://pricedalil.com/سعر-أشعة-4d-للجنين-2026-والمزايا/"
+      },
+      {
+        "id": "src6",
+        "org": "pricesworld",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "أسعار التحاليل الطبية في مصر",
+          "en": "Medical lab test prices in Egypt"
+        },
+        "url": "https://pricesworld.net/أسعار-التحاليل-الطبية-في-مصر"
+      },
+      {
+        "id": "src7",
+        "org": "Esteshary",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "صورة دم كاملة: مقارنة الأسعار",
+          "en": "Complete blood count (CBC): price comparison"
+        },
+        "url": "https://esteshary.app/labs/test/cbc/"
+      },
+      {
+        "id": "src8",
+        "org": "Esteshary",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "تحليل بول كامل: مقارنة الأسعار",
+          "en": "Complete urine analysis: price comparison"
+        },
+        "url": "https://esteshary.app/labs/test/urine-analysis/"
+      },
+      {
+        "id": "src9",
+        "org": "Esteshary",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "تحليل HBsAg: مقارنة الأسعار",
+          "en": "HBsAg test: price comparison"
+        },
+        "url": "https://esteshary.app/labs/test/hbsag/"
+      },
+      {
+        "id": "src10",
+        "org": "Esteshary",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "تحليل التوكسوبلازما: مقارنة الأسعار",
+          "en": "Toxoplasma test: price comparison"
+        },
+        "url": "https://esteshary.app/labs/test/toxoplasma-igg-igm/"
+      },
+      {
+        "id": "src11",
+        "org": "Banker News",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "الصحة: فحص أكثر من 4 ملايين سيدة حامل",
+          "en": "Health Ministry: over 4 million pregnant women screened"
+        },
+        "url": "https://www.banker.news/145843"
+      },
+      {
+        "id": "src12",
+        "org": "Al-Bawaba News",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "الصحة: فحص السيدات الحوامل ضمن مبادرة العناية بصحة الأم والجنين",
+          "en": "Health Ministry: screening pregnant women under the Mother and Fetal Health Initiative"
+        },
+        "url": "https://www.albawabhnews.com/5298761"
+      },
+      {
+        "id": "src13",
+        "org": "WHO",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "المبادئ التوجيهية للرعاية السابقة للولادة",
+          "en": "New guidelines on antenatal care"
+        },
+        "url": "https://www.who.int/news/item/07-11-2016-new-guidelines-on-antenatal-care-for-a-positive-pregnancy-experience"
+      },
+      {
+        "id": "src14",
+        "org": "NHS",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "فحوصات السونار أثناء الحمل",
+          "en": "Ultrasound scans in pregnancy"
+        },
+        "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/ultrasound-scans/"
+      },
+      {
+        "id": "src15",
+        "org": "NHS",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "فحص الأسبوع العشرين",
+          "en": "20-week scan"
+        },
+        "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/20-week-scan/"
+      },
+      {
+        "id": "src16",
+        "org": "NHS",
+        "retrieved": "2026-12-31",
+        "title": {
+          "ar": "رعاية ما قبل الولادة والفحوصات والتحاليل",
+          "en": "Antenatal care and appointments"
+        },
+        "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/antenatal-checks-and-tests/"
+      }
+    ],
+    "keywords": [
+      "سعر السونار للحامل",
+      "بكم سعر السونار للحامل",
+      "سعر السونار 4d للحامل",
+      "سعر السونار التفصيلي للحامل",
+      "سعر الدوبلر للحامل",
+      "سعر تحاليل الحمل في مصر"
+    ],
+    "related": [
+      "/ar/articles/birth_cost/birth-cost-in-egypt",
+      "/ar/father/baby-budget",
+      "/ar/father/scan-20-weeks",
+      "/ar/articles/father_expansion/husband-wife-blood-type-pregnancy"
+    ],
+    "updated": "2026-12-31",
+    "datePublished": "2026-12-30"
+  },
+  {
     "cluster": "mother_expansion",
     "slug": "pregnancy-sleeping-positions",
     "published": true,
@@ -25173,7 +27776,9 @@
       "/ar/articles/birth_cost/saudi-arabia-birth-cost-2026",
       "/ar/articles/newborn_admin/add-newborn-in-absher",
       "/ar/father/baby-budget",
-      "/ar/articles/csection/c-section-vs-vaginal-birth"
+      "/ar/articles/csection/c-section-vs-vaginal-birth",
+      "/ar/articles/birth_cost/birth-cost-in-kuwait",
+      "/ar/articles/birth_cost/birth-cost-in-qatar"
     ],
     "updated": "2026-12-29",
     "datePublished": "2026-12-17"

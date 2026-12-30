@@ -348,5 +348,32 @@
     "pexelsUrl": "https://www.pexels.com/photo/close-up-of-baby-feet-in-cozy-white-outfit-40561766/",
     "width": 3773,
     "height": 2695
+  },
+  {
+    "slot": "pregnancy-scan-cost-in-egypt-hero",
+    "src": "/articles/pregnancy-scan-cost-in-egypt-hero.jpg",
+    "photographer": "Pavel Danilyuk",
+    "photographerUrl": "https://www.pexels.com/@pavel-danilyuk",
+    "pexelsUrl": "https://www.pexels.com/photo/a-woman-holding-an-ultrasound-image-7055905/",
+    "width": 5607,
+    "height": 3743
+  },
+  {
+    "slot": "birth-cost-in-kuwait-hero",
+    "src": "/articles/birth-cost-in-kuwait-hero.jpg",
+    "photographer": "Tatiana Syrikova",
+    "photographerUrl": "https://www.pexels.com/@tatianasyrikova",
+    "pexelsUrl": "https://www.pexels.com/photo/vintage-children-shoes-on-cozy-plaid-near-decor-elements-on-parquet-3932941/",
+    "width": 4864,
+    "height": 3243
+  },
+  {
+    "slot": "birth-cost-in-qatar-hero",
+    "src": "/articles/birth-cost-in-qatar-hero.jpg",
+    "photographer": "Pavel Danilyuk",
+    "photographerUrl": "https://www.pexels.com/@pavel-danilyuk",
+    "pexelsUrl": "https://www.pexels.com/photo/a-person-holding-a-baby-clothing-7055886/",
+    "width": 5607,
+    "height": 3743
   }
 ]

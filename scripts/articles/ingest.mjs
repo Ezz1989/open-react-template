@@ -53,6 +53,10 @@ const TOPIC_PATHS = new Set([
   ...(existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : []).map((x) => `${x.cluster}/${x.slug}`),
   ...[...readFileSync(join(REPO, "lib", "articles-content.ts"), "utf8").matchAll(/cluster: "([^"]+)",\s+slug: "([^"]+)"/g)].map((m) => `${m[1]}/${m[2]}`),
 ]);
+// Articles named in this same run count as pages, so new ones can link to each other. One that fails still fails the run.
+if (ONLY) for (const f of readdirSync(IN_DIR).filter((n) => n.endsWith(".json"))) {
+  try { const a = parseFile(join(IN_DIR, f)); if (ONLY.includes(a.slug)) TOPIC_PATHS.add(`${a.cluster}/${a.slug}`); } catch { /* reported by the main loop */ }
+}
 function livePath(path) {
   const [kind, x, y, extra] = path.split("#")[0].split("/").filter(Boolean);
   if (extra) return false;

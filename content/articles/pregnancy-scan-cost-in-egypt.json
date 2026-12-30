@@ -1,0 +1,956 @@
+{
+  "citations": [
+    {
+      "id": "src1",
+      "org": "Egypt Telegraph",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "عضو بـ«الأطباء»: كشف الأخصائي لا يقل عن 500 جنيه",
+        "en": "Doctors Syndicate member: specialist visit is not less than 500 EGP"
+      },
+      "url": "https://www.egypttelegraph.com/article/247784"
+    },
+    {
+      "id": "src2",
+      "org": "Esteshary",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "سونار حمل: مقارنة الأسعار",
+        "en": "Pregnancy ultrasound: price comparison"
+      },
+      "url": "https://esteshary.app/labs/test/pregnancy-ultrasound/"
+    },
+    {
+      "id": "src3",
+      "org": "B.Care Clinics",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "سعر أشعة الدوبلر للحامل",
+        "en": "Pregnancy Doppler scan price"
+      },
+      "url": "https://bcareclinics.com/سعر-أشعة-الدوبلر-للحامل/"
+    },
+    {
+      "id": "src4",
+      "org": "pricesworld",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "اسعار اشعة الدوبلر في مصر",
+        "en": "Doppler scan prices in Egypt"
+      },
+      "url": "https://www.pricesworld.net/اسعار-اشعة-الدوبلر"
+    },
+    {
+      "id": "src5",
+      "org": "Pricedalil",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "سعر أشعة 4D للجنين",
+        "en": "4D fetal scan price"
+      },
+      "url": "https://pricedalil.com/سعر-أشعة-4d-للجنين-2026-والمزايا/"
+    },
+    {
+      "id": "src6",
+      "org": "pricesworld",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "أسعار التحاليل الطبية في مصر",
+        "en": "Medical lab test prices in Egypt"
+      },
+      "url": "https://pricesworld.net/أسعار-التحاليل-الطبية-في-مصر"
+    },
+    {
+      "id": "src7",
+      "org": "Esteshary",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "صورة دم كاملة: مقارنة الأسعار",
+        "en": "Complete blood count (CBC): price comparison"
+      },
+      "url": "https://esteshary.app/labs/test/cbc/"
+    },
+    {
+      "id": "src8",
+      "org": "Esteshary",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "تحليل بول كامل: مقارنة الأسعار",
+        "en": "Complete urine analysis: price comparison"
+      },
+      "url": "https://esteshary.app/labs/test/urine-analysis/"
+    },
+    {
+      "id": "src9",
+      "org": "Esteshary",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "تحليل HBsAg: مقارنة الأسعار",
+        "en": "HBsAg test: price comparison"
+      },
+      "url": "https://esteshary.app/labs/test/hbsag/"
+    },
+    {
+      "id": "src10",
+      "org": "Esteshary",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "تحليل التوكسوبلازما: مقارنة الأسعار",
+        "en": "Toxoplasma test: price comparison"
+      },
+      "url": "https://esteshary.app/labs/test/toxoplasma-igg-igm/"
+    },
+    {
+      "id": "src11",
+      "org": "Banker News",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "الصحة: فحص أكثر من 4 ملايين سيدة حامل",
+        "en": "Health Ministry: over 4 million pregnant women screened"
+      },
+      "url": "https://www.banker.news/145843"
+    },
+    {
+      "id": "src12",
+      "org": "Al-Bawaba News",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "الصحة: فحص السيدات الحوامل ضمن مبادرة العناية بصحة الأم والجنين",
+        "en": "Health Ministry: screening pregnant women under the Mother and Fetal Health Initiative"
+      },
+      "url": "https://www.albawabhnews.com/5298761"
+    },
+    {
+      "id": "src13",
+      "org": "WHO",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "المبادئ التوجيهية للرعاية السابقة للولادة",
+        "en": "New guidelines on antenatal care"
+      },
+      "url": "https://www.who.int/news/item/07-11-2016-new-guidelines-on-antenatal-care-for-a-positive-pregnancy-experience"
+    },
+    {
+      "id": "src14",
+      "org": "NHS",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "فحوصات السونار أثناء الحمل",
+        "en": "Ultrasound scans in pregnancy"
+      },
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/ultrasound-scans/"
+    },
+    {
+      "id": "src15",
+      "org": "NHS",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "فحص الأسبوع العشرين",
+        "en": "20-week scan"
+      },
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/20-week-scan/"
+    },
+    {
+      "id": "src16",
+      "org": "NHS",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "رعاية ما قبل الولادة والفحوصات والتحاليل",
+        "en": "Antenatal care and appointments"
+      },
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/antenatal-checks-and-tests/"
+    }
+  ],
+  "cluster": "birth_cost",
+  "cta": {
+    "body": {
+      "ar": "في قائمة الميزانية بحساب الأب داخل نواة، يكتب الأب الأسعار التي تسمعونها من العيادات والمعامل بعملته، ويقارن المتوقع بما دُفع ويرى المتبقي. التطبيق لا يعرض أسعاراً ولا يحجز مواعيد عند المراكز.",
+      "en": "In the budget list of the father's account, he writes down the prices clinics and labs give you, in his currency, compares the estimate with what was paid and sees what is left. The app shows no prices and makes no bookings with centres."
+    },
+    "button": {
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
+    },
+    "headline": {
+      "ar": "سجّلوا أسعار السونار والتحاليل في ميزانية المولود",
+      "en": "Track scan and lab quotes in Baby Budget"
+    }
+  },
+  "description": {
+    "ar": "سعر السونار للحامل في مصر: ٣٥٠ جنيهاً للعادي في طنطا و٦٠٠ للدوبلر في الدقي، مع أسعار التحاليل وكشف الطبيب وما تقدمه الدولة مجاناً.",
+    "en": "Pregnancy ultrasound in Egypt: 350 EGP for a normal scan in Tanta, 600 EGP for Doppler in Dokki, with lab test prices, visit fees and free state checks."
+  },
+  "eyebrow": {
+    "ar": "تكلفة الولادة والمتابعة في مصر",
+    "en": "Birth and antenatal care costs in Egypt"
+  },
+  "faqs": [
+    {
+      "q": {
+        "ar": "بكم سعر السونار للحامل مع كشف الطبيب؟",
+        "en": "How much is a pregnancy scan together with the doctor's visit?"
+      },
+      "a": {
+        "ar": "لا توجد لائحة أسعار رسمية للعيادات الخاصة. قال عضو بمجلس نقابة الأطباء في ٢٦ مايو ٢٠٢٦ إن كشف الأخصائي لا يقل عن ٥٠٠ جنيه، وكشف الاستشاري يبدأ من ١٬٠٠٠ جنيه، ويضيف السونار العادي نحو ٣٠٠ جنيه. اسألوا العيادة قبل الموعد هل السونار ضمن سعر الكشف أم يُحسب وحده.",
+        "en": "Private clinics have no official price list. A Doctors Syndicate council member said on 26 May 2026 that a specialist's visit is not less than 500 EGP, a consultant's starts from 1,000 EGP, and a normal ultrasound adds about 300 EGP. Ask the clinic before the appointment whether the scan is part of the visit price or billed separately."
+      },
+      "cites": [
+        "src1"
+      ]
+    },
+    {
+      "a": {
+        "ar": "لم يُعثر على سعر منشور للسونار التفصيلي في مصر خلال مراجعة ديسمبر ٢٠٢٦، بخلاف أمثلة السونار العادي بـ٣٥٠ جنيهاً في طنطا والدوبلر بـ٦٠٠ جنيه في الدقي. وتوضح هيئة الخدمات الصحية البريطانية (NHS) أن فحص الأسبوع العشرين يُجرى بين الأسبوعين ١٨ و٢١ للبحث عن ١١ حالة، لذا اطلبوا الفحص بالاسم من المركز لمعرفة السعر الدقيق قبل الحجز.",
+        "en": "No published price was found in Egypt for the detailed anomaly scan during the December 2026 review, unlike examples such as 350 EGP for a standard ultrasound in Tanta or 600 EGP for Doppler in Dokki. The NHS explains that the 20-week scan takes place at 18 to 21 weeks to check for 11 conditions, so ask the centre for this scan by name to get its exact fee before booking."
+      },
+      "q": {
+        "ar": "كم يبلغ سعر السونار التفصيلي للحامل في مصر؟",
+        "en": "How much does a detailed pregnancy scan cost in Egypt?"
+      },
+      "cites": [
+        "src15"
+      ]
+    },
+    {
+      "a": {
+        "ar": "تؤكد تقارير المبادرة الرئاسية للعناية بصحة الأم والجنين الصادرة في نوفمبر ٢٠٢٥ ويوليو ٢٠٢٦ مجانية الكشف الطبي والقياسات وتطعيم التيتانوس والفيتامينات وتحاليل الأنيميا والالتهابات والأمراض المنتقلة، لكنها لا تذكر السونار. يمكنكم الاتصال بالخطين الساخنين ١٠٥ و١٥٣٣٥ أو سؤال الوحدة الصحية مباشرة عما إذا كان السونار متوفراً فيها.",
+        "en": "Reports on the Presidential Initiative for the Health of Mother and Baby from November 2025 and July 2026 confirm free medical exams, vitals, tetanus vaccination, vitamins, and blood and urine tests for anaemia, infections, and transmissible diseases, though they do not mention ultrasound. You can call hotlines 105 and 15335 or ask the primary health unit directly whether ultrasound is available there."
+      },
+      "q": {
+        "ar": "هل تشمل مبادرة وزارة الصحة المجانية إجراء السونار للحامل؟",
+        "en": "Does the Health Ministry free initiative include pregnancy ultrasound scans?"
+      },
+      "cites": [
+        "src11",
+        "src12"
+      ]
+    },
+    {
+      "a": {
+        "ar": "لا تشرح المصادر التي راجعناها السبب بالتفصيل، لكن عضو مجلس نقابة الأطباء يربط الزيادة بالجهاز المستخدم. يضيف السونار العادي نحو ٣٠٠ جنيه إلى الكشف، ويضيف الإيكو أو 4D ما لا يقل عن ٥٠٠ جنيه. وفي الأمثلة المنشورة الدوبلر بـ٦٠٠ جنيه في الدقي، وعروض الشيخ زايد بين ١٬٢٠٠ و١٬٦٠٠ جنيه.",
+        "en": "The sources we read do not explain it in detail, but the Doctors Syndicate member links the increase to the device. A normal ultrasound adds about 300 EGP to a visit, and an Echo or 4D device at least 500 EGP. In the published examples Doppler costs 600 EGP in Dokki, and the Sheikh Zayed offers run from 1,200 to 1,600 EGP."
+      },
+      "q": {
+        "ar": "لماذا يرتفع سعر السونار 4D والدوبلر مقارنة بالسونار العادي؟",
+        "en": "Why do 4D and Doppler scans cost more than a normal ultrasound?"
+      },
+      "cites": [
+        "src1",
+        "src3",
+        "src4"
+      ]
+    },
+    {
+      "a": {
+        "ar": "تختلف الأسعار بين معمل وآخر تبعاً للخصومات وتحديث كل معمل لقائمته بنفسه على منصات الحجز. فعلى منصة «استشاري» تتراوح صورة الدم الكاملة بين ١٠٠ و٢٨٠ جنيهاً عبر ٢٠ معملاً، ويبدأ البول الكامل من ٣٥ جنيهاً في ١٨ معملاً، ويتراوح تحليل HBsAg بين ٨٥ و٧٥٠ جنيهاً عبر ١٢ معملاً، بينما ينشر «عالم الأسعار» متوسطات سلاسل كبرى دون تسمية مصدر.",
+        "en": "Prices differ from one lab to another due to discounts and each lab updating its own listings on booking sites. On Esteshary, CBC ranges from 100 to 280 EGP across 20 labs, complete urine starts from 35 EGP in 18 labs, and HBsAg ranges from 85 to 750 EGP across 12 labs, while pricesworld gives large-chain averages without naming a source."
+      },
+      "q": {
+        "ar": "لماذا تتفاوت أسعار تحاليل الحمل بين معمل وآخر في مصر؟",
+        "en": "Why do pregnancy lab test prices vary across laboratories in Egypt?"
+      },
+      "cites": [
+        "src6",
+        "src7",
+        "src8",
+        "src9"
+      ]
+    },
+    {
+      "a": {
+        "ar": "توصي منظمة الصحة العالمية بثماني زيارات للرعاية الصحية تبدأ في أول ١٢ أسبوعاً، وبفحص سونار واحد قبل الأسبوع ٢٤. كما تعرض هيئة الخدمات الصحية البريطانية (NHS) فحصين بالسونار بين الأسبوعين ١١ و١٤ وبين ١٨ و٢١، مع تحاليل للدم والبول في مواعيد محددة. وقد يطلب الطبيب أكثر من ذلك بحسب حالة الحامل.",
+        "en": "WHO recommends eight antenatal contacts starting within the first 12 weeks and one ultrasound before week 24. The NHS offers two ultrasound scans at 11 to 14 weeks and 18 to 21 weeks, with blood and urine tests at set times. The doctor may ask for more, depending on the pregnancy."
+      },
+      "q": {
+        "ar": "كم سوناراً وزيارة طبية تحتاج الحامل طوال فترة الحمل؟",
+        "en": "How many ultrasound scans and visits are needed during pregnancy?"
+      },
+      "cites": [
+        "src13",
+        "src14"
+      ]
+    }
+  ],
+  "imageQuery": "printed ultrasound image in hands on desk soft light",
+  "keywords": [
+    "بكم سعر السونار للحامل",
+    "سعر السونار 4d للحامل",
+    "سعر السونار التفصيلي للحامل",
+    "سعر الدوبلر للحامل",
+    "سعر تحاليل الحمل في مصر"
+  ],
+  "metaTitle": {
+    "ar": "سعر السونار للحامل وتحاليل الحمل في مصر | نواة",
+    "en": "Pregnancy ultrasound and test costs in Egypt | Nawah"
+  },
+  "primaryKeyword": "سعر السونار للحامل",
+  "redFlags": {
+    "cites": [
+      "src1"
+    ],
+    "intro": {
+      "ar": "التكلفة ليست سبباً للانتظار إطلاقاً: عند ظهور أي من العلامات التالية، توجهوا فوراً إلى قسم الطوارئ في أقرب مستشفى، وخدمات الطوارئ في المستشفيات الحكومية مجانية وفق تصريح عضو مجلس نقابة الأطباء.",
+      "en": "Cost is never a reason to wait: if any of the signs below appear, go to the nearest hospital emergency department now; public hospital emergency services are free according to the Doctors Syndicate council member."
+    },
+    "items": [
+      {
+        "ar": "نزيف مهبلي أثناء الحمل.",
+        "en": "Vaginal bleeding during pregnancy."
+      },
+      {
+        "ar": "ألم شديد في البطن أو الحوض.",
+        "en": "Severe pain in the abdomen or pelvis."
+      },
+      {
+        "ar": "صداع شديد مصحوب بزغللة أو تشوش في الرؤية.",
+        "en": "Severe headache with blurred vision."
+      },
+      {
+        "ar": "نزول ماء الجنين أو السائل المحيط بالجنين.",
+        "en": "Water breaking or fluid leakage."
+      },
+      {
+        "ar": "قلة حركة الجنين عن المعتاد.",
+        "en": "The baby moving less than usual."
+      }
+    ]
+  },
+  "related": [
+    "/ar/articles/birth_cost/birth-cost-in-egypt",
+    "/ar/father/baby-budget",
+    "/ar/father/scan-20-weeks",
+    "/ar/articles/father_expansion/husband-wife-blood-type-pregnancy"
+  ],
+  "sections": [
+    {
+      "body": [
+        {
+          "ar": "يبلغ سعر السونار للحامل ٣٥٠ جنيهاً للسونار العادي بمركز الأندلس في طنطا عبر منصة «استشاري». وفي عروض عيادات الخمائل بالشيخ زايد المنشورة على موقع «عالم الأسعار» بتاريخ ١٨ ديسمبر ٢٠٢٦ يصل دوبلر التوأم إلى ١٬٦٠٠ جنيه. آخر مراجعة للأسعار: ديسمبر ٢٠٢٦.",
+          "en": "A standard pregnancy ultrasound costs 350 EGP at Al Andalus centre in Tanta through Esteshary. In offers at Al Khamayl clinics in Sheikh Zayed reported by pricesworld on 18 December 2026, a twins scan with 4D Doppler reaches 1,600 EGP. Last price review: December 2026."
+        },
+        {
+          "ar": "هذه أمثلة من أماكن مسماة أو متوسطات من مواقع أسعار، وليست سعراً موحداً في مصر. وتوضح منصة «استشاري» أن أسعارها تشمل الخصم وأن كل معمل يحدّث أسعاره بنفسه. لا نجمع هذه الأرقام في تكلفة إجمالية، لأن كل فحص له جهة وتوقيت.",
+          "en": "These are examples from named places or averages from price sites, not one price for all of Egypt. Esteshary says its prices include the discount and that each lab updates its own. We do not add them up into a total, because each check has its own provider and timing."
+        },
+        {
+          "ar": "تحدد عيادات بي كير في الدقي سعر أشعة الدوبلر للحامل بمبلغ ٦٠٠ جنيه وفق تحديث سبتمبر ٢٠٢٦. ويذكر موقع «دليل الأسعار» بتاريخ ٢٣ نوفمبر ٢٠٢٦ نطاقاً بين ٥٠٠ و١٬٥٠٠ جنيه لأشعة 4D بمفردها دون تسمية مصدر. أما السونار التفصيلي فلم يُعثر له على سعر منشور في مصر، ويوضح الجدول التالي كل مثال بتفاصيله.",
+          "en": "B.Care Clinics in Dokki lists a pregnancy Doppler scan at 600 EGP, updated in September 2026. Pricedalil gives a range of 500 to 1,500 EGP for a 4D scan alone on 23 November 2026 without naming a source. No published price was found in Egypt for the detailed anomaly scan, and the table below lists each example with its details."
+        }
+      ],
+      "cites": [
+        "src2",
+        "src3",
+        "src4",
+        "src5"
+      ],
+      "heading": {
+        "ar": "سعر السونار للحامل في مصر وأمثلة الأسعار المعلنة",
+        "en": "Pregnancy ultrasound prices in Egypt and published examples"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "نوع السونار",
+            "en": "Scan type"
+          },
+          {
+            "ar": "مثال السعر",
+            "en": "Example price"
+          },
+          {
+            "ar": "المكان والمصدر والتاريخ",
+            "en": "Place, source, and date"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "سونار حمل عادي",
+              "en": "Pregnancy ultrasound"
+            },
+            {
+              "ar": "٣٥٠ جنيهاً بالخصم",
+              "en": "350 EGP (discounted)"
+            },
+            {
+              "ar": "مركز الأندلس بطنطا عبر منصة «استشاري» (تحديث المعمل، ديسمبر ٢٠٢٦)",
+              "en": "Al Andalus in Tanta via Esteshary (self-updated, Dec 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "أشعة الدوبلر للحامل",
+              "en": "Pregnancy Doppler scan"
+            },
+            {
+              "ar": "٦٠٠ جنيه",
+              "en": "600 EGP"
+            },
+            {
+              "ar": "عيادات بي كير بالدقي (تحديث سبتمبر ٢٠٢٦)",
+              "en": "B.Care Clinics in Dokki (updated Sep 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "سونار مع دوبلر ثنائي الأبعاد",
+              "en": "Scan with 2D Doppler"
+            },
+            {
+              "ar": "١٬٢٠٠ بدلاً من ٢٬٢٠٠ جنيه",
+              "en": "1,200 instead of 2,200 EGP"
+            },
+            {
+              "ar": "عيادات الخمائل بالشيخ زايد عبر pricesworld (١٨ ديسمبر ٢٠٢٦)",
+              "en": "Al Khamayl in Sheikh Zayed via pricesworld (18 Dec 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "سونار مع دوبلر رباعي الأبعاد",
+              "en": "Scan with 4D Doppler"
+            },
+            {
+              "ar": "١٬٤٠٠ بدلاً من ٢٬٤٠٠ جنيه",
+              "en": "1,400 instead of 2,400 EGP"
+            },
+            {
+              "ar": "عيادات الخمائل بالشيخ زايد عبر pricesworld (١٨ ديسمبر ٢٠٢٦)",
+              "en": "Al Khamayl in Sheikh Zayed via pricesworld (18 Dec 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "توأم مع دوبلر رباعي الأبعاد",
+              "en": "Twins with 4D Doppler"
+            },
+            {
+              "ar": "١٬٦٠٠ بدلاً من ٢٬٥٠٠ جنيه",
+              "en": "1,600 instead of 2,500 EGP"
+            },
+            {
+              "ar": "عيادات الخمائل بالشيخ زايد عبر pricesworld (١٨ ديسمبر ٢٠٢٦)",
+              "en": "Al Khamayl in Sheikh Zayed via pricesworld (18 Dec 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "أشعة 4D بمفردها",
+              "en": "4D scan alone"
+            },
+            {
+              "ar": "٥٠٠ إلى ١٬٥٠٠ جنيه",
+              "en": "500 to 1,500 EGP"
+            },
+            {
+              "ar": "موقع Pricedalil دون مصدر (٢٣ نوفمبر ٢٠٢٦)",
+              "en": "Pricedalil without named source (23 Nov 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "السونار التفصيلي",
+              "en": "Detailed (anomaly) scan"
+            },
+            {
+              "ar": "لم نجد سعراً منشوراً",
+              "en": "We found no published price"
+            },
+            {
+              "ar": "اسألوا المركز بالاسم قبل الحجز (ديسمبر ٢٠٢٦)",
+              "en": "Ask the centre by name before booking (Dec 2026)"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "صرح عضو بمجلس نقابة الأطباء في مصر يوم ٢٦ مايو ٢٠٢٦ بأن كشف الأخصائي لا يقل عن ٥٠٠ جنيه، وأن كشف الاستشاري يبدأ من ١٬٠٠٠ جنيه. ويمثل هذا الرقم تصريحاً للعضو نقله موقع إيجيبت تليجراف، وليس لائحة أسعار رسمية معتمدة. وتنخفض رسوم الكشف بصورة واضحة في المستشفيات الحكومية ومبادرات الأمانة الطبية.",
+          "en": "A council member of Egypt's Doctors Syndicate stated on 26 May 2026 that a specialist visit should not be less than 500 EGP and a consultant visit starts from 1,000 EGP. As reported by Egypt Telegraph, this is the member's statement rather than an official price list. Consultation fees drop sharply in public hospitals and Medical Amanah initiatives."
+        },
+        {
+          "ar": "ويتغير سعر الزيارة في العيادة الخاصة إذا أجرى الطبيب السونار أثناء الكشف. فبحسب التصريح نفسه، يضيف السونار العادي نحو ٣٠٠ جنيه، ويضيف جهاز الإيكو أو 4D ما لا يقل عن ٥٠٠ جنيه.",
+          "en": "The price of a private visit changes when the doctor does a scan during it. According to the same statement, a normal ultrasound adds about 300 EGP, and an Echo or 4D device adds at least 500 EGP."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "كشف الأخصائي بالعيادات الخاصة: لا يقل عن ٥٠٠ جنيه حسب تصريح عضو مجلس نقابة الأطباء في ٢٦ مايو ٢٠٢٦.",
+          "en": "Specialist visit in private clinics: not less than 500 EGP according to the Doctors Syndicate council member on 26 May 2026."
+        },
+        {
+          "ar": "كشف الاستشاري بالعيادات الخاصة: يبدأ من ١٬٠٠٠ جنيه وفق التصريح النقابي نفسه، وهو ليس تسعيرة رسمية.",
+          "en": "Consultant visit in private clinics: starts from 1,000 EGP per the same statement, which is not an official tariff."
+        },
+        {
+          "ar": "كشف الاستشاري بالمستشفيات العامة والمركزية: تبلغ تكلفته نحو ١٠ جنيهات وفق التصريح المنشور في إيجيبت تليجراف.",
+          "en": "Consultant visit in public and central hospitals: costs about 10 EGP according to the statement in Egypt Telegraph."
+        },
+        {
+          "ar": "كشف مبادرات الأمانة الطبية: يصل متوسطه إلى ٥٠ جنيهاً للزيارة.",
+          "en": "Medical Amanah initiatives: the visit averages 50 EGP."
+        },
+        {
+          "ar": "خدمات الطوارئ بالمستشفيات العامة: مجانية وفق تصريح عضو مجلس نقابة الأطباء.",
+          "en": "Emergency services in public hospitals: free, according to the Doctors Syndicate council member."
+        }
+      ],
+      "cites": [
+        "src1"
+      ],
+      "heading": {
+        "ar": "بكم سعر السونار للحامل مع كشف الطبيب الخاص والحكومي",
+        "en": "Pregnancy scan and doctor visit costs in private and public clinics"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "في الأمثلة التي وجدناها، سعر السونار 4d للحامل والدوبلر أعلى من السونار العادي. فالعادي بـ٣٥٠ جنيهاً في طنطا، والدوبلر بـ٦٠٠ جنيه في الدقي. وتصل عروض الشيخ زايد للدوبلر مع 4D إلى ١٬٤٠٠ جنيه لجنين واحد و١٬٦٠٠ جنيه للتوأم.",
+          "en": "In the examples we found, 4D and Doppler scans cost more than a normal ultrasound. The normal scan is 350 EGP in Tanta and Doppler is 600 EGP in Dokki. Offers in Sheikh Zayed for Doppler with 4D reach 1,400 EGP for one baby and 1,600 EGP for twins."
+        },
+        {
+          "ar": "السونار العادي فحص بالموجات فوق الصوتية لمتابعة الحمل وتقدير عمره في المراحل المبكرة. وتعرض هيئة الخدمات الصحية البريطانية (NHS) السونار الأول بين الأسبوعين ١١ و١٤ لتحديد عمر الحمل. أما في مصر فيذكر عضو نقابة الأطباء أن السونار العادي يزيد الكشف بنحو ٣٠٠ جنيه.",
+          "en": "A normal ultrasound checks the pregnancy and dates it in early stages. The UK National Health Service (NHS) offers the first scan at 11 to 14 weeks to date the pregnancy. In Egypt, the Doctors Syndicate council member notes that a normal ultrasound adds about 300 EGP to a clinic visit."
+        },
+        {
+          "ar": "يضيف جهاز الإيكو أو 4D إلى سعر الكشف ٥٠٠ جنيه على الأقل، بحسب عضو نقابة الأطباء. أما أشعة 4D وحدها فيذكر لها موقع «دليل الأسعار» نطاقاً من ٥٠٠ إلى ١٬٥٠٠ جنيه من دون تسمية مصدر. اسألوا الطبيب أولاً هل تحتاج الحامل إلى هذا النوع أم يكفي السونار العادي.",
+          "en": "An Echo or 4D device adds at least 500 EGP to a visit, according to the syndicate member. For a 4D scan alone, Pricedalil gives a range of 500 to 1,500 EGP without naming a source. Ask the doctor first whether this type is needed or a normal ultrasound is enough."
+        },
+        {
+          "ar": "السونار التفصيلي هو فحص الأسبوع العشرين، وتعرضه هيئة الخدمات الصحية البريطانية (NHS) بين الأسبوعين ١٨ و٢١. يبحث الفحص عن ١١ حالة، منها تشقق العمود الفقري المفتوح والشفة الأرنبية ومشكلات القلب الخطيرة. وتشرح صفحة [سونار الأسبوع العشرين](/father/scan-20-weeks) ما يحدث فيه. لم نجد له سعراً منشوراً في مصر، فاسألوا المركز عنه بهذا الاسم.",
+          "en": "The detailed scan is the 20-week scan, which the UK National Health Service (NHS) offers between 18 and 21 weeks. It looks for 11 conditions, including open spina bifida, cleft lip and serious heart problems. Our page on the [20-week scan](/father/scan-20-weeks) explains what happens. We found no published price for it in Egypt, so ask the centre for it by name."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src3",
+        "src4",
+        "src5",
+        "src14",
+        "src15"
+      ],
+      "heading": {
+        "ar": "سعر السونار 4d للحامل والفرق بين السونار العادي والدوبلر والتفصيلي",
+        "en": "4D pregnancy scan price and differences between normal, Doppler, and detailed scans"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "تختلف أسعار تحاليل الحمل في مصر بين متوسطات سلاسل المعامل الكبرى وأسعار المعامل الفردية بعد الخصم. فقد نشر موقع «عالم الأسعار» بتاريخ ١٨ ديسمبر ٢٠٢٦ متوسطات للتحاليل في المعامل الكبرى دون تسمية مصدر لتلك الأرقام. وفي المقابل تعرض منصة «استشاري» أسعاراً بعد الخصم عبر معامل محددة يحدّث كل منها أسعاره بنفسه.",
+          "en": "Pregnancy lab test prices in Egypt differ between large lab chain averages and discounted individual labs. On 18 December 2026, pricesworld published average prices at large lab chains without naming a source. By contrast, Esteshary shows discounted prices across listed labs, where each lab updates its own pricing."
+        },
+        {
+          "ar": "تختلف الأسعار كثيراً بين معمل وآخر، لذلك قارنوا أكثر من معمل قبل التحليل. فصورة الدم الكاملة على منصة «استشاري» بين ١٠٠ و٢٨٠ جنيهاً في ٢٠ معملاً، ومتوسطها ١٤٠ جنيهاً على «عالم الأسعار». أما تحليل التهاب الكبد بي (HBsAg) فبين ٨٥ و٧٥٠ جنيهاً في ١٢ معملاً.",
+          "en": "Prices vary widely between labs, so compare more than one before the test. A CBC costs 100 to 280 EGP across 20 labs on Esteshary, against an average of 140 EGP on pricesworld. The hepatitis B test (HBsAg) runs from 85 to 750 EGP across 12 labs."
+        }
+      ],
+      "cites": [
+        "src2",
+        "src6",
+        "src7",
+        "src8",
+        "src9",
+        "src10"
+      ],
+      "heading": {
+        "ar": "أسعار تحاليل الحمل الأساسية في المعامل المصرية",
+        "en": "Basic pregnancy lab test prices in Egyptian laboratories"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "التحليل",
+            "en": "Lab test"
+          },
+          {
+            "ar": "متوسط معامل كبرى دون مصدر (pricesworld، ١٨ ديسمبر ٢٠٢٦)",
+            "en": "Large chain average, no source named (pricesworld, 18 Dec 2026)"
+          },
+          {
+            "ar": "النطاق بعد الخصم (منصة «استشاري»)",
+            "en": "Discounted range (Esteshary)"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "صورة الدم الكاملة (CBC)",
+              "en": "Complete blood count (CBC)"
+            },
+            {
+              "ar": "١٤٠ جنيهاً",
+              "en": "140 EGP"
+            },
+            {
+              "ar": "١٠٠ إلى ٢٨٠ جنيهاً (٢٠ معملاً)",
+              "en": "100 to 280 EGP (20 labs)"
+            }
+          ],
+          [
+            {
+              "ar": "تحليل البول الكامل",
+              "en": "Complete urine analysis"
+            },
+            {
+              "ar": "٨٠ جنيهاً",
+              "en": "80 EGP"
+            },
+            {
+              "ar": "من ٣٥ جنيهاً (١٨ معملاً)",
+              "en": "From 35 EGP (18 labs)"
+            }
+          ],
+          [
+            {
+              "ar": "فصيلة الدم وRh",
+              "en": "Blood group with Rh"
+            },
+            {
+              "ar": "٩٠ جنيهاً",
+              "en": "90 EGP"
+            },
+            {
+              "ar": "لم نجمع له رقماً",
+              "en": "No figure collected"
+            }
+          ],
+          [
+            {
+              "ar": "سكر الصائم",
+              "en": "Fasting blood sugar"
+            },
+            {
+              "ar": "٧٠ جنيهاً",
+              "en": "70 EGP"
+            },
+            {
+              "ar": "لم نجمع له رقماً",
+              "en": "No figure collected"
+            }
+          ],
+          [
+            {
+              "ar": "الحمل الرقمي (β-hCG)",
+              "en": "Pregnancy blood test (β-hCG)"
+            },
+            {
+              "ar": "١٢٠ جنيهاً",
+              "en": "120 EGP"
+            },
+            {
+              "ar": "لم نجمع له رقماً",
+              "en": "No figure collected"
+            }
+          ],
+          [
+            {
+              "ar": "مخزون الحديد (الفيريتين)",
+              "en": "Iron store (ferritin)"
+            },
+            {
+              "ar": "٢٦٠ جنيهاً",
+              "en": "260 EGP"
+            },
+            {
+              "ar": "لم نجمع له رقماً",
+              "en": "No figure collected"
+            }
+          ],
+          [
+            {
+              "ar": "فيتامين د",
+              "en": "Vitamin D"
+            },
+            {
+              "ar": "٨٥٠ جنيهاً",
+              "en": "850 EGP"
+            },
+            {
+              "ar": "لم نجمع له رقماً",
+              "en": "No figure collected"
+            }
+          ],
+          [
+            {
+              "ar": "الغدة الدرقية (TSH)",
+              "en": "Thyroid (TSH)"
+            },
+            {
+              "ar": "١٤٠ جنيهاً",
+              "en": "140 EGP"
+            },
+            {
+              "ar": "لم نجمع له رقماً",
+              "en": "No figure collected"
+            }
+          ],
+          [
+            {
+              "ar": "التهاب الكبد بي (HBsAg)",
+              "en": "Hepatitis B (HBsAg)"
+            },
+            {
+              "ar": "غير مذكور",
+              "en": "Not given"
+            },
+            {
+              "ar": "٨٥ إلى ٧٥٠ جنيهاً (١٢ معملاً)",
+              "en": "85 to 750 EGP (12 labs)"
+            }
+          ],
+          [
+            {
+              "ar": "التوكسوبلازما (IgG وIgM معاً)",
+              "en": "Toxoplasma (IgG and IgM together)"
+            },
+            {
+              "ar": "غير مذكور",
+              "en": "Not given"
+            },
+            {
+              "ar": "٣٠٠ جنيه (معمل واحد)",
+              "en": "300 EGP (1 lab)"
+            }
+          ],
+          [
+            {
+              "ar": "الحصبة الألمانية (IgG وIgM معاً)",
+              "en": "Rubella (IgG and IgM together)"
+            },
+            {
+              "ar": "غير مذكور",
+              "en": "Not given"
+            },
+            {
+              "ar": "٣٠٠ جنيه (معمل واحد)",
+              "en": "300 EGP (1 lab)"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "توفر المبادرة الرئاسية للعناية بصحة الأم والجنين كشفاً طبياً وتحاليل وتطعيمات مجانية في جميع محافظات مصر. وبحسب تقرير لموقع بانكر نيوز بتاريخ ٢٥ يوليو ٢٠٢٦، تغطي المبادرة الفحص الطبي الشامل وقياس الطول والوزن وضغط الدم. وأوضح تقرير البوابة نيوز بتاريخ ٢٩ نوفمبر ٢٠٢٥ وجود الخدمة في كل وحدات الرعاية الأولية ومراكز الأمومة والطفولة.",
+          "en": "Egypt's Presidential Initiative for the Health of Mother and Baby provides free medical check-ups, tests, and vaccines across all governorates. According to Banker News on 25 July 2026, the initiative covers a full examination plus height, weight, and blood pressure checks. Al-Bawaba News reported on 29 November 2025 that services run in all primary health care units and mother-and-child centres."
+        },
+        {
+          "ar": "تجرى كل فحوصات المبادرة في سرية تامة ولا تتم إلا بعد موافقة السيدة الحامل. وتفحص تحاليل الدم والبول الأنيميا والالتهابات والأمراض المنتقلة: التهاب الكبد بي وفيروس نقص المناعة البشري والزهري. كما تحدد المبادرة حاجة الأم لحقنة Anti-D بعد الولادة، وتصرف لها الفيتامينات وتطعيم التيتانوس.",
+          "en": "All initiative tests are confidential and require the pregnant woman's consent. Blood and urine tests screen for anaemia, infections, and transmissible diseases: hepatitis B, HIV, and syphilis. The service also checks whether the mother needs an Anti-D injection after birth and provides vitamins and the tetanus vaccine."
+        },
+        {
+          "ar": "للسؤال عن أقرب وحدة صحية اتصلوا بالخط الساخن ١٠٥ أو ١٥٣٣٥. ولا يذكر التقريران السونار ضمن خدمات المبادرة، لذلك اسألوا الوحدة الصحية مباشرة هل السونار متاح فيها.",
+          "en": "To ask about the nearest unit, call hotline 105 or 15335. Neither report mentions ultrasound among the free services, so ask the health unit directly whether it is available there."
+        }
+      ],
+      "cites": [
+        "src11",
+        "src12"
+      ],
+      "heading": {
+        "ar": "التحاليل والفحوصات المجانية للحامل في مبادرة الدولة",
+        "en": "Free pregnancy tests and check-ups under the state initiative"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "الفحص أو الخدمة",
+            "en": "Check or service"
+          },
+          {
+            "ar": "المتاح مجاناً من الدولة",
+            "en": "Free from the state"
+          },
+          {
+            "ar": "ما يجب السؤال عنه",
+            "en": "What to ask about"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "الكشف والقياسات الحيوية",
+              "en": "Full exam and vitals"
+            },
+            {
+              "ar": "كشف شامل وطول ووزن وضغط الدم بالوحدات والمراكز",
+              "en": "Full exam, height, weight, and blood pressure at units and centres"
+            },
+            {
+              "ar": "مواعيد استقبال الحوامل بالوحدة",
+              "en": "Clinic hours for antenatal visits at your unit"
+            }
+          ],
+          [
+            {
+              "ar": "تحاليل الدم والبول",
+              "en": "Blood and urine tests"
+            },
+            {
+              "ar": "تحاليل الأنيميا والالتهابات والتهاب الكبد بي وفيروس نقص المناعة البشري والزهري، وتقييم الحاجة إلى حقنة Anti-D",
+              "en": "Tests for anaemia, infections, hepatitis B, HIV and syphilis, and the Anti-D check"
+            },
+            {
+              "ar": "التحاليل غير المذكورة مثل فيتامين د والفيريتين والتوكسوبلازما والغدة الدرقية",
+              "en": "Tests not mentioned, such as vitamin D, ferritin, Toxoplasma, or thyroid"
+            }
+          ],
+          [
+            {
+              "ar": "التطعيم والفيتامينات",
+              "en": "Vaccine and vitamins"
+            },
+            {
+              "ar": "تطعيم التيتانوس والفيتامينات",
+              "en": "Tetanus vaccine and vitamins"
+            },
+            {
+              "ar": "مواعيد الجرعات التالية بالوحدة",
+              "en": "Schedule for follow-up doses at the unit"
+            }
+          ],
+          [
+            {
+              "ar": "السونار للحامل",
+              "en": "Pregnancy ultrasound"
+            },
+            {
+              "ar": "السونار غير مذكور في تقارير المبادرة",
+              "en": "Ultrasound is not mentioned in initiative reports"
+            },
+            {
+              "ar": "هل يتوفر جهاز سونار بالوحدة وهل يشمل التفصيلي",
+              "en": "Whether an ultrasound machine is available at the unit and whether detailed scans are offered"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "توصي منظمة الصحة العالمية (WHO) بثماني زيارات للرعاية الصحية في الحمل، وبفحص سونار واحد قبل الأسبوع ٢٤. وتعرض هيئة الخدمات الصحية البريطانية (NHS) فحصين. تساعدكم هذه المواعيد على سؤال الطبيب عن سبب أي فحص إضافي قبل دفع ثمنه، والقرار للطبيب المتابع بحسب حالة الحامل.",
+          "en": "The World Health Organization (WHO) recommends eight health care contacts in pregnancy and one ultrasound before week 24. The NHS offers two scans. This schedule helps you ask the doctor why an extra check is needed before you pay for it. The decision belongs to the doctor who follows the pregnancy."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "وفق منظمة الصحة العالمية (WHO): ثماني زيارات، أولها خلال ١٢ أسبوعاً، ثم الأسابيع ٢٠ و٢٦ و٣٠ و٣٤ و٣٦ و٣٨ و٤٠.",
+          "en": "According to WHO: eight contacts starting within the first 12 weeks, then at 20, 26, 30, 34, 36, 38, and 40 weeks."
+        },
+        {
+          "ar": "السونار الأساسي وفق منظمة الصحة العالمية (WHO): يُوصى بفحص سونار واحد قبل الأسبوع ٢٤ من الحمل.",
+          "en": "WHO ultrasound recommendation: one ultrasound scan before week 24 of pregnancy."
+        },
+        {
+          "ar": "سونار NHS الروتيني: فحصان بين الأسبوعين ١١ و١٤ لتحديد عمر الحمل، ثم بين ١٨ و٢١ أسبوعاً.",
+          "en": "NHS routine scans: two scans offered at 11 to 14 weeks for dating and at 18 to 21 weeks."
+        },
+        {
+          "ar": "فحص الأسبوع العشرين وفق NHS: يتحقق من ١١ حالة منها تشقق العمود الفقري المفتوح والشفة الأرنبية ومشكلات القلب الخطيرة.",
+          "en": "NHS 20-week scan: checks for 11 conditions such as open spina bifida, cleft lip, and serious heart problems."
+        },
+        {
+          "ar": "تحاليل NHS الروتينية: فصيلة الدم أول زيارة، والحديد وفصيلة الدم بالأسبوع ٢٨، والبول بمعظم الزيارات. ويُعرض اختبار السكر بين الأسبوعين ٢٤ و٢٨ عند ارتفاع خطر سكري الحمل.",
+          "en": "NHS routine checks: blood group at the first appointment, iron and blood group at 28 weeks, and urine at most visits. A sugar test is offered between 24 and 28 weeks when gestational diabetes risk is higher."
+        }
+      ],
+      "cites": [
+        "src13",
+        "src14",
+        "src15",
+        "src16"
+      ],
+      "heading": {
+        "ar": "عدد الزيارات وفحوصات السونار المطلوبة وفق منظمة الصحة العالمية وNHS",
+        "en": "Recommended antenatal visits and scans according to WHO and NHS"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "خمسة أسئلة قبل الحجز تمنع المفاجآت عند الدفع. اسألوا الاستقبال عن السعر النهائي، ثم قارنوه بما تقدمه وحدة الرعاية الصحية القريبة مجاناً. ويمكن للأب تسجيل الأسعار في [ميزانية الطفل](/father/baby-budget).",
+          "en": "Five questions before booking prevent surprises when you pay. Ask reception for the final price, then compare it with what your nearby health unit offers free. The father can record the prices in the [baby budget](/father/baby-budget)."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "هل السونار مشمول في سعر الكشف أم يُحسب منفصلاً؟ تشير تصريحات عضو نقابة الأطباء لزيادة نحو ٣٠٠ جنيه للسونار العادي و٥٠٠ على الأقل للإيكو أو 4D.",
+          "en": "Is the scan included in the visit fee or billed separately? The Doctors Syndicate council member noted about 300 EGP extra for a normal scan and at least 500 EGP for Echo or 4D."
+        },
+        {
+          "ar": "ما نوع السونار المقصود تحديداً في الحجز؟ تأكدوا هل هو عادي أم دوبلر أم 4D أم السونار التفصيلي بالاسم.",
+          "en": "Which exact scan is being booked? Confirm whether it is normal, Doppler, 4D, or the detailed anomaly scan by name."
+        },
+        {
+          "ar": "هل السعر المعلن لجنين واحد أم لتوأم؟ تظهر عروض الشيخ زايد فرقاً بين ١٬٤٠٠ جنيه لجنين و١٬٦٠٠ للتوأم مع الدوبلر رباعي الأبعاد.",
+          "en": "Does the quote cover one baby or twins? Sheikh Zayed offers show 1,400 EGP for one baby versus 1,600 EGP for twins with 4D Doppler."
+        },
+        {
+          "ar": "هل يشمل السعر تقريراً مطبوعاً وصوراً للفحص أم توجد رسوم إضافية عند الاستلام؟",
+          "en": "Does the price include a printed report and scan images, or are there extra printing fees?"
+        },
+        {
+          "ar": "هل الخصم المعلن حقيقي ومحدّث وقت الحجز؟ تنص منصة «استشاري» على أن كل معمل يحدّث أسعاره بنفسه.",
+          "en": "Is the advertised discount real and current? Esteshary states that each lab updates its own prices."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src2",
+        "src4"
+      ],
+      "heading": {
+        "ar": "أسئلة مهمة قبل حجز السونار أو التحاليل",
+        "en": "Questions to ask before booking a scan or lab test"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "جمعنا أسعار السونار والكشف والتحاليل من صفحات منشورة فتحناها في ديسمبر ٢٠٢٦، ولم نقدّر أي رقم. قد يغيّر المركز أو المعمل سعره في أي وقت، فتأكدوا منه قبل الحجز.",
+          "en": "We took the scan, visit and lab prices from published pages that we opened in December 2026, and estimated none of them. A centre or lab can change its price at any time, so confirm it before booking."
+        },
+        {
+          "ar": "اعتمد الجمع على تصريح عضو نقابة الأطباء المنشور في إيجيبت تليجراف يوم ٢٦ مايو ٢٠٢٦. كما شمل أسعار عيادات بي كير المحدثة في سبتمبر ٢٠٢٦ وقوائم منصة «استشاري». وأُخذت المتوسطات والعروض من «عالم الأسعار» و«دليل الأسعار» مع توضيح القوائم التي لا تذكر مصدراً.",
+          "en": "Data collection relied on the Doctors Syndicate council member's statement published in Egypt Telegraph on 26 May 2026. It also included B.Care Clinics prices updated in September 2026 and Esteshary lab listings. Averages and clinic offers came from pricesworld and Pricedalil, noting plainly where no source was named."
+        },
+        {
+          "ar": "أعدّ هذه الصفحة فريق نواة من المصادر المنشورة، ولم يكتبها أو يراجعها طبيب. ولأسعار الولادة نفسها راجعوا صفحة [تكلفة الولادة في مصر](/articles/birth_cost/birth-cost-in-egypt).",
+          "en": "The Nawah team prepared this page from published sources, and no clinician wrote or reviewed it. For the price of the birth itself, see our page on the [cost of childbirth in Egypt](/articles/birth_cost/birth-cost-in-egypt)."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src2",
+        "src3",
+        "src4",
+        "src5",
+        "src6"
+      ],
+      "heading": {
+        "ar": "طريقة جمع بيانات سعر السونار للحامل ومراجعة الأسعار",
+        "en": "How pregnancy scan prices were collected and reviewed"
+      }
+    }
+  ],
+  "slug": "pregnancy-scan-cost-in-egypt",
+  "standfirst": {
+    "ar": "وجدنا سعر السونار العادي للحامل في مصر بـ٣٥٠ جنيهاً في مركز بطنطا، والدوبلر بـ٦٠٠ جنيه في الدقي، والدوبلر رباعي الأبعاد للتوأم بـ١٬٦٠٠ جنيه في الشيخ زايد. وتقدم الدولة كشفاً وتحاليل مجانية للحامل في وحدات الرعاية الأولية. آخر مراجعة للأسعار: ديسمبر ٢٠٢٦.",
+    "en": "We found a normal pregnancy ultrasound in Egypt at 350 EGP in Tanta, a Doppler scan at 600 EGP in Dokki, and a 4D Doppler scan for twins at 1,600 EGP in Sheikh Zayed. The state gives pregnant women a free examination and blood tests at primary health units. Prices last checked in December 2026."
+  },
+  "title": {
+    "ar": "سعر السونار للحامل وتحاليل الحمل في مصر: الأسعار المعلنة وما تقدمه الدولة مجاناً",
+    "en": "Pregnancy ultrasound and lab test prices in Egypt, and what the state offers free"
+  },
+  "updated": "2026-12-31",
+  "heroAlt": {
+    "ar": "يدا امرأة تمسكان شريطاً من ثلاث صور سونار للجنين",
+    "en": "A woman's hands holding a strip of three pregnancy scan pictures"
+  }
+}

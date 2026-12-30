@@ -1,0 +1,766 @@
+{
+  "citations": [
+    {
+      "id": "src1",
+      "org": "Ministry of Public Health / Qatar News Agency (QNA)",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "وزارة الصحة العامة تعلن آلية تطبيق الرسوم (٤ أكتوبر ٢٠٢٣)",
+        "en": "MoPH Announces Mechanism of Applying Fees (4 October 2023)"
+      },
+      "url": "https://www.qna.org.qa/en/News-Area/News/2023-10/04/0069-moph-announces-mechanism-of-applying-fees,-charges-for-medical-treatment-services-at-phcc,-hmc"
+    },
+    {
+      "id": "src2",
+      "org": "Hamad Medical Corporation",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "البطاقة الصحية: مؤسسة حمد الطبية",
+        "en": "Health Card, Hamad Medical Corporation"
+      },
+      "url": "https://hamad.qa/EN/Hospitals-and-services/Heart%20Hospital/Patients%20and%20Visitors/General_information/Pages/Health-Card.aspx"
+    },
+    {
+      "id": "src3",
+      "org": "QatarAlive",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "دليل البطاقة الصحية في حمد قطر ٢٠٢٦ (أكتوبر ٢٠٢٦)",
+        "en": "Hamad Health Card Qatar 2026 (October 2026)"
+      },
+      "url": "https://qataralive.com/qid-instead-of-health-card-in-qatar-guide/"
+    },
+    {
+      "id": "src4",
+      "org": "Qatar Insurance Company (QIC)",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "مستشفيات الولادة في قطر (٢١ سبتمبر ٢٠٢٦)",
+        "en": "Maternity hospitals in Qatar (21 September 2026)"
+      },
+      "url": "https://qic.online/en/blog/healthcare/maternity-hospitals-qatar"
+    },
+    {
+      "id": "src5",
+      "org": "QatarHowQA",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "الحمل والولادة في قطر (يناير ٢٠٢٦)",
+        "en": "Pregnancy and Baby Delivery In Qatar (January 2026)"
+      },
+      "url": "https://qatarhowqa.com/baby-delivery-in-qatar/"
+    },
+    {
+      "id": "src6",
+      "org": "Aster Hospital Qatar",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "باقة أستر نيرتشر: مستشفى أستر قطر",
+        "en": "Aster Nurture"
+      },
+      "url": "https://www.aster.qa/aster-nurture/"
+    },
+    {
+      "id": "src7",
+      "org": "Alea Care",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "الولادة في قطر: التكاليف والعيادات والتأمين (ديسمبر ٢٠٢٦)",
+        "en": "Giving Birth in Qatar: costs, clinics and insurance (December 2026)"
+      },
+      "url": "https://alea.care/blog/(2026)-giving-birth-in-qatar-costs-clinics-and-insurance-coverage"
+    },
+    {
+      "id": "src8",
+      "org": "Qaremap",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "كم تبلغ تكلفة الولادة في قطر؟ (يونيو ٢٠٢٦)",
+        "en": "How Much Does It Cost to Give Birth in Qatar? (June 2026)"
+      },
+      "url": "https://qaremap.com/blog/cost-giving-birth-qatar/"
+    },
+    {
+      "id": "src9",
+      "org": "Doha Guides",
+      "title": {
+        "ar": "الحمل والولادة في قطر: دليل كامل (١٣ نوفمبر ٢٠٢٥)",
+        "en": "Pregnancy and Baby Delivery In Qatar: Full Guide (13 November 2025)"
+      },
+      "url": "https://www.dohaguides.com/baby-delivery-in-qatar",
+      "retrieved": "2026-12-31"
+    }
+  ],
+  "cluster": "birth_cost",
+  "cta": {
+    "body": {
+      "ar": "في حساب الأب على تطبيق نواة قائمة جاهزة لميزانية الطفل: الولادة والتخدير وأول زيارة لطبيب الأطفال والفحوصات. يكتب الأب السعر الذي أخبركم به المستشفى، ويرى المتوقع والفعلي والمتبقي بعملته. لا يعرض التطبيق أسعاراً ولا يحجز مواعيد.",
+      "en": "The father's account in the Nawah app has a ready baby budget list: delivery, anaesthesia, the first paediatrician visit and check-ups. The father writes in the price the hospital gave you and sees expected, actual and remaining amounts in his currency. The app shows no prices and books nothing."
+    },
+    "button": {
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
+    },
+    "headline": {
+      "ar": "رتّبوا أرقام الولادة في ميزانية الطفل",
+      "en": "Keep your birth figures in the baby budget"
+    }
+  },
+  "description": {
+    "ar": "تكاليف الولادة في قطر: من ٢٠٠ إلى ٣٠٠ ريال للطبيعية في الحكومي بالبطاقة الصحية بحسب دليل منشور، ومن ١١٬٩٩٩ ريالاً في المستشفيات الخاصة.",
+    "en": "Birth costs in Qatar: about 200 to 300 QAR for a normal birth in a government hospital with a health card, and from 11,999 QAR in private hospitals."
+  },
+  "eyebrow": {
+    "ar": "تكلفة الولادة",
+    "en": "Birth cost"
+  },
+  "faqs": [
+    {
+      "q": {
+        "ar": "كم تكلفة الولادة في مستشفى حمد للمقيمين؟",
+        "en": "How much is a birth at a Hamad hospital for residents?"
+      },
+      "a": {
+        "ar": "مع البطاقة الصحية من ٢٠٠ إلى ٣٠٠ ريال للطبيعية ونحو ٦٠٠ إلى ٨٠٠ ريال للقيصرية، بحسب دليل Doha Guides في نوفمبر ٢٠٢٥. لم نجد قائمة رسمية، فاسألوا مكتب المحاسبة في المستشفى قبل الولادة.",
+        "en": "With a health card, 200 to 300 QAR for a normal birth and around 600 to 800 QAR for a caesarean, according to Doha Guides in November 2025. We found no official list, so ask the hospital's billing office before the birth."
+      },
+      "cites": [
+        "src9"
+      ]
+    },
+    {
+      "q": {
+        "ar": "كم تكلفة الولادة في قطر بدون بطاقة صحية؟",
+        "en": "How much is a birth in Qatar without a health card?"
+      },
+      "a": {
+        "ar": "يذكر دليل Doha Guides نحو ١٬٠٠٠ ريال للطبيعية و٥٬٤٠٠ ريال للقيصرية في مستشفى حمد، مع ٤٠٠ ريال لليوم. ويذكر دليل QatarHowQA من ٥٬٠٠٠ إلى ١٥٬٠٠٠ ريال. لا توجد قائمة رسمية بين مصادرنا، فأكّدوا الرقم مع المستشفى.",
+        "en": "Doha Guides gives about 1,000 QAR for a normal birth and 5,400 QAR for a caesarean at Hamad Hospital, plus 400 QAR a day. QatarHowQA gives 5,000 to 15,000 QAR. None of our sources is an official list, so confirm the figure with the hospital."
+      },
+      "cites": [
+        "src5",
+        "src9"
+      ]
+    },
+    {
+      "q": {
+        "ar": "كم سعر الولادة في مستشفى سدرة؟",
+        "en": "How much is a birth at Sidra Medicine?"
+      },
+      "a": {
+        "ar": "نحو ١٩٬٦٠٠ ريال للطبيعية ونحو ٣٣٬٧٠٠ ريال أو أكثر للقيصرية، بحسب شركة قطر للتأمين في سبتمبر ٢٠٢٦. ويذكر دليل Alea Care نطاقاً أوسع يصل إلى ٤٥٬٠٠٠ ريال للقيصرية.",
+        "en": "About 19,600 QAR for a normal birth and about 33,700 QAR or more for a caesarean, according to Qatar Insurance Company in September 2026. Alea Care's guide gives a wider range that reaches 45,000 QAR for a caesarean."
+      },
+      "cites": [
+        "src4",
+        "src7"
+      ]
+    },
+    {
+      "q": {
+        "ar": "كم سعر الولادة في مستشفى أستر قطر؟",
+        "en": "How much is a birth at Aster Hospital Qatar?"
+      },
+      "a": {
+        "ar": "١١٬٩٩٩ ريالاً للطبيعية مع إقامة يومين، و١٧٬٦٠٠ ريال للقيصرية مع إقامة ثلاثة أيام، بحسب صفحة المستشفى التي راجعناها في ديسمبر ٢٠٢٦. السعر لفترة محدودة.",
+        "en": "11,999 QAR for a normal birth with a two-day stay, and 17,600 QAR for a caesarean with a three-day stay, according to the hospital's page as we read it in December 2026. The price is for a limited time."
+      },
+      "cites": [
+        "src6"
+      ]
+    },
+    {
+      "q": {
+        "ar": "كم سعر الولادة في مستشفى ذا فيو قطر؟",
+        "en": "How much is a birth at The View Hospital Qatar?"
+      },
+      "a": {
+        "ar": "٢١٬٩٠٠ ريال للولادة الطبيعية و٣٦٬٠٠٠ ريال للقيصرية، للأم والمولود، بحسب دليل Alea Care بأسعار ديسمبر ٢٠٢٦. اطلبوا من المستشفى قائمة مكتوبة بما تشمله الباقة.",
+        "en": "21,900 QAR for a normal birth and 36,000 QAR for a caesarean, mother and baby, according to Alea Care's guide with December 2026 prices. Ask the hospital for a written list of what the package includes."
+      },
+      "cites": [
+        "src7"
+      ]
+    },
+    {
+      "q": {
+        "ar": "متى يغطي التأمين الخاص الولادة في قطر؟",
+        "en": "When does private insurance cover birth in Qatar?"
+      },
+      "a": {
+        "ar": "غالباً بعد فترة انتظار من ١٠ إلى ١٢ شهراً من بدء الوثيقة، بحسب Qaremap في يونيو ٢٠٢٦. تختلف الوثائق، فاسألوا شركتكم عن التاريخ وعن الحد الأعلى للتغطية.",
+        "en": "Often after a waiting period of 10 to 12 months from the start of the policy, according to Qaremap in June 2026. Policies differ, so ask your insurer for the date and the coverage limit."
+      },
+      "cites": [
+        "src8"
+      ]
+    }
+  ],
+  "imageQuery": "folded newborn clothes baby wardrobe",
+  "keywords": [
+    "تكاليف الولادة في مستشفى حمد قطر",
+    "تكلفة الولادة في قطر",
+    "أسعار الولادة في المستشفيات الخاصة في قطر",
+    "التأمين الصحي للولادة في قطر",
+    "أسعار الولادة في مستشفى سدرة"
+  ],
+  "metaTitle": {
+    "ar": "تكاليف الولادة في قطر: الحكومية والخاصة | نواة",
+    "en": "Birth costs in Qatar: government and private | Nawah"
+  },
+  "primaryKeyword": "تكاليف الولادة في قطر",
+  "redFlags": {
+    "intro": {
+      "ar": "السعر ليس سبباً للتأخير أبداً: النزيف الشديد، أو نزول ماء الرأس قبل الأسبوع ٣٧، أو الصداع الشديد مع تشوّش الرؤية، أو قلّة حركة الجنين تعني التوجّه إلى أقرب مستشفى فوراً.",
+      "en": "Price is never a reason to wait: heavy bleeding, water breaking before week 37, severe headache with blurred vision, or the baby moving less means going to the nearest hospital now."
+    },
+    "items": [
+      {
+        "ar": "نزيف مهبلي شديد في أي مرحلة من مراحل الحمل.",
+        "en": "Heavy vaginal bleeding at any stage of pregnancy."
+      },
+      {
+        "ar": "نزول ماء الرأس قبل إتمام الأسبوع ٣٧ من الحمل.",
+        "en": "Water breaking before completing week 37 of pregnancy."
+      },
+      {
+        "ar": "صداع شديد مصحوب بتشوّش أو زغللة في الرؤية.",
+        "en": "Severe headache accompanied by blurred vision."
+      },
+      {
+        "ar": "انخفاض حركة الجنين عن معدله المعتاد.",
+        "en": "The baby moving less than usual."
+      }
+    ]
+  },
+  "related": [
+    "/ar/articles/birth_cost/birth-cost-in-kuwait",
+    "/ar/articles/birth_cost/birth-cost-in-uae",
+    "/ar/father/baby-budget",
+    "/ar/father/labour-signs"
+  ],
+  "sections": [
+    {
+      "body": [
+        {
+          "ar": "تكاليف الولادة في قطر أقل بكثير في المستشفيات الحكومية لمن يحمل بطاقة صحية. فالعلاج مجاني للمواطنين بحسب وزارة الصحة العامة، ويدفع المقيمون بضع مئات من الريالات بحسب دليل Doha Guides ودليل شركة قطر للتأمين. وفي المستشفيات الخاصة تبدأ الباقات من ١١٬٩٩٩ ريالاً في مستشفى أستر، وتصل القيصرية في مستشفى ذا فيو إلى ٣٦٬٠٠٠ ريال.",
+          "en": "Birth costs in Qatar are far lower in government hospitals for anyone with a health card. Care is free for citizens according to the Ministry of Public Health, and residents pay a few hundred riyals according to Doha Guides and a Qatar Insurance Company guide. In private hospitals, packages start at 11,999 QAR at Aster Hospital, and a caesarean at The View Hospital reaches 36,000 QAR."
+        },
+        {
+          "ar": "وتُحسب إبرة الظهر وترقية الغرفة والعناية المركزة للمولود وحدها في كثير من الأحيان. تجدون في الجداول التالية كل رقم مع مصدره وتاريخه.",
+          "en": "An epidural, a room upgrade and newborn intensive care are often charged on their own. The tables below give each figure with its source and date."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src4",
+        "src6",
+        "src7",
+        "src8",
+        "src9"
+      ],
+      "heading": {
+        "ar": "تكاليف الولادة في قطر باختصار",
+        "en": "Birth costs in Qatar at a glance"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "مع البطاقة الصحية تكلف الولادة الطبيعية في مستشفى حكومي من ٢٠٠ إلى ٣٠٠ ريال في المتوسط، والقيصرية نحو ٦٠٠ إلى ٨٠٠ ريال، بحسب دليل Doha Guides في ١٣ نوفمبر ٢٠٢٥. وقد يزيد المبلغ عند المضاعفات أو إذا احتاج المولود إلى رعاية إضافية. ويذكر دليل شركة قطر للتأمين في ٢١ سبتمبر ٢٠٢٦ أيضاً بضع مئات من الريالات في المجموع.",
+          "en": "With a health card, a normal birth in a government hospital costs 200 to 300 QAR on average and a caesarean around 600 to 800 QAR, according to Doha Guides on 13 November 2025. The amount can rise with complications or if the newborn needs extra care. The Qatar Insurance Company guide of 21 September 2026 also speaks of a few hundred riyals in total."
+        },
+        {
+          "ar": "هذه أرقام أدلة منشورة، ولم نجد قائمة أسعار رسمية للولادة في مستشفيات مؤسسة حمد الطبية. لذلك أكّدوا المبلغ مع المستشفى.",
+          "en": "These figures come from published guides. We found no official price list for births at Hamad Medical Corporation hospitals, so confirm the amount with the hospital."
+        },
+        {
+          "ar": "وأعلنت وزارة الصحة العامة في ٤ أكتوبر ٢٠٢٣ رسوماً جديدة للعلاج تبدأ بالزوار. وقالت إنها لن تُفرض على المقيمين قبل أن يشملهم التأمين الصحي الإلزامي.",
+          "en": "On 4 October 2023 the Ministry of Public Health announced new treatment fees that begin with visitors. It said they will not be imposed on residents until residents are covered by the mandatory health insurance."
+        },
+        {
+          "ar": "رسم البطاقة الصحية ١٠٠ ريال للمقيمين بحسب مؤسسة حمد الطبية. ويذكر دليل QatarAlive، الذي راجعناه في ديسمبر ٢٠٢٦، أن الهوية القطرية السارية تعمل بدل البطاقة في المستشفيات الحكومية منذ أبريل ٢٠٢٦، وأن رسم التجديد ما زال ١٠٠ ريال.",
+          "en": "The health card costs residents 100 QAR, according to Hamad Medical Corporation. The QatarAlive guide, which we read in December 2026, says a valid Qatar ID has worked in place of the card at government hospitals since April 2026, and that renewal still costs 100 QAR."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "تأكدوا من سريان الهوية أو البطاقة الصحية قبل أول موعد لمتابعة الحمل.",
+          "en": "Check that the ID or health card is valid before the first pregnancy appointment."
+        },
+        {
+          "ar": "اسألوا مكتب المحاسبة في المستشفى عن رسوم الولادة والإقامة لحالتكم.",
+          "en": "Ask the hospital's billing office what the birth and the stay cost in your case."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src2",
+        "src3",
+        "src4",
+        "src9"
+      ],
+      "heading": {
+        "ar": "تكاليف الولادة في مستشفى حمد للمقيمين",
+        "en": "Birth costs at Hamad hospitals for residents"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "العلاج في المرافق الحكومية مجاني للمواطنين القطريين والفئات المعفاة، بحسب بيان وزارة الصحة العامة في ٤ أكتوبر ٢٠٢٣. ورسم البطاقة الصحية ٥٠ ريالاً للقطريين ومواطني دول مجلس التعاون.",
+          "en": "Care in government facilities is free for Qatari citizens and exempt groups, according to the Ministry of Public Health statement of 4 October 2023. The health card costs 50 QAR for Qataris and GCC citizens."
+        },
+        {
+          "ar": "وتُطبق الرسوم الجديدة على الزوار. يغطي تأمين الزوار الطوارئ والإصابات بحسب البيان نفسه، ويمكن شراء باقات إضافية. اسألوا شركة التأمين كتابةً هل تدخل الولادة في التغطية.",
+          "en": "The new fees do apply to visitors. Visitor insurance covers emergencies and trauma according to the same statement, and extra packages can be bought. Ask the insurer in writing whether birth is covered."
+        },
+        {
+          "ar": "ومن دون بطاقة صحية يختلف دليلان. يذكر Doha Guides نحو ١٬٠٠٠ ريال للولادة الطبيعية في مستشفى حمد و٥٬٤٠٠ ريال للقيصرية، مع ٤٠٠ ريال لليوم في غرفة مشتركة. ويذكر QatarHowQA في يناير ٢٠٢٦ من ٥٬٠٠٠ إلى ١٥٬٠٠٠ ريال، من دون مصدر رسمي. اسألوا المستشفى عن المبلغ قبل موعد الولادة.",
+          "en": "Without a health card, two guides differ. Doha Guides gives about 1,000 QAR for a normal birth at Hamad Hospital and 5,400 QAR for a caesarean, plus 400 QAR a day for a shared room. QatarHowQA gave 5,000 to 15,000 QAR in January 2026 and names no official source. Ask the hospital for the amount before the due date."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src2",
+        "src3",
+        "src4",
+        "src5",
+        "src9"
+      ],
+      "heading": {
+        "ar": "المواطنون والزوار ومن ليست لديهم بطاقة صحية",
+        "en": "Citizens, visitors and people without a health card"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "الفئة",
+            "en": "Who"
+          },
+          {
+            "ar": "ما هو معروف عن التكلفة",
+            "en": "What is known"
+          },
+          {
+            "ar": "المصدر والتاريخ",
+            "en": "Source date"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "المواطنون القطريون والفئات المعفاة",
+              "en": "Qatari citizens and exempt groups"
+            },
+            {
+              "ar": "العلاج مجاني في حمد ومراكز الرعاية الأولية؛ ورسوم البطاقة الصحية ٥٠ ريالاً",
+              "en": "Free of charge at Hamad and primary care centres; health card fee 50 QAR"
+            },
+            {
+              "ar": "وزارة الصحة (٤ أكتوبر ٢٠٢٣) وحمد (مراجعة ديسمبر ٢٠٢٦)",
+              "en": "MoPH (4 October 2023) and Hamad (reviewed December 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "مواطنو دول مجلس التعاون الخليجي",
+              "en": "GCC citizens"
+            },
+            {
+              "ar": "رسوم البطاقة الصحية ٥٠ ريالاً وفق صفحة حمد الرسمية",
+              "en": "Health card fee 50 QAR per Hamad official page"
+            },
+            {
+              "ar": "مؤسسة حمد الطبية (مراجعة ديسمبر ٢٠٢٦)",
+              "en": "Hamad Medical Corporation (reviewed December 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "المقيمون ببطاقة أو هوية سارية",
+              "en": "Residents with valid card or QID"
+            },
+            {
+              "ar": "الطبيعية ٢٠٠ إلى ٣٠٠ ريال، والقيصرية نحو ٦٠٠ إلى ٨٠٠ ريال؛ وتجديد البطاقة ١٠٠ ريال",
+              "en": "Normal birth 200 to 300 QAR, caesarean around 600 to 800 QAR; card renewal 100 QAR"
+            },
+            {
+              "ar": "Doha Guides (نوفمبر ٢٠٢٥)، QatarAlive (أكتوبر ٢٠٢٦)",
+              "en": "Doha Guides (November 2025), QatarAlive (October 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "الزوار",
+              "en": "Visitors"
+            },
+            {
+              "ar": "تُطبق رسوم العلاج الجديدة؛ وتأمين الزوار يغطي الطوارئ والإصابات، ويمكن شراء باقات إضافية",
+              "en": "New treatment fees apply; visitor insurance covers emergencies and trauma, and extra packages can be bought"
+            },
+            {
+              "ar": "وزارة الصحة العامة (٤ أكتوبر ٢٠٢٣)",
+              "en": "Ministry of Public Health (4 October 2023)"
+            }
+          ],
+          [
+            {
+              "ar": "غير الحاملين لبطاقة صحية سارية",
+              "en": "People without a valid health card"
+            },
+            {
+              "ar": "نحو ١٬٠٠٠ ريال للطبيعية و٥٬٤٠٠ ريال للقيصرية في دليل، ومن ٥٬٠٠٠ إلى ١٥٬٠٠٠ ريال في دليل آخر",
+              "en": "About 1,000 QAR normal and 5,400 QAR caesarean in one guide, 5,000 to 15,000 QAR in another"
+            },
+            {
+              "ar": "Doha Guides (نوفمبر ٢٠٢٥)، QatarHowQA (يناير ٢٠٢٦)",
+              "en": "Doha Guides (November 2025), QatarHowQA (January 2026)"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "أقل سعر معلن وجدناه في المستشفيات الخاصة في مستشفى أستر: ١١٬٩٩٩ ريالاً للولادة الطبيعية مع إقامة يومين، و١٧٬٦٠٠ ريال للقيصرية مع إقامة ثلاثة أيام. وتقول صفحة المستشفى إن السعر لفترة محدودة.",
+          "en": "The lowest published private price we found is at Aster Hospital: 11,999 QAR for a normal birth with a two-day stay, and 17,600 QAR for a caesarean with a three-day stay. The hospital's page says the price is for a limited time."
+        },
+        {
+          "ar": "تشمل كل باقة في أستر حتى ١٥ زيارة للطبيب أثناء الحمل، والسونار اللازم طبياً، و١٥ فحص دم أساسياً، وفحص المولود وتطعيماته. وفي مستشفى ذا فيو ٢١٬٩٠٠ ريال للطبيعية و٣٦٬٠٠٠ ريال للقيصرية للأم والمولود، بحسب دليل Alea Care بأسعار ديسمبر ٢٠٢٦.",
+          "en": "Each Aster package includes up to 15 doctor visits in pregnancy, the ultrasounds that are medically needed, 15 basic blood tests, and newborn screening and vaccines. The View Hospital charges 21,900 QAR for a normal birth and 36,000 QAR for a caesarean, mother and baby, according to Alea Care's guide with December 2026 prices."
+        },
+        {
+          "ar": "وفي سدرة للطب يختلف دليلان. شركة قطر للتأمين تذكر نحو ١٩٬٦٠٠ ريال للطبيعية ونحو ٣٣٬٧٠٠ ريال أو أكثر للقيصرية أو عند المضاعفات. ودليل Alea Care يذكر من ١٥٬٠٠٠ إلى ٢٥٬٠٠٠ ريال للطبيعية ومن ٢٨٬٠٠٠ إلى ٤٥٬٠٠٠ ريال للقيصرية. وتقول شركة قطر للتأمين إن سدرة مجانية للمواطنين القطريين.",
+          "en": "For Sidra Medicine two guides differ. Qatar Insurance Company gives about 19,600 QAR for a normal birth and about 33,700 QAR or more for a caesarean or complications. Alea Care gives 15,000 to 25,000 QAR for a normal birth and 28,000 to 45,000 QAR for a caesarean. Qatar Insurance Company says Sidra is free for Qatari citizens."
+        },
+        {
+          "ar": "لمعرفة الفرق الطبي بين الولادتين اقرأوا [القيصرية أم الطبيعية](/articles/csection/c-section-vs-vaginal-birth).",
+          "en": "For the medical difference between the two births, read [caesarean or vaginal birth](/articles/csection/c-section-vs-vaginal-birth)."
+        }
+      ],
+      "cites": [
+        "src4",
+        "src6",
+        "src7"
+      ],
+      "heading": {
+        "ar": "أسعار الولادة في مستشفيات قطر الخاصة",
+        "en": "Birth prices in Qatar's private hospitals"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "المستشفى",
+            "en": "Hospital"
+          },
+          {
+            "ar": "الولادة الطبيعية",
+            "en": "Normal birth"
+          },
+          {
+            "ar": "الولادة القيصرية",
+            "en": "Caesarean"
+          },
+          {
+            "ar": "ما تشمله الباقة",
+            "en": "What is included"
+          },
+          {
+            "ar": "المصدر والتاريخ",
+            "en": "Source date"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "مستشفى أستر",
+              "en": "Aster Hospital"
+            },
+            {
+              "ar": "١١٬٩٩٩ ريالاً",
+              "en": "11,999 QAR"
+            },
+            {
+              "ar": "١٧٬٦٠٠ ريال",
+              "en": "17,600 QAR"
+            },
+            {
+              "ar": "إقامة يومين للطبيعية و٣ أيام للقيصرية، حتى ١٥ زيارة حمل، السونار اللازم طبياً، ١٥ فحص دم أساسياً، فحص المولود وتطعيماته (لفترة محدودة)",
+              "en": "2-day stay for normal and 3-day stay for caesarean, up to 15 doctor visits, medically needed ultrasounds, 15 basic blood tests, newborn screening and vaccines (limited time)"
+            },
+            {
+              "ar": "صفحة أستر الرسمية (مراجعة ديسمبر ٢٠٢٦)",
+              "en": "Hospital page (reviewed December 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "مستشفى ذا فيو",
+              "en": "The View Hospital"
+            },
+            {
+              "ar": "٢١٬٩٠٠ ريال",
+              "en": "21,900 QAR"
+            },
+            {
+              "ar": "٣٦٬٠٠٠ ريال",
+              "en": "36,000 QAR"
+            },
+            {
+              "ar": "الأم والمولود",
+              "en": "Mother and baby"
+            },
+            {
+              "ar": "Alea Care (ديسمبر ٢٠٢٦)",
+              "en": "Alea Care (December 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "سدرة للطب",
+              "en": "Sidra Medicine"
+            },
+            {
+              "ar": "نحو ١٩٬٦٠٠ ريال، أو من ١٥٬٠٠٠ إلى ٢٥٬٠٠٠ في الدليل الثاني",
+              "en": "About 19,600 QAR, or 15,000 to 25,000 in the second guide"
+            },
+            {
+              "ar": "نحو ٣٣٬٧٠٠ ريال أو أكثر، أو من ٢٨٬٠٠٠ إلى ٤٥٬٠٠٠ في الدليل الثاني",
+              "en": "About 33,700 QAR or more, or 28,000 to 45,000 in the second guide"
+            },
+            {
+              "ar": "غير مذكور",
+              "en": "Not given"
+            },
+            {
+              "ar": "شركة قطر للتأمين (٢١ سبتمبر ٢٠٢٦) ثم Alea Care (٢٠٢٦)",
+              "en": "QIC (21 September 2026), then Alea Care (2026)"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "يقدّر موقع Qaremap في يونيو ٢٠٢٦ تكلفة إبرة الظهر في قطر بين ١٬٥٠٠ و٣٬٥٠٠ ريال، واليوم في العناية المركزة للمولود بين ٢٬٠٠٠ و٥٬٠٠٠ ريال أو أكثر. هذه تقديرات للسوق وليست أسعار مستشفى بعينه.",
+          "en": "Qaremap estimated in June 2026 that an epidural in Qatar costs 1,500 to 3,500 QAR, and a day in newborn intensive care 2,000 to 5,000 QAR or more. These are market estimates, not the prices of one hospital."
+        },
+        {
+          "ar": "اسألوا المستشفى أي هذه البنود داخل الباقة، ولا تضيفوا التقديرات إلى سعرها قبل الجواب.",
+          "en": "Ask the hospital which of these items are inside the package, and do not add the estimates to its price before you have the answer."
+        }
+      ],
+      "cites": [
+        "src8"
+      ],
+      "heading": {
+        "ar": "إبرة الظهر والغرفة الخاصة والعناية المركزة للمولود",
+        "en": "Epidural, private room and newborn intensive care"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "البند الإضافي",
+            "en": "Extra item"
+          },
+          {
+            "ar": "النطاق التقديري",
+            "en": "Estimated range"
+          },
+          {
+            "ar": "المصدر والتاريخ",
+            "en": "Source and date"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "إبرة الظهر",
+              "en": "Epidural"
+            },
+            {
+              "ar": "١٬٥٠٠ إلى ٣٬٥٠٠ ريال",
+              "en": "1,500 to 3,500 QAR"
+            },
+            {
+              "ar": "Qaremap: تقديرات سوقية (يونيو ٢٠٢٦)",
+              "en": "Qaremap: market estimates (June 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "ترقية إلى غرفة خاصة",
+              "en": "Private room upgrade"
+            },
+            {
+              "ar": "١٬٠٠٠ إلى ٣٬٠٠٠ ريال لليلة",
+              "en": "1,000 to 3,000 QAR per night"
+            },
+            {
+              "ar": "Qaremap: تقديرات سوقية (يونيو ٢٠٢٦)",
+              "en": "Qaremap: market estimates (June 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "العناية المركزة لحديثي الولادة",
+              "en": "Newborn intensive care"
+            },
+            {
+              "ar": "٢٬٠٠٠ إلى ٥٬٠٠٠ ريال أو أكثر يومياً",
+              "en": "2,000 to 5,000 QAR or more per day"
+            },
+            {
+              "ar": "Qaremap: تقديرات سوقية (يونيو ٢٠٢٦)",
+              "en": "Qaremap: market estimates (June 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "زيارة الطبيب المنفردة",
+              "en": "Doctor visit"
+            },
+            {
+              "ar": "٢٠٠ إلى ٥٠٠ ريال",
+              "en": "200 to 500 QAR"
+            },
+            {
+              "ar": "Qaremap: تقديرات سوقية (يونيو ٢٠٢٦)",
+              "en": "Qaremap: market estimates (June 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "السونار التفصيلي",
+              "en": "Detailed ultrasound scan"
+            },
+            {
+              "ar": "٤٠٠ إلى ٩٠٠ ريال",
+              "en": "400 to 900 QAR"
+            },
+            {
+              "ar": "Qaremap: تقديرات سوقية (يونيو ٢٠٢٦)",
+              "en": "Qaremap: market estimates (June 2026)"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "كثير من وثائق التأمين الخاص في قطر لا تغطي الولادة إلا بعد فترة انتظار من ١٠ إلى ١٢ شهراً، بحسب Qaremap في يونيو ٢٠٢٦. لذلك راجعوا الوثيقة قبل الحمل إن أمكن.",
+          "en": "Many private policies in Qatar cover birth only after a waiting period of 10 to 12 months, according to Qaremap in June 2026. Check the policy before pregnancy if you can."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "متى بدأت الوثيقة، ومتى تنتهي فترة الانتظار؟",
+          "en": "When did the policy start, and when does the waiting period end?"
+        },
+        {
+          "ar": "ما الحد الأعلى لتغطية الولادة، وهل يشمل القيصرية والعناية المركزة للمولود؟",
+          "en": "What is the limit for maternity, and does it include a caesarean and newborn intensive care?"
+        },
+        {
+          "ar": "أي مستشفيات داخل الشبكة، وكم تدفعون أنتم من الفاتورة؟",
+          "en": "Which hospitals are in the network, and what share of the bill do you pay?"
+        }
+      ],
+      "cites": [
+        "src8"
+      ],
+      "heading": {
+        "ar": "التأمين الصحي للولادة في قطر وفترة الانتظار",
+        "en": "Maternity insurance in Qatar and the waiting period"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "اطلبوا عرض السعر مكتوباً، لأن محتوى الباقات يختلف بين مستشفى وآخر. ويمكن للأب تسجيل كل سعر في [ميزانية الطفل](/father/baby-budget)، ثم تجهيز [حقيبة المستشفى](/father/hospital-bag).",
+          "en": "Ask for the quote in writing, because packages differ from one hospital to the next. The father can record each price in the [baby budget](/father/baby-budget), then prepare the [hospital bag](/father/hospital-bag)."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "هل يبقى السعر نفسه حتى موعد الولادة؟",
+          "en": "Does the price stay the same until the due date?"
+        },
+        {
+          "ar": "كم ليلة تشمل الباقة، وما درجة الغرفة؟",
+          "en": "How many nights does the package include, and in which room?"
+        },
+        {
+          "ar": "هل تشمل إبرة الظهر وأتعاب طبيب التخدير وطبيب الأطفال؟",
+          "en": "Does it include the epidural, the anaesthetist and the paediatrician?"
+        },
+        {
+          "ar": "كم زيارة وتحليل وسونار تشمل قبل الولادة؟",
+          "en": "How many visits, blood tests and scans before the birth are included?"
+        },
+        {
+          "ar": "كم يزيد السعر إذا تحولت الولادة الطبيعية إلى قيصرية؟",
+          "en": "How much does the price rise if a normal birth becomes a caesarean?"
+        },
+        {
+          "ar": "كم تكلفة اليوم في العناية المركزة إذا احتاجها المولود؟",
+          "en": "What does a day in intensive care cost if the newborn needs it?"
+        }
+      ],
+      "cites": [
+        "src4",
+        "src6",
+        "src8"
+      ],
+      "heading": {
+        "ar": "ستة أسئلة قبل حجز باقة الولادة",
+        "en": "Six questions before you book a birth package"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "راجعنا تسعة مصادر في ديسمبر ٢٠٢٦: بيان وزارة الصحة العامة، وصفحة البطاقة الصحية لمؤسسة حمد الطبية، وصفحة مستشفى أستر، وستة أدلة منشورة. كتبنا مع كل رقم مصدره وتاريخه، ولم نقدّر رقماً ناقصاً ولم نجمع أرقاماً من مصادر مختلفة.",
+          "en": "We checked nine sources in December 2026: the Ministry of Public Health statement, Hamad Medical Corporation's health card page, Aster Hospital's page, and six published guides. Each figure stands with its source and date. We did not estimate missing figures or add up figures from different sources."
+        },
+        {
+          "ar": "أعدّ هذه الصفحة فريق محتوى تطبيق نواة، ولم يكتبها أو يراجعها طبيب. أكّدوا السعر مع المستشفى، والقرار الطبي مع الطبيب المتابع.",
+          "en": "The Nawah content team prepared this page. No doctor wrote or reviewed it. Confirm the price with the hospital and any medical decision with your own doctor."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src2",
+        "src3",
+        "src4",
+        "src5",
+        "src6",
+        "src7",
+        "src8",
+        "src9"
+      ],
+      "heading": {
+        "ar": "كيف جمعنا هذه الأسعار؟",
+        "en": "How we collected these prices"
+      }
+    }
+  ],
+  "slug": "birth-cost-in-qatar",
+  "standfirst": {
+    "ar": "الولادة الطبيعية في مستشفى حكومي في قطر من ٢٠٠ إلى ٣٠٠ ريال لمن يحمل بطاقة صحية، والقيصرية من ٦٠٠ إلى ٨٠٠ ريال، بحسب دليل Doha Guides. وفي المستشفيات الخاصة تبدأ الباقات من ١١٬٩٩٩ ريالاً للطبيعية و١٧٬٦٠٠ ريال للقيصرية. آخر مراجعة للأسعار: ديسمبر ٢٠٢٦.",
+    "en": "A normal birth in a government hospital in Qatar costs about 200 to 300 QAR with a health card, and a caesarean about 600 to 800 QAR, according to the Doha Guides website. In private hospitals, packages start at 11,999 QAR for a normal birth and 17,600 QAR for a caesarean. Prices last checked in December 2026."
+  },
+  "title": {
+    "ar": "تكاليف الولادة في قطر في المستشفيات الحكومية والخاصة",
+    "en": "Birth costs in Qatar in government and private hospitals"
+  },
+  "updated": "2026-12-31",
+  "heroAlt": {
+    "ar": "يدا امرأة ترتبان ملابس مولود وردية وبيضاء معلقة على سلم خشبي",
+    "en": "A woman's hands sorting pink and white newborn clothes hung on a wooden ladder"
+  }
+}

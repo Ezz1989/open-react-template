@@ -1,0 +1,847 @@
+{
+  "citations": [
+    {
+      "id": "src1",
+      "org": "Gulf Daily News",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "الكويت تضاعف رسوم الولادة للوافدات في المستشفيات",
+        "en": "Kuwait doubles fees for expat women delivering at the hospital"
+      },
+      "url": "https://www.gdnonline.com/Details/622194/Kuwait-doubles-fees-for-expat-women-delivering-at-the-hospital"
+    },
+    {
+      "id": "src2",
+      "org": "The Times Kuwait",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "الوافدون يدفعون رسوماً أعلى لخدمات الأمومة",
+        "en": "Expats to pay more for maternity services"
+      },
+      "url": "https://timeskuwait.com/news/expats-to-pay-more-for-maternity-services"
+    },
+    {
+      "id": "src3",
+      "org": "Kuwait Times",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "رفع رسوم الضمان الصحي إلى ١٠٠ دينار كويتي",
+        "en": "Health insurance hiked to KD 100"
+      },
+      "url": "https://kuwaittimes.com/article/37466/kuwait/other-news/health-insurance-hiked-to-kd-100/"
+    },
+    {
+      "id": "src4",
+      "org": "KuwaitCost",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "دليل الرعاية الصحية للمقيمين في الكويت ٢٠٢٦",
+        "en": "The 2026 Healthcare Guide for Expats in Kuwait"
+      },
+      "url": "https://www.kuwaitcost.com/blog/healthcare-guide-kuwait-2026"
+    },
+    {
+      "id": "src5",
+      "org": "Kuwait Services",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "أسعار الولادة في مستشفى الهادي",
+        "en": "Delivery prices at Hadi Hospital"
+      },
+      "url": "https://kuwaitservices.org/9611/أسعار-الولاده-في-مستشفى-الهادي/"
+    },
+    {
+      "id": "src6",
+      "org": "PricesWorld",
+      "retrieved": "2026-12-31",
+      "title": {
+        "ar": "أسعار الولادة في الكويت",
+        "en": "Delivery prices in Kuwait"
+      },
+      "url": "https://pricesworld.net/اسعار-الولادة-في-الكويت"
+    }
+  ],
+  "cluster": "birth_cost",
+  "cta": {
+    "body": {
+      "ar": "تضم قائمة ميزانية الطفل في حساب الأب فقط على تطبيق نواة قالباً جاهزاً لبنود الولادة والتخدير وأول زيارة لطبيب الأطفال والفحوصات. يدوّن الأب الأسعار التي أخبركم بها المستشفى للمقارنة بين المتوقع والفعلي وما أُنفق والمتبقي بعملته. لا يعرض التطبيق أسعاراً ولا يجري أي حجوزات.",
+      "en": "The Baby Budget list in the father's account only on Nawah provides a ready template for delivery, anaesthesia, the first paediatrician visit, check-ups, and more. The father enters the prices the hospital gave you to compare estimated against actual, spent so far, and remaining amounts in his currency. The app gives no prices and books nothing."
+    },
+    "button": {
+      "ar": "حمِّلوا تطبيق الحمل",
+      "en": "Download the pregnancy app"
+    },
+    "headline": {
+      "ar": "رتّبوا أرقام الولادة في قائمة ميزانية الطفل",
+      "en": "Organise your birth figures in the Baby Budget list"
+    }
+  },
+  "description": {
+    "ar": "أسعار الولادة في الكويت: ١٠٠ دينار للطبيعية و١٥٠ للقيصرية في الحكومي للمقيمات المسجلات في الضمان، ومن ٤٥٢ ديناراً في الخاص، مع جدول المستشفيات.",
+    "en": "Birth costs in Kuwait: 100 KD normal and 150 KD caesarean in government hospitals for insured expats, and from 452 KD in private ones, with a hospital table."
+  },
+  "eyebrow": {
+    "ar": "تكلفة الولادة",
+    "en": "Birth cost"
+  },
+  "faqs": [
+    {
+      "q": {
+        "ar": "كم رسوم الولادة في المستشفيات الحكومية في الكويت للمقيمين؟",
+        "en": "How much is a birth in a government hospital in Kuwait for residents?"
+      },
+      "a": {
+        "ar": "الولادة الطبيعية ١٠٠ دينار والقيصرية ١٥٠ ديناراً لغير الكويتيات المسجلات في الضمان الصحي، بحسب تقارير صحفية نُشرت في ٩ أكتوبر ٢٠١٩. لم نجد قائمة رسمية أحدث، فأكّدوا الرسم مع المستشفى.",
+        "en": "A normal birth is 100 KD and a caesarean 150 KD for non-Kuwaiti women registered in the health insurance, according to press reports of 9 October 2019. We found no newer official list, so confirm the fee with the hospital."
+      },
+      "cites": [
+        "src1",
+        "src2"
+      ]
+    },
+    {
+      "q": {
+        "ar": "كم سعر الولادة في مستشفى المواساة في الكويت؟",
+        "en": "How much is a birth at New Mowasat Hospital in Kuwait?"
+      },
+      "a": {
+        "ar": "يذكر دليل كويت كوست، يونيو ٢٠٢٦، أن القيصرية في مستشفى المواساة الجديد نحو ١٬٤٩٣ ديناراً. ولا يذكر سعراً للولادة الطبيعية.",
+        "en": "The KuwaitCost guide of June 2026 gives about 1,493 KD for a caesarean at New Mowasat Hospital. It gives no price for a normal birth."
+      },
+      "cites": [
+        "src4"
+      ]
+    },
+    {
+      "q": {
+        "ar": "كم سعر الولادة في مستشفى الهادي؟",
+        "en": "How much is a birth at Hadi Hospital?"
+      },
+      "a": {
+        "ar": "الطبيعية ٤٥٢ ديناراً، والقيصرية الأولى ٦٩٢ ديناراً، والثانية ٧٦٢ ديناراً، بحسب صفحة كويت سيرفيسز المحدّثة في ٩ أكتوبر ٢٠٢٦. والغرفة الخاصة ٢٠ ديناراً لليلة.",
+        "en": "A normal birth is 452 KD, a first caesarean 692 KD and a second 762 KD, according to the Kuwait Services page updated on 9 October 2026. A private room is 20 KD a night."
+      },
+      "cites": [
+        "src5"
+      ]
+    },
+    {
+      "q": {
+        "ar": "كم سعر الولادة في مستشفى رويال حياة؟",
+        "en": "How much is a birth at Royale Hayat Hospital?"
+      },
+      "a": {
+        "ar": "مع طبيب المستشفى من ٩٥٠ إلى ٣٬٠٠٠ دينار للطبيعية ومن ١٬٥٠٠ إلى ٤٬٤٥٠ ديناراً للقيصرية، بحسب دليل كويت كوست في يونيو ٢٠٢٦. ومع طبيب زائر من ٧٠٠ إلى ٢٬٧٥٠ ديناراً للطبيعية ومن ١٬١٥٠ إلى ٤٬١٠٠ دينار للقيصرية.",
+        "en": "With the hospital's own doctor, 950 to 3,000 KD for a normal birth and 1,500 to 4,450 KD for a caesarean, according to the KuwaitCost guide of June 2026. With a visiting doctor, 700 to 2,750 KD for a normal birth and 1,150 to 4,100 KD for a caesarean."
+      },
+      "cites": [
+        "src4"
+      ]
+    },
+    {
+      "q": {
+        "ar": "هل إبرة الظهر ضمن سعر الولادة في الكويت؟",
+        "en": "Is an epidural included in the birth price in Kuwait?"
+      },
+      "a": {
+        "ar": "في الغالب لا. يذكر موقع «عالم الأسعار» في ١٨ ديسمبر ٢٠٢٦ أن تكلفتها نحو ١٥٠ ديناراً خارج الباقة. اسألوا المستشفى قبل الحجز، لأن الباقات تختلف.",
+        "en": "Usually not. PricesWorld put it at about 150 KD outside the package on 18 December 2026. Ask the hospital before you book, because packages differ."
+      },
+      "cites": [
+        "src4",
+        "src6"
+      ]
+    },
+    {
+      "q": {
+        "ar": "كم رسم الضمان الصحي للزوجة والطفل في الكويت؟",
+        "en": "How much is the health insurance fee for a wife and child in Kuwait?"
+      },
+      "a": {
+        "ar": "١٠٠ دينار في السنة عن الزوجة و١٠٠ دينار عن الطفل منذ ٢٣ ديسمبر ٢٠٢٥، بحسب صحيفة كويت تايمز. وكان الرسم ٤٠ ديناراً للزوجة و٣٠ ديناراً للطفل دون ١٨ سنة.",
+        "en": "100 KD a year for each of them since 23 December 2025, according to Kuwait Times. Before that it was 40 KD for a spouse and 30 KD for a child under 18."
+      },
+      "cites": [
+        "src3"
+      ]
+    }
+  ],
+  "imageQuery": "tiny baby shoes soft blanket wooden table",
+  "keywords": [
+    "أسعار الولادة في مستشفيات الكويت",
+    "أسعار الولادة في مستشفيات الكويت الحكومية",
+    "أسعار الولادة في مستشفى المواساة الكويت",
+    "أسعار الولادة في مستشفى الهادي",
+    "رسوم الولادة للمقيمين في الكويت"
+  ],
+  "metaTitle": {
+    "ar": "أسعار الولادة في الكويت: الحكومي والخاص | نواة",
+    "en": "Birth costs in Kuwait: government and private | Nawah"
+  },
+  "primaryKeyword": "أسعار الولادة في الكويت",
+  "redFlags": {
+    "intro": {
+      "ar": "السعر ليس سبباً أبداً للانتظار: النزيف الشديد أو نزول الماء قبل الأسبوع ٣٧ أو الصداع الشديد مع زغللة البصر أو قلة حركة الجنين يعني التوجه إلى أقرب مستشفى فوراً.",
+      "en": "Price is never a reason to wait: heavy bleeding, water breaking before week 37, severe headache with blurred vision, or the baby moving less means going to the nearest hospital now."
+    },
+    "items": [
+      {
+        "ar": "نزيف شديد أثناء الحمل.",
+        "en": "Heavy bleeding during pregnancy."
+      },
+      {
+        "ar": "نزول الماء قبل الأسبوع ٣٧ من الحمل.",
+        "en": "Water breaking before week 37 of pregnancy."
+      },
+      {
+        "ar": "صداع شديد مصحوب بزغللة في البصر.",
+        "en": "Severe headache with blurred vision."
+      },
+      {
+        "ar": "قلة حركة الجنين عن المعتاد.",
+        "en": "The baby moving less than usual."
+      }
+    ]
+  },
+  "related": [
+    "/ar/articles/birth_cost/birth-cost-in-qatar",
+    "/ar/articles/birth_cost/birth-cost-in-uae",
+    "/ar/father/baby-budget",
+    "/ar/father/labour-signs"
+  ],
+  "sections": [
+    {
+      "body": [
+        {
+          "ar": "تبدأ أسعار الولادة في الكويت من ١٠٠ دينار في المستشفى الحكومي للمقيمات المسجلات في الضمان الصحي، ومن ٤٥٢ ديناراً في المستشفيات الخاصة. وتبلغ القيصرية ١٥٠ ديناراً في الحكومي، وتصل في مستشفى رويال حياة إلى ٤٬٤٥٠ ديناراً. الأرقام الحكومية من تقارير صحفية عام ٢٠١٩، والخاصة من أدلة أسعار عام ٢٠٢٦.",
+          "en": "Birth costs in Kuwait start at 100 KD in a government hospital for residents registered in the state health insurance, and at 452 KD in private hospitals. A caesarean is 150 KD in a government hospital and reaches 4,450 KD at Royale Hayat. The government figures come from 2019 press reports, the private ones from 2026 price guides."
+        },
+        {
+          "ar": "لم نجد مصدراً منشوراً يذكر رسوم الولادة للمواطنات الكويتيات، لذلك لا نورد رقماً عنها. ويُشترط على الزائرات تأمين صحي من شركة خاصة معتمدة، بحسب صحيفة كويت تايمز.",
+          "en": "We found no published source for the fee Kuwaiti citizens pay, so we give no figure for it. Visitors must hold health insurance from an approved private company, according to Kuwait Times."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src3",
+        "src4",
+        "src5",
+        "src6"
+      ],
+      "heading": {
+        "ar": "أسعار الولادة في الكويت باختصار",
+        "en": "Birth costs in Kuwait at a glance"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "رسوم الولادة الطبيعية لغير الكويتيات المسجلات في الضمان الصحي ١٠٠ دينار، والقيصرية ١٥٠ ديناراً. نشرت ذلك صحيفة غلف ديلي نيوز في ٩ أكتوبر ٢٠١٩ نقلاً عن قرار لوزير الصحة. وكان رسم الولادة الطبيعية قبل القرار ٥٠ ديناراً.",
+          "en": "Non-Kuwaiti women registered in the health insurance system pay 100 KD for a normal birth and 150 KD for a caesarean. Gulf Daily News reported this on 9 October 2019 from a decision by the health minister. The normal birth fee was 50 KD before that decision."
+        },
+        {
+          "ar": "يختلف تقريران في رسم الإقامة. فغلف ديلي نيوز تذكر أن الإقامة لغير الكويتيات أصبحت ١٠٠ دينار لليوم، وتايمز كويت تقول إن هذا المبلغ للغرفة الخاصة. لذلك اسألوا المستشفى الحكومي قبل الولادة عن تكلفة السرير في الجناح العادي.",
+          "en": "Two reports differ on the cost of the stay. Gulf Daily News says the stay for non-Kuwaiti women rose to 100 KD a day, while The Times Kuwait says that amount is for a private room. Ask the government hospital before the birth what a bed in an ordinary ward costs."
+        },
+        {
+          "ar": "هذه أرقام عام ٢٠١٩، ولم نجد قائمة رسمية أحدث منها. اسألوا مكتب المحاسبة في المستشفى التابع لمنطقتكم عن الرسوم الحالية.",
+          "en": "These are figures from 2019, and we found no newer official list. Ask the billing office of the hospital that serves your area for the current fees."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src2"
+      ],
+      "heading": {
+        "ar": "أسعار الولادة في مستشفيات الكويت الحكومية",
+        "en": "Delivery fees in Kuwait's government hospitals"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          {
+            "ar": "الرسوم",
+            "en": "Fee"
+          },
+          {
+            "ar": "الفئة المشمولة",
+            "en": "Who it applies to"
+          },
+          {
+            "ar": "تاريخ المصدر",
+            "en": "Source date"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "الولادة الطبيعية",
+              "en": "Normal delivery"
+            },
+            {
+              "ar": "١٠٠ دينار (كانت ٥٠)",
+              "en": "100 KD (was 50)"
+            },
+            {
+              "ar": "غير الكويتيات بالضمان الصحي",
+              "en": "Non-Kuwaiti women with state insurance"
+            },
+            {
+              "ar": "٩ أكتوبر ٢٠١٩ (غلف ديلي نيوز وتايمز كويت)",
+              "en": "9 October 2019 (GDN & The Times Kuwait)"
+            }
+          ],
+          [
+            {
+              "ar": "الولادة القيصرية",
+              "en": "Caesarean delivery"
+            },
+            {
+              "ar": "١٥٠ ديناراً",
+              "en": "150 KD"
+            },
+            {
+              "ar": "غير الكويتيات بالضمان الصحي",
+              "en": "Non-Kuwaiti women with state insurance"
+            },
+            {
+              "ar": "٩ أكتوبر ٢٠١٩ (غلف ديلي نيوز وتايمز كويت)",
+              "en": "9 October 2019 (GDN & The Times Kuwait)"
+            }
+          ],
+          [
+            {
+              "ar": "الإقامة اليومية بعد الولادة",
+              "en": "Daily stay after birth"
+            },
+            {
+              "ar": "١٠٠ دينار لليوم",
+              "en": "100 KD per day"
+            },
+            {
+              "ar": "غير الكويتيات (لكل الغرف في تقرير، وللغرفة الخاصة في الآخر)",
+              "en": "Non-Kuwaiti women (every room in one report, a private room in the other)"
+            },
+            {
+              "ar": "٩ أكتوبر ٢٠١٩ (التقريران يختلفان)",
+              "en": "9 October 2019 (the two reports differ)"
+            }
+          ],
+          [
+            {
+              "ar": "الولادة للمواطنات الكويتيات",
+              "en": "Delivery for Kuwaiti citizens"
+            },
+            {
+              "ar": "لم نجد رقماً منشوراً",
+              "en": "We found no published figure"
+            },
+            {
+              "ar": "المواطنات الكويتيات",
+              "en": "Kuwaiti citizens"
+            },
+            {
+              "ar": "لا يوجد مصدر",
+              "en": "No source"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "أصبح رسم الضمان الصحي الحكومي ١٠٠ دينار في السنة لمعظم أنواع الإقامة منذ ٢٣ ديسمبر ٢٠٢٥، بحسب صحيفة كويت تايمز. ويُدفع المبلغ نفسه عن كل فرد من المعالين في الأسرة، ومنهم الزوجة والأطفال.",
+          "en": "The state health insurance fee is 100 KD a year for almost all residence types since 23 December 2025, according to Kuwait Times. The same amount is due for each dependant in the family, including the wife and children."
+        },
+        {
+          "ar": "هذا الرسم منفصل عن رسم الولادة نفسه، فاكتبوه بنداً وحده في ميزانية السنة.",
+          "en": "This fee is separate from the delivery fee itself, so write it as its own line in the year's budget."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "الرسم الحالي: ١٠٠ دينار في السنة لمعظم الإقامات، ومنها إقامة المعالين.",
+          "en": "Fee today: 100 KD a year for almost all residence types, dependants included."
+        },
+        {
+          "ar": "الرسم السابق: ٥٠ ديناراً للعامل، و٤٠ للزوجة أو الزوج، و٣٠ للطفل دون ١٨ سنة.",
+          "en": "Fee before: 50 KD for a worker, 40 for a spouse, 30 for a child under 18."
+        },
+        {
+          "ar": "القادمون بتأشيرة دخول لاستخراج الإقامة: ٥ دنانير في الشهر.",
+          "en": "People arriving on an entry visa to get residency: 5 KD a month."
+        },
+        {
+          "ar": "من الفئات المعفاة: أزواج الكويتيات وزوجات الكويتيين.",
+          "en": "Among those exempt: the husbands and wives of Kuwaiti citizens."
+        }
+      ],
+      "cites": [
+        "src3"
+      ],
+      "heading": {
+        "ar": "رسوم الضمان الصحي السنوية للمقيمين",
+        "en": "The yearly state health insurance fee for residents"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "تبدأ أسعار الولادة الخاصة التي وجدناها من ٤٥٢ ديناراً للطبيعية في مستشفى الهادي، ويصل متوسط الجناح الفاخر إلى ٥٬٠٠٠ دينار للقيصرية. هذه أرقام أدلة ومواقع أسعار، وليست قوائم صادرة عن المستشفيات. وتغيّرها درجة الغرفة وعدد الأيام، وهل الطبيب زائر أم من المستشفى.",
+          "en": "The private prices we found start at 452 KD for a normal birth at Hadi Hospital, and the average for a luxury suite reaches 5,000 KD for a caesarean. These come from guides and price sites, not from lists issued by the hospitals. The room, the number of days, and whether the doctor is visiting or on staff all change them."
+        },
+        {
+          "ar": "في مستشفى الهادي تذكر صفحة كويت سيرفيسز، المحدّثة في ٩ أكتوبر ٢٠٢٦، الغرفة الخاصة بـ٢٠ ديناراً لليلة والغرفة الملكية بـ٤٠ ديناراً. وفي رويال حياة يختلف السعر بحسب الطبيب، كما في الجدول.",
+          "en": "At Hadi Hospital, the Kuwait Services page updated on 9 October 2026 lists a private room at 20 KD a night and a royal room at 40 KD. At Royale Hayat the price depends on the doctor, as the table shows."
+        },
+        {
+          "ar": "لم تذكر الأدلة التي راجعناها أسعاراً لمستشفيات السلام ودار الشفاء وسدرة والكويت الدولي، فاطلبوا منها عرض سعر مكتوباً. ولمعرفة الفرق الطبي بين الولادتين اقرأوا [القيصرية أم الطبيعية](/articles/csection/c-section-vs-vaginal-birth).",
+          "en": "The guides we checked gave no prices for Al-Salam, Dar Al-Shifa, Sidra and Kuwait International hospitals, so ask them for a written quote. For the medical difference between the two births, read [caesarean or vaginal birth](/articles/csection/c-section-vs-vaginal-birth)."
+        }
+      ],
+      "cites": [
+        "src4",
+        "src5",
+        "src6"
+      ],
+      "heading": {
+        "ar": "أسعار الولادة في مستشفيات الكويت الخاصة",
+        "en": "Birth costs in Kuwait's private hospitals"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "المستشفى أو الفئة",
+            "en": "Hospital or tier"
+          },
+          {
+            "ar": "الولادة الطبيعية",
+            "en": "Normal delivery"
+          },
+          {
+            "ar": "الولادة القيصرية",
+            "en": "Caesarean delivery"
+          },
+          {
+            "ar": "تاريخ المصدر",
+            "en": "Source date"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "مستشفى الهادي",
+              "en": "Hadi Hospital"
+            },
+            {
+              "ar": "٤٥٢ ديناراً",
+              "en": "452 KD"
+            },
+            {
+              "ar": "٦٩٢ ديناراً للأولى، ٧٦٢ للثانية",
+              "en": "692 KD first, 762 KD second"
+            },
+            {
+              "ar": "٩ أكتوبر ٢٠٢٦ (كويت سيرفيسز)",
+              "en": "9 October 2026 (Kuwait Services)"
+            }
+          ],
+          [
+            {
+              "ar": "مستشفى طيبة",
+              "en": "Taiba Hospital"
+            },
+            {
+              "ar": "٦٩٠ إلى ١٬٢٥٠ ديناراً",
+              "en": "690 to 1,250 KD"
+            },
+            {
+              "ar": "١٬٠٥٠ إلى ١٬٨٥٠ ديناراً",
+              "en": "1,050 to 1,850 KD"
+            },
+            {
+              "ar": "يونيو ٢٠٢٦ (كويت كوست)",
+              "en": "June 2026 (KuwaitCost)"
+            }
+          ],
+          [
+            {
+              "ar": "مستشفى المواساة الجديد",
+              "en": "New Mowasat Hospital"
+            },
+            {
+              "ar": "غير مذكور في المصدر",
+              "en": "Not given in the source"
+            },
+            {
+              "ar": "نحو ١٬٤٩٣ ديناراً",
+              "en": "About 1,493 KD"
+            },
+            {
+              "ar": "يونيو ٢٠٢٦ (كويت كوست)",
+              "en": "June 2026 (KuwaitCost)"
+            }
+          ],
+          [
+            {
+              "ar": "مستشفى الياسمين",
+              "en": "Al-Yasmin Hospital"
+            },
+            {
+              "ar": "غير مذكور في المصدر",
+              "en": "Not given in the source"
+            },
+            {
+              "ar": "نحو ٣٬٠٠٠ دينار",
+              "en": "About 3,000 KD"
+            },
+            {
+              "ar": "يونيو ٢٠٢٦ (كويت كوست)",
+              "en": "June 2026 (KuwaitCost)"
+            }
+          ],
+          [
+            {
+              "ar": "مستشفى السيف",
+              "en": "Al-Seef Hospital"
+            },
+            {
+              "ar": "غير مذكور في المصدر",
+              "en": "Not given in the source"
+            },
+            {
+              "ar": "تصل إلى ٤٬٢٤٠ ديناراً",
+              "en": "Up to 4,240 KD"
+            },
+            {
+              "ar": "يونيو ٢٠٢٦ (كويت كوست)",
+              "en": "June 2026 (KuwaitCost)"
+            }
+          ],
+          [
+            {
+              "ar": "رويال حياة (طبيب زائر)",
+              "en": "Royale Hayat (visiting doctor)"
+            },
+            {
+              "ar": "٧٠٠ إلى ٢٬٧٥٠ ديناراً",
+              "en": "700 to 2,750 KD"
+            },
+            {
+              "ar": "١٬١٥٠ إلى ٤٬١٠٠ دينار",
+              "en": "1,150 to 4,100 KD"
+            },
+            {
+              "ar": "يونيو ٢٠٢٦ (كويت كوست)",
+              "en": "June 2026 (KuwaitCost)"
+            }
+          ],
+          [
+            {
+              "ar": "رويال حياة (طبيب المستشفى)",
+              "en": "Royale Hayat (hospital doctor)"
+            },
+            {
+              "ar": "٩٥٠ إلى ٣٬٠٠٠ دينار",
+              "en": "950 to 3,000 KD"
+            },
+            {
+              "ar": "١٬٥٠٠ إلى ٤٬٤٥٠ ديناراً",
+              "en": "1,500 to 4,450 KD"
+            },
+            {
+              "ar": "يونيو ٢٠٢٦ (كويت كوست)",
+              "en": "June 2026 (KuwaitCost)"
+            }
+          ],
+          [
+            {
+              "ar": "متوسط السوق: أرخص غرفة خاصة",
+              "en": "Market average: cheapest private room"
+            },
+            {
+              "ar": "٦٢٥ ديناراً",
+              "en": "625 KD"
+            },
+            {
+              "ar": "١٬١٠٠ دينار",
+              "en": "1,100 KD"
+            },
+            {
+              "ar": "١٨ ديسمبر ٢٠٢٦ («عالم الأسعار»)",
+              "en": "18 Dec 2026 (PricesWorld)"
+            }
+          ],
+          [
+            {
+              "ar": "متوسط السوق: غرفة خاصة متوسطة",
+              "en": "Market average: middle private room"
+            },
+            {
+              "ar": "١٬٤٠٠ دينار (يومان)",
+              "en": "1,400 KD (2 days)"
+            },
+            {
+              "ar": "٢٬٣٠٠ دينار (٣ أيام)",
+              "en": "2,300 KD (3 days)"
+            },
+            {
+              "ar": "١٨ ديسمبر ٢٠٢٦ («عالم الأسعار»)",
+              "en": "18 Dec 2026 (PricesWorld)"
+            }
+          ],
+          [
+            {
+              "ar": "متوسط السوق: جناح فاخر",
+              "en": "Market average: luxury suite"
+            },
+            {
+              "ar": "٣٬٥٠٠ دينار",
+              "en": "3,500 KD"
+            },
+            {
+              "ar": "٥٬٠٠٠ دينار",
+              "en": "5,000 KD"
+            },
+            {
+              "ar": "١٨ ديسمبر ٢٠٢٦ («عالم الأسعار»)",
+              "en": "18 Dec 2026 (PricesWorld)"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "إبرة الظهر خارج سعر الباقة عادةً، وتكلفتها نحو ١٥٠ ديناراً بحسب موقع «عالم الأسعار» في ديسمبر ٢٠٢٦. ويذكر دليل كويت كوست أيضاً أنها تُحسب إضافة في الغالب.",
+          "en": "An epidural is usually outside the package price and costs about 150 KD, according to PricesWorld in December 2026. The KuwaitCost guide also says it is usually an extra."
+        },
+        {
+          "ar": "وبحسب «عالم الأسعار» كذلك، لا تشمل الباقات في الغالب العناية المركزة للمولود ونقل الدم والفحوصات الخاصة للمولود. اطلبوا قائمة الاستثناءات مكتوبة قبل توقيع أوراق الدخول.",
+          "en": "PricesWorld also says packages often leave out newborn intensive care, blood transfusion and special newborn tests. Ask for the list of exclusions in writing before you sign the admission papers."
+        }
+      ],
+      "cites": [
+        "src4",
+        "src6"
+      ],
+      "heading": {
+        "ar": "إبرة الظهر وما لا تشمله باقة الولادة",
+        "en": "Epidural and what the package leaves out"
+      },
+      "table": {
+        "head": [
+          {
+            "ar": "البند أو الخدمة",
+            "en": "Item or service"
+          },
+          {
+            "ar": "التكلفة أو الحالة المذكورة",
+            "en": "Reported cost or status"
+          },
+          {
+            "ar": "المصدر وتاريخه",
+            "en": "Source and date"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ar": "إبرة الظهر",
+              "en": "Epidural"
+            },
+            {
+              "ar": "نحو ١٥٠ ديناراً (عادةً خارج الباقة)",
+              "en": "About 150 KD (usually extra)"
+            },
+            {
+              "ar": "«عالم الأسعار» (١٨ ديسمبر ٢٠٢٦) وكويت كوست (يونيو ٢٠٢٦)",
+              "en": "PricesWorld (18 Dec 2026) and KuwaitCost (June 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "غرفة الملاحظة (لليلة)",
+              "en": "Observation room (per night)"
+            },
+            {
+              "ar": "١٢٠ ديناراً",
+              "en": "120 KD"
+            },
+            {
+              "ar": "«عالم الأسعار» (١٨ ديسمبر ٢٠٢٦)",
+              "en": "PricesWorld (18 Dec 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "القيصرية المتكررة",
+              "en": "Repeat caesarean"
+            },
+            {
+              "ar": "تضيف ١٠٠ إلى ١٥٠ ديناراً",
+              "en": "Adds 100 to 150 KD"
+            },
+            {
+              "ar": "«عالم الأسعار» (١٨ ديسمبر ٢٠٢٦)",
+              "en": "PricesWorld (18 Dec 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "العناية المركزة لحديثي الولادة",
+              "en": "Newborn intensive care"
+            },
+            {
+              "ar": "غالباً غير مشمولة في الباقة",
+              "en": "Often not included in package"
+            },
+            {
+              "ar": "«عالم الأسعار» (١٨ ديسمبر ٢٠٢٦)",
+              "en": "PricesWorld (18 Dec 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "نقل الدم",
+              "en": "Blood transfusion"
+            },
+            {
+              "ar": "غالباً غير مشمول في الباقة",
+              "en": "Often not included in package"
+            },
+            {
+              "ar": "«عالم الأسعار» (١٨ ديسمبر ٢٠٢٦)",
+              "en": "PricesWorld (18 Dec 2026)"
+            }
+          ],
+          [
+            {
+              "ar": "فحوصات حديثي الولادة الخاصة",
+              "en": "Special newborn tests"
+            },
+            {
+              "ar": "غالباً غير مشمولة في الباقة",
+              "en": "Often not included in package"
+            },
+            {
+              "ar": "«عالم الأسعار» (١٨ ديسمبر ٢٠٢٦)",
+              "en": "PricesWorld (18 Dec 2026)"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "يُشترط على حاملي تأشيرات الزيارة تأمين صحي من شركات خاصة محلية معتمدة، بحسب صحيفة كويت تايمز في ديسمبر ٢٠٢٥. ولم نجد في مصادرنا رسماً حكومياً لولادة الزائرات. أما رسوم ١٠٠ و١٥٠ ديناراً فتخص المسجلات في الضمان الصحي.",
+          "en": "People on visit visas must hold health insurance from approved local private companies, Kuwait Times reported in December 2025. Our sources give no government delivery fee for visitors. The 100 and 150 KD fees are for women registered in the state health insurance."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "اسألوا شركة التأمين كتابةً: هل تغطي الوثيقة الحمل والولادة أم الطوارئ وحدها؟",
+          "en": "Ask the insurer in writing whether the policy covers pregnancy and birth or emergencies alone."
+        },
+        {
+          "ar": "اسألوا المستشفى عن المبلغ المطلوب عند الدخول لما لا يغطيه التأمين.",
+          "en": "Ask the hospital what it wants paid on admission for anything the insurance does not cover."
+        }
+      ],
+      "cites": [
+        "src3"
+      ],
+      "heading": {
+        "ar": "الولادة في الكويت بتأشيرة زيارة",
+        "en": "Giving birth in Kuwait on a visit visa"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "اطلبوا عرض سعر مكتوباً من المستشفى، فالأرقام المنشورة في الأدلة للمقارنة فقط. ويمكن للأب تسجيل كل سعر تسمعونه في [ميزانية الطفل](/father/baby-budget)، ثم تجهيز [حقيبة المستشفى](/father/hospital-bag).",
+          "en": "Ask the hospital for a written quote, because the published figures are only for comparison. The father can record each price you are told in the [baby budget](/father/baby-budget), then prepare the [hospital bag](/father/hospital-bag)."
+        }
+      ],
+      "bullets": [
+        {
+          "ar": "في المستشفى الحكومي: كم تكلفة السرير في الجناح العادي لليوم؟",
+          "en": "At a government hospital: what does a bed in an ordinary ward cost per day?"
+        },
+        {
+          "ar": "في المستشفى الخاص: كم ليلة تشمل الباقة، وما درجة الغرفة؟",
+          "en": "At a private hospital: how many nights does the package include, and in which room?"
+        },
+        {
+          "ar": "هل يشمل السعر أتعاب الطبيب إذا كان زائراً؟",
+          "en": "Does the price include the doctor's fee if the doctor is visiting?"
+        },
+        {
+          "ar": "هل إبرة الظهر ضمن السعر، وكم تكلفتها إن لم تكن؟",
+          "en": "Is the epidural in the price, and what does it cost if not?"
+        },
+        {
+          "ar": "كم يزيد السعر إذا تحولت الولادة الطبيعية إلى قيصرية؟",
+          "en": "How much does the price rise if a normal birth becomes a caesarean?"
+        },
+        {
+          "ar": "كم تكلفة اليوم في العناية المركزة إذا احتاجها المولود؟",
+          "en": "What does a day in intensive care cost if the newborn needs it?"
+        }
+      ],
+      "cites": [
+        "src2",
+        "src4",
+        "src6"
+      ],
+      "heading": {
+        "ar": "ستة أسئلة قبل حجز باقة الولادة",
+        "en": "Six questions before you book a birth package"
+      }
+    },
+    {
+      "body": [
+        {
+          "ar": "راجعنا ستة مصادر في ديسمبر ٢٠٢٦: ثلاثة تقارير صحفية عن الرسوم الحكومية والضمان الصحي، وثلاثة أدلة أسعار للمستشفيات الخاصة. كتبنا مع كل رقم مصدره وتاريخه، ولم نقدّر رقماً ناقصاً ولم نجمع أرقاماً من مصادر مختلفة.",
+          "en": "We checked six sources in December 2026: three press reports on government fees and health insurance, and three price guides for private hospitals. Each figure stands with its source and date. We did not estimate missing figures or add up figures from different sources."
+        },
+        {
+          "ar": "أعدّ هذه الصفحة فريق محتوى تطبيق نواة، ولم يكتبها أو يراجعها طبيب. أكّدوا السعر مع المستشفى، والقرار الطبي مع الطبيب المتابع.",
+          "en": "The Nawah content team prepared this page. No doctor wrote or reviewed it. Confirm the price with the hospital and any medical decision with your own doctor."
+        }
+      ],
+      "cites": [
+        "src1",
+        "src2",
+        "src3",
+        "src4",
+        "src5",
+        "src6"
+      ],
+      "heading": {
+        "ar": "كيف جمعنا هذه الأسعار؟",
+        "en": "How we collected these prices"
+      }
+    }
+  ],
+  "slug": "birth-cost-in-kuwait",
+  "standfirst": {
+    "ar": "تدفع المقيمة المسجلة في الضمان الصحي ١٠٠ دينار للولادة الطبيعية و١٥٠ ديناراً للقيصرية في المستشفى الحكومي، بحسب تقارير عام ٢٠١٩. وفي المستشفيات الخاصة وجدنا أسعاراً من ٤٥٢ ديناراً للطبيعية ومن ٦٩٢ ديناراً للقيصرية. آخر مراجعة للأسعار: ديسمبر ٢٠٢٦.",
+    "en": "A resident registered in the state health insurance pays 100 KD for a normal birth and 150 KD for a caesarean in a government hospital, according to reports from 2019. In private hospitals we found prices from 452 KD for a normal birth and 692 KD for a caesarean. Prices last checked in December 2026."
+  },
+  "title": {
+    "ar": "أسعار الولادة في الكويت في المستشفيات الحكومية والخاصة",
+    "en": "Birth costs in Kuwait in government and private hospitals"
+  },
+  "updated": "2026-12-31",
+  "heroAlt": {
+    "ar": "حذاء طفل بني من الجلد على بطانية صوفية بجانب لعبة خشبية على شكل دب",
+    "en": "Small brown leather baby shoes on a wool blanket next to a wooden bear toy"
+  }
+}
