@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { DIR, type Locale } from "@/lib/constants";
+import { DIR, homePath, type Locale } from "@/lib/constants";
 import { FAQ } from "@/lib/faq-content";
 
 /**
@@ -56,7 +56,7 @@ export function GuideHeader({
     <header className={`guide-head guide-head-${variant}`}>
       <a href="#main" className="skip-link">{T.skip[locale]}</a>
       <div className="container guide-head-inner">
-        <Link href="/" className="nav-logo" aria-label={T.home[locale]}>
+        <Link href={homePath(locale)} className="nav-logo" aria-label={T.home[locale]}>
           <Image
             src="/nawah-lockup-dark.svg"
             alt={T.home[locale]}
@@ -67,7 +67,7 @@ export function GuideHeader({
         </Link>
 
         <nav className="guide-head-right">
-          <Link href="/">{T.homeLink[locale]}</Link>
+          <Link href={homePath(locale)}>{T.homeLink[locale]}</Link>
           <Link href={`/${locale}/guide`}>{T.guide[locale]}</Link>
           {/* Without this the father series is reachable only from its own
               articles and the sitemap — orphaned from the month pages, which

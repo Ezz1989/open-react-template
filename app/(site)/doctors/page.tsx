@@ -43,7 +43,7 @@ export default function DoctorsPage() {
   return (
     <div className={s.page}>
       <header className={`${s.wrap} ${s.top}`}>
-        <Link href="/" aria-label="Nawah home">
+        <Link href="/en" aria-label="Nawah home">
           <Image src="/home/lockup-light.svg" alt="Nawah" width={1954} height={965} priority className={s.logo} />
         </Link>
         <p>{d.audience}</p>

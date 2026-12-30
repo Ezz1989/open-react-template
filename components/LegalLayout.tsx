@@ -1,8 +1,9 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
-import { ReactNode } from "react";
-import { useLang } from "@/lib/lang-context";
+import { type ReactNode, useEffect, useState } from "react";
+import { homePath } from "@/lib/constants";
+import { readPickedLang, useLang } from "@/lib/lang-context";
 import { Footer } from "./Footer";
 
 /**
@@ -28,6 +29,9 @@ export function LegalLayout({
   children: ReactNode;
 }) {
   const { t, lang, toggle } = useLang();
+  // These pages open in English for everyone, so `lang` alone would send Arabic visitors back to the English home page.
+  const [home, setHome] = useState("/");
+  useEffect(() => setHome(homePath(readPickedLang() ?? "ar")), [lang]);
 
   return (
     <>
@@ -49,7 +53,7 @@ export function LegalLayout({
           }}
         >
           <Link
-            href="/"
+            href={home}
             style={{ display: "inline-flex", alignItems: "center", gap: 10 }}
           >
             <Image

@@ -53,8 +53,8 @@ export const GOOGLE_FAVORITE_URL = "https://www.google.com/preferences/favorites
 /**
  * The languages the site publishes a *separate URL* for.
  *
- * ⚠️ This is not the same thing as the `LangProvider` toggle on the marketing
- * page. That toggle swaps copy client-side at a single URL, which means
+ * ⚠️ This is not the same thing as the `LangProvider` toggle on the legal
+ * pages. That toggle swaps copy client-side at a single URL, which means
  * Googlebot only ever sees English there. Verified at Google Search Central
  * (developers.google.com/search/docs/specialty/international/localized-versions):
  * "Google doesn't use hreflang or the HTML lang attribute to detect the
@@ -74,6 +74,11 @@ export const HREFLANG: Record<Locale, string> = { en: "en", ar: "ar" };
  *  language/region matches the visitor's browser setting. Arabic is the
  *  primary audience, so Arabic is the fallback. */
 export const X_DEFAULT_LOCALE: Locale = "ar";
+
+/** The home page of each language. Arabic is "/" itself; /ar alone does not exist. */
+export function homePath(locale: Locale): string {
+  return locale === "en" ? "/en" : "/";
+}
 
 export const DIR: Record<Locale, "ltr" | "rtl"> = { en: "ltr", ar: "rtl" };
 

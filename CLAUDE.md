@@ -61,6 +61,7 @@ a SHA pointer and **cannot commit these files**.
 1. Read a file before editing it. Never assume current state.
 2. ALL user-facing copy lives in `lib/content.ts`. Never hardcode strings in components. Use `t("path.to.key")` via `useLang()` from `lib/lang-context.tsx`.
 3. RTL: toggled via `document.documentElement.dir` in `LangProvider` — no manual `dir` attrs in components.
+   Home page: `/` is Arabic and `/en` is English (2026-12-31), both from `components/home/HomeRoute.tsx`; the language button is a link, and links to the home page use `homePath(lang)`. Only the legal pages still switch language in place.
 4. Father accent: an element with `data-mode="father"` flips the accent to navy (father guide pages set it themselves). The site-wide mother/father toggle (`lib/mode-context.tsx`) was removed with the A2 home page, 2026-11-06.
 5. One responsibility per file. Components do layout only, no business logic.
 6. Store buttons: both stores are live. Home buttons use `homePlayUrl(where)` / `appStoreUrl("web_<where>")`; the «حمِّلوا تطبيق الحمل» pills use `/go/home_<where>` (store picked by device, PostHog `home_download_click`); the QR uses `/qr` (`qr_scan`).

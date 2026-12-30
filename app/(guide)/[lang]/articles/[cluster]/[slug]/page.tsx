@@ -191,7 +191,7 @@ export default async function ClusterArticlePage({
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: locale === "ar" ? "نواة" : "Nawah", item: SITE_URL },
+          { "@type": "ListItem", position: 1, name: locale === "ar" ? "نواة" : "Nawah", item: locale === "ar" ? SITE_URL : `${SITE_URL}/en` },
           { "@type": "ListItem", position: 2, name: ARTICLES_HUB.title[locale], item: `${SITE_URL}/${locale}/articles` },
           { "@type": "ListItem", position: 3, name: doc.title[locale], item: url },
         ],

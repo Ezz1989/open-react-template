@@ -29,14 +29,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return languages;
   };
 
-  // The marketing homepage. It still serves both languages from one URL via
-  // the client-side toggle, so it gets no hreflang cluster: there is only one
-  // document to point at.
-  entries.push({
-    url: SITE_URL,
-    changeFrequency: "monthly",
-    priority: 1,
-  });
+  // The home page: "/" in Arabic, "/en" in English (2026-12-31).
+  const home = (l: string) => (l === "en" ? `${SITE_URL}/en` : SITE_URL);
+  for (const locale of LOCALES) {
+    entries.push({
+      url: home(locale),
+      changeFrequency: "monthly",
+      priority: 1,
+      alternates: { languages: alt(home) },
+    });
+  }
 
   for (const locale of LOCALES) {
     entries.push({

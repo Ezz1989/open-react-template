@@ -1,7 +1,8 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { useLang } from "@/lib/lang-context";
+import { homePath } from "@/lib/constants";
+import { rememberLang, useLang } from "@/lib/lang-context";
 import { DownloadIcon } from "./home/icons";
 import s from "./home/home.module.css";
 
@@ -12,13 +13,13 @@ import s from "./home/home.module.css";
  * pill is on the same first screen.
  */
 export function Navbar() {
-  const { t, lang, toggle } = useLang();
+  const { t, lang } = useLang();
   const n = (k: string) => t(`home.nav.${k}`) as string;
   const other = lang === "ar" ? "en" : "ar";
 
   return (
     <nav aria-label={n("aria")} className={s.nav}>
-      <Link href="/" aria-label={n("home")} className={s.navLogo}>
+      <Link href={homePath(lang)} aria-label={n("home")} className={s.navLogo}>
         <Image src="/home/lockup-white.svg" alt={n("logo")} width={1954} height={965} priority />
       </Link>
 
@@ -34,9 +35,16 @@ export function Navbar() {
       </div>
 
       <div className={s.navEnd}>
-        <button type="button" onClick={toggle} className={s.langBtn} lang={other} aria-label={n("switchLabel")}>
+        <Link
+          href={homePath(other)}
+          hrefLang={other}
+          lang={other}
+          onClick={() => rememberLang(other)}
+          className={s.langBtn}
+          aria-label={n("switchLabel")}
+        >
           {n("switchTo")}
-        </button>
+        </Link>
         <a href="/go/home_nav" rel="nofollow" className={`${s.pill} ${s.navPill}`}>
           {t("home.download") as string}
           <DownloadIcon />

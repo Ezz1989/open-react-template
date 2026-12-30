@@ -6,10 +6,10 @@ import { SITE_URL } from "@/lib/constants";
 import "../app/globals.css";
 
 /**
- * The <html> shell shared by the two marketing root layouts:
- * `app/(home)/layout.tsx` (Arabic first, since 2026-11-06) and
+ * The <html> shell shared by the marketing root layouts:
+ * `app/(home)/layout.tsx` (Arabic), `app/(home-en)/layout.tsx` (English) and
  * `app/(site)/layout.tsx` (privacy, terms, support… keep English first: they
- * are the URLs Apple and Google reviewers open). Two root layouts because only
+ * are the URLs Apple and Google reviewers open). Separate root layouts because only
  * a root layout can server-render `<html lang dir>`, and it cannot see the path.
  */
 
@@ -48,7 +48,8 @@ export const siteMetadata: Metadata = {
   itunes: { appId: "6817668758" },
 };
 
-export function SiteShell({ lang, children }: { lang: Lang; children: React.ReactNode }) {
+/** `fixed`: the address decides the language (home pages), not the visitor's earlier choice. */
+export function SiteShell({ lang, fixed = false, children }: { lang: Lang; fixed?: boolean; children: React.ReactNode }) {
   // Font variables go on <html>, not <body>: the :root tokens in globals.css
   // (--font-display, --font-arabic) reference them, and a variable set on
   // <body> is invisible to :root — every font silently fell back (fixed 2026-10-06).
@@ -61,7 +62,7 @@ export function SiteShell({ lang, children }: { lang: Lang; children: React.Reac
     >
       <body>
         <PostHogProvider>
-          <LangProvider defaultLang={lang}>{children}</LangProvider>
+          <LangProvider defaultLang={lang} fixed={fixed}>{children}</LangProvider>
         </PostHogProvider>
       </body>
     </html>

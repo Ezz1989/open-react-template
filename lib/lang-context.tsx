@@ -13,7 +13,7 @@ interface LangContextType {
 const LangContext = createContext<LangContextType | null>(null);
 
 /**
- * Only written when the visitor presses the language switch.
+ * Written when the visitor presses a language switch or opens the English home page.
  *
  * New key 2026-11-06: the old "nawah-lang" was written on EVERY visit with the
  * then-default "en", so every past visitor has "en" stored without ever having
@@ -21,7 +21,7 @@ const LangContext = createContext<LangContextType | null>(null);
  */
 const LANG_STORAGE_KEY = "nawah-lang-picked";
 
-function readPickedLang(): Lang | null {
+export function readPickedLang(): Lang | null {
   try {
     const stored = window.localStorage.getItem(LANG_STORAGE_KEY);
     return stored === "ar" || stored === "en" ? stored : null;
@@ -30,20 +30,34 @@ function readPickedLang(): Lang | null {
   }
 }
 
+/** So the legal pages, which have one address for both languages, open in the language the visitor was reading. */
+export function rememberLang(lang: Lang) {
+  try {
+    window.localStorage.setItem(LANG_STORAGE_KEY, lang);
+  } catch {
+    // storage unavailable (private mode etc.): the switch still works, it just won't be remembered
+  }
+}
+
 /**
  * `defaultLang` comes from the root layout, which also server-renders the same
  * `<html lang dir>` — so the first client render matches the server HTML (no
  * hydration mismatch) and a new visitor never sees the other language flash.
  * A visitor who picked the other language gets it in a layout effect, which
- * re-renders before the browser paints.
+ * re-renders before the browser paints. `fixed` = the address is the language, so an earlier choice changes nothing.
  */
-export function LangProvider({ children, defaultLang }: { children: ReactNode; defaultLang: Lang }) {
+export function LangProvider({ children, defaultLang, fixed }: { children: ReactNode; defaultLang: Lang; fixed: boolean }) {
   const [lang, setLang] = useState<Lang>(defaultLang);
 
   useLayoutEffect(() => {
+    if (fixed) {
+      // Only English: Arabic visitors who never chose keep the English-first legal pages they have today.
+      if (defaultLang === "en") rememberLang("en");
+      return;
+    }
     const picked = readPickedLang();
     if (picked) setLang(picked);
-  }, []);
+  }, [fixed, defaultLang]);
 
   useLayoutEffect(() => {
     document.documentElement.lang = lang;
@@ -53,12 +67,7 @@ export function LangProvider({ children, defaultLang }: { children: ReactNode; d
   function toggle() {
     const next: Lang = lang === "en" ? "ar" : "en";
     setLang(next);
-    try {
-      window.localStorage.setItem(LANG_STORAGE_KEY, next);
-    } catch {
-      // storage unavailable (private mode etc.) — the switch still works,
-      // it just won't be remembered on the next visit
-    }
+    rememberLang(next);
   }
 
   function t(key: string): unknown {

@@ -61,7 +61,7 @@
 .navLinks .navAccent { color: var(--terracotta); font-weight: 700; }
 .navEnd { display: flex; align-items: center; gap: 12px; flex: 0 0 auto; }
 .langBtn {
-  min-height: 44px; padding: 8px 16px; border-radius: 999px;
+  display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border-radius: 999px;
   border: 1px solid color-mix(in srgb, var(--lace) 55%, transparent);
   color: var(--lace); font-size: 15px; font-weight: 500;
   transition: background-color 0.25s var(--ease);
